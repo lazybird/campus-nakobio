@@ -56,15 +56,16 @@ Nakôbio (cursus Maraîchage & Semences), **quel que soit l'outil utilisé**
    - **Interdiction absolue** de dessiner des planches de bois, caissons,
      coffrages, bordures en briques ou bacs surélevés (erreur fréquente des IA
      qui traduisent littéralement le mot *« planche »* par du bois).
-2. **ZÉRO texte dans l'image** :
-   - **Aucun** mot, lettre, chiffre, étiquette, titre, légende ou bulle de texte
-     ne doit apparaître dans l'illustration.
-   - Les cours sont traduits en plusieurs langues (français, anglais, allemand,
-     bamanankan, n'ko) : l'image doit être 100% visuelle.
+2. **ZÉRO texte dans l'image (symboles pédagogiques autorisés)** :
+   - **Aucun** mot, lettre, titre, légende ou étiquette de texte ne doit apparaître dans l'illustration (les cours sont traduits en plusieurs langues : français, anglais, allemand, bamanankan, n'ko).
+   - **À conserver impérativement** : les symboles pédagogiques universels et éléments graphiques non-textuels (flèches de flux, coches vertes ✓, croix rouges ✗, icônes soleil/nuage, cadran d'horloge, grille de calendrier sans mots). Ne jamais les supprimer.
 3. **Contexte géographique & représentation humaine ouest-africaine** :
    - **Personnages (agriculteurs, agricultrices, mains)** : privilégier systématiquement des personnes **ouest-africaines** — traits du visage africains naturels, peau **brun clair à brun chaud** (rendue en lavis d'aquarelle doux terre de Sienne / ombre naturelle, jamais pâle ni caricaturale), vêtements pratiques du quotidien rural ouest-africain.
    - **Environnement** : sols tropicaux / sahéliens (terre chaude, latérite, sol humifère), outils locaux, végétaux et paysages d'Afrique de l'Ouest.
-4. **Fidélité pédagogique** :
+4. **Compostière d'hivernage (méthode Nakôbio)** :
+   - Dans les modules dédiés au compost (`303_realiser_un_compost`, `303a_construction_de_la_compostiere`) et toute slide mentionnant le grillage : représenter systématiquement la **compostière en grillage** (enclos/cylindre en grillage métallique maintenu par des piquets).
+   - Dans d'autres contextes où le bois est cohérent avec le propos du cours, une compostière en bois est tolérée, mais jamais en contradiction avec un cours qui enseigne le grillage.
+5. **Fidélité pédagogique** :
    - Lorsqu'on reprend un schéma de cours existant, conserver exactement la
      logique technique (coupes de sol, racines, circulation de l'eau, étapes du
      compost, outils) sans inventer d'éléments parasites.
