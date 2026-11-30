@@ -33,9 +33,10 @@
       "image": "assets/images/a2_classification_botanique_simplifiee/page_03.jpg",
       "editorial": {
         "flags": [
+          "text_review",
           "image_review"
         ],
-        "comment": "enlever le bouclier. ca serait plus clair de mettre  un signe de attention barre entre la carotte et la tomate."
+        "comment": "Proposition de texte : \nLe croisement naturel se fait uniquement entre variétés d'une même espèce.\nEntre espèces ou familles différentes, la nature pose une barrière protectrice.\n\nje ferai l'image une fois le texte validé.\n\nenlever le bouclier. ca serait plus clair de mettre  un signe de attention barre entre la carotte et la tomate."
       }
     },
     {
@@ -59,9 +60,10 @@
       "image": "assets/images/a2_classification_botanique_simplifiee/page_05.jpg",
       "editorial": {
         "flags": [
+          "text_review",
           "image_review"
         ],
-        "comment": "il faut enlever les noms de limage - je pense cest bien si on garde les images sans  text"
+        "comment": "Texte amélioré : \nDans la famille des courges, le concombre, le melon, la pastèque et la courge sont des espèces différentes. Elles ne se croisent pas entre elles : par exemple, le concombre ne se croise ni avec la courge ni avec la pastèque.\nEn revanche, au sein d'une même espèce, deux variétés plantées côte à côte risquent fortement de se croiser. Par exemple, deux variétés de melon cultivées l'une à côté de l'autre se croiseront facilement.\n\nje referais l'image une fois le texte validé\n\n\nil faut enlever les noms de limage - je pense cest bien si on garde les images sans  text"
       }
     },
     {
