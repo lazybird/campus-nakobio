@@ -63,7 +63,8 @@ Nakôbio (cursus Maraîchage & Semences), **quel que soit l'outil utilisé**
    - **Personnages (agriculteurs, agricultrices, mains)** : privilégier systématiquement des personnes **ouest-africaines** — traits du visage africains naturels, peau **brun clair à brun chaud** (rendue en lavis d'aquarelle doux terre de Sienne / ombre naturelle, jamais pâle ni caricaturale), vêtements pratiques du quotidien rural ouest-africain.
    - **Environnement** : sols tropicaux / sahéliens (terre chaude, latérite, sol humifère), outils locaux, végétaux et paysages d'Afrique de l'Ouest.
 4. **Compostière d'hivernage (méthode Nakôbio)** :
-   - Dans les modules dédiés au compost (`303_realiser_un_compost`, `303a_construction_de_la_compostiere`) et toute slide mentionnant le grillage : représenter systématiquement la **compostière en grillage** (enclos/cylindre en grillage métallique maintenu par des piquets).
+   - Dans les modules dédiés au compost (`303_realiser_un_compost`, `303a_construction_de_la_compostiere`) et toute slide mentionnant le grillage : représenter systématiquement une **compostière CARRÉE (ou rectangulaire à compartiments carrés) en grillage métallique** maintenue par des piquets aux coins — **jamais de forme circulaire / cylindrique**.
+   - Ne jamais confondre une **barrique / fût / bidon** (utilisée pour le thé de compost, les purins ou extraits fermentés) avec une compostière.
    - Dans d'autres contextes où le bois est cohérent avec le propos du cours, une compostière en bois est tolérée, mais jamais en contradiction avec un cours qui enseigne le grillage.
 5. **Fidélité pédagogique** :
    - Lorsqu'on reprend un schéma de cours existant, conserver exactement la
