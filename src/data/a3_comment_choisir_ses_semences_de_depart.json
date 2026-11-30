@@ -15,7 +15,7 @@
         "flags": [
           "image_review"
         ],
-        "comment": "- paillage aussi dans les passe pieds\n- les semeces dans le bol ne sont pas des semences de tomate - elles sont plutot blanche et plate avec des toutes petits poils"
+        "comment": "- paillage aussi dans les passe pieds\n- les semeces dans le bol ne sont pas des semences de tomate - elles sont plutot blanche et plate avec des toutes petits poils\n\nAstrid : c'est mieux ?"
       }
     },
     {
@@ -25,10 +25,8 @@
       "illustration_description": "Laboratoire industriel schématique : croisement forcé entre deux plantes fragiles donnant une graine mise dans un sachet commercial avec la mention \"Hybride F1\" entourée d'un cadenas.",
       "image": "uploads/qu-est-ce-qu-une-semence-hybride-f1_v02-1796042410880.png",
       "editorial": {
-        "flags": [
-          "image_review"
-        ],
-        "comment": "il reste un rest de angle rouge"
+        "flags": [],
+        "comment": ""
       }
     },
     {
