@@ -134,7 +134,7 @@
     {
       "page_number": 13,
       "title": "Tableau mémo : Qui se croise avec qui ?",
-      "text": "Pour savoir quoi isoler :\n- Piment ❌ Poivron : Se croisent à 100% ! (Isoler impérativement)\n- Melon ❌ Concombre : Ne se croisent JAMAIS (Culture côte à côte possible)\n- Deux variétés de tomates : Se croisent peu, sauf par forte chaleur\n- Deux variétés de maïs : Se croisent très facilement avec le vent",
+      "text": "<p>Pour savoir quoi isoler :</p><ul><li><p>Piment et Poivron : se croisent à 100% ! (Isoler impérativement)</p></li><li><p>Melon et Concombre : ne se croisent JAMAIS (Culture côte à côte possible)</p></li><li><p>Deux variétés de tomates : se croisent peu, sauf par forte chaleur</p></li><li><p>Deux variétés de maïs : se croisent très facilement avec le vent</p></li></ul><p></p>",
       "illustration_description": "Tableau récapitulatif ultra-visuel avec deux colonnes :\n- Colonne de gauche (vert ✅) : \"Peuvent être voisins sans risque\" (ex : Carotte + Tomate + Melon).\n- Colonne de droite (rouge ⚠️) : \"Danger de croisement / Isoler\" (ex : Piment doux + Piment fort / Maïs blanc + Maïs jaune).",
       "image": "assets/images/a2_classification_botanique_simplifiee/page_13.jpg",
       "editorial": {
@@ -142,7 +142,7 @@
           "text_review",
           "image_review"
         ],
-        "comment": "image: \nen lisant les titre les croix et les signe de validation sont trompeur - \nil faut inverser.\nTexte:  \nNous avons enlever les signe- es ce que ca?\nPour savoir quoi isoler :\n\nPiment et Poivron : Se croisent à 100% ! (Isoler impérativement)\nMelon et Concombre : Ne se croisent JAMAIS (Culture côte à côte possible)\nDeux variétés de tomates : Se croisent peu, sauf par forte chaleur\nDeux variétés de maïs : Se croisent très facilement avec le vent"
+        "comment": "image: \nen lisant les titre les croix et les signe de validation sont trompeur - \nil faut inverser.\n\nEst ce que ce serait mieux si on met \"⚠️\" à la place de la croix rouge ?"
       }
     },
     {
