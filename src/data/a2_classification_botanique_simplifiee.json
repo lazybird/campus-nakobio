@@ -15,7 +15,7 @@
         "flags": [
           "image_review"
         ],
-        "comment": "rajouter le paillage dans les passe pieds et dans le planches et completer \"remplir\" les ligne de planche de poivron et de piment\n\nAstrid : c'est mieux ?"
+        "comment": "Astrid : c'est mieux ?#\noui! Juste Tristan aime bien si il y a du paillage aussi sur les planche"
       }
     },
     {
@@ -36,7 +36,7 @@
           "text_review",
           "image_review"
         ],
-        "comment": "Astrid : Proposition de texte : \nLe croisement naturel se fait uniquement entre variétés d'une même espèce.\nEntre espèces ou familles différentes, la nature pose une barrière protectrice.\n\nje ferai l'image une fois le texte validé.\n\nenlever le bouclier. ca serait plus clair de mettre  un signe de attention barre entre la carotte et la tomate."
+        "comment": "Astrid : Proposition de texte : \nLe croisement naturel se fait uniquement entre variétés d'une même espèce.\nEntre espèces ou familles différentes, la nature pose une barrière protectrice.\n\nje ferai l'image une fois le texte validé.\n\nenlever le bouclier. ca serait plus clair de mettre  un signe de attention barre entre la carotte et la tomate.\nTa proposition de texte est valide-\npour l`image il vaut mieux remplacer le stomates par des concombre ou des courges"
       }
     },
     {
@@ -63,7 +63,7 @@
           "text_review",
           "image_review"
         ],
-        "comment": "Astrid : Texte amélioré : \nDans la famille des courges, le concombre, le melon, la pastèque et la courge sont des espèces différentes. Elles ne se croisent pas entre elles : par exemple, le concombre ne se croise ni avec la courge ni avec la pastèque.\nEn revanche, au sein d'une même espèce, deux variétés plantées côte à côte risquent fortement de se croiser. Par exemple, deux variétés de melon cultivées l'une à côté de l'autre se croiseront facilement.\n\nje referais l'image une fois le texte validé\n\n\nil faut enlever les noms de limage - je pense cest bien si on garde les images sans  text"
+        "comment": "le texte est valide (un peu longue mais exact)\n\nAstrid : Texte amélioré : \nDans la famille des courges, le concombre, le melon, la pastèque et la courge sont des espèces différentes. Elles ne se croisent pas entre elles : par exemple, le concombre ne se croise ni avec la courge ni avec la pastèque.\nEn revanche, au sein d'une même espèce, deux variétés plantées côte à côte risquent fortement de se croiser. Par exemple, deux variétés de melon cultivées l'une à côté de l'autre se croiseront facilement.\n\nje referais l'image une fois le texte\n\nil faut enlever les noms de limage - je pense cest bien si on garde les images sans  text"
       }
     },
     {
@@ -101,7 +101,7 @@
         "flags": [
           "image_review"
         ],
-        "comment": "les planches sont magnifiques- mais la fleur n´est pas la fleur dùn fabacae typique - il vaut mieux juste reprendre une de fleurs de haricot pas decoupe comme en haut\n\nAstrid : c'est mieux ?"
+        "comment": "yes- valide\n\nles planches sont magnifiques- mais la fleur n´est pas la fleur dùn fabacae typique - il vaut mieux juste reprendre une de fleurs de haricot pas decoupe comme en haut\n\nAstrid : c'est mieux ?"
       }
     },
     {
@@ -109,7 +109,13 @@
       "title": "Quatrième famille : Les Brassicacées (la famille des choux)",
       "text": "Leurs fleurs ont 4 pétales disposés en forme de croix.\nC'est la famille des **Brassicacées** (les choux).\nElle regroupe le chou cabu, le chou feuille (sukuma wiki), le radis et la moutarde.",
       "illustration_description": "Gros plan sur une hampe florale de chou portant des fleurs jaunes à 4 pétales nettement disposés en croix (+).\nEn bas, une pomme de chou cabu et des feuilles de chou cavalier.",
-      "image": "uploads/quatri-me-famille-_-les-brassicac-es--la-famille-des-choux-_v02-1795455389201.png"
+      "image": "uploads/quatri-me-famille-_-les-brassicac-es--la-famille-des-choux-_v02-1795455389201.png",
+      "editorial": {
+        "flags": [
+          "image_review"
+        ],
+        "comment": "il rest encore l`angle rouge"
+      }
     },
     {
       "page_number": 11,
@@ -121,7 +127,7 @@
         "flags": [
           "image_review"
         ],
-        "comment": "image: rajouter le paillage dans les passe pieds\n\nAstrid : c'est mieux ?"
+        "comment": "Yes- valide\nimage: rajouter le paillage dans les passe pieds\n\nAstrid : c'est mieux ?"
       }
     },
     {
@@ -142,7 +148,7 @@
           "text_review",
           "image_review"
         ],
-        "comment": "image: \nen lisant les titre les croix et les signe de validation sont trompeur - \nil faut inverser.\n\nAstrid : Est ce que ce serait mieux si on met \"⚠️\" à la place de la croix rouge ?"
+        "comment": "Oui - tu as totalement raison- cest bien mieux avec ⚠️\n\nimage: \nen lisant les titre les croix et les signe de validation sont trompeur - \nil faut inverser.\n\nAstrid : Est ce que ce serait mieux si on met \"⚠️\" à la place de la croix rouge ?"
       }
     },
     {
@@ -156,7 +162,7 @@
           "text_review",
           "image_review"
         ],
-        "comment": "image: Paillage\n\nAstrid : c'est mieux ?"
+        "comment": "image: Paillage\n\nAstrid : c'est mieux ?\ncest mieux- mais il faudrait faire just une ligne de tomate dans la planche et du paillage avec les tomates.\npour les haricots il vaux mieux enlever les fleurs- parce ce quil ne sont pas correct"
       }
     },
     {
@@ -169,7 +175,7 @@
         "flags": [
           "image_review"
         ],
-        "comment": "jaunir un peu le paillage - sinon cest tres bien\n\nAstrid : c'est mieux ?"
+        "comment": "Yes - valide\njaunir un peu le paillage - sinon cest tres bien\n\nAstrid : c'est mieux ?"
       }
     },
     {
@@ -182,7 +188,7 @@
         "flags": [
           "image_review"
         ],
-        "comment": "tres bien valider"
+        "comment": "refaire le plants de poivron stp\nil faut rajouter des fruits - les feuilles des images plus haut sont mieux- plus charactersitique"
       }
     }
   ],
