@@ -1,7 +1,7 @@
 {
   "phase": "phase_3_external_youtube_search",
   "generated_at": "2026-12-02",
-  "status": "pending",
+  "status": "completed",
   "total_modules_to_process": 13,
   "counts_by_gap_status": {
     "aucune_video": 5,
@@ -13,7 +13,7 @@
       "batch_id": "batch_01",
       "priority": "P1 - Critique (aucune_video : espèces tropicales/africaines)",
       "module_count": 5,
-      "status": "pending",
+      "status": "completed",
       "modules": [
         {
           "courseId": "b23_gombo",
@@ -116,7 +116,7 @@
       "batch_id": "batch_02",
       "priority": "P2 - Haute (a_completer : lacunes pédagogiques majeures & espèces africaines)",
       "module_count": 5,
-      "status": "pending",
+      "status": "completed",
       "modules": [
         {
           "courseId": "401_proteger_la_sante_des_plantes",
@@ -219,7 +219,7 @@
       "batch_id": "batch_03",
       "priority": "P3 - Complément (a_completer : adaptations climat chaud & stockage paysan)",
       "module_count": 3,
-      "status": "pending",
+      "status": "completed",
       "modules": [
         {
           "courseId": "b14_carotte",

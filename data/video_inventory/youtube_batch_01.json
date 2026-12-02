@@ -1,0 +1,216 @@
+{
+  "batch_id": "batch_01",
+  "generated_at": "2026-12-02",
+  "courses": {
+    "b23_gombo": [
+      {
+        "videoId": "WTfHxv0bjmg",
+        "url": "https://www.youtube.com/watch?v=WTfHxv0bjmg",
+        "title": "Récolte et conservation de la semence de gombo kirikou | FASA |",
+        "channel": "Jardin ROYAL",
+        "category": "pratique",
+        "lang": "fr",
+        "status": "pending",
+        "reason": "Démonstration terrain en Afrique (FASA) de récolte des gousses mûres et conservation des semences de gombo."
+      },
+      {
+        "videoId": "f_s8ocugQP4",
+        "url": "https://www.youtube.com/watch?v=f_s8ocugQP4",
+        "title": "#Comment réussir la culture du gombo (Épisode 1): Production des Semences",
+        "channel": "AGRO-SEED Consulting",
+        "category": "cours",
+        "lang": "fr",
+        "status": "pending",
+        "reason": "Cours agronomique africain (AGRO-SEED Consulting) consacré à la production de semences de gombo."
+      },
+      {
+        "videoId": "MDY0cBQYJUg",
+        "url": "https://www.youtube.com/watch?v=MDY0cBQYJUg",
+        "title": "How I Collect and Save Seeds: Okra Seed Saving Notes and Best Tips",
+        "channel": "YAJE'S GARDEN",
+        "category": "cours",
+        "lang": "en",
+        "status": "pending",
+        "reason": "Couvre la distance d'isolement variétal du gombo pour préserver la pureté et la reconnaissance de maturité des capsules."
+      },
+      {
+        "videoId": "4PEIuZPIFHI",
+        "url": "https://www.youtube.com/watch?v=4PEIuZPIFHI",
+        "title": "How to Save Okra Seed",
+        "channel": "MIgardener",
+        "category": "pratique",
+        "lang": "en",
+        "status": "pending",
+        "reason": "Tutoriel pratique complet : séchage des gousses sur pied, égrenage des capsules sèches et stockage des graines de gombo."
+      }
+    ],
+    "b24_niebe": [
+      {
+        "videoId": "tHwMg8m8D5o",
+        "url": "https://www.youtube.com/watch?v=tHwMg8m8D5o",
+        "title": "Le stockage des graines de niébé",
+        "channel": "Ferme Ainoma",
+        "category": "cours",
+        "lang": "fr",
+        "status": "pending",
+        "reason": "Présentation complète en contexte africain du stockage des graines de niébé et de la lutte contre les ravageurs (bruches)."
+      },
+      {
+        "videoId": "XMI6GcgUDAU",
+        "url": "https://www.youtube.com/watch?v=XMI6GcgUDAU",
+        "title": "La conservation du niébè avec le séchage solaire en français (accent du Burkina Faso)",
+        "channel": "SAWBO™ Scientific Animations Without Borders",
+        "category": "cours",
+        "lang": "fr",
+        "status": "pending",
+        "reason": "Animation scientifique SAWBO (version Burkina Faso) sur le séchage solaire du niébé contre la bruche sans intrants chimiques."
+      },
+      {
+        "videoId": "LAkq9jXvFE8",
+        "url": "https://www.youtube.com/watch?v=LAkq9jXvFE8",
+        "title": "Comment conserver les grains et les légumes secs dans des sacs hermétiques. En Français en (France)",
+        "channel": "SAWBO™ Scientific Animations Without Borders",
+        "category": "cours",
+        "lang": "fr",
+        "status": "pending",
+        "reason": "Guide SAWBO en français sur la conservation hermétique des légumineuses sèches (niébé) en sacs triple-couche type PICS."
+      },
+      {
+        "videoId": "HWws_lr4GyQ",
+        "url": "https://www.youtube.com/watch?v=HWws_lr4GyQ",
+        "title": "Storing cowpea seed",
+        "channel": "ICRISAT",
+        "category": "pratique",
+        "lang": "en",
+        "status": "pending",
+        "reason": "Vidéo de formation paysanne de l'ICRISAT sur la récolte, le séchage et le stockage sécurisé des semences de niébé."
+      }
+    ],
+    "b25_amarante": [
+      {
+        "videoId": "QeT0jxBYgQc",
+        "url": "https://www.youtube.com/watch?v=QeT0jxBYgQc",
+        "title": "Comment Sauvegarden les Graines d'Amarante",
+        "channel": "World Vegetable Center",
+        "category": "cours",
+        "lang": "fr",
+        "status": "pending",
+        "reason": "Tutoriel officiel du World Vegetable Center en français sur la sélection, la récolte, le battage et le nettoyage des semences d'amarante."
+      },
+      {
+        "videoId": "08m3kdPcM4M",
+        "url": "https://www.youtube.com/watch?v=08m3kdPcM4M",
+        "title": "Récolte des graines d'amaranthe tête d'éléphant🌿",
+        "channel": "Yé Woulo Permaculture",
+        "category": "pratique",
+        "lang": "fr",
+        "status": "pending",
+        "reason": "Démonstration pratique de récolte des panicules mûres et d'extraction des graines d'amarante."
+      },
+      {
+        "videoId": "uZrEf6-FboU",
+        "url": "https://www.youtube.com/watch?v=uZrEf6-FboU",
+        "title": "Amaranth - Harvesting and Winnowing Grain",
+        "channel": "EdibleAcres",
+        "category": "pratique",
+        "lang": "en",
+        "status": "pending",
+        "reason": "Démonstration détaillée de battage, tamisage fin et vannage au vent pour séparer proprement les petites graines d'amarante."
+      },
+      {
+        "videoId": "lFSNJBY7HUY",
+        "url": "https://www.youtube.com/watch?v=lFSNJBY7HUY",
+        "title": "Amaranthus Seeds Harvesting | Saving seeds from amaranthus plants in India | Garden Chronicles #10",
+        "channel": "My Lyf's Journal",
+        "category": "pratique",
+        "lang": "en",
+        "status": "pending",
+        "reason": "Récolte et extraction de graines sur amarante légume-feuille en climat tropical."
+      }
+    ],
+    "b26_morelle_noire_africaine": [
+      {
+        "videoId": "I2uhCJsCcFc",
+        "url": "https://www.youtube.com/watch?v=I2uhCJsCcFc",
+        "title": "Comment Sauvegarder les Graines de Morelle",
+        "channel": "World Vegetable Center",
+        "category": "cours",
+        "lang": "fr",
+        "status": "pending",
+        "reason": "Tutoriel officiel du World Vegetable Center en français : récolte des baies mûres de morelle noire, extraction à l'eau et séchage."
+      },
+      {
+        "videoId": "IswXd-tCJco",
+        "url": "https://www.youtube.com/watch?v=IswXd-tCJco",
+        "title": "Comment Extraire Les Graines (semences) de morelle noire ? extraction/séchage... etc",
+        "channel": "La Ferme de Tiwa",
+        "category": "pratique",
+        "lang": "fr",
+        "status": "pending",
+        "reason": "Démonstration pratique africaine d'extraction par voie humide, lavage et séchage des semences de morelle noire."
+      },
+      {
+        "videoId": "mx8fGX4MEFI",
+        "url": "https://www.youtube.com/watch?v=mx8fGX4MEFI",
+        "title": "Culture de légumes Morel noir comment obtenir la semence sans rien dépenser 2 étape",
+        "channel": "débrouillard Who Never give up",
+        "category": "pratique",
+        "lang": "fr",
+        "status": "pending",
+        "reason": "Méthode paysanne autonome d'obtention et d'extraction de semences de morelle noire à partir des baies."
+      },
+      {
+        "videoId": "HNnnyJwC1Co",
+        "url": "https://www.youtube.com/watch?v=HNnnyJwC1Co",
+        "title": "Harvesting Managu Seeds(BLACK NIGHT SHADE)",
+        "channel": "Visuals Za Leo",
+        "category": "pratique",
+        "lang": "en",
+        "status": "pending",
+        "reason": "Pratique terrain en Afrique de l'Est sur la récolte des baies de morelle noire africaine (managu), extraction et séchage."
+      }
+    ],
+    "b27_bissap": [
+      {
+        "videoId": "2forHFMrEFA",
+        "url": "https://www.youtube.com/watch?v=2forHFMrEFA",
+        "title": "Comment enlever facilement les graines du fruit du bissap,",
+        "channel": "Melni B",
+        "category": "pratique",
+        "lang": "fr",
+        "status": "pending",
+        "reason": "Geste pratique d'extraction et de séparation de la capsule de graines à partir des calices de bissap."
+      },
+      {
+        "videoId": "xo1RDfP0Zto",
+        "url": "https://www.youtube.com/watch?v=xo1RDfP0Zto",
+        "title": "Tout Savoir sur le Bissap: Récolte, Consommation et Conservation",
+        "channel": "Savoir-faire pour un monde en transition",
+        "category": "cours",
+        "lang": "fr",
+        "status": "pending",
+        "reason": "Présentation complète en contexte tropical (La Réunion) sur la récolte, l'usage et la conservation du bissap (Hibiscus sabdariffa)."
+      },
+      {
+        "videoId": "LTjLN0yIILQ",
+        "url": "https://www.youtube.com/watch?v=LTjLN0yIILQ",
+        "title": "HOW TO collect Roselle Calyxes & Seed | Southern Latitudes",
+        "channel": "Southern Latitudes",
+        "category": "pratique",
+        "lang": "en",
+        "status": "pending",
+        "reason": "Démonstration de la double récolte calices frais et capsules mûres pour prélever et conserver les graines d'Hibiscus sabdariffa."
+      },
+      {
+        "videoId": "JnOI7kCJ5wA",
+        "url": "https://www.youtube.com/watch?v=JnOI7kCJ5wA",
+        "title": "Seed saving Roselle",
+        "channel": "supersfarm",
+        "category": "pratique",
+        "lang": "en",
+        "status": "pending",
+        "reason": "Tutoriel simple sur le séchage sur pied des capsules de bissap/roselle, l'ouverture des gousses et le stockage des semences."
+      }
+    ]
+  }
+}
