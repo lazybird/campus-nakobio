@@ -1,0 +1,87 @@
+{
+  "id": "408_sechoir_solaire_ameliore",
+  "title": "Séchoir solaire amélioré",
+  "category": "Semences & Séchage",
+  "summary": "Fabriquer un séchoir solaire indirect avec des matériaux locaux pour sécher vos surplus de légumes sans perdre leurs vitamines.",
+  "total_pages": 11,
+  "cover_image": "assets/images/constructions/408_sechoir_solaire_ameliore/page_01.jpg",
+  "pages": [
+    {
+      "page_number": 1,
+      "title": "Ne plus rien perdre en pleine récolte",
+      "text": "En pleine saison, les tomates, gombos, oignons et feuilles abondent et se vendent mal. Le séchage solaire vous permet de conserver vos surplus pendant plusieurs mois ✅. Vous réduisez les pertes et vous vendez vos produits quand les prix remontent.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, zéro texte. Scène lumineuse en Afrique de l'Ouest : des paniers pleins de tomates rouges, gombos verts et oignons à côté d'un séchoir solaire artisanal en bois et d'un étal de bocaux de légumes séchés bien colorés.",
+      "image": "assets/images/constructions/408_sechoir_solaire_ameliore/page_01.jpg"
+    },
+    {
+      "page_number": 2,
+      "title": "Séchoir direct ou séchoir indirect ?",
+      "text": "Au soleil direct, les rayons UV brûlent les vitamines, ternissent les couleurs et attirent la poussière et les mouches ⚠️. Avec un séchoir solaire indirect, c'est l'air chaud qui sèche les légumes à l'ombre. Ils gardent leur goût, leur couleur et leurs nutriments ✅.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, zéro texte. Comparaison en deux moitiés : à gauche, des rondelles de tomates pâles séchant au soleil direct avec poussière et mouches (croix rouge) ; à droite, des rondelles rouge vif séchant proprement à l'ombre dans une armoire ventilée d'air chaud (coche verte).",
+      "image": "assets/images/constructions/408_sechoir_solaire_ameliore/page_02.jpg"
+    },
+    {
+      "page_number": 3,
+      "title": "Comment fonctionne le séchoir indirect",
+      "text": "Le soleil chauffe l'air dans un capteur noir incliné. L'air chaud, plus léger, monte naturellement dans la chambre de séchage ombragée. Il traverse les claies de légumes, emporte l'humidité et sort par la cheminée en haut ✅.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, zéro texte. Schéma en coupe d'un séchoir solaire indirect : soleil brillant sur un capteur incliné noir couvert d'un film transparent, flèches orange d'air chaud montant dans une caisse verticale ombragée contenant trois claies superposées, puis flèches sortant par une ouverture haute protégée.",
+      "image": "assets/images/constructions/408_sechoir_solaire_ameliore/page_03.jpg"
+    },
+    {
+      "page_number": 4,
+      "title": "Le capteur solaire incliné",
+      "text": "Le capteur est un caisson plat en bois, peint en noir mat à l'intérieur ou garni de tôle noire ou de pierres sombres. Inclinez-le face au soleil. Couvrez-le avec un film plastique transparent anti-UV bien tendu pour piéger la chaleur.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, zéro texte. Gros plan sur la construction du capteur incliné posé sur pieds en bois : fond noir mat absorbant la chaleur, petite entrée d'air basse protégée par une grille fine, et film transparent tendu par-dessus sous les rayons du soleil.",
+      "image": "assets/images/constructions/408_sechoir_solaire_ameliore/page_04.jpg"
+    },
+    {
+      "page_number": 5,
+      "title": "Bien fixer le film anti-UV",
+      "text": "Ne clouez jamais directement le plastique : le vent le déchirerait vite ❌. Pincez le film anti-UV entre le cadre et de petits tasseaux de bois vissés ou cloués ✅. Votre film restera bien tendu et durera beaucoup plus longtemps.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, zéro texte. Détail technique en gros plan des mains d'un artisan fixant un film plastique transparent sur un cadre en bois en le pinçant proprement sous une fine baguette de bois clouée. Petite coche verte à côté du montage propre.",
+      "image": "assets/images/constructions/408_sechoir_solaire_ameliore/page_05.jpg"
+    },
+    {
+      "page_number": 6,
+      "title": "La chambre de séchage et la sortie haute",
+      "text": "La chambre est une armoire en bois bien fermée, placée à la suite du capteur. Elle protège les légumes du soleil direct et des insectes. Prévoyez une sortie d'air haute, couverte d'un petit toit et d'une moustiquaire, pour bien évacuer la vapeur.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, zéro texte. Vue de trois-quarts de la chambre de séchage en bois local avec sa porte arrière entrouverte montrant les glissières intérieures, et en haut une cheminée d'évacuation coiffée d'un petit auvent contre la pluie et garnie de moustiquaire.",
+      "image": "assets/images/constructions/408_sechoir_solaire_ameliore/page_06.jpg"
+    },
+    {
+      "page_number": 7,
+      "title": "Choisir les bons matériaux pour les claies",
+      "text": "Évitez le grillage métallique galvanisé ou rouillé : il oxyde les légumes acides comme la tomate et abîme leur goût ❌. Utilisez plutôt une moustiquaire plastique alimentaire tendue sur cadre en bois ou des nattes de bambou propres ✅.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, zéro texte. Comparaison de deux claies : à gauche, un grillage métallique rouillé tachant des tomates (croix rouge) ; à droite, un cadre en bois propre garni de moustiquaire plastique alimentaire et une natte de bambou tressé (coche verte).",
+      "image": "assets/images/constructions/408_sechoir_solaire_ameliore/page_07.jpg"
+    },
+    {
+      "page_number": 8,
+      "title": "Préparer les légumes en tranches fines",
+      "text": "Lavez soigneusement vos légumes à l'eau propre. Coupez-les en tranches fines et régulières pour qu'ils sèchent tous à la même vitesse ✅. Étalez-les en une seule couche sur les claies, sans les superposer, pour laisser passer l'air chaud.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, zéro texte. Une maraîchère ouest-africaine coupe des tomates et des gombos en rondelles fines et régulières sur une planche propre, puis les dispose en une seule couche bien espacée sur une claie en bois et moustiquaire.",
+      "image": "assets/images/constructions/408_sechoir_solaire_ameliore/page_08.jpg"
+    },
+    {
+      "page_number": 9,
+      "title": "Surveiller l'air et la chaleur",
+      "text": "Pendant le séchage, gardez la porte fermée et vérifiez que les entrées et sorties d'air restent dégagées. Si le séchoir chauffe trop fort, entrouvrez légèrement l'aération haute ⚠️. Une chaleur douce et constante sèche mieux qu'une chaleur brûlante.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, zéro texte. Scène en plein jour : un maraîcher vérifie l'ouverture d'aération en haut du séchoir solaire indirect, avec des flèches douces montrant la circulation régulière de l'air chaud qui traverse les claies et s'échappe en haut.",
+      "image": "assets/images/constructions/408_sechoir_solaire_ameliore/page_09.jpg"
+    },
+    {
+      "page_number": 10,
+      "title": "Vérifier que les légumes sont bien secs",
+      "text": "Un légume bien sec ne colle plus aux doigts et ne rend plus aucune goutte d'eau quand on le presse ✅. Les feuilles s'effritent facilement et les tranches de gombo ou d'oignon cassent net. En cas de doute, séchez encore quelques heures.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, zéro texte. Gros plan sur deux mains tenant une tranche de tomate séchée souple mais sèche et un morceau d'oignon séché qui casse net. À côté, une claie pleine de légumes séchés aux couleurs vives.",
+      "image": "assets/images/constructions/408_sechoir_solaire_ameliore/page_10.jpg"
+    },
+    {
+      "page_number": 11,
+      "title": "Refroidir puis stocker hermétiquement",
+      "text": "Laissez toujours refroidir vos légumes séchés à l'ombre pendant trente minutes avant de les ranger ⚠️. S'ils sont encore chauds, de la buée se forme dans le bocal. Stockez-les ensuite dans des bocaux ou sacs bien fermés, au sec et à l'abri de la lumière ✅.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, zéro texte. Des légumes séchés refroidis sont versés dans des bocaux en verre propres et des sachets bien fermés, rangés sur une étagère ombragée à l'intérieur d'un local frais en terre crue.",
+      "image": "assets/images/constructions/408_sechoir_solaire_ameliore/page_11.jpg"
+    }
+  ]
+}
