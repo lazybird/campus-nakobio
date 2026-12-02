@@ -1,0 +1,284 @@
+{
+  "phase": "phase_3_external_youtube_search",
+  "generated_at": "2026-12-02",
+  "status": "completed",
+  "total_modules_to_process": 13,
+  "counts_by_gap_status": {
+    "aucune_video": 5,
+    "a_completer": 8
+  },
+  "batch_size_max": 5,
+  "batches": [
+    {
+      "batch_id": "batch_01",
+      "priority": "P1 - Critique (aucune_video : espèces tropicales/africaines)",
+      "module_count": 5,
+      "status": "completed",
+      "modules": [
+        {
+          "courseId": "b23_gombo",
+          "course_code": "S2.23",
+          "cursus": "semences",
+          "title": "Produire ses semences de gombo",
+          "gap_status": "aucune_video",
+          "priority": "P1 - Critique",
+          "current_video_count": 0,
+          "gap_reason": "Espèce tropicale absente de Nakôbio et DIY Seeds : floraison/isolement du gombo, sélection des gousses basses, récolte sèche, vannage et stockage cendre/neem.",
+          "youtube_queries_fr": [
+            "récolter graines gombo gousses sèches conservation",
+            "produire semences gombo paysan sélection"
+          ],
+          "youtube_queries_en": [
+            "how to save okra seeds dry pods harvesting",
+            "okra seed saving isolation and storage"
+          ],
+          "status": "pending"
+        },
+        {
+          "courseId": "b24_niebe",
+          "course_code": "S2.24",
+          "cursus": "semences",
+          "title": "Produire ses semences de niébé",
+          "gap_status": "aucune_video",
+          "priority": "P1 - Critique",
+          "current_video_count": 0,
+          "gap_reason": "Espèce africaine absente des 2 catalogues : sélection résistant sécheresse, battage doux du niébé et lutte anti-bruche sans électricité (sacs PICS, bidons hermétiques, cendre).",
+          "youtube_queries_fr": [
+            "produire et conserver semences niébé sacs PICS bruche",
+            "récolte battage conservation graines niébé cendre"
+          ],
+          "youtube_queries_en": [
+            "cowpea seed production threshing PICS bags bruchid",
+            "how to save and store black eyed pea cowpea seeds"
+          ],
+          "status": "pending"
+        },
+        {
+          "courseId": "b25_amarante",
+          "course_code": "S2.25",
+          "cursus": "semences",
+          "title": "Produire ses semences d'amarante",
+          "gap_status": "aucune_video",
+          "priority": "P1 - Critique",
+          "current_video_count": 0,
+          "gap_reason": "Légume-feuille tropical absent des 2 catalogues : sélection des pieds lents à monter, test de maturité en paume, battage et tamisage fin des graines d'amarante.",
+          "youtube_queries_fr": [
+            "récolter graines amarante tamisage vannage",
+            "produire semences amarante feuille Afrique"
+          ],
+          "youtube_queries_en": [
+            "how to harvest and winnow amaranth seeds",
+            "saving vegetable amaranth seeds screening"
+          ],
+          "status": "pending"
+        },
+        {
+          "courseId": "b26_morelle_noire_africaine",
+          "course_code": "S2.26",
+          "cursus": "semences",
+          "title": "Produire ses semences de Morelle noire africaine",
+          "gap_status": "aucune_video",
+          "priority": "P1 - Critique",
+          "current_video_count": 0,
+          "gap_reason": "Légume-feuille africain (Solanum scabrum) absent des 2 catalogues : choix des pieds feuillus, récolte des baies noires et extraction/décantation dans l'eau.",
+          "youtube_queries_fr": [
+            "produire graines morelle noire africaine Solanum scabrum",
+            "extraction semences baies morelle noire eau"
+          ],
+          "youtube_queries_en": [
+            "how to extract African nightshade Solanum scabrum seeds",
+            "saving African nightshade vegetable seeds"
+          ],
+          "status": "pending"
+        },
+        {
+          "courseId": "b27_bissap",
+          "course_code": "S2.27",
+          "cursus": "semences",
+          "title": "Produire ses semences de Bissap / Oseille de Guinée",
+          "gap_status": "aucune_video",
+          "priority": "P1 - Critique",
+          "current_video_count": 0,
+          "gap_reason": "Espèce sahélienne (Hibiscus sabdariffa) absente des 2 catalogues : double récolte calices/capsules, séchage à l'ombre, battage et vannage.",
+          "youtube_queries_fr": [
+            "récolter graines bissap oseille de Guinée capsules",
+            "produire semences hibiscus sabdariffa bissap"
+          ],
+          "youtube_queries_en": [
+            "how to harvest roselle hibiscus sabdariffa seeds",
+            "saving bissap roselle seeds pods threshing"
+          ],
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "batch_id": "batch_02",
+      "priority": "P2 - Haute (a_completer : lacunes pédagogiques majeures & espèces africaines)",
+      "module_count": 5,
+      "status": "completed",
+      "modules": [
+        {
+          "courseId": "401_proteger_la_sante_des_plantes",
+          "course_code": "M4.1",
+          "cursus": "maraichage",
+          "title": "Protéger la santé des plantes",
+          "gap_status": "a_completer",
+          "priority": "P2 - Haute",
+          "current_video_count": 4,
+          "gap_reason": "Aucun cours vidéo FR/EN/BM sur le diagnostic sanitaire général (maladies fongiques/bactériennes/virales, carences, ravageurs, stress abiotique) et la lutte intégrée (seulement 4 podcasts BM sur les pesticides).",
+          "youtube_queries_fr": [
+            "diagnostiquer maladies carences ravageurs potager bio",
+            "protection agroécologique cultures sol vivant plantes répulsives"
+          ],
+          "youtube_queries_en": [
+            "identifying vegetable plant diseases nutrient deficiencies pests",
+            "organic integrated pest management living soil garden"
+          ],
+          "status": "pending"
+        },
+        {
+          "courseId": "a1_cest_quoi_une_graine",
+          "course_code": "S1.01",
+          "cursus": "semences",
+          "title": "C'est quoi une graine ?",
+          "gap_status": "a_completer",
+          "priority": "P2 - Haute",
+          "current_video_count": 1,
+          "gap_reason": "DIY Seeds couvre l'anatomie et la germination théorique, mais pas la démonstration pratique du test de germination sur tissu humide ni la conservation en climat chaud sans électricité (bocaux, cendre, neem).",
+          "youtube_queries_fr": [
+            "test de germination graines tissu humide",
+            "conserver graines potager climat chaud cendre neem"
+          ],
+          "youtube_queries_en": [
+            "seed germination test paper towel damp cloth",
+            "saving and storing vegetable seeds hot humid climate ash"
+          ],
+          "status": "pending"
+        },
+        {
+          "courseId": "a7_extraction_sechage_tri_et_conservation",
+          "course_code": "S1.07",
+          "cursus": "semences",
+          "title": "Extraction, séchage, tri et conservation en climat chaud",
+          "gap_status": "a_completer",
+          "priority": "P2 - Haute",
+          "current_video_count": 1,
+          "gap_reason": "DIY Seeds couvre l'extraction humide et le lavage, mais pas le vannage à sec, le séchage à l'ombre en zone tropicale, le test de l'ongle ni le stockage anti-charançons avec cendre et neem.",
+          "youtube_queries_fr": [
+            "extraction fermentation séchage graines tomate concombre",
+            "vannage flottaison conservation semences bocaux cendre"
+          ],
+          "youtube_queries_en": [
+            "wet seed processing fermentation tomato cucumber seeds",
+            "drying winnowing and storing vegetable seeds airtight"
+          ],
+          "status": "pending"
+        },
+        {
+          "courseId": "b5_aubergine",
+          "course_code": "S2.05",
+          "cursus": "semences",
+          "title": "Produire ses semences d'Aubergine et d'Aubergine africaine",
+          "gap_status": "a_completer",
+          "priority": "P2 - Haute",
+          "current_video_count": 1,
+          "gap_reason": "DIY Seeds couvre l'aubergine classique (S. melongena), mais manque de contenus spécifiques sur les aubergines africaines (Solanum aethiopicum : gboma, kumba, djagatu).",
+          "youtube_queries_fr": [
+            "extraire graines aubergine surmaturité eau décantation",
+            "produire semences aubergine africaine jaxatu gboma"
+          ],
+          "youtube_queries_en": [
+            "how to save eggplant seeds overripe fruit water method",
+            "harvesting African eggplant seeds Solanum aethiopicum"
+          ],
+          "status": "pending"
+        },
+        {
+          "courseId": "b10_pasteque",
+          "course_code": "S2.10",
+          "cursus": "semences",
+          "title": "Produire ses semences de Pastèque",
+          "gap_status": "a_completer",
+          "priority": "P2 - Haute",
+          "current_video_count": 1,
+          "gap_reason": "DIY Seeds couvre la pastèque de bouche, mais pas les pastèques à graines oléagineuses africaines (egusi / goussi).",
+          "youtube_queries_fr": [
+            "récolter graines pastèque maturité flottaison séchage",
+            "produire semences pastèque egusi goussi"
+          ],
+          "youtube_queries_en": [
+            "how to save watermelon seeds germination float test",
+            "saving egusi melon watermelon seeds"
+          ],
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "batch_id": "batch_03",
+      "priority": "P3 - Complément (a_completer : adaptations climat chaud & stockage paysan)",
+      "module_count": 3,
+      "status": "completed",
+      "modules": [
+        {
+          "courseId": "b14_carotte",
+          "course_code": "S2.14",
+          "cursus": "semences",
+          "title": "Produire ses semences de Carotte",
+          "gap_status": "a_completer",
+          "priority": "P3 - Complément",
+          "current_video_count": 1,
+          "gap_reason": "DIY Seeds montre la conduite bisannuelle tempérée (vernalisation hivernale), alors que le module cible les variétés tropicales/annuelles adaptées au climat chaud.",
+          "youtube_queries_fr": [
+            "produire graines carotte déterrage sélection ombelles",
+            "ébarbage et nettoyage semences carotte"
+          ],
+          "youtube_queries_en": [
+            "how to grow and save carrot seeds root selection",
+            "harvesting cleaning carrot seed umbels"
+          ],
+          "status": "pending"
+        },
+        {
+          "courseId": "b12_mais",
+          "course_code": "S2.12",
+          "cursus": "semences",
+          "title": "Produire ses semences de Maïs",
+          "gap_status": "a_completer",
+          "priority": "P3 - Complément",
+          "current_video_count": 1,
+          "gap_reason": "DIY Seeds couvre pollinisation/bloc/sélection, mais pas le séchage traditionnel en chapelets ni la protection anti-charançons sans intrants chimiques en Afrique de l'Ouest.",
+          "youtube_queries_fr": [
+            "produire semences maïs paysan bloc sélection épi",
+            "conserver graines maïs chapelets protection charançons"
+          ],
+          "youtube_queries_en": [
+            "how to save heirloom corn seeds population size block",
+            "drying and storing seed corn weevil control"
+          ],
+          "status": "pending"
+        },
+        {
+          "courseId": "b13_haricot",
+          "course_code": "S2.13",
+          "cursus": "semences",
+          "title": "Produire ses semences de Haricot commun",
+          "gap_status": "a_completer",
+          "priority": "P3 - Complément",
+          "current_video_count": 1,
+          "gap_reason": "DIY Seeds couvre la culture et le battage, mais nécessite un complément pratique sur la lutte paysanne contre la bruche en climat chaud sans congélateur (étouffement hermétique, cendre, huile).",
+          "youtube_queries_fr": [
+            "récolter graines haricot sec battage protection bruche",
+            "conserver semences haricot sans bruches cendre bocal"
+          ],
+          "youtube_queries_en": [
+            "how to save dry bean seeds threshing storage",
+            "preventing bean weevils bruchid beetles in stored seed"
+          ],
+          "status": "pending"
+        }
+      ]
+    }
+  ]
+}

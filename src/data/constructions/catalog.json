@@ -1,0 +1,83 @@
+[
+  {
+    "id": "401_principes_bioclimatiques",
+    "title": "Concevoir une infrastructure bioclimatique",
+    "category": "Bâti bioclimatique",
+    "summary": "Comprenez comment orienter, implanter et ventiler un bâtiment agricole pour garder la fraîcheur naturellement, sans électricité, sous tous les climats chauds.",
+    "total_pages": 10,
+    "cover_image": "assets/images/constructions/401_principes_bioclimatiques/page_01.jpg",
+    "course_code": "C1.1"
+  },
+  {
+    "id": "402_batir_en_terre_crue_low_cost",
+    "title": "Bâtir en terre crue durable et accessible",
+    "category": "Bâti bioclimatique",
+    "summary": "Apprenez à construire des murs épais et durables à moindre coût avec la terre du terrain (adobe amélioré, BTC), un soubassement en pierre et des enduits naturels.",
+    "total_pages": 11,
+    "cover_image": "assets/images/constructions/402_batir_en_terre_crue_low_cost/page_01.jpg",
+    "course_code": "C1.2"
+  },
+  {
+    "id": "403_toiture_double_peau_et_ventilation",
+    "title": "Toiture double peau et ventilation naturelle",
+    "category": "Bâti bioclimatique",
+    "summary": "Bloquez la chaleur du soleil grâce à une toiture double peau ventilée, créez un effet cheminée sans moteur et pilotez la fraîcheur jour et nuit.",
+    "total_pages": 10,
+    "cover_image": "assets/images/constructions/403_toiture_double_peau_et_ventilation/page_01.jpg",
+    "course_code": "C1.3"
+  },
+  {
+    "id": "404_aire_lavage_tri_conditionnement",
+    "title": "L'aire de lavage, tri et conditionnement",
+    "category": "Post-récolte & Froid passif",
+    "summary": "Aménagez un espace ombragé et propre pour laver et trier vos récoltes, avec paillasse, sol en pente, bac de décantation et recyclage de l'eau vers des bananiers.",
+    "total_pages": 10,
+    "cover_image": "assets/images/constructions/404_aire_lavage_tri_conditionnement/page_01.jpg",
+    "course_code": "C2.1"
+  },
+  {
+    "id": "405_froid_passif_zeer_pot",
+    "title": "Conserver les légumes sans électricité : le Zeer Pot",
+    "category": "Post-récolte & Froid passif",
+    "summary": "Fabriquez un frigo du désert à très faible coût avec deux jarres en terre cuite et du sable humide pour prolonger la fraîcheur de vos légumes.",
+    "total_pages": 10,
+    "cover_image": "assets/images/constructions/405_froid_passif_zeer_pot/page_01.jpg",
+    "course_code": "C2.2"
+  },
+  {
+    "id": "406_chambre_froide_evaporative_zecc_charbon",
+    "title": "Construire une chambre froide évaporative (ZECC & Charbon)",
+    "category": "Post-récolte & Froid passif",
+    "summary": "Passez à l'échelle de la ferme sans électricité grâce à la chambre froide au charbon (low-cost) ou en double paroi de briques et sable (ZECC).",
+    "total_pages": 11,
+    "cover_image": "assets/images/constructions/406_chambre_froide_evaporative_zecc_charbon/page_01.jpg",
+    "course_code": "C2.3"
+  },
+  {
+    "id": "407_local_conservation_semences",
+    "title": "Le local de conservation des semences",
+    "category": "Semences & Séchage",
+    "summary": "Isolez strictement le sec de l'humide pour protéger vos semences : cellule fraîche en terre, biochar anti-humidité, dessiccants naturels et contenants hermétiques.",
+    "total_pages": 10,
+    "cover_image": "assets/images/constructions/407_local_conservation_semences/page_01.jpg",
+    "course_code": "C3.1"
+  },
+  {
+    "id": "408_sechoir_solaire_ameliore",
+    "title": "Construire et utiliser un séchoir solaire amélioré",
+    "category": "Semences & Séchage",
+    "summary": "Transformez vos surplus de récoltes avec un séchoir solaire indirect en matériaux locaux qui protège les vitamines, les couleurs et l'hygiène.",
+    "total_pages": 11,
+    "cover_image": "assets/images/constructions/408_sechoir_solaire_ameliore/page_01.jpg",
+    "course_code": "C3.2"
+  },
+  {
+    "id": "409_prototype_integre_microferme",
+    "title": "Un micro-ensemble de 8 m² (4 m² légumes + 4 m² semences)",
+    "category": "Synthèse & Terrain",
+    "summary": "Construisez un micro-ensemble minimaliste d'environ 8 m² : une petite chambre fraîche de 4 m² pour les légumes (avec aire de lavage devant à l'ombre) et une petite chambre sèche de 4 m² pour les semences, accolées ou séparées selon vos moyens.",
+    "total_pages": 10,
+    "cover_image": "assets/images/constructions/409_prototype_integre_microferme/page_01.jpg",
+    "course_code": "C4.1"
+  }
+]

@@ -1,0 +1,87 @@
+{
+  "id": "402_batir_en_terre_crue_low_cost",
+  "title": "Bâtir en terre crue low-cost",
+  "category": "Bâti bioclimatique",
+  "summary": "Construisez des murs solides, frais et durables avec la terre de votre terrain grâce aux techniques accessibles de l'adobe amélioré et aux enduits naturels.",
+  "total_pages": 11,
+  "cover_image": "assets/images/constructions/402_batir_en_terre_crue_low_cost/page_01.jpg",
+  "pages": [
+    {
+      "page_number": 1,
+      "title": "Pourquoi choisir la terre crue ?",
+      "text": "La terre crue est disponible presque partout, souvent directement sous vos pieds. Elle ne demande ni four, ni bois de chauffe, ni transport lointain. ✅ Ses murs gardent naturellement la fraîcheur et régulent l'humidité. C'est un matériau sain, économique, réparable et parfaitement adapté à nos climats.",
+      "illustration_description": "Aquarelle chaleureuse à l'encre sépia, format 16:9. Des artisans ouest-africains souriants construisent un mur épais en briques de terre crue ocre sur un chantier de ferme. À l'arrière-plan, un jardin maraîcher avec des planches en terre nue paillée (sans aucune bordure en bois) et des arbres. Lumière douce du matin. Zéro texte dans l'image.",
+      "image": "assets/images/constructions/402_batir_en_terre_crue_low_cost/page_01.jpg"
+    },
+    {
+      "page_number": 2,
+      "title": "Adobe amélioré : la solution low-cost n°1",
+      "text": "L'adobe (ou banco amélioré) est la technique la plus accessible. On mélange de la terre, de l'eau et de la paille hachée, puis on moule les briques à la main dans un cadre en bois. ✅ Zéro machine, zéro ciment : la paille empêche les fissures et rend la brique très solide.",
+      "illustration_description": "Scène artisanale en aquarelle et encre sépia, format 16:9. Un maçon ouest-africain remplit un moule double en bois avec de la terre humide mélangée à des brins de paille dorée. Autour de lui, des rangées de briques d'adobe fraîchement démoulées sèchent au soleil sur une aire propre. Coche verte discrète. Zéro texte dans l'image.",
+      "image": "assets/images/constructions/402_batir_en_terre_crue_low_cost/page_02.jpg"
+    },
+    {
+      "page_number": 3,
+      "title": "Et la Brique de Terre Compressée (BTC) ?",
+      "text": "La BTC utilise une presse manuelle pour compacter la terre, parfois avec un peu de ciment ou de chaux. Elle donne des murs très réguliers et résistants. ⚠️ Mais elle demande une presse et plus de moyens. Gardez la BTC comme option si vous avez un projet collectif ou un budget dédié.",
+      "illustration_description": "Illustration comparative en aquarelle et encre sépia, format 16:9. À gauche, un simple moule en bois posé à côté d'une brique d'adobe avec de la paille visible (solution simple). À droite, une presse manuelle mécanique en métal actionnée par deux personnes pour presser une brique de terre lisse aux arêtes très nettes. Zéro texte dans l'image.",
+      "image": "assets/images/constructions/402_batir_en_terre_crue_low_cost/page_03.jpg"
+    },
+    {
+      "page_number": 4,
+      "title": "La règle d'or : « Des bottes et un chapeau »",
+      "text": "La terre crue ne craint qu'une seule ennemie : l'eau qui stagne ou qui ruisselle. Pour qu'un mur en terre dure plusieurs générations, appliquez la règle d'or : donnez-lui de bonnes « bottes » en pierre au sol et un grand « chapeau » de toit au-dessus.",
+      "illustration_description": "Coupe schématique claire en aquarelle et encre sépia, format 16:9. Un mur en terre crue ocre repose solidement sur une base en pierres grises maçonnées (les bottes) et est coiffé d'un très large toit débordant (le chapeau). Des gouttes de pluie bleues tombent du ciel et s'écoulent loin du mur grâce au débord. Zéro texte dans l'image.",
+      "image": "assets/images/constructions/402_batir_en_terre_crue_low_cost/page_04.jpg"
+    },
+    {
+      "page_number": 5,
+      "title": "Les bottes : un soubassement en pierre",
+      "text": "Ne posez jamais la terre crue directement sur le sol humide. Montez d'abord un soubassement en pierres dures ou en blocs de latérite de 30 à 50 cm de haut. ✅ Il protège le bas du mur contre les remontées d'eau et les éclaboussures de pluie.",
+      "illustration_description": "Gros plan en aquarelle et encre sépia, format 16:9, sur le pied d'un mur. Une fondation et un soubassement haut en pierres naturelles gris-brun bien jointoyées soutiennent les premières rangées de briques en terre crue. La pluie éclabousse sur la pierre sans jamais atteindre la terre crue au-dessus. Zéro texte dans l'image.",
+      "image": "assets/images/constructions/402_batir_en_terre_crue_low_cost/page_05.jpg"
+    },
+    {
+      "page_number": 6,
+      "title": "Le chapeau : un large débord de toit",
+      "text": "Prévoyez une avancée de toit de 60 à 100 cm tout autour du bâtiment. Ce grand chapeau éloigne la pluie battante des murs et offre de l'ombre permanente. ⚠️ Sans débord suffisant, les fortes pluies d'hivernage creusent vite les enduits et fragilisent le bâtiment.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9. Vue de profil d'un bâtiment en terre crue sous une pluie tropicale oblique. Le très large débord de toit protège entièrement la façade en terre qui reste sèche, tandis que l'eau tombe loin dans un petit fossé de drainage bordé de pierres. Zéro texte dans l'image.",
+      "image": "assets/images/constructions/402_batir_en_terre_crue_low_cost/page_06.jpg"
+    },
+    {
+      "page_number": 7,
+      "title": "Tester sa terre : le bocal et le boudin",
+      "text": "Toutes les terres ne se valent pas. Remplissez un bocal transparent avec votre terre et de l'eau, secouez et laissez reposer : vous verrez les couches de sable et d'argile. Faites aussi un boudin dans vos mains. ✅ S'il se roule sans casser ni trop coller, votre terre est bonne.",
+      "illustration_description": "Illustration pédagogique en deux parties, aquarelle et encre sépia, format 16:9. À gauche, un bocal en verre posé sur une table montre des couches distinctes de graviers, sable, limon et argile sous l'eau claire. À droite, deux mains façonnent un boudin de terre humide souple et homogène sans fissures. Zéro texte dans l'image.",
+      "image": "assets/images/constructions/402_batir_en_terre_crue_low_cost/page_07.jpg"
+    },
+    {
+      "page_number": 8,
+      "title": "Fabriquer des briques d'adobe solides",
+      "text": "Mélangez votre terre tamisée avec de l'eau et des fibres végétales (paille hachée, balles de riz ou tiges de mil). Laissez reposer la pâte une nuit pour bien hydrater l'argile. Moulez vos briques, puis faites-les sécher lentement à l'ombre avant de les tourner au soleil pour éviter les fissures.",
+      "illustration_description": "Séquence visuelle en 3 étapes de gauche à droite, aquarelle et encre sépia, format 16:9. 1 : mélange aux pieds de terre humide et de paille dans une fosse. 2 : moulage dans un cadre en bois. 3 : briques séchant debout sur la tranche sous un abri ombragé léger. Flèches simples reliant les étapes. Zéro texte dans l'image.",
+      "image": "assets/images/constructions/402_batir_en_terre_crue_low_cost/page_08.jpg"
+    },
+    {
+      "page_number": 9,
+      "title": "Monter un mur épais pour la fraîcheur",
+      "text": "Montez vos briques avec un mortier fait de la même terre, en croisant bien les joints à chaque rangée. Visez une épaisseur de mur d'environ 30 cm. ✅ Un mur de cette épaisseur bloque la chaleur pendant 8 à 10 heures : votre local reste frais toute la journée.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9. Vue de trois-quarts d'un mur en terre crue en cours de montage, montrant clairement son épaisseur généreuse et le croisement régulier des briques. Un maçon pose du mortier de terre avec une truelle. Un fil à plomb pend le long du mur bien droit. Zéro texte dans l'image.",
+      "image": "assets/images/constructions/402_batir_en_terre_crue_low_cost/page_09.jpg"
+    },
+    {
+      "page_number": 10,
+      "title": "Protéger les murs avec des enduits naturels",
+      "text": "Un bon enduit protège le mur comme une peau. Mélangez terre, sable et fibres fines. Pour renforcer sa résistance à la pluie, vous pouvez ajouter de la chaux, de la décoction de cosses de néré ou un peu de beurre de karité. ❌ N'utilisez jamais de ciment pur sur la terre : il emprisonne l'humidité.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9. Une artisane applique un enduit de terre lisse sur un mur en adobe à la main ou à la taloche. Au premier plan, des ingrédients naturels disposés dans des calebasses : sable, paille fine, cosses de néré brunes et chaux blanche. À l'écart, un sac de ciment barré d'une croix rouge. Zéro texte dans l'image.",
+      "image": "assets/images/constructions/402_batir_en_terre_crue_low_cost/page_10.jpg"
+    },
+    {
+      "page_number": 11,
+      "title": "Entretenir avant la saison des pluies",
+      "text": "Un bâtiment en terre crue demande un petit entretien chaque année. Avant les pluies, rebouchez les fissures et repassez une fine couche d'enduit ✅. Une fois le principe compris (pieds au sec, tête à l'abri), adaptez librement vos murs avec la terre et les fibres de votre ferme.",
+      "illustration_description": "Aquarelle lumineuse à l'encre sépia, format 16:9. Deux personnes réparent joyeusement une petite fissure sur une belle façade en terre crue ocre avec un seau d'enduit frais. À l'horizon, les premiers nuages de la saison des pluies apparaissent dans le ciel bleu. Le bâtiment paraît solide et accueillant. Zéro texte dans l'image.",
+      "image": "assets/images/constructions/402_batir_en_terre_crue_low_cost/page_11.jpg"
+    }
+  ]
+}
