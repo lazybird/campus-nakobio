@@ -1,0 +1,965 @@
+{
+  "courses": {
+    "101_fondamentaux_maraichage_sol_vivant": [
+      {
+        "videoId": "qh5snmaCyTc",
+        "url": "https://www.youtube.com/watch?v=qh5snmaCyTc",
+        "title": "Maraîchage Bio-Intensif : les fondamentaux",
+        "category": "cours",
+        "lang": "fr"
+      },
+      {
+        "videoId": "TlNzYebJ-kw",
+        "url": "https://www.youtube.com/watch?v=TlNzYebJ-kw",
+        "title": "Maraichage Bio intensif : les fondamentaux |  Nakɔ sɛ̀nɛ fɛ̀rɛw",
+        "category": "cours",
+        "lang": "bm"
+      },
+      {
+        "videoId": "WpI80f7tScc",
+        "url": "https://www.youtube.com/watch?v=WpI80f7tScc",
+        "title": "Bio intensive Gardening: The Fundamentals - Beds, Foot Paths & Watering",
+        "category": "cours",
+        "lang": "en"
+      },
+      {
+        "videoId": "l4CM2mECuzQ",
+        "url": "https://www.youtube.com/watch?v=l4CM2mECuzQ",
+        "title": "Bio-intensive Market Gardening: The Basics | Matuta, Njia za Kutembelea, na Umwagiliaji",
+        "category": "cours",
+        "lang": "sw"
+      },
+      {
+        "videoId": "coJ3TtKEGTs",
+        "url": "https://www.youtube.com/watch?v=coJ3TtKEGTs",
+        "title": "Formation Maraichage Bio Intensif en Sol Vivant",
+        "category": "cours",
+        "lang": "fr"
+      },
+      {
+        "videoId": "1Xw1dkc5f2Q",
+        "url": "https://www.youtube.com/watch?v=1Xw1dkc5f2Q",
+        "title": "Bio Intensive Market Gardening in Living Soil - Training",
+        "category": "cours",
+        "lang": "en"
+      },
+      {
+        "videoId": "lfFnV5h3nS0",
+        "url": "https://www.youtube.com/watch?v=lfFnV5h3nS0",
+        "title": "Nakôbio maraîchage - Formation à Bamako Kalaban Koura",
+        "category": "pratique",
+        "lang": "bm"
+      },
+      {
+        "videoId": "ScqNNV6QLpo",
+        "url": "https://www.youtube.com/watch?v=ScqNNV6QLpo",
+        "title": "Formation maraîchage bio intensif en sol vivant - Sikasso | Mai 2026 🌱🇲🇱",
+        "category": "pratique",
+        "lang": "bm"
+      },
+      {
+        "videoId": "lLlEsyMOvgw",
+        "url": "https://www.youtube.com/watch?v=lLlEsyMOvgw",
+        "title": "Nakôbio - Reportage sur terrain Formation mâraîchage Bio intensif",
+        "category": "pratique",
+        "lang": "bm"
+      },
+      {
+        "videoId": "d_aBgTz_FLQ",
+        "url": "https://www.youtube.com/watch?v=d_aBgTz_FLQ",
+        "title": "Formation Maraîchage Bio-intensif - Mali - 6 et 7 juillet 2025 - Awa",
+        "category": "pratique",
+        "lang": "fr"
+      },
+      {
+        "videoId": "bEWMl4tuYyw",
+        "url": "https://www.youtube.com/watch?v=bEWMl4tuYyw",
+        "title": "Recap of the Bio-Intensive Market Gardening Training 🌿 | Kenya - Blossom center, August 22",
+        "category": "pratique",
+        "lang": "en"
+      },
+      {
+        "videoId": "WIESue39oi8",
+        "url": "https://www.youtube.com/watch?v=WIESue39oi8",
+        "title": "Discussion autour du maraîchage bio-intensif : concepts et méthodes",
+        "category": "podcast",
+        "lang": "fr"
+      },
+      {
+        "videoId": "3pxym1URjr8",
+        "url": "https://www.youtube.com/watch?v=3pxym1URjr8",
+        "title": "Maraîchage bio-intensif  au Mali - Épisode 1 : Définition et importance",
+        "category": "podcast",
+        "lang": "bm"
+      },
+      {
+        "videoId": "nGmuCSJjfj8",
+        "url": "https://www.youtube.com/watch?v=nGmuCSJjfj8",
+        "title": "Podcast 18 avec Aïcha -  Définition du maraîchage bio intensif, semences et pesticides",
+        "category": "podcast",
+        "lang": "bm"
+      },
+      {
+        "videoId": "rLocqiwMp0c",
+        "url": "https://www.youtube.com/watch?v=rLocqiwMp0c",
+        "title": "Podcast 23 - avec Aïcha -  Se former au maraîchage bio intensif au Mali",
+        "category": "podcast",
+        "lang": "bm"
+      }
+    ],
+    "201_sols_vivants": [
+      {
+        "videoId": "RL5X0Jrmc_g",
+        "url": "https://www.youtube.com/watch?v=RL5X0Jrmc_g",
+        "title": "Le sol vivant",
+        "category": "cours",
+        "lang": "fr"
+      },
+      {
+        "videoId": "gXp8YRHXaBE",
+        "url": "https://www.youtube.com/watch?v=gXp8YRHXaBE",
+        "title": "Le sol vivant | Dùgukolo ɲɛnama",
+        "category": "cours",
+        "lang": "bm"
+      },
+      {
+        "videoId": "1mXATc2hcFA",
+        "url": "https://www.youtube.com/watch?v=1mXATc2hcFA",
+        "title": "A living soil",
+        "category": "cours",
+        "lang": "en"
+      },
+      {
+        "videoId": "lPsTtRKDvRo",
+        "url": "https://www.youtube.com/watch?v=lPsTtRKDvRo",
+        "title": "A living soil  | Udongo Hai",
+        "category": "cours",
+        "lang": "sw"
+      },
+      {
+        "videoId": "nXoMi9If_C8",
+        "url": "https://www.youtube.com/watch?v=nXoMi9If_C8",
+        "title": "Podcast 22 - avec Aïcha - Pesticides, vie du sol et vers de terre",
+        "category": "podcast",
+        "lang": "bm"
+      }
+    ],
+    "202_leau_et_les_plantes": [
+      {
+        "videoId": "1dAW57SB-JQ",
+        "url": "https://www.youtube.com/watch?v=1dAW57SB-JQ",
+        "title": "L’eau au service des plantes : comprendre et mieux cultiver",
+        "category": "cours",
+        "lang": "fr"
+      },
+      {
+        "videoId": "p7u0U1hoiX0",
+        "url": "https://www.youtube.com/watch?v=p7u0U1hoiX0",
+        "title": "💧 Water and Plants: Key to Better Growth",
+        "category": "cours",
+        "lang": "en"
+      },
+      {
+        "videoId": "SxeW4aoAV3w",
+        "url": "https://www.youtube.com/watch?v=SxeW4aoAV3w",
+        "title": "Discussion autour de l’arrosage des plantes",
+        "category": "podcast",
+        "lang": "fr"
+      }
+    ],
+    "301_realiser_les_planches_de_cultures": [
+      {
+        "videoId": "YETVSTz-ZDY",
+        "url": "https://www.youtube.com/watch?v=YETVSTz-ZDY",
+        "title": "Réaliser les planches de cultures permanentes",
+        "category": "cours",
+        "lang": "fr"
+      },
+      {
+        "videoId": "XToG0QDYlNw",
+        "url": "https://www.youtube.com/watch?v=XToG0QDYlNw",
+        "title": "Réaliser les planches de cultures | Plànsiw dilan cogo",
+        "category": "cours",
+        "lang": "bm"
+      },
+      {
+        "videoId": "Y99E-z579tk",
+        "url": "https://www.youtube.com/watch?v=Y99E-z579tk",
+        "title": "Preparation of permanent cultivation beds",
+        "category": "cours",
+        "lang": "en"
+      },
+      {
+        "videoId": "Ce24GnctFRM",
+        "url": "https://www.youtube.com/watch?v=Ce24GnctFRM",
+        "title": "Preparation of cultivation beds | Kuandaa Matuta ya Kilimo",
+        "category": "cours",
+        "lang": "sw"
+      },
+      {
+        "videoId": "qgyb905bfxM",
+        "url": "https://www.youtube.com/watch?v=qgyb905bfxM",
+        "title": "Discussion autour des planches de culture permanantes",
+        "category": "podcast",
+        "lang": "fr"
+      },
+      {
+        "videoId": "TbmgNDU0vck",
+        "url": "https://www.youtube.com/watch?v=TbmgNDU0vck",
+        "title": "Maraîchage bio intensif au Mali - Épisode 4 : Méthode des planches permanentes",
+        "category": "podcast",
+        "lang": "bm"
+      },
+      {
+        "videoId": "0k4SA_8Zd9s",
+        "url": "https://www.youtube.com/watch?v=0k4SA_8Zd9s",
+        "title": "Podcast 21 -  avec Aîcha - Utilisation de la grelinette et préparation des planches",
+        "category": "podcast",
+        "lang": "bm"
+      }
+    ],
+    "302_mettre_en_place_lirrigation": [
+      {
+        "videoId": "7x9KjrGwkkY",
+        "url": "https://www.youtube.com/watch?v=7x9KjrGwkkY",
+        "title": "Mettre en place l'irrigation par aspersion",
+        "category": "cours",
+        "lang": "fr"
+      },
+      {
+        "videoId": "8e60txackx4",
+        "url": "https://www.youtube.com/watch?v=8e60txackx4",
+        "title": "Installing a sprinkler irrigation system",
+        "category": "cours",
+        "lang": "en"
+      },
+      {
+        "videoId": "fG7kw--Q9bA",
+        "url": "https://www.youtube.com/watch?v=fG7kw--Q9bA",
+        "title": "Maraîchage Bio et Irrigation au Mali",
+        "category": "pratique",
+        "lang": "fr"
+      }
+    ],
+    "302a_choisir_sa_technique_dirrigation": [
+      {
+        "videoId": "KmIwW7rvCSY",
+        "url": "https://www.youtube.com/watch?v=KmIwW7rvCSY",
+        "title": "Choisir sa technique d’irrigation💧🌱 : laquelle utiliser et quand ?",
+        "category": "cours",
+        "lang": "fr"
+      },
+      {
+        "videoId": "wcirAewkIcY",
+        "url": "https://www.youtube.com/watch?v=wcirAewkIcY",
+        "title": "How to Choose Your Irrigation Method: Which One and When💧🌱?",
+        "category": "cours",
+        "lang": "en"
+      },
+      {
+        "videoId": "fG7kw--Q9bA",
+        "url": "https://www.youtube.com/watch?v=fG7kw--Q9bA",
+        "title": "Maraîchage Bio et Irrigation au Mali",
+        "category": "pratique",
+        "lang": "fr"
+      },
+      {
+        "videoId": "SxeW4aoAV3w",
+        "url": "https://www.youtube.com/watch?v=SxeW4aoAV3w",
+        "title": "Discussion autour de l’arrosage des plantes",
+        "category": "podcast",
+        "lang": "fr"
+      },
+      {
+        "videoId": "IS-5_OQ9uIc",
+        "url": "https://www.youtube.com/watch?v=IS-5_OQ9uIc",
+        "title": "Podcast 20 -  avec Aîcha - Pépinières et méthodes d'arrosage",
+        "category": "podcast",
+        "lang": "bm"
+      }
+    ],
+    "303_realiser_un_compost": [
+      {
+        "videoId": "WNVb9-kzuFA",
+        "url": "https://www.youtube.com/watch?v=WNVb9-kzuFA",
+        "title": "Fabriquer son compost dans une compostière à 3 compartiments",
+        "category": "cours",
+        "lang": "fr"
+      },
+      {
+        "videoId": "E16VwD1yAgs",
+        "url": "https://www.youtube.com/watch?v=E16VwD1yAgs",
+        "title": "Making Your Own Compost in a 3-bin compost station",
+        "category": "cours",
+        "lang": "en"
+      },
+      {
+        "videoId": "rtnGHwvWlKU",
+        "url": "https://www.youtube.com/watch?v=rtnGHwvWlKU",
+        "title": "Maraîchage bio-intensif au Mali – Épisode 10 : Le compost naturel",
+        "category": "podcast",
+        "lang": "bm"
+      },
+      {
+        "videoId": "TFsCoeTlj8A",
+        "url": "https://www.youtube.com/watch?v=TFsCoeTlj8A",
+        "title": "Maraîchage bio-intensif au Mali – Épisode 12 : Exploiter le compost",
+        "category": "podcast",
+        "lang": "bm"
+      },
+      {
+        "videoId": "nYAaVBeJXck",
+        "url": "https://www.youtube.com/watch?v=nYAaVBeJXck",
+        "title": "Maraîchage bio-intensif au Mali – Épisode 13 : Avantages du compost",
+        "category": "podcast",
+        "lang": "bm"
+      },
+      {
+        "videoId": "YiOZqseRFUc",
+        "url": "https://www.youtube.com/watch?v=YiOZqseRFUc",
+        "title": "Maraîchage bio-intensif au Mali – Épisode 14 : Expérience et retour au bio",
+        "category": "podcast",
+        "lang": "bm"
+      }
+    ],
+    "303a_construction_de_la_compostiere": [
+      {
+        "videoId": "b49PtNqYeQE",
+        "url": "https://www.youtube.com/watch?v=b49PtNqYeQE",
+        "title": "Construire une compostière à 3 compartiments",
+        "category": "cours",
+        "lang": "fr"
+      },
+      {
+        "videoId": "uRFYWps_ndI",
+        "url": "https://www.youtube.com/watch?v=uRFYWps_ndI",
+        "title": "Build a 3-bin compost bin",
+        "category": "cours",
+        "lang": "en"
+      }
+    ],
+    "304_mettre_en_place_les_cultures": [
+      {
+        "videoId": "ZZJXygerGSE",
+        "url": "https://www.youtube.com/watch?v=ZZJXygerGSE",
+        "title": "Mettre en place les cultures : Préparation des planches",
+        "category": "cours",
+        "lang": "fr"
+      },
+      {
+        "videoId": "OIO85YMsKLk",
+        "url": "https://www.youtube.com/watch?v=OIO85YMsKLk",
+        "title": "Planting crops: Preparing Beds Before Planting",
+        "category": "cours",
+        "lang": "en"
+      },
+      {
+        "videoId": "0k4SA_8Zd9s",
+        "url": "https://www.youtube.com/watch?v=0k4SA_8Zd9s",
+        "title": "Podcast 21 -  avec Aîcha - Utilisation de la grelinette et préparation des planches",
+        "category": "podcast",
+        "lang": "bm"
+      }
+    ],
+    "304b_semis_directs_planche_permanente": [
+      {
+        "videoId": "YyO5tm62UJo",
+        "url": "https://www.youtube.com/watch?v=YyO5tm62UJo",
+        "title": "Mettre en place les cultures : Semis directs",
+        "category": "cours",
+        "lang": "fr"
+      },
+      {
+        "videoId": "Ufv7r23h3z4",
+        "url": "https://www.youtube.com/watch?v=Ufv7r23h3z4",
+        "title": "Planting crops: Direct seeding",
+        "category": "cours",
+        "lang": "en"
+      },
+      {
+        "videoId": "KPDjC9k-wHs",
+        "url": "https://www.youtube.com/watch?v=KPDjC9k-wHs",
+        "title": "Tutoriel : Comment utiliser une machine à semer en maraîchage bio intensif 🌱",
+        "category": "pratique",
+        "lang": "fr"
+      },
+      {
+        "videoId": "l-XX1z31YZI",
+        "url": "https://www.youtube.com/watch?v=l-XX1z31YZI",
+        "title": "Tutoriel : Plantation de maïs en maraîchage bio intensif 🌽🌱",
+        "category": "pratique",
+        "lang": "fr"
+      },
+      {
+        "videoId": "d6JysMjpROY",
+        "url": "https://www.youtube.com/watch?v=d6JysMjpROY",
+        "title": "Discussion autour de la méthode des semis direct",
+        "category": "podcast",
+        "lang": "fr"
+      }
+    ],
+    "304c_transplanter_les_jeunes_plants": [
+      {
+        "videoId": "BDsBaBWxZxc",
+        "url": "https://www.youtube.com/watch?v=BDsBaBWxZxc",
+        "title": "Mettre en place les cultures : Transplanter les jeunes plants",
+        "category": "cours",
+        "lang": "fr"
+      },
+      {
+        "videoId": "axME9lYQl2I",
+        "url": "https://www.youtube.com/watch?v=axME9lYQl2I",
+        "title": "Planting crops - Transplanting Seedlings",
+        "category": "cours",
+        "lang": "en"
+      }
+    ],
+    "304d_reprise_plants_et_levee_semis": [
+      {
+        "videoId": "4_5hu5ZVZOY",
+        "url": "https://www.youtube.com/watch?v=4_5hu5ZVZOY",
+        "title": "Mettre en place les cultures - Entretient après transplantation",
+        "category": "cours",
+        "lang": "fr"
+      },
+      {
+        "videoId": "u7Dkzuu3XTY",
+        "url": "https://www.youtube.com/watch?v=u7Dkzuu3XTY",
+        "title": "Planting crops - Care after transplanting",
+        "category": "cours",
+        "lang": "en"
+      }
+    ],
+    "305_produire_des_jeunes_plants": [
+      {
+        "videoId": "71LJlcXzkb4",
+        "url": "https://www.youtube.com/watch?v=71LJlcXzkb4",
+        "title": "Produire des jeunes plants : Choix de la technique",
+        "category": "cours",
+        "lang": "fr"
+      },
+      {
+        "videoId": "hRC0NlU-bgQ",
+        "url": "https://www.youtube.com/watch?v=hRC0NlU-bgQ",
+        "title": "Prepare seedlings   Choosing your nursery techniques",
+        "category": "cours",
+        "lang": "en"
+      },
+      {
+        "videoId": "njebiCW1P2Y",
+        "url": "https://www.youtube.com/watch?v=njebiCW1P2Y",
+        "title": "Podcast 19 avec Aîcha - Comprendre la méthode des pépinières",
+        "category": "podcast",
+        "lang": "bm"
+      },
+      {
+        "videoId": "IS-5_OQ9uIc",
+        "url": "https://www.youtube.com/watch?v=IS-5_OQ9uIc",
+        "title": "Podcast 20 -  avec Aîcha - Pépinières et méthodes d'arrosage",
+        "category": "podcast",
+        "lang": "bm"
+      }
+    ],
+    "305b_mise_en_place_pepiniere_repiquage": [
+      {
+        "videoId": "HRwCM7tBDas",
+        "url": "https://www.youtube.com/watch?v=HRwCM7tBDas",
+        "title": "Produire des jeunes plants : Mise en place d'une pépinière avec repiquage",
+        "category": "cours",
+        "lang": "fr"
+      },
+      {
+        "videoId": "IUVrGFZBbmY",
+        "url": "https://www.youtube.com/watch?v=IUVrGFZBbmY",
+        "title": "Grow seedlings: Setting up a nursery followed by transplanting",
+        "category": "cours",
+        "lang": "en"
+      },
+      {
+        "videoId": "njebiCW1P2Y",
+        "url": "https://www.youtube.com/watch?v=njebiCW1P2Y",
+        "title": "Podcast 19 avec Aîcha - Comprendre la méthode des pépinières",
+        "category": "podcast",
+        "lang": "bm"
+      }
+    ],
+    "306_recolter_conserver_conditionner": [
+      {
+        "videoId": "INE31nI_iTI",
+        "url": "https://www.youtube.com/watch?v=INE31nI_iTI",
+        "title": "Conserver et Gérer les Récoltes : Méthodes et Bonnes Pratiques 🌾",
+        "category": "cours",
+        "lang": "fr"
+      },
+      {
+        "videoId": "mtrg--oDvFQ",
+        "url": "https://www.youtube.com/watch?v=mtrg--oDvFQ",
+        "title": "Harvest Preservation and Management Methods and Best Practices 🌾",
+        "category": "cours",
+        "lang": "en"
+      },
+      {
+        "videoId": "pZYgh_qb39I",
+        "url": "https://www.youtube.com/watch?v=pZYgh_qb39I",
+        "title": "Discussion autour de la gestion et de la conservation des récoltes",
+        "category": "podcast",
+        "lang": "fr"
+      }
+    ],
+    "401_proteger_la_sante_des_plantes": [
+      {
+        "videoId": "TMFZCWG1Y2w",
+        "url": "https://www.youtube.com/watch?v=TMFZCWG1Y2w",
+        "title": "Maraîchage bio-intensif au Mali – Épisode 9 : Pesticides et nouvelles pratiques",
+        "category": "podcast",
+        "lang": "bm"
+      },
+      {
+        "videoId": "rzMTY9bKrKk",
+        "url": "https://www.youtube.com/watch?v=rzMTY9bKrKk",
+        "title": "Maraîchage bio-intensif au Mali – Épisode 8 : Différences entre bio et industriel",
+        "category": "podcast",
+        "lang": "bm"
+      },
+      {
+        "videoId": "nXoMi9If_C8",
+        "url": "https://www.youtube.com/watch?v=nXoMi9If_C8",
+        "title": "Podcast 22 - avec Aïcha - Pesticides, vie du sol et vers de terre",
+        "category": "podcast",
+        "lang": "bm"
+      },
+      {
+        "videoId": "nGmuCSJjfj8",
+        "url": "https://www.youtube.com/watch?v=nGmuCSJjfj8",
+        "title": "Podcast 18 avec Aïcha -  Définition du maraîchage bio intensif, semences et pesticides",
+        "category": "podcast",
+        "lang": "bm"
+      }
+    ],
+    "401a_fiche_bio_feuilles_de_neem": [
+      {
+        "videoId": "r10cxfHNWl4",
+        "url": "https://www.youtube.com/watch?v=r10cxfHNWl4",
+        "title": "Traitement bio aux feuilles de neem 🌿 | Protection naturelle des cultures",
+        "category": "cours",
+        "lang": "fr"
+      },
+      {
+        "videoId": "MRbEiyS3Tpo",
+        "url": "https://www.youtube.com/watch?v=MRbEiyS3Tpo",
+        "title": "Vidéo en Bambara - Neem Bulu Baga dji | Traitement bio aux feuilles de neem 🌿",
+        "category": "cours",
+        "lang": "bm"
+      },
+      {
+        "videoId": "KiBaLOf4g2g",
+        "url": "https://www.youtube.com/watch?v=KiBaLOf4g2g",
+        "title": "Organic Neem Leaf Treatment 🌿 | Natural Crop Protection",
+        "category": "cours",
+        "lang": "en"
+      }
+    ],
+    "401b_fiche_bio_extrait_fermente": [
+      {
+        "videoId": "B4hNvZKFbig",
+        "url": "https://www.youtube.com/watch?v=B4hNvZKFbig",
+        "title": "Traitement bio avec extrait fermenté 🌱 | Astuce naturelle pour vos cultures",
+        "category": "cours",
+        "lang": "fr"
+      },
+      {
+        "videoId": "NhwPjzZAodk",
+        "url": "https://www.youtube.com/watch?v=NhwPjzZAodk",
+        "title": "Vidéo en Bambara - Baga dji Sôrôlén | Traitement bio avec extrait fermenté",
+        "category": "cours",
+        "lang": "bm"
+      },
+      {
+        "videoId": "o4cuNRS8HU8",
+        "url": "https://www.youtube.com/watch?v=o4cuNRS8HU8",
+        "title": "Organic Treatment with Fermented Extract 🌱 | Natural Tip for Your Crops",
+        "category": "cours",
+        "lang": "en"
+      }
+    ],
+    "401c_fiche_bio_ail_cru_ecrase": [
+      {
+        "videoId": "ZmsUXf0Y604",
+        "url": "https://www.youtube.com/watch?v=ZmsUXf0Y604",
+        "title": "Traitement bio à l’ail 🌱 | Astuce naturelle pour vos cultures",
+        "category": "cours",
+        "lang": "fr"
+      },
+      {
+        "videoId": "La5tZcCES5U",
+        "url": "https://www.youtube.com/watch?v=La5tZcCES5U",
+        "title": "Vidéo Bambara - Baga dji 🌱 | Traitement bio à l’ail",
+        "category": "cours",
+        "lang": "bm"
+      },
+      {
+        "videoId": "Uxh53EPE_Es",
+        "url": "https://www.youtube.com/watch?v=Uxh53EPE_Es",
+        "title": "Organic Garlic Treatment 🌱 | Natural Tip for Your Crops",
+        "category": "cours",
+        "lang": "en"
+      }
+    ],
+    "402_planifier_les_cultures": [
+      {
+        "videoId": "8A85h6IE_Lc",
+        "url": "https://www.youtube.com/watch?v=8A85h6IE_Lc",
+        "title": "Alterner les cultures : clé d’un sol vivant et fertile",
+        "category": "cours",
+        "lang": "fr"
+      },
+      {
+        "videoId": "4EZVUgh1N5M",
+        "url": "https://www.youtube.com/watch?v=4EZVUgh1N5M",
+        "title": "Crop Rotation: The Key to Living and Fertile Soil",
+        "category": "cours",
+        "lang": "en"
+      }
+    ],
+    "403_design_dune_micro_ferme": [
+      {
+        "videoId": "sml61Aesuh4",
+        "url": "https://www.youtube.com/watch?v=sml61Aesuh4",
+        "title": "Les principes de design d'une micro ferme",
+        "category": "cours",
+        "lang": "fr"
+      },
+      {
+        "videoId": "QQBWbPUpTcM",
+        "url": "https://www.youtube.com/watch?v=QQBWbPUpTcM",
+        "title": "The design principles of a micro farm",
+        "category": "cours",
+        "lang": "en"
+      }
+    ],
+    "a1_cest_quoi_une_graine": [
+      {
+        "videoId": "g3WRtc8NcVw",
+        "url": "https://www.youtube.com/watch?v=g3WRtc8NcVw",
+        "title": "abc la graine",
+        "category": "cours",
+        "lang": "fr"
+      }
+    ],
+    "a2_classification_botanique_simplifiee": [
+      {
+        "videoId": "c7rmw7ah5O4",
+        "url": "https://www.youtube.com/watch?v=c7rmw7ah5O4",
+        "title": "abc la classification botanique",
+        "category": "cours",
+        "lang": "fr"
+      }
+    ],
+    "a3_comment_choisir_ses_semences_de_depart": [
+      {
+        "videoId": "9lggNuzqu-8",
+        "url": "https://www.youtube.com/watch?v=9lggNuzqu-8",
+        "title": "Interview du formateur Siaka - Semences et maraîchage bio intensif au Mali 🌱🇲🇱",
+        "category": "pratique",
+        "lang": "bm"
+      },
+      {
+        "videoId": "2NAJHGvCtB4",
+        "url": "https://www.youtube.com/watch?v=2NAJHGvCtB4",
+        "title": "Maraîchage bio-intensif au Mali – Épisode 16 : Souveraineté des semences",
+        "category": "podcast",
+        "lang": "bm"
+      },
+      {
+        "videoId": "-GcmJVNQghs",
+        "url": "https://www.youtube.com/watch?v=-GcmJVNQghs",
+        "title": "Maraîchage bio intensif au Mali - Épisode 2 : Marché bio et semences",
+        "category": "podcast",
+        "lang": "bm"
+      },
+      {
+        "videoId": "9skBsOsShX4",
+        "url": "https://www.youtube.com/watch?v=9skBsOsShX4",
+        "title": "Maraîchage bio intensif au Mali - Épisode 3 : Formation et semences",
+        "category": "podcast",
+        "lang": "bm"
+      },
+      {
+        "videoId": "nGmuCSJjfj8",
+        "url": "https://www.youtube.com/watch?v=nGmuCSJjfj8",
+        "title": "Podcast 18 avec Aïcha -  Définition du maraîchage bio intensif, semences et pesticides",
+        "category": "podcast",
+        "lang": "bm"
+      },
+      {
+        "videoId": "RuU0M45qpr4",
+        "url": "https://www.youtube.com/watch?v=RuU0M45qpr4",
+        "title": "abc quelles semences pour commencer?",
+        "category": "cours",
+        "lang": "fr"
+      },
+      {
+        "videoId": "66NiGj37OU8",
+        "url": "https://www.youtube.com/watch?v=66NiGj37OU8",
+        "title": "DIYseeds: semences autonomes au Liban: entretien avec Serge de Buzuruna Juzuruna",
+        "category": "podcast",
+        "lang": "fr"
+      }
+    ],
+    "a4_la_pollinisation": [
+      {
+        "videoId": "Saq8oF1nMYQ",
+        "url": "https://www.youtube.com/watch?v=Saq8oF1nMYQ",
+        "title": "abc la pollinisation",
+        "category": "cours",
+        "lang": "fr"
+      }
+    ],
+    "a5_la_selection_des_plantes_porte_graines": [
+      {
+        "videoId": "dBDT1UzBnH8",
+        "url": "https://www.youtube.com/watch?v=dBDT1UzBnH8",
+        "title": "La Selection des porte graines",
+        "category": "cours",
+        "lang": "fr"
+      }
+    ],
+    "a6_techniques_disolement": [
+      {
+        "videoId": "zYNvbTXgJhg",
+        "url": "https://www.youtube.com/watch?v=zYNvbTXgJhg",
+        "title": "abc les techniques d'isolements",
+        "category": "cours",
+        "lang": "fr"
+      },
+      {
+        "videoId": "5tgpCpK5rT4",
+        "url": "https://www.youtube.com/watch?v=5tgpCpK5rT4",
+        "title": "abc la pollinisatiion manuelle",
+        "category": "cours",
+        "lang": "fr"
+      }
+    ],
+    "a7_extraction_sechage_tri_et_conservation": [
+      {
+        "videoId": "1J77JzLi9Zs",
+        "url": "https://www.youtube.com/watch?v=1J77JzLi9Zs",
+        "title": "abc extraction et nettoyage à l'eau, séchage et tri des semences",
+        "category": "cours",
+        "lang": "fr"
+      }
+    ],
+    "b10_pasteque": [
+      {
+        "videoId": "yWkGLBCES8M",
+        "url": "https://www.youtube.com/watch?v=yWkGLBCES8M",
+        "title": "Comment produire des graines de pastèque?",
+        "category": "cours",
+        "lang": "fr"
+      }
+    ],
+    "b11_melon": [
+      {
+        "videoId": "1jilIg5CrlA",
+        "url": "https://www.youtube.com/watch?v=1jilIg5CrlA",
+        "title": "comment produire des graines de melon?",
+        "category": "cours",
+        "lang": "fr"
+      }
+    ],
+    "b12_mais": [
+      {
+        "videoId": "46C2awt1Zqo",
+        "url": "https://www.youtube.com/watch?v=46C2awt1Zqo",
+        "title": "Produire ses semences de mais",
+        "category": "cours",
+        "lang": "fr"
+      }
+    ],
+    "b13_haricot": [
+      {
+        "videoId": "yylEkHJBMxU",
+        "url": "https://www.youtube.com/watch?v=yylEkHJBMxU",
+        "title": "faire ses semences d'haricot",
+        "category": "cours",
+        "lang": "fr"
+      }
+    ],
+    "b14_carotte": [
+      {
+        "videoId": "HULD3ZlXuw8",
+        "url": "https://www.youtube.com/watch?v=HULD3ZlXuw8",
+        "title": "faire des graines de carotte",
+        "category": "cours",
+        "lang": "fr"
+      }
+    ],
+    "b15_laitue": [
+      {
+        "videoId": "4sPIcsbeEgs",
+        "url": "https://www.youtube.com/watch?v=4sPIcsbeEgs",
+        "title": "Reproduire ses graines de laitue",
+        "category": "cours",
+        "lang": "fr"
+      }
+    ],
+    "b16_radis": [
+      {
+        "videoId": "nQyUS_J5cQM",
+        "url": "https://www.youtube.com/watch?v=nQyUS_J5cQM",
+        "title": "comment obtenir tes semences de radis",
+        "category": "cours",
+        "lang": "fr"
+      }
+    ],
+    "b17_betterave": [
+      {
+        "videoId": "OghwHuwjQ1w",
+        "url": "https://www.youtube.com/watch?v=OghwHuwjQ1w",
+        "title": "Comment produire des graines de betterave et de blette?",
+        "category": "cours",
+        "lang": "fr"
+      }
+    ],
+    "b18_celeri": [
+      {
+        "videoId": "cQNrFupYWZA",
+        "url": "https://www.youtube.com/watch?v=cQNrFupYWZA",
+        "title": "Comment faire des semences de céleri?",
+        "category": "cours",
+        "lang": "fr"
+      }
+    ],
+    "b19_epinard": [
+      {
+        "videoId": "ZkdgMKOxGRw",
+        "url": "https://www.youtube.com/watch?v=ZkdgMKOxGRw",
+        "title": "comment produire ses semences d'épinard?",
+        "category": "cours",
+        "lang": "fr"
+      }
+    ],
+    "b1_tomate": [
+      {
+        "videoId": "ZNw5nW5HpuM",
+        "url": "https://www.youtube.com/watch?v=ZNw5nW5HpuM",
+        "title": "faire ses graines de tomate",
+        "category": "cours",
+        "lang": "fr"
+      }
+    ],
+    "b20_navet": [
+      {
+        "videoId": "ykrvydjNpYk",
+        "url": "https://www.youtube.com/watch?v=ykrvydjNpYk",
+        "title": "Comment faire sa semence de navet?",
+        "category": "cours",
+        "lang": "fr"
+      }
+    ],
+    "b21_poireau": [
+      {
+        "videoId": "lME7AKWijb4",
+        "url": "https://www.youtube.com/watch?v=lME7AKWijb4",
+        "title": "comment produire des graines de poireau?",
+        "category": "cours",
+        "lang": "fr"
+      }
+    ],
+    "b22_pois": [
+      {
+        "videoId": "31hqpkuloUI",
+        "url": "https://www.youtube.com/watch?v=31hqpkuloUI",
+        "title": "comment obtenir des graines de pois",
+        "category": "cours",
+        "lang": "fr"
+      }
+    ],
+    "b2_oignon": [
+      {
+        "videoId": "isfsoqNhLag",
+        "url": "https://www.youtube.com/watch?v=isfsoqNhLag",
+        "title": "Comment faire ses graines d'oignon?",
+        "category": "cours",
+        "lang": "fr"
+      }
+    ],
+    "b3_piment": [
+      {
+        "videoId": "V4q_B8gp4ys",
+        "url": "https://www.youtube.com/watch?v=V4q_B8gp4ys",
+        "title": "comment faire des semences de piment et poivron?",
+        "category": "cours",
+        "lang": "fr"
+      }
+    ],
+    "b4_poivron": [
+      {
+        "videoId": "V4q_B8gp4ys",
+        "url": "https://www.youtube.com/watch?v=V4q_B8gp4ys",
+        "title": "comment faire des semences de piment et poivron?",
+        "category": "cours",
+        "lang": "fr"
+      }
+    ],
+    "b5_aubergine": [
+      {
+        "videoId": "1FNV9cHs6xw",
+        "url": "https://www.youtube.com/watch?v=1FNV9cHs6xw",
+        "title": "Produire des semences d'aubergine",
+        "category": "cours",
+        "lang": "fr"
+      }
+    ],
+    "b6_choux": [
+      {
+        "videoId": "jXFHCJBQDk8",
+        "url": "https://www.youtube.com/watch?v=jXFHCJBQDk8",
+        "title": "comment produire ses semences de chou cabus",
+        "category": "cours",
+        "lang": "fr"
+      },
+      {
+        "videoId": "XhOMIzhu9F8",
+        "url": "https://www.youtube.com/watch?v=XhOMIzhu9F8",
+        "title": "Comment produire ses semences de chou feuilles?",
+        "category": "cours",
+        "lang": "fr"
+      }
+    ],
+    "b7_concombre": [
+      {
+        "videoId": "EZ0am2aOsiY",
+        "url": "https://www.youtube.com/watch?v=EZ0am2aOsiY",
+        "title": "Faire ses graines de concombre",
+        "category": "cours",
+        "lang": "fr"
+      }
+    ],
+    "b8_courge": [
+      {
+        "videoId": "o5EQiJ0aoBI",
+        "url": "https://www.youtube.com/watch?v=o5EQiJ0aoBI",
+        "title": "Comment obtenir des graines de courge et courgette?",
+        "category": "cours",
+        "lang": "fr"
+      },
+      {
+        "videoId": "5tgpCpK5rT4",
+        "url": "https://www.youtube.com/watch?v=5tgpCpK5rT4",
+        "title": "abc la pollinisatiion manuelle",
+        "category": "cours",
+        "lang": "fr"
+      }
+    ],
+    "b9_courgette": [
+      {
+        "videoId": "o5EQiJ0aoBI",
+        "url": "https://www.youtube.com/watch?v=o5EQiJ0aoBI",
+        "title": "Comment obtenir des graines de courge et courgette?",
+        "category": "cours",
+        "lang": "fr"
+      }
+    ]
+  }
+}
