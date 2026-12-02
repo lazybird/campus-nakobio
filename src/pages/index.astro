@@ -2,10 +2,12 @@
 import Layout from '../layouts/Layout.astro';
 import semencesCatalog from '../data/catalog.json';
 import maraichageCatalog from '../data/maraichage/catalog.json';
+import constructionsCatalog from '../data/constructions/catalog.json';
 
 const maraichageCount = maraichageCatalog.length;
 const semencesCount = semencesCatalog.length;
-const totalModules = maraichageCount + semencesCount;
+const constructionsCount = constructionsCatalog.length;
+const totalModules = maraichageCount + semencesCount + constructionsCount;
 
 const semencesFondamentaux = semencesCatalog.filter(c => c.category === 'Fondamentaux').length;
 const semencesLegumes = semencesCatalog.filter(c => c.category === 'Fiches légumes').length;
@@ -105,14 +107,14 @@ const starterSemences = starterSemencesIds
     </div>
   </section>
 
-  <!-- LES 3 CURSUS DU CAMPUS -->
+  <!-- LES 4 CURSUS DU CAMPUS -->
   <section class="tracks-section" id="parcours">
     <div class="container">
       <header class="section-header">
         <p class="section-eyebrow">Les formations</p>
-        <h2 class="section-title">Trois cursus complémentaires</h2>
+        <h2 class="section-title">Quatre cursus complémentaires</h2>
         <p class="section-subtitle">
-          Deux parcours complets déjà accessibles en ligne, et un troisième dédié aux outils d'observation au champ en cours de préparation.
+          Trois parcours complets déjà accessibles en ligne, et un quatrième dédié aux outils d'observation au champ en cours de préparation.
         </p>
       </header>
 
@@ -185,7 +187,41 @@ const starterSemences = starterSemencesIds
           </div>
         </article>
 
-        <!-- CURSUS 3 : PRATIQUES DE TERRAIN -->
+        <!-- CURSUS 3 : CONSTRUCTIONS & INFRASTRUCTURES ÉCOLOGIQUES -->
+        <article class="track-card">
+          <div class="track-image-wrap">
+            <img
+              src="/assets/images/constructions/401_principes_bioclimatiques/page_01.jpg"
+              alt="Constructions en terre crue, froid passif et infrastructures bioclimatiques"
+              class="track-image"
+              loading="lazy"
+            />
+            <span class="track-status badge badge-bio">Disponible • {constructionsCount} cours</span>
+          </div>
+
+          <div class="track-content">
+            <span class="track-category">Bâti Bioclimatique &amp; Post-Récolte</span>
+            <h3 class="track-title">Constructions &amp; Infrastructures Écologiques</h3>
+            <p class="track-desc">
+              Concevoir et bâtir des infrastructures agricoles low-cost, durables et sans électricité : murs en terre crue, froid passif, séchoir solaire et local semences.
+            </p>
+
+            <ul class="track-features">
+              <li>Bâti bioclimatique en terre crue et toiture double peau ventilée</li>
+              <li>Aire de lavage-tri et froid passif (Zeer Pot, ZECC &amp; charbon)</li>
+              <li>Local de conservation des semences et séchoir solaire amélioré</li>
+              <li>Prototype intégré de micro-ferme évolutif (20 m²)</li>
+            </ul>
+
+            <div class="track-footer">
+              <a href="/constructions" class="btn btn-accent track-btn">
+                Ouvrir le cursus constructions ({constructionsCount}) →
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- CURSUS 4 : PRATIQUES DE TERRAIN -->
         <article class="track-card track-card-upcoming">
           <div class="track-image-wrap">
             <img
@@ -520,7 +556,7 @@ const starterSemences = starterSemencesIds
 
   .tracks-grid {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 1.75rem;
     align-items: stretch;
   }

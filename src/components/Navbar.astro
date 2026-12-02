@@ -24,6 +24,9 @@ const { currentPath = '/' } = Astro.props;
       <a href="/maraichage" class:list={['nav-link', { active: currentPath.startsWith('/maraichage') }]}>
         Maraîchage Sol Vivant
       </a>
+      <a href="/constructions" class:list={['nav-link', { active: currentPath.startsWith('/constructions') }]}>
+        Constructions
+      </a>
       <a href="/pratiques-terrain" class:list={['nav-link', { active: currentPath.startsWith('/pratiques-terrain') }]}>
         Pratiques Terrain
       </a>
@@ -70,6 +73,9 @@ const { currentPath = '/' } = Astro.props;
       </a>
       <a href="/maraichage" class:list={['mobile-nav-link', { active: currentPath.startsWith('/maraichage') }]}>
         <span class="mobile-icon">🌿</span> Maraîchage Sol Vivant
+      </a>
+      <a href="/constructions" class:list={['mobile-nav-link', { active: currentPath.startsWith('/constructions') }]}>
+        <span class="mobile-icon">🧱</span> Constructions Écologiques
       </a>
       <a href="/pratiques-terrain" class:list={['mobile-nav-link', { active: currentPath.startsWith('/pratiques-terrain') }]}>
         <span class="mobile-icon">📐</span> Pratiques Terrain

@@ -77,6 +77,13 @@ export const CURSUS_TITLE_LABELS: Record<string, Record<string, string>> = {
     de: 'Ausbildung: Bäuerliche Saatgutvermehrung',
     'bm-latn': 'Kalan: Bamanandenw ka siko labɛn',
     'bm-nko': 'ߞߊ߬ߙߊ߲ : ߓߘߍߞߍߘߋ߲ ߛߎߡߊ ߟߊߘߊ߲'
+  },
+  constructions: {
+    fr: 'Formation : Constructions & Infrastructures Écologiques',
+    en: 'Training: Ecological Constructions & Infrastructures',
+    de: 'Ausbildung: Ökologisches Bauen & Infrastrukturen',
+    'bm-latn': 'Kalan: Bɔgɔso ni sɛnɛkɛ-yɔrɔw jɔli',
+    'bm-nko': 'ߞߊ߬ߙߊ߲ : ߓߐ߱ߛߏ ߣߌ߫ ߛߣߍ߬ߞߍ߬ߦߙߐ ߟߎ߬ ߟߐ߬ߟߌ'
   }
 };
 
@@ -100,7 +107,11 @@ export function buildPdfFileName(cursusName: string, courseCode: string, title: 
  */
 export function getAvailableTranslations(dataDir: string, courseId: string, basePath: string): AvailableTranslation[] {
   const translations: AvailableTranslation[] = [];
-  const cursusName = basePath.includes('maraichage') ? 'maraichage' : 'semences';
+  const cursusName = basePath.includes('constructions')
+    ? 'constructions'
+    : basePath.includes('maraichage')
+      ? 'maraichage'
+      : 'semences';
 
   // Vérifier la version par défaut (ex: b14_carotte.json)
   const defaultPath = path.join(dataDir, `${courseId}.json`);
