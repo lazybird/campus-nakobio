@@ -15,10 +15,9 @@ const coursesWithTranslations = catalog.map(course => {
 
 const categories = [
   { id: 'all', label: 'Toutes les formations' },
-  { id: 'Bâti bioclimatique', label: '🧱 Bâti bioclimatique' },
+  { id: 'Infrastructures de terrain', label: '🌱 Infrastructures de terrain' },
   { id: 'Post-récolte & Froid passif', label: '❄️ Post-récolte & Froid passif' },
-  { id: 'Semences & Séchage', label: '☀️ Semences & Séchage' },
-  { id: 'Synthèse & Terrain', label: '🏗️ Synthèse & Terrain' }
+  { id: 'Séchage & Bâtiments de conservation', label: '☀️ Séchage & Bâtiments de conservation' }
 ];
 ---
 
@@ -85,15 +84,13 @@ const categories = [
             <a href={`/constructions/${course.id}`} class="card-link">
               <div class="card-media">
                 <span class:list={['card-badge', {
-                  'card-badge-bati': course.category === 'Bâti bioclimatique',
+                  'card-badge-bati': course.category === 'Infrastructures de terrain',
                   'card-badge-froid': course.category === 'Post-récolte & Froid passif',
-                  'card-badge-sechage': course.category === 'Semences & Séchage',
-                  'card-badge-synthese': course.category === 'Synthèse & Terrain'
+                  'card-badge-sechage': course.category === 'Séchage & Bâtiments de conservation'
                 }]}>
                   <span class="badge-icon">
-                    {course.category === 'Bâti bioclimatique' ? '🧱' :
-                     course.category === 'Post-récolte & Froid passif' ? '❄️' :
-                     course.category === 'Semences & Séchage' ? '☀️' : '🏗️'}
+                    {course.category === 'Infrastructures de terrain' ? '🌱' :
+                     course.category === 'Post-récolte & Froid passif' ? '❄️' : '☀️'}
                   </span>
                   <span class="badge-text">{course.category}</span>
                 </span>
