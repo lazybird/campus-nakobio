@@ -28,12 +28,11 @@
     {
       "page_number": 3,
       "title": "La règle d'or des croisements",
-      "text": "Retenez cette règle fondamentale :\nSeules les variétés d'une **MÊME ESPÈCE** peuvent facilement s'accoupler et se croiser.\nDes plantes d'espèces différentes ou de familles différentes ne se croisent JAMAIS naturellement entre elles.\nC'est la nature qui pose cette barrière protectrice.",
+      "text": "<p>Retenez cette règle fondamentale :</p><p>Le croisement naturel se fait uniquement entre variétés d'une <strong>MÊME ESPÈCE</strong></p><p>Entre espèces ou familles différentes, la nature pose une barrière protectrice.</p>",
       "illustration_description": "Schéma clair avec pictogrammes :\n- Deux variétés de tomates qui échangent du pollen : flèche verte avec mention \"Se croisent facilement ⚠️\".\n- Une tomate et une carotte côte à côte : grand bouclier infranchissable avec mention \"Croisement impossible ❌\".",
-      "image": "assets/images/a2_classification_botanique_simplifiee/page_03.jpg",
+      "image": "uploads/la-r-gle-d-or-des-croisements-1796225494307.png",
       "editorial": {
         "flags": [
-          "text_review",
           "image_review"
         ],
         "comment": "Astrid : Proposition de texte : \nLe croisement naturel se fait uniquement entre variétés d'une même espèce.\nEntre espèces ou familles différentes, la nature pose une barrière protectrice.\n\nje ferai l'image une fois le texte validé.\n\nenlever le bouclier. ca serait plus clair de mettre  un signe de attention barre entre la carotte et la tomate.\nTa proposition de texte est valide-\npour l`image il vaut mieux remplacer le stomates par des concombre ou des courges"
