@@ -1,0 +1,2806 @@
+{
+  "generated_at": "2026-12-02",
+  "total_courses": 57,
+  "counts_by_cursus": {
+    "semences": 36,
+    "maraichage": 21
+  },
+  "courses": [
+    {
+      "courseId": "a1_cest_quoi_une_graine",
+      "course_code": "S1.01",
+      "cursus": "semences",
+      "category": "A - Fondamentaux",
+      "title": "C'est quoi une graine ?",
+      "summary": "Comprendre l'anatomie d'une graine (tégument, embryon, réserves), réaliser un test de germination sur tissu humide et maîtriser le séchage et la conservation en climat chaud sans électricité (bocaux hermétiques, cendre, neem).",
+      "steps_count": 18,
+      "steps": [
+        "La graine, le trésor du paysan",
+        "Les 3 trésors cachés dans la graine",
+        "Le sommeil de la graine",
+        "Les semences de chaque légume ont leur propre durée de vie",
+        "Pourquoi faire un test avant de semer ?",
+        "Matériel pour le test de germination",
+        "Étape 1 : Disposer les graines sur le tissu humide",
+        "Étape 2 : Couvrir et placer à l'ombre tiède",
+        "Étape 3 : Compter les graines qui germent",
+        "Les trois ennemis mortels de la graine",
+        "La règle d'or : sécher avant de stocker",
+        "Choisir des récipients bien étanches",
+        "Chasser les insectes avec de la cendre",
+        "Les feuilles de neem, répulsif naturel",
+        "Où placer vos réserves au village ?",
+        "Étiquetez toujours vos graines !",
+        "Resemer régulièrement pour garder la force",
+        "Félicitations ! Vous connaissez le secret des graines"
+      ],
+      "themes": [
+        "graine",
+        "embryon",
+        "dormance",
+        "test de germination",
+        "durée de vie des semences",
+        "séchage à l'ombre",
+        "conservation en climat chaud",
+        "cendre de bois",
+        "neem",
+        "étiquetage"
+      ],
+      "species": [
+        "oignon",
+        "panais",
+        "courge",
+        "tomate",
+        "gombo"
+      ],
+      "youtube_queries_fr": [
+        "test de germination graines tissu humide",
+        "conserver graines potager climat chaud cendre neem"
+      ],
+      "youtube_queries_en": [
+        "seed germination test paper towel damp cloth",
+        "saving and storing vegetable seeds hot humid climate ash"
+      ]
+    },
+    {
+      "courseId": "a2_classification_botanique_simplifiee",
+      "course_code": "S1.02",
+      "cursus": "semences",
+      "category": "A - Fondamentaux",
+      "title": "Classification botanique simplifiée",
+      "summary": "Reconnaître les grandes familles botaniques du potager (Cucurbitacées, Solanacées, Fabacées, Brassicacées) et comprendre la notion d'espèce pour éviter les croisements indésirables au champ.",
+      "steps_count": 16,
+      "steps": [
+        "Éviter les mauvaises surprises au champ",
+        "Comme une grande famille humaine",
+        "La règle d'or des croisements",
+        "Première famille : Les Cucurbitacées (la famille des courges)",
+        "Attention aux espèces dans la famille des courges !",
+        "Deuxième famille : Les Solanacées (la famille de la tomate)",
+        "Piments et poivrons : même espèce !",
+        "Troisième famille : Les Fabacées (les petits pois et haricots)",
+        "Les haricots préfèrent rester fidèles",
+        "Quatrième famille : Les Brassicacées (la famille des choux)",
+        "Les choux aiment se mélanger",
+        "Pourquoi donner un nom précis aux semences ?",
+        "Tableau mémo : Qui se croise avec qui ?",
+        "Comment appliquer cela sur votre parcelle ?",
+        "L'astuce du maraîcher : le calendrier décalé",
+        "Félicitations ! Vous parlez le langage des familles"
+      ],
+      "themes": [
+        "classification botanique",
+        "famille botanique",
+        "espèce",
+        "croisement variétal",
+        "autogame",
+        "allogame",
+        "Cucurbitacées",
+        "Solanacées",
+        "Fabacées",
+        "Brassicacées",
+        "décalage semis"
+      ],
+      "species": [
+        "courge",
+        "courgette",
+        "concombre",
+        "pastèque",
+        "melon",
+        "tomate",
+        "aubergine",
+        "piment",
+        "poivron",
+        "pomme de terre",
+        "niébé",
+        "arachide",
+        "haricot",
+        "pois",
+        "chou",
+        "radis",
+        "moutarde"
+      ],
+      "youtube_queries_fr": [
+        "familles botaniques potager semences croisements",
+        "comprendre espèces botaniques éviter hybridation potager"
+      ],
+      "youtube_queries_en": [
+        "plant families seed saving cross pollination basics",
+        "botanical classification vegetable garden seed saving"
+      ]
+    },
+    {
+      "courseId": "a3_comment_choisir_ses_semences_de_depart",
+      "course_code": "S1.03",
+      "cursus": "semences",
+      "category": "A - Fondamentaux",
+      "title": "Comment choisir ses semences de départ",
+      "summary": "Distinguer les semences industrielles hybrides F1 (non reproductibles en F2) des semences paysannes reproductibles, vérifier la qualité sanitaire d'un lot et démarrer son carnet semencier en agroécologie.",
+      "steps_count": 15,
+      "steps": [
+        "La première graine décide de tout",
+        "Qu'est-ce qu'une semence hybride F1 ?",
+        "Le piège de la récolte F2",
+        "La dépendance financière du paysan",
+        "La semence paysanne : un trésor reproductible",
+        "Une graine adaptée à votre climat réel",
+        "Où trouver de bonnes semences de départ ?",
+        "Choisir des semences issues de l'agroécologie",
+        "Observer la santé du lot avant d'adopter",
+        "Se renseigner sur l'histoire de la variété",
+        "Démarrer petit et tester d'abord",
+        "Partager pour multiplier",
+        "Ce qu'il faut absolument éviter",
+        "Votre carnet de semencier",
+        "Félicitations ! Vous avez les clés de l'indépendance"
+      ],
+      "themes": [
+        "semence paysanne",
+        "hybride F1",
+        "génération F2",
+        "souveraineté semencière",
+        "variété population",
+        "agroécologie",
+        "qualité sanitaire",
+        "bourse aux semences",
+        "carnet de semencier"
+      ],
+      "species": [],
+      "youtube_queries_fr": [
+        "différence semence paysanne reproductible hybride F1",
+        "pourquoi choisir semences paysannes agroécologie"
+      ],
+      "youtube_queries_en": [
+        "open pollinated vs F1 hybrid seeds seed saving",
+        "how to choose heirloom seeds for seed saving"
+      ]
+    },
+    {
+      "courseId": "a4_la_pollinisation",
+      "course_code": "S1.04",
+      "cursus": "semences",
+      "category": "A - Fondamentaux",
+      "title": "La pollinisation — Comment les plantes se reproduisent",
+      "summary": "Comprendre la fécondation des fleurs (étamines, pistil, pollen, ovule), distinguer plantes autogames, allogames et monoïques, les vecteurs (vent, insectes) et l'effet des fortes chaleurs sur les risques de croisement.",
+      "steps_count": 17,
+      "steps": [
+        "Le grand mystère de la fleur",
+        "La poussière dorée et le bébé graine",
+        "Les organes mâles : les étamines",
+        "L'organe femelle : le pistil",
+        "Les fleurs \"deux-en-un\" (hermaphrodites)",
+        "Les fleurs fidèles : l'autogamie",
+        "Les fleurs voyageuses : l'allogamie",
+        "Les fleurs séparées : le cas des courges",
+        "Les deux grands facteurs du voyage : le vent",
+        "Le second facteur : les insectes pollinisateurs",
+        "Attention au climat chaud : les fleurs changent de comportement !",
+        "Que se passe-t-il en cas de croisement indésirable ?",
+        "Observer l'activité au lever du soleil",
+        "Quand et comment intervenir ?",
+        "Respecter et choyer les insectes du jardin",
+        "Résumé des modes de fécondation",
+        "Félicitations ! Vous comprenez le secret de la floraison"
+      ],
+      "themes": [
+        "pollinisation",
+        "fécondation",
+        "étamines",
+        "pistil",
+        "fleur hermaphrodite",
+        "autogamie",
+        "allogamie",
+        "monoïque",
+        "anémophilie",
+        "entomophilie",
+        "pollinisateurs",
+        "climat chaud"
+      ],
+      "species": [
+        "tomate",
+        "aubergine",
+        "piment",
+        "haricot",
+        "laitue",
+        "pois",
+        "niébé",
+        "chou",
+        "oignon",
+        "maïs",
+        "sorgho",
+        "épinard",
+        "courge",
+        "concombre",
+        "melon",
+        "pastèque"
+      ],
+      "youtube_queries_fr": [
+        "pollinisation plantes autogames allogames semences",
+        "anatomie fleur étamines pistil production graines"
+      ],
+      "youtube_queries_en": [
+        "self pollinating vs cross pollinating vegetables seed saving",
+        "how pollination works vegetable flowers bees wind"
+      ]
+    },
+    {
+      "courseId": "a5_la_selection_des_plantes_porte_graines",
+      "course_code": "S1.05",
+      "cursus": "semences",
+      "category": "A - Fondamentaux",
+      "title": "La sélection des plantes porte-graines",
+      "summary": "Pratiquer la sélection paysanne sur la plante entière tout au long du cycle (santé, tenue à la chaleur, précocité, goût), marquer les porte-graines au ruban et préserver la diversité génétique sur un nombre suffisant de pieds.",
+      "steps_count": 16,
+      "steps": [
+        "Sélectionner, c'est choisir l'avenir de son jardin",
+        "Le piège classique : ne regarder que le fruit",
+        "Première règle d'or : observer la plante du début à la fin",
+        "Choisir ses critères : la santé d'abord",
+        "Choisir ses critères : la résistance à la chaleur et au manque d'eau",
+        "Précocité ou récolte étalée : que voulez-vous ?",
+        "Goût, forme et fermeté : goûtez avant de récolter !",
+        "Marquer immédiatement les plantes élues",
+        "Prévenir la famille et les ouvriers",
+        "Faire un plan simple sur carnet",
+        "Attention : le porte-graines vit beaucoup plus longtemps !",
+        "Regrouper les porte-graines dans un coin dédié",
+        "Cas particulier : quand NE PAS faire de sélection ?",
+        "Préserver une population suffisante",
+        "Les 4 réflexes du maraîcher sélectionneur",
+        "Félicitations ! Vous êtes le créateur de vos propres semences"
+      ],
+      "themes": [
+        "sélection paysanne",
+        "porte-graines",
+        "marquage au champ",
+        "résistance chaleur",
+        "résistance sécheresse",
+        "précocité",
+        "diversité génétique",
+        "consanguinité",
+        "sélection massale"
+      ],
+      "species": [
+        "tomate",
+        "pastèque",
+        "concombre",
+        "laitue",
+        "piment",
+        "maïs",
+        "chou"
+      ],
+      "youtube_queries_fr": [
+        "sélection plantes porte graines potager semences paysannes",
+        "éviter consanguinité sélection massale semences"
+      ],
+      "youtube_queries_en": [
+        "roguing and selecting seed crops population size",
+        "how to select best plants for seed saving"
+      ]
+    },
+    {
+      "courseId": "a6_techniques_disolement",
+      "course_code": "S1.06",
+      "cursus": "semences",
+      "category": "A - Fondamentaux",
+      "title": "Les techniques d'isolement",
+      "summary": "Protéger la pureté variétale des semences paysannes par trois méthodes : isolement dans l'espace (distances et haies brise-vent), décalage dans le temps et barrière mécanique (sachets en tulle, cages moustiquaires et ouverture alternée).",
+      "steps_count": 16,
+      "steps": [
+        "Protéger la pureté de nos semences",
+        "Première méthode : l'isolement dans l'espace (la distance)",
+        "Les distances pour les insectes et pour le vent",
+        "Les haies vivantes : le brise-vent et le piège à abeilles",
+        "Deuxième méthode : l'isolement dans le temps (le décalage)",
+        "Comment pratiquer le décalage en pratique",
+        "Troisième méthode : l'isolement mécanique (le voile)",
+        "Ensacher une fleur unique (pour les plantes fidèles)",
+        "Retirer le sachet dès la nouaison",
+        "La cage moustiquaire sur une planche complète",
+        "Le défi des plantes allogames sous abri",
+        "La technique de l'ouverture alternée des tunnels",
+        "Règle d'or de l'ouverture alternée : les horaires",
+        "Les erreurs fréquentes à éviter absolument",
+        "Choisir la technique adaptée à sa situation",
+        "Félicitations ! Vos variétés sont en parfaite sécurité"
+      ],
+      "themes": [
+        "isolement variétal",
+        "distance d'isolement",
+        "haie brise-vent",
+        "isolement temporel",
+        "décalage semis",
+        "voile moustiquaire",
+        "ensachage floral",
+        "mini-tunnel",
+        "ouverture alternée"
+      ],
+      "species": [
+        "courge",
+        "courgette",
+        "concombre",
+        "oignon",
+        "chou",
+        "maïs",
+        "épinard",
+        "tomate",
+        "niébé",
+        "piment",
+        "aubergine"
+      ],
+      "youtube_queries_fr": [
+        "techniques isolement semences distance voile moustiquaire",
+        "ensachage fleurs tunnel anti insectes graines pures"
+      ],
+      "youtube_queries_en": [
+        "isolation distances seed saving caging bagging flowers",
+        "alternating cage method squash pollination seed saving"
+      ]
+    },
+    {
+      "courseId": "a7_extraction_sechage_tri_et_conservation",
+      "course_code": "S1.07",
+      "cursus": "semences",
+      "category": "A - Fondamentaux",
+      "title": "Extraction, séchage, tri et conservation en climat chaud",
+      "summary": "Maîtriser toute la chaîne post-récolte des semences : extraction avec fermentation (tomate, concombre) ou sans fermentation (courges, aubergine), séchage rapide à l'ombre, test de l'ongle, vannage/flottaison et stockage hermétique avec cendre et neem.",
+      "steps_count": 18,
+      "steps": [
+        "Du fruit mûr au trésor de graines",
+        "Deux grandes familles de fruits : humides et secs",
+        "L'extraction avec fermentation (pour la tomate et le concombre)",
+        "Les 3 étapes de la fermentation",
+        "Attention à la durée sous forte chaleur !",
+        "L'extraction sans fermentation (courges, aubergines, pastèques)",
+        "Le rinçage final à l'eau claire",
+        "Règle d'or du séchage : JAMAIS en plein soleil !",
+        "Les supports idéaux pour un séchage rapide",
+        "Le test de l'ongle pour vérifier la siccité",
+        "Le tri des graines : la méthode du vent",
+        "Le tri par flottaison dans l'eau",
+        "Les trois ennemis mortels de la conservation",
+        "Des contenants 100 % hermétiques",
+        "La cendre et les feuilles protectrices contre les insectes",
+        "L'étiquetage précis : la mémoire de votre travail",
+        "Où stocker vos bocaux précieux ?",
+        "Félicitations ! Vos récoltes futures sont entre de bonnes mains"
+      ],
+      "themes": [
+        "extraction semences",
+        "fermentation graines",
+        "lavage graines",
+        "séchage à l'ombre",
+        "test de l'ongle",
+        "vannage",
+        "tri par flottaison",
+        "stockage hermétique",
+        "cendre de bois",
+        "neem",
+        "charançons"
+      ],
+      "species": [
+        "haricot",
+        "niébé",
+        "maïs",
+        "gombo",
+        "tomate",
+        "concombre",
+        "courge",
+        "melon",
+        "pastèque",
+        "aubergine",
+        "oignon",
+        "poireau"
+      ],
+      "youtube_queries_fr": [
+        "extraction fermentation séchage graines tomate concombre",
+        "vannage flottaison conservation semences bocaux cendre"
+      ],
+      "youtube_queries_en": [
+        "wet seed processing fermentation tomato cucumber seeds",
+        "drying winnowing and storing vegetable seeds airtight"
+      ]
+    },
+    {
+      "courseId": "b1_tomate",
+      "course_code": "S2.01",
+      "cursus": "semences",
+      "category": "B - Fiches légumes",
+      "title": "Produire ses semences de tomate",
+      "summary": "Sélectionner des plants de tomate sains et bien feuillus, gérer le risque de croisement en climat chaud (pistil saillant), récolter sur les premiers bouquets et extraire les graines par fermentation de 24–48 h suivie de décantation et séchage à l'ombre.",
+      "steps_count": 17,
+      "steps": [
+        "Bienvenue dans la production de semences de tomate",
+        "Ce que vous allez apprendre",
+        "Le matériel nécessaire",
+        "La fleur de tomate : comment elle se reproduit",
+        "Attention au climat chaud et aux insectes !",
+        "Comment isoler vos variétés de tomate",
+        "Étape 1 : Observer et sélectionner les plants au champ",
+        "Étape 2 : Marquer les plants choisis",
+        "Étape 3 : Récolter les tomates au bon moment",
+        "Pourquoi fermenter la graine de tomate ?",
+        "Étape 4A : Presser les graines dans le bocal",
+        "Étape 4B : Laisser fermenter au bon endroit",
+        "Étape 4C : Le rinçage et le tri à l'eau",
+        "Étape 5A : Sécher rapidement à l'ombre",
+        "Étape 5B : Le test de séchage complet",
+        "Le conditionnement et le stockage",
+        "Résumé et félicitations"
+      ],
+      "themes": [
+        "tomate",
+        "autogamie",
+        "climat chaud",
+        "pistil saillant",
+        "isolement",
+        "fermentation",
+        "décantation",
+        "séchage à l'ombre",
+        "conservation"
+      ],
+      "species": [
+        "tomate"
+      ],
+      "youtube_queries_fr": [
+        "récolter graines tomate fermentation séchage",
+        "produire semences tomate paysanne"
+      ],
+      "youtube_queries_en": [
+        "how to save tomato seeds fermentation method",
+        "saving heirloom tomato seeds step by step"
+      ]
+    },
+    {
+      "courseId": "b2_oignon",
+      "course_code": "S2.02",
+      "cursus": "semences",
+      "category": "B - Fiches légumes",
+      "title": "Produire ses semences d'oignon",
+      "summary": "Conduire le cycle bisannuel de l'oignon : éliminer les montaisons précoces de 1re année, sélectionner et stocker 20–30 bulbes fermes, replanter, tuteurer les ombelles allogames, battre et trier par flottaison des graines à courte durée de vie (1–2 ans).",
+      "steps_count": 17,
+      "steps": [
+        "Bienvenue dans la production de semences d'oignon",
+        "Ce que vous allez apprendre",
+        "Le matériel nécessaire",
+        "Comprendre le cycle en deux temps",
+        "Attention au piège de la montaison précoce !",
+        "Une floraison très visitée par les insectes",
+        "Éviter les croisements entre variétés d'oignon",
+        "Étape 1 : Récolter et sélectionner les bulbes mères",
+        "Étape 2 : Le séchage et le repos des bulbes",
+        "Étape 3 : Replanter les bulbes porte-graines",
+        "Étape 4 : Tuteurer les tiges florales",
+        "Étape 5 : Observer la maturité des graines",
+        "Étape 6A : Couper et sécher les têtes fleuries",
+        "Étape 6B : Le battage et le premier tri",
+        "Étape 6C : Le tri final à l'eau (flottaison)",
+        "Séchage ultra-sec et conservation délicate",
+        "Résumé et félicitations"
+      ],
+      "themes": [
+        "oignon",
+        "plante bisannuelle",
+        "montaison précoce",
+        "sélection des bulbes",
+        "ombelle",
+        "allogamie",
+        "tuteurage",
+        "battage",
+        "tri par flottaison",
+        "longévité courte"
+      ],
+      "species": [
+        "oignon"
+      ],
+      "youtube_queries_fr": [
+        "produire graines oignon cycle bisannuel ombelles",
+        "récolter et nettoyer semences oignon"
+      ],
+      "youtube_queries_en": [
+        "how to grow and save onion seeds biennial",
+        "harvesting winnowing onion seeds umbels"
+      ]
+    },
+    {
+      "courseId": "b3_piment",
+      "course_code": "S2.03",
+      "cursus": "semences",
+      "category": "B - Fiches légumes",
+      "title": "Produire ses semences de piment",
+      "summary": "Produire des semences de piment en toute sécurité (port de gants contre la capsaïcine), isoler strictement des poivrons doux (même espèce), récolter à pleine maturité colorée, trier par flottaison et sécher rapidement à l'ombre.",
+      "steps_count": 12,
+      "steps": [
+        "Bienvenue dans la production de semences de piment",
+        "Ce que vous allez apprendre",
+        "Le matériel et la sécurité indispensables",
+        "La fleur de piment et sa pollinisation",
+        "Attention au grand risque de croisement !",
+        "Étape 1 : Sélectionner les plants au potager",
+        "Étape 2 : Récolter à pleine maturité colorée",
+        "Étape 3 : L'extraction manuelle sécurisée",
+        "Étape 4 : Le nettoyage et le tri par flottaison",
+        "Étape 5A : Sécher rapidement à l'ombre ventilée",
+        "Étape 5B : Tester la sécheresse et stocker",
+        "Résumé et félicitations"
+      ],
+      "themes": [
+        "piment",
+        "capsaïcine",
+        "sécurité extraction",
+        "croisement piment poivron",
+        "isolement",
+        "maturité colorée",
+        "tri par flottaison",
+        "séchage à l'ombre"
+      ],
+      "species": [
+        "piment",
+        "poivron"
+      ],
+      "youtube_queries_fr": [
+        "récolter graines piment gants maturité séchage",
+        "produire semences piment isolement poivron"
+      ],
+      "youtube_queries_en": [
+        "how to harvest and save hot pepper seeds safely",
+        "saving chili pepper seeds cross pollination"
+      ]
+    },
+    {
+      "courseId": "b4_poivron",
+      "course_code": "S2.04",
+      "cursus": "semences",
+      "category": "B - Fiches légumes",
+      "title": "Produire ses semences de Poivron",
+      "summary": "Préserver la douceur des poivrons en isolant d'au moins 500 m de tout piment fort (Capsicum annuum), sélectionner les premiers fruits bas sur 6–12 plants à pleine maturité rouge/jaune/orange, nettoyer et trier à l'eau sans fermentation.",
+      "steps_count": 15,
+      "steps": [
+        "Bienvenue dans la production de semences de poivron",
+        "Ce que nous allons apprendre",
+        "Étape 1 : Comprendre la floraison du poivron",
+        "Étape 2 : Le danger du croisement avec les piments",
+        "Isoler pour garantir la douceur du poivron",
+        "Combien de plants choisir pour faire sa semence ?",
+        "Étape 3 : Sélectionner les meilleurs plants au champ",
+        "Choisir les bons fruits sur le plant",
+        "Étape 4 : Récolter à complète maturité",
+        "Extraire les graines manuellement",
+        "Le tri par l'eau pour éliminer les graines vides",
+        "Étape 5 : Le séchage rapide à l'ombre ventilée",
+        "Le test de l'ongle pour valider le séchage",
+        "Emballage et protection contre les insectes",
+        "Bravo ! Vous maîtrisez la semence de poivron"
+      ],
+      "themes": [
+        "poivron",
+        "Capsicum annuum",
+        "isolement piment poivron",
+        "autogamie",
+        "sélection porte-graines",
+        "maturité colorée",
+        "tri à l'eau",
+        "test de cassure"
+      ],
+      "species": [
+        "poivron",
+        "piment"
+      ],
+      "youtube_queries_fr": [
+        "récolter graines poivron doux mûr conservation",
+        "éviter croisement poivron piment semences"
+      ],
+      "youtube_queries_en": [
+        "how to save sweet bell pepper seeds",
+        "bell pepper seed saving isolation distance"
+      ]
+    },
+    {
+      "courseId": "b5_aubergine",
+      "course_code": "S2.05",
+      "cursus": "semences",
+      "category": "B - Fiches légumes",
+      "title": "Produire ses semences d'Aubergine et d'Aubergine africaine",
+      "summary": "Produire des semences d'aubergines classiques et africaines (gboma, kumba, djagatu) en attendant la surmaturité complète du fruit (jaune/brun) et en extrayant les graines par râpage/broyage dans l'eau et décantation sans fermentation.",
+      "steps_count": 12,
+      "steps": [
+        "Bienvenue dans la production de semences d'aubergine",
+        "Ce que nous allons apprendre",
+        "Étape 1 : La fleur d'aubergine et les risques de croisement",
+        "Isoler ses variétés d'aubergines",
+        "Étape 2 : Sélectionner les plants porte-graines au champ",
+        "Étape 3 : Le grand secret — La surmaturité du fruit",
+        "Étape 4 : Extraire les graines par broyage dans l'eau",
+        "Le tri naturel par décantation dans l'eau",
+        "Égoutter et rincer les graines",
+        "Étape 5 : Le séchage rapide à l'ombre",
+        "Valider le séchage et conserver les graines",
+        "Bravo ! Vous maîtrisez la semence d'aubergine"
+      ],
+      "themes": [
+        "aubergine",
+        "aubergine africaine",
+        "gboma",
+        "kumba",
+        "surmaturité",
+        "broyage dans l'eau",
+        "décantation",
+        "isolement",
+        "séchage à l'ombre"
+      ],
+      "species": [
+        "aubergine",
+        "aubergine africaine"
+      ],
+      "youtube_queries_fr": [
+        "extraire graines aubergine surmaturité eau décantation",
+        "produire semences aubergine africaine jaxatu gboma"
+      ],
+      "youtube_queries_en": [
+        "how to save eggplant seeds overripe fruit water method",
+        "harvesting African eggplant seeds Solanum aethiopicum"
+      ]
+    },
+    {
+      "courseId": "b6_choux",
+      "course_code": "S2.06",
+      "cursus": "semences",
+      "category": "B - Fiches légumes",
+      "title": "Produire ses semences de Choux (Cabu et Chou feuille / Sukuma Wiki)",
+      "summary": "Réussir les semences de choux cabus et choux feuilles (kale, sukuma wiki) : gérer l'allogamie stricte (20–30 pieds minimum, 500 m d'isolement), inciser en croix la pomme du chou cabu pour libérer la hampe florale, tuteurer et battre les siliques sèches.",
+      "steps_count": 14,
+      "steps": [
+        "Bienvenue dans la production de semences de choux",
+        "Ce que nous allons apprendre",
+        "Étape 1 : Tous les choux de la même espèce se croisent !",
+        "Garder beaucoup de plants pour garder la force de la variété",
+        "Étape 2 : Sélectionner les plus beaux pieds",
+        "Étape 3 : L'incision en croix de la pomme (Chou cabu)",
+        "Chez le chou feuille : une floraison naturelle et facile",
+        "Étape 4 : Tuteurer solidement les hampes florales",
+        "Étape 5 : Reconnaître le bon moment de récolte",
+        "Finir le séchage à l'abri",
+        "Le battage et le premier tri",
+        "Le vannage au vent pour une semence parfaite",
+        "Conservation et durée germinative",
+        "Bravo ! Vous maîtrisez la semence de choux"
+      ],
+      "themes": [
+        "chou cabu",
+        "chou feuille",
+        "kale",
+        "sukuma wiki",
+        "Brassica oleracea",
+        "allogamie stricte",
+        "incision en croix",
+        "tuteurage",
+        "siliques",
+        "battage",
+        "vannage"
+      ],
+      "species": [
+        "chou",
+        "chou cabu",
+        "chou feuille",
+        "kale",
+        "chou-fleur",
+        "brocoli"
+      ],
+      "youtube_queries_fr": [
+        "produire graines chou cabu incision en croix siliques",
+        "récolter semences chou kale sukuma wiki"
+      ],
+      "youtube_queries_en": [
+        "how to save cabbage seeds cross cut head siliques",
+        "saving kale brassica oleracea seeds"
+      ]
+    },
+    {
+      "courseId": "b7_concombre",
+      "course_code": "S2.07",
+      "cursus": "semences",
+      "category": "B - Fiches légumes",
+      "title": "Produire ses semences de Concombre",
+      "summary": "Identifier fleurs mâles et femelles du concombre (Cucumis sativus, sans croisement avec courges ni melons), laisser jaunir/brunir les fruits jusqu'à surmaturité, extraire par courte fermentation (24–48 h) et valider le séchage par test de cassure.",
+      "steps_count": 12,
+      "steps": [
+        "Bienvenue dans la production de semences de concombre",
+        "Ce que nous allons apprendre",
+        "Étape 1 : Fleurs mâles et femelles sur la même plante",
+        "Risques de croisements : avec qui le concombre se mélange-t-il ?",
+        "Étape 2 : Sélectionner les meilleurs plants au champ",
+        "Étape 3 : Attendre la surmaturité complète du fruit",
+        "Étape 4 : Récolter et ouvrir le concombre",
+        "La courte fermentation pour dissoudre la gaine gélatineuse",
+        "Le tri des graines pleines par décantation dans l'eau",
+        "Étape 5 : Le séchage rapide à l'ombre ventilée",
+        "Le test de cassure et la conservation longue durée",
+        "Bravo ! Vous maîtrisez la semence de concombre"
+      ],
+      "themes": [
+        "concombre",
+        "Cucumis sativus",
+        "fleurs mâles et femelles",
+        "surmaturité",
+        "fermentation courte",
+        "décantation",
+        "test de cassure"
+      ],
+      "species": [
+        "concombre",
+        "cornichon"
+      ],
+      "youtube_queries_fr": [
+        "récolter graines concombre jaune surmaturité fermentation",
+        "produire semences concombre potager"
+      ],
+      "youtube_queries_en": [
+        "how to save cucumber seeds fermentation ripe yellow",
+        "cucumber seed saving step by step"
+      ]
+    },
+    {
+      "courseId": "b8_courge",
+      "course_code": "S2.08",
+      "cursus": "semences",
+      "category": "B - Fiches légumes",
+      "title": "Produire ses semences de courge",
+      "summary": "Distinguer les trois espèces de courges (pepo, moschata, maxima) pour éviter les hybridations, pratiquer la pollinisation manuelle matinale (ligature des fleurs la veille), récolter à peau dure/pédoncule sec et extraire à l'eau sans fermentation.",
+      "steps_count": 14,
+      "steps": [
+        "Bienvenue dans la production de semences de courge",
+        "Ce que vous allez apprendre",
+        "Le matériel nécessaire",
+        "Les 3 grandes espèces de courges : la clé des croisements",
+        "Reconnaître la fleur mâle et la fleur femelle",
+        "Pourquoi faire la pollinisation manuelle ?",
+        "Étape 1 : Préparer les fleurs la veille au soir",
+        "Étape 2 : Féconder la fleur au petit matin",
+        "Étape 3 : Marquer le jeune fruit fécondé",
+        "Étape 4 : Récolter et laisser maturer le fruit",
+        "Étape 5A : Ouvrir et extraire les graines",
+        "Étape 5B : Le séchage et le test de cassure",
+        "Stockage et longue longévité",
+        "Résumé et félicitations"
+      ],
+      "themes": [
+        "courge",
+        "Cucurbita pepo",
+        "Cucurbita moschata",
+        "Cucurbita maxima",
+        "plante monoïque",
+        "pollinisation manuelle",
+        "maturité pédoncule",
+        "extraction sans fermentation",
+        "test de cassure"
+      ],
+      "species": [
+        "courge",
+        "courge musquée",
+        "butternut",
+        "potiron",
+        "potimarron",
+        "courgette"
+      ],
+      "youtube_queries_fr": [
+        "pollinisation manuelle courge fleurs mâles femelles semences",
+        "différence cucurbita pepo moschata maxima graines"
+      ],
+      "youtube_queries_en": [
+        "hand pollinating squash flowers for seed saving",
+        "saving winter squash seeds cucurbita species"
+      ]
+    },
+    {
+      "courseId": "b9_courgette",
+      "course_code": "S2.09",
+      "cursus": "semences",
+      "category": "B - Fiches légumes",
+      "title": "Produire ses semences de Courgette",
+      "summary": "Laisser mûrir une seule courgette par pied jusqu'au stade courge d'hiver à peau dure et boisée, éviter tout croisement dangereux avec coloquintes amères (Cucurbita pepo), respecter une cure post-récolte d'un mois avant lavage et séchage.",
+      "steps_count": 13,
+      "steps": [
+        "Bienvenue dans la production de semences de courgette",
+        "Ce que nous allons apprendre",
+        "Étape 1 : Bien connaître l'espèce de la courgette",
+        "Attention aux croisements dangereux et toxiques !",
+        "Étape 2 : Fleurs mâles et femelles de la courgette",
+        "Étape 3 : Sélectionner et laisser grossir le fruit",
+        "Le test de l'ongle pour vérifier la dureté de la peau",
+        "Étape 4 : La cure de repos post-récolte (1 mois)",
+        "Ouvrir le fruit et récolter les semences",
+        "Le lavage simple à l'eau claire",
+        "Étape 5 : Le séchage rapide à l'ombre",
+        "Le test de cassure et la conservation longue durée",
+        "Bravo ! Vous maîtrisez la semence de courgette"
+      ],
+      "themes": [
+        "courgette",
+        "Cucurbita pepo",
+        "coloquinte toxique",
+        "surmaturité",
+        "test de l'ongle",
+        "cure post-récolte",
+        "lavage à l'eau",
+        "test de cassure"
+      ],
+      "species": [
+        "courgette",
+        "pâtisson",
+        "coloquinte"
+      ],
+      "youtube_queries_fr": [
+        "faire ses graines de courgette maturité cure repos",
+        "récolter semences courgette éviter coloquinte"
+      ],
+      "youtube_queries_en": [
+        "how to save zucchini seeds curing winter squash stage",
+        "zucchini seed saving cucurbita pepo isolation"
+      ]
+    },
+    {
+      "courseId": "b10_pasteque",
+      "course_code": "S2.10",
+      "cursus": "semences",
+      "category": "B - Fiches légumes",
+      "title": "Produire ses semences de Pastèque",
+      "summary": "Reconnaître les 3 signes de maturité de la pastèque (vrille sèche, tache jaune au sol, bruit sourd), valoriser pastèques de bouche et à graines oléagineuses (goussi/egusi), isoler des pastèques sauvages et trier par flottaison sans fermentation.",
+      "steps_count": 12,
+      "steps": [
+        "Bienvenue dans la production de semences de pastèque",
+        "Ce que nous allons apprendre",
+        "Étape 1 : Fleurs et pollinisation de la pastèque",
+        "Isolement : aucun croisement avec les courges ou melons !",
+        "Étape 2 : Deux types de pastèques très utiles",
+        "Étape 3 : Sélectionner au champ",
+        "Étape 4 : Les 3 signes infaillibles de maturité",
+        "Étape 5 : Récolter et extraire sans gaspillage",
+        "Le tri par flottaison dans l'eau",
+        "Le séchage rapide à l'ombre",
+        "Le test de l'ongle et la conservation longue durée",
+        "Bravo ! Vous maîtrisez la semence de pastèque"
+      ],
+      "themes": [
+        "pastèque",
+        "Citrullus lanatus",
+        "egusi",
+        "goussi",
+        "signes de maturité",
+        "plante monoïque",
+        "tri par flottaison",
+        "test de l'ongle"
+      ],
+      "species": [
+        "pastèque",
+        "pastèque egusi"
+      ],
+      "youtube_queries_fr": [
+        "récolter graines pastèque maturité flottaison séchage",
+        "produire semences pastèque egusi goussi"
+      ],
+      "youtube_queries_en": [
+        "how to save watermelon seeds germination float test",
+        "saving egusi melon watermelon seeds"
+      ]
+    },
+    {
+      "courseId": "b11_melon",
+      "course_code": "S2.11",
+      "cursus": "semences",
+      "category": "B - Fiches légumes",
+      "title": "Produire ses semences de Melon",
+      "summary": "Éviter les croisements avec melons sauvages amers (Cucumis melo), repérer la maturité par le parfum et le décollement du pédoncule, extraire et laver les graines à l'eau claire sans fermentation puis sécher à l'ombre jusqu'au test de cassure.",
+      "steps_count": 11,
+      "steps": [
+        "Bienvenue dans la production de semences de melon",
+        "Ce que nous allons apprendre",
+        "Étape 1 : Fleurs mâles et femelles du melon",
+        "Risques d'hybridation : attention aux melons sauvages !",
+        "Étape 2 : Sélectionner les meilleurs plants au champ",
+        "Étape 3 : Les signes de maturité complète du melon",
+        "Étape 4 : Extraire les graines et se régaler",
+        "Le nettoyage et le tri dans l'eau",
+        "Étape 5 : Le séchage rapide à l'ombre ventilée",
+        "Le test de cassure et la mise en bocal",
+        "Bravo ! Vous maîtrisez la semence de melon"
+      ],
+      "themes": [
+        "melon",
+        "Cucumis melo",
+        "melon sauvage",
+        "maturité parfum pédoncule",
+        "lavage à l'eau",
+        "tri par flottaison",
+        "test de cassure"
+      ],
+      "species": [
+        "melon"
+      ],
+      "youtube_queries_fr": [
+        "récolter graines melon nettoyage séchage conservation",
+        "produire semences melon paysan"
+      ],
+      "youtube_queries_en": [
+        "how to save cantaloupe melon seeds step by step",
+        "saving melon seeds cucumis melo isolation"
+      ]
+    },
+    {
+      "courseId": "b12_mais",
+      "course_code": "S2.12",
+      "cursus": "semences",
+      "category": "B - Fiches légumes",
+      "title": "Produire ses semences de Maïs",
+      "summary": "Cultiver le maïs semencier en bloc carré d'au moins 50 à 100 plants pour éviter la consanguinité, isoler du pollen transporté par le vent (500 m–1 km ou décalage temporel), sécher en chapelets, égrener uniquement le milieu de l'épi et protéger contre les charançons.",
+      "steps_count": 12,
+      "steps": [
+        "Bienvenue dans la production de semences de maïs",
+        "Ce que nous allons apprendre",
+        "Étape 1 : Le panache et les soies — La fécondation par le vent",
+        "Semer en carré, jamais sur une seule ligne !",
+        "Étape 2 : La force du grand nombre — Au moins 50 à 100 plants",
+        "Protéger sa variété des pollens voisins",
+        "Étape 3 : Sélectionner au champ et récolter sec sur pied",
+        "Séchage en chapelets à l'abri",
+        "Étape 4 : Égrener le milieu de l'épi",
+        "Étape 5 : L'égrenage manuel et le tri",
+        "Protection radicale contre les charançons",
+        "Bravo ! Vous préservez votre semence de maïs"
+      ],
+      "themes": [
+        "maïs",
+        "anémophilie",
+        "pollinisation par le vent",
+        "semis en bloc carré",
+        "consanguinité",
+        "sélection épis",
+        "séchage en chapelets",
+        "milieu de l'épi",
+        "charançons"
+      ],
+      "species": [
+        "maïs"
+      ],
+      "youtube_queries_fr": [
+        "produire semences maïs paysan bloc sélection épi",
+        "conserver graines maïs chapelets protection charançons"
+      ],
+      "youtube_queries_en": [
+        "how to save heirloom corn seeds population size block",
+        "drying and storing seed corn weevil control"
+      ]
+    },
+    {
+      "courseId": "b13_haricot",
+      "course_code": "S2.13",
+      "cursus": "semences",
+      "category": "B - Fiches légumes",
+      "title": "Produire ses semences de Haricot commun",
+      "summary": "Profiter de l'autogamie fidèle du haricot commun en réservant une ligne dédiée dès le début (sans cueillir les premières gousses), récolter les gousses sèches parcheminées, battre doucement sans briser l'embryon, valider au test de la dent et étouffer la bruche.",
+      "steps_count": 12,
+      "steps": [
+        "Bienvenue dans la production de semences de haricot",
+        "Ce que nous allons apprendre",
+        "Étape 1 : Une fleur secrète qui se féconde toute seule",
+        "Les distances d'isolement au potager",
+        "Étape 2 : Réserver une planche pour la semence !",
+        "Sélectionner les meilleurs plants",
+        "Étape 3 : Récolter les gousses sèches parcheminées",
+        "Étape 4 : Le battage doux sans briser l'embryon",
+        "Le tri manuel et le test de la dent",
+        "Étape 5 : La guerre contre la bruche du haricot",
+        "Emballage et durée de conservation",
+        "Bravo ! Vous maîtrisez la semence de haricot"
+      ],
+      "themes": [
+        "haricot commun",
+        "Phaseolus vulgaris",
+        "autogamie stricte",
+        "légumineuse",
+        "gousses parcheminées",
+        "battage doux",
+        "test de la dent",
+        "bruche du haricot",
+        "étouffement hermétique"
+      ],
+      "species": [
+        "haricot",
+        "haricot nain",
+        "haricot à rames"
+      ],
+      "youtube_queries_fr": [
+        "récolter graines haricot sec battage protection bruche",
+        "conserver semences haricot sans bruches cendre bocal"
+      ],
+      "youtube_queries_en": [
+        "how to save dry bean seeds threshing storage",
+        "preventing bean weevils bruchid beetles in stored seed"
+      ]
+    },
+    {
+      "courseId": "b14_carotte",
+      "course_code": "S2.14",
+      "cursus": "semences",
+      "category": "B - Fiches légumes",
+      "title": "Produire ses semences de Carotte",
+      "summary": "Choisir des variétés tropicales/annuelles adaptées au climat chaud, isoler de la carotte sauvage, pratiquer le déterrage de sélection et la dégustation de pointe avant replantation, tuteurer et récolter en priorité les ombelles primaires avant ébarbage.",
+      "steps_count": 12,
+      "steps": [
+        "Bienvenue dans la production de semences de carotte",
+        "Ce que nous allons apprendre",
+        "Étape 1 : L'ombelle et la pollinisation croisée",
+        "Attention au danger de la carotte sauvage !",
+        "Étape 2 : Variétés adaptées au climat chaud",
+        "Étape 3 : Le déterrage de sélection au champ",
+        "Goûter la carotte avant de la replanter !",
+        "Étape 4 : Replanter et tuteurer les porte-graines",
+        "Étape 5 : Récolter les ombelles primaires",
+        "L'ébarbage et le battage des semences",
+        "Le tri au vent et la conservation",
+        "Bravo ! Vous maîtrisez la semence de carotte"
+      ],
+      "themes": [
+        "carotte",
+        "variétés tropicales",
+        "carotte sauvage",
+        "ombelle primaire",
+        "déterrage de sélection",
+        "dégustation racine",
+        "tuteurage",
+        "ébarbage",
+        "vannage"
+      ],
+      "species": [
+        "carotte"
+      ],
+      "youtube_queries_fr": [
+        "produire graines carotte déterrage sélection ombelles",
+        "ébarbage et nettoyage semences carotte"
+      ],
+      "youtube_queries_en": [
+        "how to grow and save carrot seeds root selection",
+        "harvesting cleaning carrot seed umbels"
+      ]
+    },
+    {
+      "courseId": "b15_laitue",
+      "course_code": "S2.15",
+      "cursus": "semences",
+      "category": "B - Fiches légumes",
+      "title": "Produire ses semences de Laitue",
+      "summary": "Profiter de l'autogamie de la laitue tout en éliminant impérativement les montaisons précoces sous chaleur, dégager la pomme si besoin, tuteurer la hampe florale d'1 mètre et récolter les capitules à aigrettes blanches au seau avant vannage.",
+      "steps_count": 12,
+      "steps": [
+        "Bienvenue dans la production de semences de laitue",
+        "Ce que nous allons apprendre",
+        "Étape 1 : Une fleur timide qui s'autoféconde",
+        "Étape 2 : La règle d'or — Éliminer les montaisons précoces !",
+        "Sélectionner au moins 10 porte-graines",
+        "Étape 3 : Aider la pomme serrée à monter en fleurs",
+        "Tuteurer la hampe florale",
+        "Étape 4 : Récolter les petits plumets blancs (Aigrettes)",
+        "La technique de récolte au seau ou au sac",
+        "Étape 5 : Le battage et le vannage au vent",
+        "Emballage hermétique et conservation",
+        "Bravo ! Vous maîtrisez la semence de laitue"
+      ],
+      "themes": [
+        "laitue",
+        "salade",
+        "autogamie",
+        "capitule",
+        "montaison précoce",
+        "sélection lenteur à monter",
+        "tuteurage",
+        "aigrettes",
+        "vannage"
+      ],
+      "species": [
+        "laitue",
+        "batavia",
+        "laitue romaine"
+      ],
+      "youtube_queries_fr": [
+        "récolter graines salade laitue aigrettes vannage",
+        "sélectionner laitue lente à monter en graines"
+      ],
+      "youtube_queries_en": [
+        "how to save lettuce seeds bolting fluff harvest",
+        "winnowing and cleaning lettuce seeds"
+      ]
+    },
+    {
+      "courseId": "b16_radis",
+      "course_code": "S2.16",
+      "cursus": "semences",
+      "category": "B - Fiches légumes",
+      "title": "Produire ses semences de Radis",
+      "summary": "Gérer l'allogamie obligatoire du radis par les insectes, déterrer et goûter les racines pour éliminer sujets creux ou trop piquants avant replantation (15–20 pieds), tuteurer les grands buissons fleuris et concasser les siliques beiges sèches.",
+      "steps_count": 12,
+      "steps": [
+        "Bienvenue dans la production de semences de radis",
+        "Ce que nous allons apprendre",
+        "Étape 1 : Une fleur mellifère qui a besoin de ses voisins",
+        "Étape 2 : Le déterrage de sélection au champ",
+        "Les critères d'une semence d'excellence",
+        "Étape 3 : Replanter les racines mères",
+        "Tuteurer les buissons de fleurs",
+        "Étape 4 : Récolter les siliques beiges sèches",
+        "Étape 5 : Concassage doux au rouleau ou dans un sac",
+        "Tamisage et vannage au vent",
+        "Emballage et longévité exceptionnelle",
+        "Bravo ! Vous maîtrisez la semence de radis"
+      ],
+      "themes": [
+        "radis",
+        "allogamie",
+        "déterrage de sélection",
+        "tuteurage",
+        "siliques",
+        "concassage",
+        "tamisage",
+        "vannage"
+      ],
+      "species": [
+        "radis"
+      ],
+      "youtube_queries_fr": [
+        "produire graines radis sélection racines siliques",
+        "battre et vanner semences de radis"
+      ],
+      "youtube_queries_en": [
+        "how to save radish seeds pods threshing",
+        "radish seed saving root selection isolation"
+      ]
+    },
+    {
+      "courseId": "b17_betterave",
+      "course_code": "S2.17",
+      "cursus": "semences",
+      "category": "B - Fiches légumes",
+      "title": "Produire ses semences de Betterave",
+      "summary": "Isoler la betterave (anémophile) à 1 km des blettes (même espèce), conduire le cycle bisannuel par déterrage et replantation d'au moins 15–20 racines saines, tuteurer les hampes et récolter les glomérules à 70 % de maturité brune.",
+      "steps_count": 13,
+      "steps": [
+        "Produire ses semences de betterave",
+        "Ce que vous allez apprendre",
+        "Le risque de croisement : attention au vent et aux blettes !",
+        "Comprendre le cycle : une plante à deux temps",
+        "Préserver la diversité : le nombre de porte-graines",
+        "Étape 1 : Le déterrage de sélection",
+        "Étape 2 : Replanter les porte-graines sélectionnés",
+        "Étape 3 : Tuteurer les hampes florales",
+        "Étape 4 : Reconnaître la maturité des graines",
+        "Étape 5 : Récolte et séchage à l'ombre",
+        "Étape 6 : Battage, tri et nettoyage",
+        "Stockage et conservation",
+        "Conclusion et félicitations"
+      ],
+      "themes": [
+        "betterave",
+        "anémophilie",
+        "croisement blette",
+        "plante bisannuelle",
+        "déterrage de sélection",
+        "glomérules",
+        "tuteurage",
+        "battage"
+      ],
+      "species": [
+        "betterave",
+        "blette"
+      ],
+      "youtube_queries_fr": [
+        "produire graines betterave glomérules cycle bisannuel",
+        "sélection racines betterave porte graines"
+      ],
+      "youtube_queries_en": [
+        "how to save beet seeds biennial wind pollination",
+        "harvesting and cleaning beetroot seed clusters"
+      ]
+    },
+    {
+      "courseId": "b18_celeri",
+      "course_code": "S2.18",
+      "cursus": "semences",
+      "category": "B - Fiches légumes",
+      "title": "Produire ses semences de Céleri",
+      "summary": "Conduire la floraison bisannuelle du céleri (15–20 porte-graines parfumés sans montaison précoce), isoler à 1 km face aux pollinisateurs, tuteurer et récolter les ombelles primaires au sac dès le brunissement pour obtenir des semences conservables 6–10 ans.",
+      "steps_count": 13,
+      "steps": [
+        "Produire ses semences de céleri",
+        "Ce que vous allez apprendre",
+        "Pollinisation : le grand festin des insectes",
+        "Comprendre le cycle du céleri",
+        "Sélectionner les meilleurs porte-graines",
+        "Tuteurage et soin pendant la floraison",
+        "Priorité aux ombelles primaires !",
+        "Quand récolter : le signe du brunissement",
+        "Récolte délicate au sac",
+        "Battage et séparation des graines",
+        "Vannage et tri parfait",
+        "Conservation : une incroyable longévité !",
+        "Conclusion et félicitations"
+      ],
+      "themes": [
+        "céleri",
+        "plante bisannuelle",
+        "allogamie",
+        "ombelle primaire",
+        "tuteurage",
+        "récolte au sac",
+        "vannage",
+        "longue conservation"
+      ],
+      "species": [
+        "céleri",
+        "céleri-branche"
+      ],
+      "youtube_queries_fr": [
+        "produire graines céleri ombelles récolte au sac",
+        "conserver semences céleri longue durée"
+      ],
+      "youtube_queries_en": [
+        "how to save celery seeds umbels harvesting",
+        "growing celery for seed biennial spacing"
+      ]
+    },
+    {
+      "courseId": "b19_epinard",
+      "course_code": "S2.19",
+      "cursus": "semences",
+      "category": "B - Fiches légumes",
+      "title": "Produire ses semences d'Épinard",
+      "summary": "Reconnaître la dioécie de l'épinard (pieds mâles pollinisateurs et pieds femelles grainiers), isoler à 1 km contre le pollen éolien, garder 25–30 plants lents à monter à fleurs et récolter les tiges femelles jaunies pour battre les graines avec gants.",
+      "steps_count": 13,
+      "steps": [
+        "Produire ses semences d'épinard",
+        "Ce que vous allez apprendre",
+        "Le secret de l'épinard : plants mâles et plants femelles",
+        "Pollinisation par le vent : attention aux distances",
+        "Garder une population nombreuse",
+        "Sélection : éliminer les montaisons trop rapides",
+        "Que faire des plants mâles après la floraison ?",
+        "Reconnaître la maturité des semences",
+        "Récolte et séchage complet",
+        "Battage et extraction des graines",
+        "Tri, nettoyage et vannage",
+        "Conservation et pouvoir germinatif",
+        "Conclusion et félicitations"
+      ],
+      "themes": [
+        "épinard",
+        "plante dioïque",
+        "pieds mâles et femelles",
+        "anémophilie",
+        "lenteur à monter",
+        "battage avec gants",
+        "tamisage"
+      ],
+      "species": [
+        "épinard"
+      ],
+      "youtube_queries_fr": [
+        "produire graines épinard plants mâles femelles vent",
+        "récolter et battre semences épinard"
+      ],
+      "youtube_queries_en": [
+        "how to save spinach seeds male female plants",
+        "harvesting winnowing spinach seeds dioecious"
+      ]
+    },
+    {
+      "courseId": "b20_navet",
+      "course_code": "S2.20",
+      "cursus": "semences",
+      "category": "B - Fiches légumes",
+      "title": "Produire ses semences de Navet",
+      "summary": "Éviter les croisements de Brassica rapa avec choux chinois et pak-choï, conserver 25–30 racines sélectionnées par déterrage (auto-incompatibilité), tuteurer les buissons et couper les siliques beiges déhiscentes le matin avant qu'elles n'éclatent.",
+      "steps_count": 13,
+      "steps": [
+        "Produire ses semences de navet",
+        "Ce que vous allez apprendre",
+        "Attention aux croisements : la grande famille Brassica rapa",
+        "Garder au moins 30 porte-graines",
+        "Étape 1 : Le déterrage de sélection",
+        "Étape 2 : Replanter les porte-graines",
+        "Étape 3 : Tuteurer les buissons en fleurs",
+        "Étape 4 : Reconnaître la maturité des siliques",
+        "Récolte échelonnée ou en gerbes",
+        "Battage sur bâche ou au sac",
+        "Tri, tamisage et vannage",
+        "Stockage hermétique de longue durée",
+        "Conclusion et félicitations"
+      ],
+      "themes": [
+        "navet",
+        "Brassica rapa",
+        "auto-incompatibilité",
+        "allogamie",
+        "déterrage de sélection",
+        "siliques déhiscentes",
+        "battage",
+        "vannage"
+      ],
+      "species": [
+        "navet",
+        "chou chinois",
+        "pak-choï"
+      ],
+      "youtube_queries_fr": [
+        "produire graines navet brassica rapa siliques",
+        "récolter semences navet déterrage sélection"
+      ],
+      "youtube_queries_en": [
+        "how to save turnip seeds brassica rapa pods",
+        "saving turnip seed root selection isolation"
+      ]
+    },
+    {
+      "courseId": "b21_poireau",
+      "course_code": "S2.21",
+      "cursus": "semences",
+      "category": "B - Fiches légumes",
+      "title": "Produire ses semences de Poireau",
+      "summary": "Sélectionner au moins 20–30 beaux fûts de poireau bisannuels (sans montaison de 1re année, aucun croisement avec oignon ni ail), tuteurer les grandes ombelles, sécher en sac, égrener et purifier par flottaison à l'eau froide (durée de vie 2 ans max).",
+      "steps_count": 13,
+      "steps": [
+        "Produire ses semences de poireau",
+        "Ce que vous allez apprendre",
+        "Pollinisation : qui se croise avec le poireau ?",
+        "Un cycle bisannuel : éliminer les montaisons précoces",
+        "Sélectionner au moins 20 porte-graines",
+        "Tuteurage solide obligatoire",
+        "Une floraison très longue",
+        "Quand récolter : l'apparition des graines noires",
+        "Séchage à l'ombre dans un sac",
+        "Égrenage et frottement",
+        "Le secret du tri par l'eau froide",
+        "Conservation : une durée courte à surveiller",
+        "Conclusion et félicitations"
+      ],
+      "themes": [
+        "poireau",
+        "plante bisannuelle",
+        "montaison précoce",
+        "ombelle",
+        "allogamie",
+        "tuteurage",
+        "séchage en sac",
+        "tri par flottaison",
+        "longévité courte"
+      ],
+      "species": [
+        "poireau"
+      ],
+      "youtube_queries_fr": [
+        "produire graines poireau ombelles flottaison eau",
+        "récolter semences poireau séchage sac"
+      ],
+      "youtube_queries_en": [
+        "how to save leek seeds umbels float test",
+        "harvesting and cleaning leek seeds biennial"
+      ]
+    },
+    {
+      "courseId": "b22_pois",
+      "course_code": "S2.22",
+      "cursus": "semences",
+      "category": "B - Fiches légumes",
+      "title": "Produire ses semences de Pois",
+      "summary": "Profiter de l'autogamie stricte du pois potager en semant en période fraîche (stérilité du pollen >30 °C) et en réservant une ligne dédiée sans cueillette en frais, récolter les gousses parcheminées, valider au test de la dent et protéger contre la bruche.",
+      "steps_count": 13,
+      "steps": [
+        "Produire ses semences de pois",
+        "Ce que vous allez apprendre",
+        "Pollinisation : le champion de la fidélité",
+        "Attention à la température de floraison",
+        "La règle d'or : ne pas récolter les premières gousses en frais !",
+        "Tuteurage et aération des plants",
+        "Reconnaître la maturité : des gousses couleur parchemin",
+        "Le test infaillible de la dent",
+        "Récolte et battage au sac",
+        "Tri et nettoyage des graines",
+        "La lutte contre la bruche du pois",
+        "Stockage étanche et germination",
+        "Conclusion et félicitations"
+      ],
+      "themes": [
+        "pois",
+        "pois mangetout",
+        "autogamie stricte",
+        "chaleur stérilité pollen",
+        "légumineuse",
+        "gousses parcheminées",
+        "test de la dent",
+        "bruche du pois"
+      ],
+      "species": [
+        "pois",
+        "pois potager"
+      ],
+      "youtube_queries_fr": [
+        "récolter graines petit pois sec gousses bruche",
+        "produire semences pois potager autogamie"
+      ],
+      "youtube_queries_en": [
+        "how to save garden pea seeds dry pods storage",
+        "preventing pea weevil bruchid in saved pea seeds"
+      ]
+    },
+    {
+      "courseId": "b23_gombo",
+      "course_code": "S2.23",
+      "cursus": "semences",
+      "category": "B - Fiches légumes",
+      "title": "Produire ses semences de gombo",
+      "summary": "Gérer l'allogamie partielle du gombo (300–500 m ou haie écran), sélectionner des plants ramifiés sans virus et réserver les 2e à 4e gousses du bas de tige, récolter les capsules brunes fissurées avec gants, vanner et protéger avec cendre ou neem.",
+      "steps_count": 12,
+      "steps": [
+        "Bienvenue dans la production de semences de gombo",
+        "Ce que vous allez apprendre",
+        "Le matériel nécessaire",
+        "La fleur de gombo : une merveille attirante",
+        "Isoler pour préserver la variété de gombo",
+        "Étape 1 : Choisir les plants au champ",
+        "Étape 2 : Réserver les premières gousses basses",
+        "Étape 3 : Récolter au bon stade de séchage",
+        "Étape 4A : Fin de séchage et égrenage",
+        "Étape 4B : Le vannage et le tri des graines",
+        "Étape 5 : Séchage final et stockage anti-charançons",
+        "Résumé et félicitations"
+      ],
+      "themes": [
+        "gombo",
+        "allogamie partielle",
+        "haie brise-vent",
+        "premières gousses basses",
+        "récolte avec gants",
+        "capsules sèches",
+        "vannage",
+        "cendre",
+        "neem"
+      ],
+      "species": [
+        "gombo"
+      ],
+      "youtube_queries_fr": [
+        "récolter graines gombo gousses sèches conservation",
+        "produire semences gombo paysan sélection"
+      ],
+      "youtube_queries_en": [
+        "how to save okra seeds dry pods harvesting",
+        "okra seed saving isolation and storage"
+      ]
+    },
+    {
+      "courseId": "b24_niebe",
+      "course_code": "S2.24",
+      "cursus": "semences",
+      "category": "B - Fiches légumes",
+      "title": "Produire ses semences de niébé",
+      "summary": "Multiplier le niébé (autogame strict) à partir de plants résistants à la sécheresse, récolter et sécher les gousses couleur paille à l'ombre, battre modérément sans fendre les grains et protéger impérativement contre la bruche (bidons étanches, sacs PICS, cendre ou huile).",
+      "steps_count": 13,
+      "steps": [
+        "Bienvenue dans la production de semences de niébé",
+        "Ce que vous allez apprendre",
+        "Le matériel nécessaire",
+        "La fleur du niébé : une reproduction très fidèle",
+        "Étape 1 : Sélectionner les plants semenciers",
+        "Étape 2 : Récolter les gousses au bon moment",
+        "Étape 3 : Le séchage d'appoint avant battage",
+        "Étape 4A : Le battage traditionnel",
+        "Étape 4B : Le vannage et le tri manuel",
+        "L'ennemi numéro un : la bruche du niébé",
+        "Étape 5A : La méthode du récipient hermétique (étouffement)",
+        "Étape 5B : Les protections traditionnelles (cendre et huile)",
+        "Résumé et félicitations"
+      ],
+      "themes": [
+        "niébé",
+        "autogamie stricte",
+        "légumineuse",
+        "résistance sécheresse",
+        "battage doux",
+        "bruche du niébé",
+        "sacs PICS",
+        "stockage hermétique",
+        "cendre"
+      ],
+      "species": [
+        "niébé"
+      ],
+      "youtube_queries_fr": [
+        "produire et conserver semences niébé sacs PICS bruche",
+        "récolte battage conservation graines niébé cendre"
+      ],
+      "youtube_queries_en": [
+        "cowpea seed production threshing PICS bags bruchid",
+        "how to save and store black eyed pea cowpea seeds"
+      ]
+    },
+    {
+      "courseId": "b25_amarante",
+      "course_code": "S2.25",
+      "cursus": "semences",
+      "category": "B - Fiches légumes",
+      "title": "Produire ses semences d'amarante",
+      "summary": "Sélectionner les plants d'amarante-feuille qui produisent un large feuillage avant de monter en fleur, tester la maturité des panicules dans la paume, couper et sécher sur drap blanc, battre puis nettoyer avec tamis très fin et soufflage doux.",
+      "steps_count": 12,
+      "steps": [
+        "Bienvenue dans la production de semences d'amarante",
+        "Ce que vous allez apprendre",
+        "Le matériel nécessaire",
+        "La floraison de l'amarante : une pluie de graines",
+        "Étape 1 : Choisir les plants qui retardent leur floraison",
+        "Étape 2 : Le test de maturité dans la paume",
+        "Étape 3 : Couper et sécher les plumets",
+        "Étape 4A : Le battage et le froissement",
+        "Étape 4B : Le tamisage fin indispensable",
+        "Étape 4C : Le soufflage délicat",
+        "Étape 5 : Séchage final et stockage",
+        "Résumé et félicitations"
+      ],
+      "themes": [
+        "amarante",
+        "légume-feuille",
+        "panicule",
+        "tardiveté de floraison",
+        "test de la paume",
+        "tamisage fin",
+        "vannage doux"
+      ],
+      "species": [
+        "amarante"
+      ],
+      "youtube_queries_fr": [
+        "récolter graines amarante tamisage vannage",
+        "produire semences amarante feuille Afrique"
+      ],
+      "youtube_queries_en": [
+        "how to harvest and winnow amaranth seeds",
+        "saving vegetable amaranth seeds screening"
+      ]
+    },
+    {
+      "courseId": "b26_morelle_noire_africaine",
+      "course_code": "S2.26",
+      "cursus": "semences",
+      "category": "B - Fiches légumes",
+      "title": "Produire ses semences de Morelle noire africaine",
+      "summary": "Sélectionner 15–20 pieds buissonnants de morelle noire africaine (Solanum scabrum) sans trop effeuiller les porte-graines, récolter les baies noir d'ébène molles, écraser dans l'eau claire, décanter et sécher rapidement à l'ombre.",
+      "steps_count": 10,
+      "steps": [
+        "Produire ses semences de morelle noire africaine",
+        "Ce que vous allez apprendre",
+        "Pollinisation : une fleur autogame visitée par les insectes",
+        "Sélectionner les meilleurs plants à feuillage",
+        "Reconnaître la surmaturité des baies",
+        "Extraction des graines dans l'eau claire",
+        "Séparation et décantation",
+        "Égouttage et séchage rapide",
+        "Test de séchage et stockage hermétique",
+        "Conclusion et félicitations"
+      ],
+      "themes": [
+        "morelle noire africaine",
+        "Solanum scabrum",
+        "légume-feuille traditionnel",
+        "autogamie",
+        "baies mûres",
+        "extraction dans l'eau",
+        "décantation",
+        "séchage à l'ombre"
+      ],
+      "species": [
+        "morelle noire africaine"
+      ],
+      "youtube_queries_fr": [
+        "produire graines morelle noire africaine Solanum scabrum",
+        "extraction semences baies morelle noire eau"
+      ],
+      "youtube_queries_en": [
+        "how to extract African nightshade Solanum scabrum seeds",
+        "saving African nightshade vegetable seeds"
+      ]
+    },
+    {
+      "courseId": "b27_bissap",
+      "course_code": "S2.27",
+      "cursus": "semences",
+      "category": "B - Fiches légumes",
+      "title": "Produire ses semences de Bissap / Oseille de Guinée",
+      "summary": "Sélectionner 15–20 buissons de bissap selon l'usage (calices charnus ou feuilles), pratiquer la double récolte calice/capsule ou laisser mûrir sur pied jusqu'au brunissement, sécher 7–10 jours à l'ombre, battre au sac et vanner.",
+      "steps_count": 11,
+      "steps": [
+        "Produire ses semences de bissap",
+        "Ce que vous allez apprendre",
+        "Pollinisation : qui pollinise le bissap ?",
+        "Sélectionner les meilleurs porte-graines",
+        "Double récolte : le calice et la graine",
+        "Reconnaître la maturité complète des capsules",
+        "Séchage des capsules à l'ombre",
+        "Battage et extraction des graines",
+        "Tri, tamisage et vannage au vent",
+        "Stockage hermétique et protection contre les insectes",
+        "Conclusion et félicitations"
+      ],
+      "themes": [
+        "bissap",
+        "oseille de Guinée",
+        "Hibiscus sabdariffa",
+        "calices",
+        "double récolte",
+        "capsules sèches",
+        "battage au sac",
+        "vannage",
+        "stockage hermétique"
+      ],
+      "species": [
+        "bissap",
+        "oseille de Guinée"
+      ],
+      "youtube_queries_fr": [
+        "récolter graines bissap oseille de Guinée capsules",
+        "produire semences hibiscus sabdariffa bissap"
+      ],
+      "youtube_queries_en": [
+        "how to harvest roselle hibiscus sabdariffa seeds",
+        "saving bissap roselle seeds pods threshing"
+      ]
+    },
+    {
+      "courseId": "c1_guide_enquete_maraichers",
+      "course_code": "T1",
+      "cursus": "semences",
+      "category": "C - Outils & Méthodes",
+      "title": "Guide d'Enquête Préalable — Pratiques Semencières des Maraîchers",
+      "summary": "[Module en attente de contenu — 0 page] Guide d'enquête préalable sur les pratiques semencières des maraîchers.",
+      "steps_count": 0,
+      "steps": [],
+      "themes": [
+        "enquête terrain",
+        "pratiques semencières",
+        "diagnostic maraîchers",
+        "module vide"
+      ],
+      "species": [],
+      "youtube_queries_fr": [],
+      "youtube_queries_en": []
+    },
+    {
+      "courseId": "c2_suivi_post_formation_parcelles",
+      "course_code": "T2",
+      "cursus": "semences",
+      "category": "C - Outils & Méthodes",
+      "title": "Outil de Suivi Post-Formation & Fiches Parcelles Semencières",
+      "summary": "[Module en attente de contenu — 0 page] Outil de suivi post-formation et fiches parcelles semencières.",
+      "steps_count": 0,
+      "steps": [],
+      "themes": [
+        "suivi post-formation",
+        "fiches parcelles",
+        "traçabilité semencière",
+        "module vide"
+      ],
+      "species": [],
+      "youtube_queries_fr": [],
+      "youtube_queries_en": []
+    },
+    {
+      "courseId": "101_fondamentaux_maraichage_sol_vivant",
+      "course_code": "M1.1",
+      "cursus": "maraichage",
+      "category": "Fondements & Sol",
+      "title": "Les fondamentaux du maraîchage bio-intensif en sol vivant",
+      "summary": "Découvrir les deux piliers du maraîchage bio-intensif en sol vivant : planches permanentes non piétinées avec passe-pieds paillés actifs, disponibilité continue du compost (compostière d'hivernage) et irrigation douce globale.",
+      "steps_count": 30,
+      "steps": [
+        "Présentation du module",
+        "Les fondamentaux du maraîchage bio-intensif en sol vivant",
+        "Qu’est-ce que cette méthode ?",
+        "Produire plus en respectant le sol et la santé",
+        "Bio-intensif et sol vivant : les deux piliers de la méthode",
+        "Les deux grands piliers",
+        "Qu’est-ce qu’un sol vivant ?",
+        "Comment construire un sol vivant ?",
+        "Le principe du bio-intensif",
+        "Une approche basée sur l’optimisation",
+        "Un tout cohérent",
+        "Les fondamentaux de la méthode",
+        "Les quatre pratiques essentielles",
+        "1. Les planches de culture permanentes",
+        "Planches de culture et passe-pieds",
+        "Les avantages des planches de culture permanentes",
+        "D’autres façons de cultiver",
+        "2. L’intérêt des passe-pieds",
+        "Des zones actives au service de la fertilité",
+        "3. Assurer la disponibilité du compost",
+        "Compléter le compost des passe-pieds",
+        "Fabriquer son propre compost : la compostière d’hivernage",
+        "Autres techniques de compostage",
+        "4. Principe d’une irrigation douce et globale",
+        "Imiter une pluie régulière et douce",
+        "D’autres techniques d’irrigation",
+        "Au-delà des fondamentaux",
+        "Récapitulatif des fondements de la méthode",
+        "Les autres sujets couverts par la méthode",
+        "Conclusion : cultiver en lien avec le sol"
+      ],
+      "themes": [
+        "maraîchage bio-intensif",
+        "sol vivant",
+        "planches permanentes",
+        "passe-pieds paillés",
+        "compost d'hivernage",
+        "irrigation douce globale",
+        "autonomie intrants"
+      ],
+      "species": [],
+      "youtube_queries_fr": [
+        "maraîchage bio intensif sol vivant planches permanentes",
+        "principes agriculture sol vivant passe pieds paillés"
+      ],
+      "youtube_queries_en": [
+        "biointensive no-dig market gardening permanent beds",
+        "living soil market garden mulched pathways basics"
+      ]
+    },
+    {
+      "courseId": "201_sols_vivants",
+      "course_code": "M2.1",
+      "cursus": "maraichage",
+      "category": "Fondements & Sol",
+      "title": "Les sols vivants",
+      "summary": "Comprendre la vie biologique du sol (humus, bactéries, mycélium, mésofaune, vers de terre, mycorhizes) et comment les planches permanentes, les passe-pieds paillés et les résidus de culture peuvent tripler la production sans tasser le sol.",
+      "steps_count": 35,
+      "steps": [
+        "Présentation du module : le sol vivant",
+        "Pour que le sol soit fertile, il faut qu’il soit vivant",
+        "Les besoins des plantes maraîchères",
+        "La richesse en humus d’un sol fertile",
+        "L’humus dans la couche superficielle du sol",
+        "La composition physique du sol",
+        "Les micro-organismes du sol : bactéries et mycélium",
+        "La mésofaune : acariens, nématodes et larves",
+        "Les petits animaux (invertébrés) du sol",
+        "Un écosystème riche et varié",
+        "L’équilibre de la vie dans le sol",
+        "L’activité biologique, moteur de la fertilité",
+        "Comment le système des planches de culture maintient le sol vivant ?",
+        "Concentrer la terre fertile sur les planches",
+        "Mise en place de la terre fertile sur les planches",
+        "Le rôle du paillage dans les passe-pieds",
+        "Le paillage, une éponge qui retient l’eau",
+        "Le paillage contre l’érosion",
+        "Préserver l’humidité et la structure grâce au paillage",
+        "Le rôle des micro-organismes sur le paillage",
+        "La chaîne alimentaire de la faune du sol",
+        "La formation du compost de surface",
+        "L’aération du sol grâce aux galeries",
+        "La libération des éléments minéraux",
+        "Les éléments minéraux et oligo-éléments essentiels",
+        "Comment les plantes participent à l’activité biologique du sol ?",
+        "La protection du sol par le feuillage",
+        "La photosynthèse nourrit la vie du sol",
+        "Symbiose et mycorhize",
+        "Le rôle stabilisateur des racines",
+        "La décomposition des racines après la récolte",
+        "Valoriser les résidus de récolte",
+        "Déposer le compost sans tasser le sol",
+        "Tripler la production grâce au sol vivant",
+        "Conclusion : les bénéfices des planches de culture"
+      ],
+      "themes": [
+        "sol vivant",
+        "humus",
+        "micro-organismes",
+        "mycélium",
+        "mésofaune",
+        "vers de terre",
+        "symbiose",
+        "mycorhize",
+        "photosynthèse",
+        "compost de surface",
+        "NPK",
+        "paillage"
+      ],
+      "species": [],
+      "youtube_queries_fr": [
+        "vie biologique du sol humus mycorhizes vers de terre",
+        "paillage compost de surface maraîchage sol vivant"
+      ],
+      "youtube_queries_en": [
+        "soil food web mycorrhizal fungi living soil gardening",
+        "how mulch and permanent beds build living soil"
+      ]
+    },
+    {
+      "courseId": "202_leau_et_les_plantes",
+      "course_code": "M2.2",
+      "cursus": "maraichage",
+      "category": "Fondements & Sol",
+      "title": "L'eau et les plantes",
+      "summary": "Comprendre la circulation de l'eau et des minéraux dans la plante (xylèmes, stomates, évapotranspiration), diagnostiquer le manque ou l'excès d'eau, optimiser l'arrosage et utiliser le biochar (10–20 % dans le compost) pour retenir l'humidité.",
+      "steps_count": 19,
+      "steps": [
+        "Présentation du module : l’eau et les plantes",
+        "L’eau et les plantes",
+        "Comment l’eau circule dans la plante ?",
+        "Le transport des éléments minéraux et oligo-éléments",
+        "L’évapotranspiration et la circulation de l’eau",
+        "Pression racinaire et capillarité",
+        "Le risque de déshydratation",
+        "La feuille de la plante, comme notre peau",
+        "Protéger la feuille des agressions",
+        "Qu’est-ce qui influence les besoins en eau ?",
+        "Les facteurs qui déterminent les besoins en eau",
+        "Comment repérer les signes de stress hydrique ?",
+        "Manque d’eau ou excès d’eau : les signes à observer",
+        "Comment bien arroser et garder l’eau dans le sol ?",
+        "Les bonnes pratiques d’arrosage",
+        "Pourquoi ajouter du charbon dans le sol ?",
+        "Les atouts du biochar dans le sol",
+        "Comment utiliser le charbon de bois broyé ?",
+        "Conclusion : observer et accompagner vos cultures"
+      ],
+      "themes": [
+        "gestion de l'eau",
+        "évapotranspiration",
+        "stomates",
+        "xylème",
+        "stress hydrique",
+        "asphyxie racinaire",
+        "paillage",
+        "biochar",
+        "charbon de bois",
+        "bonnes pratiques arrosage"
+      ],
+      "species": [],
+      "youtube_queries_fr": [
+        "évapotranspiration circulation eau plante stress hydrique",
+        "utiliser biochar charbon bois compost retenir eau sol"
+      ],
+      "youtube_queries_en": [
+        "plant water uptake transpiration drought vs overwatering",
+        "how to charge and use biochar in compost living soil"
+      ]
+    },
+    {
+      "courseId": "301_realiser_les_planches_de_cultures",
+      "course_code": "M3.1",
+      "cursus": "maraichage",
+      "category": "Cours pratique",
+      "title": "Réaliser les planches de culture permanentes",
+      "summary": "Réaliser en 7 étapes une parcelle de 10 planches permanentes (10 m × 75 cm) et 11 passe-pieds (40 cm) sur 12 × 12 m : piquetage au cordeau, creusement des passe-pieds, amendement (4 brouettes/planche), aération à la grelinette sans retournement et paillage épais.",
+      "steps_count": 36,
+      "steps": [
+        "Introduction aux planches de culture",
+        "Les planches de culture, qu’est-ce que c’est ?",
+        "Les planches de culture",
+        "Les passe-pieds",
+        "Dimensions de la parcelle",
+        "Organisation en 10 planches",
+        "Outils nécessaires",
+        "Matières organiques nécessaires",
+        "Durée et organisation du chantier",
+        "Étape 1 : Bien choisir et préparer sa parcelle",
+        "Choisir l’emplacement de la parcelle",
+        "Égaliser et humidifier le sol",
+        "Étape 2 : Faire les mesures des planches",
+        "Largeur des planches et des passe-pieds",
+        "Délimiter le premier passe-pied",
+        "Délimiter la première planche",
+        "Répéter sur toute la largeur",
+        "Reporter les mesures à l’autre extrémité",
+        "Étape 3 : Creuser les passe-pieds et surélever les planches",
+        "Tendre les cordes de guidage",
+        "Creuser et répartir la terre",
+        "Profondeur des passe-pieds",
+        "Creuser l’ensemble des 11 passe-pieds",
+        "Étape 4 : Amender les planches de culture",
+        "Apporter le compost ou le fumier",
+        "Étape 5 : Aérer le sol et incorporer l’amendement",
+        "Choix de l’outil d’aération",
+        "Enfoncer l’outil en profondeur",
+        "Soulever sans retourner la terre",
+        "Égaliser la surface des planches",
+        "Étape 6 : Pailler les passe-pieds",
+        "Remplir les passe-pieds de matière sèche",
+        "Les bienfaits du paillage des passe-pieds",
+        "Étape 7 : Arroser la parcelle",
+        "Arroser généreusement toute la parcelle",
+        "Parcelle prête pour la culture"
+      ],
+      "themes": [
+        "planches permanentes",
+        "passe-pieds",
+        "piquetage",
+        "grelinette",
+        "non-retournement du sol",
+        "amendement compost",
+        "paillage passe-pieds",
+        "chantier parcelle"
+      ],
+      "species": [],
+      "youtube_queries_fr": [
+        "créer planches permanentes maraîchage 75 cm passe-pieds",
+        "utiliser grelinette aérer sol sans retourner paillage"
+      ],
+      "youtube_queries_en": [
+        "how to build permanent raised market garden beds 30 inch",
+        "broadfork aeration and mulching pathways no-till garden"
+      ]
+    },
+    {
+      "courseId": "302a_choisir_sa_technique_dirrigation",
+      "course_code": "M3.2.1",
+      "cursus": "maraichage",
+      "category": "Cours pratique",
+      "title": "Choisir sa technique d'irrigation",
+      "summary": "Comparer 5 techniques d'irrigation (arrosoir, tuyau manuel, aspersion, goutte-à-goutte, inondation) selon le budget, la surface, le vent, la disponibilité en eau et leur impact sur la vie du sol vivant.",
+      "steps_count": 12,
+      "steps": [
+        "Les 5 techniques d'irrigation en maraîchage",
+        "1. L'arrosage manuel à l'arrosoir",
+        "Arrosoir : avantages et inconvénients",
+        "2. L'arrosage manuel au tuyau",
+        "Tuyau manuel : avantages et inconvénients",
+        "3. L'arrosage par aspersion",
+        "Aspersion : avantages et inconvénients",
+        "4. L'arrosage goutte-à-goutte",
+        "Goutte-à-goutte : avantages et inconvénients",
+        "5. L'arrosage par inondation",
+        "Inondation : les inconvénients pour le sol",
+        "Conclusion : choisir selon vos ressources et objectifs"
+      ],
+      "themes": [
+        "choix irrigation",
+        "arrosoir",
+        "arrosage au tuyau",
+        "aspersion",
+        "goutte-à-goutte",
+        "irrigation par inondation",
+        "salinisation",
+        "vie du sol"
+      ],
+      "species": [],
+      "youtube_queries_fr": [
+        "comparatif techniques irrigation maraîchage aspersion goutte à goutte",
+        "choisir système arrosage jardin maraîcher climat chaud"
+      ],
+      "youtube_queries_en": [
+        "market garden irrigation comparison sprinkler vs drip",
+        "choosing irrigation method small vegetable farm"
+      ]
+    },
+    {
+      "courseId": "302_mettre_en_place_lirrigation",
+      "course_code": "M3.2",
+      "cursus": "maraichage",
+      "category": "Cours pratique",
+      "title": "Mettre en place le système d'irrigation par aspersion",
+      "summary": "Installer en 5 étapes un réseau d'irrigation par aspersion sur 10 planches (100–120 m²) : planification (4 asperseurs, portée 3–6 m), pose des conduites PE 40 mm et 32 mm dans les 4e et 8e passe-pieds, montage des 4 cannes PER avec vannes et téflon, mise en pression et entretien.",
+      "steps_count": 40,
+      "steps": [
+        "Introduction à l’irrigation par aspersion",
+        "L’irrigation par aspersion, qu’est-ce que c’est ?",
+        "Durée et organisation de la mise en place",
+        "Constitution d’une parcelle équipée en aspersion",
+        "La source d’eau",
+        "La station de pompage",
+        "Le système de distribution d’eau",
+        "Le matériel de plomberie et les outils nécessaires",
+        "Matériel pour les lignes principales et secondaires",
+        "Matériel pour les cannes d’aspersion",
+        "Outils nécessaires au montage",
+        "Étape 1 : Planifier l’installation",
+        "Portée des asperseurs",
+        "Nombre d’asperseurs pour 10 planches",
+        "Étape 2 : Installer le tuyau principal et les tuyaux secondaires",
+        "Poser la ligne principale",
+        "Installer la vanne de fin de ligne",
+        "Positionner les lignes secondaires",
+        "Sectionner le tuyau principal",
+        "Raccorder les tés 40/32 mm",
+        "Installer les vannes des lignes secondaires",
+        "Étape 3 : Monter les cannes d’aspersion",
+        "Planter les piquets de stabilisation",
+        "Couper les rampes au niveau des piquets",
+        "Installer le té de raccordement 32/25 mm",
+        "Connecter le tuyau PER de 1 m",
+        "Relier le raccord mâle 25/15 mm",
+        "Composition du raccord mâle",
+        "Assemblage du raccord mâle sur le tuyau PER",
+        "Poser le téflon sur le raccord mâle",
+        "Relier le raccord mâle à la vanne femelle",
+        "Utilité de la vanne femelle 15 mm",
+        "Installer la tête d’arrosage",
+        "Monter les trois autres cannes",
+        "Fixer les cannes aux piquets",
+        "Étape 4 : Mise sous pression du système",
+        "Tester le fonctionnement et l’étanchéité",
+        "Étape 5 : Entretenir son système d’irrigation",
+        "Les gestes d’entretien réguliers",
+        "Système d’irrigation prêt à l’emploi"
+      ],
+      "themes": [
+        "irrigation par aspersion",
+        "plomberie agricole",
+        "tuyau PE 40 mm",
+        "rampe 32 mm",
+        "cannes d'aspersion",
+        "raccord compression",
+        "téflon",
+        "mise sous pression",
+        "entretien buses"
+      ],
+      "species": [],
+      "youtube_queries_fr": [
+        "installer système irrigation aspersion maraîchage tuyau PE",
+        "monter canne aspersion raccord compression téflon"
+      ],
+      "youtube_queries_en": [
+        "how to install overhead sprinkler irrigation market garden",
+        "assembling HDPE pipe compression fittings sprinklers"
+      ]
+    },
+    {
+      "courseId": "303a_construction_de_la_compostiere",
+      "course_code": "M3.3.1",
+      "cursus": "maraichage",
+      "category": "Cours pratique",
+      "title": "Construire sa compostière d'hivernage",
+      "summary": "Choisir l'emplacement (hors arbres, accessible, non inondable) et construire en une journée une compostière d'hivernage à 3 compartiments (1,50 × 2 m × 1,30 m) sur 6,5 × 5 m avec 10 piquets et grillage de séparation.",
+      "steps_count": 9,
+      "steps": [
+        "Construire une compostière en sol vivant",
+        "Le matériel nécessaire",
+        "Étape 1 : Bien choisir sa parcelle",
+        "Étape 2 : Dimensions des 3 compartiments",
+        "Délimiter le chemin périphérique",
+        "Délimiter la largeur des 3 compartiments",
+        "Mesurer la profondeur et planter la seconde rangée",
+        "Tendre le grillage entre les compartiments",
+        "Félicitations ! Votre compostière est prête"
+      ],
+      "themes": [
+        "compostière 3 compartiments",
+        "compostière d'hivernage",
+        "construction piquets grillage",
+        "aménagement parcelle",
+        "gestion déchets organiques"
+      ],
+      "species": [],
+      "youtube_queries_fr": [
+        "construire compostière 3 bacs compartiments piquets grillage",
+        "fabrication aire de compostage ferme maraîchère"
+      ],
+      "youtube_queries_en": [
+        "how to build a 3 bay compost bin with posts and wire",
+        "building farm scale 3 compartment compost system"
+      ]
+    },
+    {
+      "courseId": "303_realiser_un_compost",
+      "course_code": "M3.3",
+      "cursus": "maraichage",
+      "category": "Cours pratique",
+      "title": "Réaliser un compost & construire une compostière",
+      "summary": "Fabriquer 5 m³ de compost d'hivernage en 6 étapes dans une compostière à 3 compartiments : alternance de couches brunes/vertes (30 cm) et démarreur, retournements toutes les 2–3 semaines avec charbon broyé, préparation du jus de compost (2/20) et apports aux cultures.",
+      "steps_count": 35,
+      "steps": [
+        "Introduction à la fabrication du compost",
+        "Le compost, qu’est-ce que c’est ?",
+        "Outils nécessaires",
+        "Les ingrédients verts",
+        "Les matériaux bruns",
+        "Démarreur et charbon",
+        "Durée et organisation du chantier",
+        "Étape 1 : Lancer la fabrication de compost",
+        "Alterner matériaux bruns, verts et démarreur",
+        "Première couche : matière brune",
+        "Deuxième couche : matière verte",
+        "Monter le tas sur 5 à 6 couches",
+        "Étape 2 : Transférer de compartiment et mélanger le compost",
+        "Observer la diminution de volume",
+        "Transférer dans le 2e compartiment avec le charbon",
+        "Homogénéiser le mélange",
+        "Relancer le 1er compartiment",
+        "Étape 3 : Finaliser le compost",
+        "Nouvelle baisse de volume après 2 à 3 semaines",
+        "Transférer dans le 3e compartiment",
+        "Faire avancer le 1er compartiment vers le 2e",
+        "Recharger le 1er compartiment",
+        "Maintenir la rotation entre les 3 compartiments",
+        "Étape 4 : Continuer à alimenter la compostière",
+        "Objectif de production : 5 m³ de compost",
+        "Étape 5 : Préparer du jus de compost",
+        "Dosage du jus de compost",
+        "Macération et brassage du mélange",
+        "Étape 6 : Utiliser le compost",
+        "Des apports adaptés à chaque phase de culture",
+        "Amender les planches avant culture",
+        "Appliquer le jus de compost à la floraison",
+        "Appliquer le jus de compost à la fructification",
+        "Les déchets à exclure absolument",
+        "Prêt à produire votre compost d’hivernage"
+      ],
+      "themes": [
+        "compostage thermophile",
+        "compost d'hivernage",
+        "matières vertes et brunes",
+        "démarreur compost",
+        "retournement compartiments",
+        "biochar",
+        "jus de compost",
+        "thé de compost",
+        "amendement"
+      ],
+      "species": [],
+      "youtube_queries_fr": [
+        "faire du compost en 3 bacs couches vert brun retournement",
+        "préparer jus de compost liquide arroser légumes"
+      ],
+      "youtube_queries_en": [
+        "3 bay hot composting system turning schedule",
+        "how to make compost tea liquid fertilizer garden"
+      ]
+    },
+    {
+      "courseId": "304_mettre_en_place_les_cultures",
+      "course_code": "M3.4",
+      "cursus": "maraichage",
+      "category": "Cours pratique",
+      "title": "Mettre en place les cultures : semis directs et repiquage",
+      "summary": "Préparer les planches permanentes (10 m × 75 cm) avant semis ou plantation : vérifier et aérer à la grelinette sans retourner le sol, niveler au râteau fin sur terre ressuyée et poser des étiquettes durables numérotées.",
+      "steps_count": 13,
+      "steps": [
+        "Préparer les planches de culture",
+        "Étape 1 : Comment bien aérer la planche ?",
+        "Vérifier l’aération et utiliser la grelinette",
+        "Les bénéfices de la grelinette",
+        "Un sol vivant et des racines en profondeur",
+        "Étape 2 : Comment bien niveler la planche ?",
+        "Passer le râteau fin",
+        "Vérifier l’humidité du sol avant de niveler",
+        "Étape 3 : Comment étiqueter votre planche ?",
+        "Préparer une étiquette durable",
+        "Les informations à inscrire sur l’étiquette",
+        "Installer l’étiquette sur la planche",
+        "Conclusion : des planches prêtes pour la culture"
+      ],
+      "themes": [
+        "préparation lit de semence",
+        "grelinette",
+        "nivellement râteau",
+        "ressuyage du sol",
+        "étiquetage planches",
+        "suivi des cultures"
+      ],
+      "species": [],
+      "youtube_queries_fr": [
+        "préparer planche permanente grelinette râteau lit de semence",
+        "étiqueter suivre planches maraîchage bio"
+      ],
+      "youtube_queries_en": [
+        "preparing permanent no-till bed broadfork rake",
+        "seedbed preparation market garden labeling"
+      ]
+    },
+    {
+      "courseId": "304b_semis_directs_planche_permanente",
+      "course_code": "M3.4.2",
+      "cursus": "maraichage",
+      "category": "Cours pratique",
+      "title": "Faire des semis directs sur une planche permanente",
+      "summary": "Réaliser des semis directs en 4 étapes sur planche permanente : tracer la densité en rangs, semer les petites graines en sillon de 1 cm avec pression de contact (carotte, radis, betterave, navet) et les grosses graines en quadrillage à 2–3× leur taille.",
+      "steps_count": 10,
+      "steps": [
+        "Réussir ses semis directs sur planche permanente",
+        "Quelles plantes semer en semis direct ?",
+        "Le matériel nécessaire",
+        "Étape 1 : Tracer les rangs parallèles",
+        "Étape 2 : Semer les « petites graines » (1/2)",
+        "Étape 2 : Semer les « petites graines » (2/2)",
+        "Étape 3 : Semer les « grosses graines » — Le quadrillage",
+        "Étape 3 : Enfoncer et recouvrir les grosses graines",
+        "Étape 4 : Que faire après avoir semé ?",
+        "Félicitations ! Votre semis direct est terminé"
+      ],
+      "themes": [
+        "semis direct",
+        "densité de semis",
+        "sillon 1 cm",
+        "petites graines",
+        "grosses graines",
+        "quadrillage",
+        "profondeur de semis"
+      ],
+      "species": [
+        "carotte",
+        "betterave",
+        "radis",
+        "navet",
+        "haricot",
+        "arachide",
+        "gombo",
+        "courge",
+        "courgette",
+        "concombre"
+      ],
+      "youtube_queries_fr": [
+        "semis direct en ligne planche permanente petites grosses graines",
+        "profondeur et espacement semis direct carotte haricot"
+      ],
+      "youtube_queries_en": [
+        "direct seeding vegetable beds small and large seeds",
+        "how to direct sow carrots radishes beans spacing"
+      ]
+    },
+    {
+      "courseId": "304c_transplanter_les_jeunes_plants",
+      "course_code": "M3.4.3",
+      "cursus": "maraichage",
+      "category": "Cours pratique",
+      "title": "Transplanter les jeunes plants sur une planche permanente",
+      "summary": "Transplanter les jeunes plants en 6 étapes sans stress racinaire : prélèvement à la motte en pépinière ou dépotage au dernier moment, pralinage, habillage (oignons, salades), quadrillage, tuteurage filaire précoce et mise en terre sans poche d'air.",
+      "steps_count": 12,
+      "steps": [
+        "Transplanter les jeunes plants sur une planche permanente",
+        "Quelles cultures transplanter ?",
+        "Matériel et outils nécessaires",
+        "Étape 1 : Prélever les plants en pépinière pleine terre (1/2)",
+        "Étape 1 : Protéger les racines et pralinage (2/2)",
+        "Étape 2 : Préparer les jeunes plants en pot",
+        "Étape 3 : Habiller les jeunes plants avant transplantation",
+        "Étape 4 : Tracer le quadrillage sur la planche",
+        "Étape 5 : Installer un support filaire (tuteurage)",
+        "Étape 6 : Installer les plants aux intersections (1/2)",
+        "Étape 6 : Mettre en terre et tasser sans bulles d'air (2/2)",
+        "Et après ? L'entretien juste après plantation"
+      ],
+      "themes": [
+        "transplantation",
+        "repiquage au champ",
+        "pralinage",
+        "habillage des plants",
+        "quadrillage plantation",
+        "tuteurage filaire",
+        "gestion stress racinaire"
+      ],
+      "species": [
+        "laitue",
+        "céleri",
+        "oignon",
+        "chou",
+        "tomate",
+        "poivron",
+        "piment",
+        "aubergine",
+        "concombre"
+      ],
+      "youtube_queries_fr": [
+        "transplanter jeunes plants pralinage habillage oignon salade",
+        "repiquage tomate poivron planche permanente tuteurage"
+      ],
+      "youtube_queries_en": [
+        "transplanting vegetable seedlings market garden spacing",
+        "tomato trellising string method planting seedlings"
+      ]
+    },
+    {
+      "courseId": "304d_reprise_plants_et_levee_semis",
+      "course_code": "M3.4.4",
+      "cursus": "maraichage",
+      "category": "Cours pratique",
+      "title": "Assurer la reprise des plants et la levée des semis",
+      "summary": "Sécuriser le démarrage juste après semis ou plantation : arrosage initial doux en profondeur, paillage fin de 1 cm sans étouffer les tiges, mise à jour du planning réel et premiers binages, buttages et désherbages à 2–3 semaines.",
+      "steps_count": 8,
+      "steps": [
+        "Aider vos semis et jeunes plants à bien démarrer",
+        "1. Réaliser un arrosage initial immédiat",
+        "Quelle quantité d'eau et à quel moment ?",
+        "2. Pourquoi faire le paillage ?",
+        "Comment bien pailler sans étouffer les plants ?",
+        "3. Mettre à jour votre planning de culture",
+        "4. Binage, buttage et désherbage",
+        "Conclusion : des cultures vigoureuses dès le départ"
+      ],
+      "themes": [
+        "reprise des plants",
+        "levée des semis",
+        "arrosage initial",
+        "paillage fin 1 cm",
+        "planning de culture",
+        "binage",
+        "buttage",
+        "désherbage"
+      ],
+      "species": [],
+      "youtube_queries_fr": [
+        "assurer reprise plants levée semis arrosage paillage fin",
+        "binage buttage désherbage jeunes cultures maraîchage"
+      ],
+      "youtube_queries_en": [
+        "aftercare for newly transplanted seedlings watering mulch",
+        "early weeding hoeing vegetable beds after germination"
+      ]
+    },
+    {
+      "courseId": "305_produire_des_jeunes_plants",
+      "course_code": "M3.5",
+      "cursus": "maraichage",
+      "category": "Cours pratique",
+      "title": "Produire ses jeunes plants en pépinière",
+      "summary": "Comparer les trois techniques de pépinière (pleine terre, contenants hors-sol, et pépinière suivie de repiquage en pots) selon le matériel disponible, la sensibilité racinaire et les besoins en eau.",
+      "steps_count": 13,
+      "steps": [
+        "Les trois techniques de pépinière",
+        "1. La pépinière de démarrage pleine terre",
+        "Qu’est-ce qu’une pépinière de démarrage pleine terre ?",
+        "Avantages et inconvénients de la pépinière pleine terre",
+        "2. La pépinière de démarrage hors-sol",
+        "Qu’est-ce qu’une pépinière de démarrage hors-sol ?",
+        "Matériel nécessaire pour la pépinière hors-sol",
+        "Avantages et inconvénients de la pépinière hors-sol",
+        "3. La pépinière suivie d’un repiquage",
+        "Qu’est-ce que le repiquage ?",
+        "Matériel nécessaire pour le repiquage",
+        "Avantages et inconvénients du repiquage",
+        "Conclusion : choisir la technique adaptée"
+      ],
+      "themes": [
+        "pépinière",
+        "jeunes plants",
+        "pépinière pleine terre",
+        "pépinière hors-sol",
+        "repiquage en pots",
+        "drainage",
+        "terreau",
+        "filet anti-insectes"
+      ],
+      "species": [],
+      "youtube_queries_fr": [
+        "choisir technique pépinière pleine terre hors sol pots",
+        "produire plants potager pépinière maraîchage"
+      ],
+      "youtube_queries_en": [
+        "seed starting nursery beds vs trays and potting up",
+        "vegetable nursery techniques small farm"
+      ]
+    },
+    {
+      "courseId": "305b_mise_en_place_pepiniere_repiquage",
+      "course_code": "M3.5.2",
+      "cursus": "maraichage",
+      "category": "Cours pratique",
+      "title": "Mise en place d'une pépinière suivie d'un repiquage",
+      "summary": "Créer une pépinière complète avec repiquage : emplacement mi-ombragé proche de l'eau, terreau 50/50 terre fertile et compost tamisé, structure hors-sol drainée, semis en lignes, repiquage en pots à 2 vraies feuilles sous moustiquaire et acclimatation.",
+      "steps_count": 12,
+      "steps": [
+        "Créer une pépinière complète avec repiquage",
+        "1. Pourquoi faire une pépinière puis repiquer ?",
+        "2. Choisir le bon emplacement",
+        "3. Où faire les premiers semis ?",
+        "4. Préparer un terreau fertile (50 / 50)",
+        "5. Installer la structure hors-sol (si besoin)",
+        "6. Réaliser les semis en pépinière de démarrage",
+        "7. Quand repiquer les jeunes plants en pots ?",
+        "8. Comment repiquer les jeunes plants en pots ?",
+        "9. Installer et protéger les pots",
+        "10. Entretenir et acclimater les plants repiqués",
+        "Bravo ! Vos jeunes plants sont prêts"
+      ],
+      "themes": [
+        "pépinière",
+        "terreau 50/50",
+        "cotylédons",
+        "stade 2 vraies feuilles",
+        "repiquage en pots",
+        "table surélevée",
+        "moustiquaire",
+        "acclimatation plants"
+      ],
+      "species": [
+        "tomate",
+        "poivron",
+        "piment",
+        "aubergine"
+      ],
+      "youtube_queries_fr": [
+        "installer pépinière hors sol terreau 50 50 repiquage pots",
+        "repiquer jeunes plants stade deux vraies feuilles tomate"
+      ],
+      "youtube_queries_en": [
+        "how to build raised vegetable nursery potting up seedlings",
+        "potting up tomato pepper seedlings two true leaves"
+      ]
+    },
+    {
+      "courseId": "306_recolter_conserver_conditionner",
+      "course_code": "M3.6",
+      "cursus": "maraichage",
+      "category": "Cours pratique",
+      "title": "Récolter, conserver et conditionner ses légumes",
+      "summary": "Préserver la fraîcheur et la valeur marchande après récolte en 4 étapes : critères de maturité et cueillette aux heures fraîches, lavage à l'eau potable (et désinfection si vente), stockage ombragé ventilé hors sol et transport en caisses ajourées.",
+      "steps_count": 21,
+      "steps": [
+        "Objectif du module",
+        "Récolter, conserver, conditionner",
+        "Les trois mots clés du module",
+        "Matériel nécessaire",
+        "Étape 1 : Récolter au bon moment et avec les bons gestes",
+        "Reconnaître la maturité des produits",
+        "Éviter de récolter trop tôt ou trop tard",
+        "Choisir le bon moment de la journée",
+        "Adopter les bons gestes de récolte",
+        "Trier immédiatement après la récolte",
+        "Étape 2 : Laver et désinfecter si besoin",
+        "Laver à l’eau propre et potable",
+        "Désinfecter si nécessaire",
+        "Organiser une station de nettoyage",
+        "Étape 3 : Stocker efficacement",
+        "Préparer un bon lieu de stockage",
+        "Installer et étiqueter correctement les produits",
+        "Contrôler et aérer le stockage chaque jour",
+        "Étape 4 : Transporter sans dégâts",
+        "Les règles d’un transport sans dégâts",
+        "Conclusion : préserver la qualité de vos récoltes"
+      ],
+      "themes": [
+        "récolte",
+        "maturité légumes",
+        "heures fraîches",
+        "tri sanitaire",
+        "lavage eau potable",
+        "station de nettoyage",
+        "stockage à l'ombre",
+        "conditionnement",
+        "transport caisses ajourées"
+      ],
+      "species": [],
+      "youtube_queries_fr": [
+        "récolte lavage conditionnement légumes frais maraîchage",
+        "conserver légumes sans réfrigération stockage ombre"
+      ],
+      "youtube_queries_en": [
+        "post harvest handling washing packing market garden vegetables",
+        "storing harvested vegetables cool shade without refrigeration"
+      ]
+    },
+    {
+      "courseId": "401_proteger_la_sante_des_plantes",
+      "course_code": "M4.1",
+      "cursus": "maraichage",
+      "category": "Cours théorique",
+      "title": "Protéger la santé des plantes",
+      "summary": "Diagnostiquer les 4 grands problèmes sanitaires (maladies fongiques/bactériennes/virales, carences nutritives, ravageurs et stress abiotique), prévenir grâce au sol vivant, aux plantes répulsives et filets, et intervenir avec des préparations naturelles.",
+      "steps_count": 30,
+      "steps": [
+        "Des plantes en bonne santé pour des récoltes abondantes",
+        "Protéger la santé des plantes",
+        "Comprendre les différents types de problèmes",
+        "Les 4 grands types de problèmes de santé",
+        "Reconnaître un problème lié à une maladie",
+        "Les origines d’une maladie",
+        "Signes d’une maladie à observer",
+        "Les facteurs qui favorisent les maladies",
+        "Que faire quand une plante est malade ?",
+        "Éviter le retour de la maladie",
+        "Reconnaître un problème lié à une carence",
+        "Signes d’une carence à observer",
+        "Les causes des carences",
+        "Comment corriger une carence ?",
+        "Reconnaître un problème causé par des insectes nuisibles",
+        "Signes de présence d’insectes nuisibles",
+        "Les plantes à surveiller de près",
+        "Que faire en cas de ravageurs ?",
+        "Éviter le retour des ravageurs",
+        "Reconnaître un problème lié à un stress",
+        "Signes d’un stress chez la plante",
+        "Les causes du stress",
+        "Que faire en cas de stress ?",
+        "Limiter les problèmes grâce au maraîchage bio-intensif en sol vivant",
+        "Un sol vivant pour des plantes plus résistantes",
+        "Bien planter en maraîchage bio-intensif",
+        "Entretenir ses cultures en sol vivant",
+        "Fabriquer un traitement naturel",
+        "Utiliser les plantes pour protéger les cultures",
+        "À retenir : prévenir et protéger naturellement"
+      ],
+      "themes": [
+        "protection des cultures",
+        "diagnostic sanitaire",
+        "maladies des plantes",
+        "carences nutritives",
+        "insectes ravageurs",
+        "stress abiotique",
+        "lutte biologique",
+        "plantes répulsives",
+        "filet anti-insectes",
+        "biopesticides"
+      ],
+      "species": [
+        "neem",
+        "moringa",
+        "ortie",
+        "consoude",
+        "basilic",
+        "menthe",
+        "citronnelle",
+        "œillet d'Inde",
+        "ail",
+        "piment",
+        "gingembre"
+      ],
+      "youtube_queries_fr": [
+        "diagnostiquer maladies carences ravageurs potager bio",
+        "protection agroécologique cultures sol vivant plantes répulsives"
+      ],
+      "youtube_queries_en": [
+        "identifying vegetable plant diseases nutrient deficiencies pests",
+        "organic integrated pest management living soil garden"
+      ]
+    },
+    {
+      "courseId": "401a_fiche_bio_feuilles_de_neem",
+      "course_code": "M4.1.1",
+      "cursus": "maraichage",
+      "category": "Traitement bio",
+      "title": "Fiche traitement bio : Préparation à base de feuilles de neem",
+      "summary": "Préparer un biopesticide insectifuge et antifongique à base de 1 kg de feuilles fraîches de neem (azadirachtine), 250 g de piment et savon naturel dans 10 L d'eau (macération ≤24 h), pulvériser le soir et recycler le marc au compost ou en pépinière.",
+      "steps_count": 7,
+      "steps": [
+        "Traitement bio à base de feuilles de neem",
+        "Les ingrédients nécessaires",
+        "Propriétés naturelles des feuilles de neem",
+        "Préparation : piler et mélanger",
+        "Filtrage, application et précautions",
+        "Valorisation des résidus de feuilles",
+        "Effets de la préparation au neem"
+      ],
+      "themes": [
+        "biopesticide",
+        "neem",
+        "azadirachtine",
+        "piment",
+        "savon noir",
+        "insectifuge",
+        "antifongique",
+        "macération",
+        "pulvérisation fin de journée"
+      ],
+      "species": [
+        "neem",
+        "piment"
+      ],
+      "youtube_queries_fr": [
+        "préparer insecticide naturel feuilles de neem piment savon",
+        "utilisation purin macération neem contre pucerons chenilles"
+      ],
+      "youtube_queries_en": [
+        "how to make neem leaf pesticide spray organic garden",
+        "neem and chili natural insecticide recipe"
+      ]
+    },
+    {
+      "courseId": "401b_fiche_bio_extrait_fermente",
+      "course_code": "M4.1.2",
+      "cursus": "maraichage",
+      "category": "Traitement bio",
+      "title": "Fiche traitement bio : Préparation — Extrait fermenté",
+      "summary": "Préparer en 11 jours un extrait fermenté concentré (ail, piment, gingembre, alcool, sucre, eau) à diluer au 1/15e (1 pour 14) et arroser au sol chaque semaine ou quinzaine pour son action insectifuge, antifongique, bactéricide et stimulante.",
+      "steps_count": 7,
+      "steps": [
+        "Traitement bio : l'extrait fermenté",
+        "Les ingrédients nécessaires",
+        "Étape 1 : Préparation de la pâte",
+        "Étape 2 : Comprendre la fermentation (10 jours)",
+        "Étape 2 : Filtrage et dilution (1 pour 14)",
+        "Étape 3 : Arrosage du sol des planches",
+        "Effets de l'extrait fermenté"
+      ],
+      "themes": [
+        "biopesticide",
+        "extrait fermenté",
+        "ail",
+        "piment",
+        "gingembre",
+        "fermentation 10 jours",
+        "dilution 1/15",
+        "arrosage du sol",
+        "éliciteur défenses"
+      ],
+      "species": [
+        "ail",
+        "piment",
+        "gingembre"
+      ],
+      "youtube_queries_fr": [
+        "extrait fermenté ail piment gingembre traitement bio plantes",
+        "préparer biopesticide fermenté maraîchage agroécologie"
+      ],
+      "youtube_queries_en": [
+        "fermented plant extract garlic chili ginger organic pesticide",
+        "how to make OHN oriental herbal nutrient garden"
+      ]
+    },
+    {
+      "courseId": "401c_fiche_bio_ail_cru_ecrase",
+      "course_code": "M4.1.3",
+      "cursus": "maraichage",
+      "category": "Traitement bio",
+      "title": "Fiche traitement bio : Préparation à base d'ail cru écrasé",
+      "summary": "Réaliser rapidement un répulsif et antifongique économique à base de 5–6 gousses d'ail cru écrasé (allicine) dans 1 L d'eau (immédiat ou macération ≤24 h), combinable au neem pour protéger pépinières et planches permanentes.",
+      "steps_count": 6,
+      "steps": [
+        "Traitement bio à base d'ail cru écrasé",
+        "Les ingrédients nécessaires",
+        "Propriétés naturelles de l'ail",
+        "Préparation étape par étape",
+        "Utilisation en pépinière et sur les planches",
+        "Effets de la préparation à l'ail cru"
+      ],
+      "themes": [
+        "biopesticide",
+        "ail cru",
+        "allicine",
+        "répulsif naturel",
+        "antifongique",
+        "pépinière",
+        "macération courte"
+      ],
+      "species": [
+        "ail",
+        "neem"
+      ],
+      "youtube_queries_fr": [
+        "préparer traitement ail écrasé contre pucerons mildiou potager",
+        "recette fongicide répulsif naturel à base d'ail"
+      ],
+      "youtube_queries_en": [
+        "how to make garlic spray pesticide fungicide garden",
+        "crushed raw garlic allicin natural insect repellent plants"
+      ]
+    },
+    {
+      "courseId": "402_planifier_les_cultures",
+      "course_code": "M4.2",
+      "cursus": "maraichage",
+      "category": "Cours théorique",
+      "title": "Planifier les cultures : rotations et associations",
+      "summary": "Organiser rotations et successions sur planches permanentes selon trois critères (famille botanique, type racinaire, besoins en compost), la saison et le marché, tout en intégrant cultures tampons, engrais verts et repos actif paillé.",
+      "steps_count": 31,
+      "steps": [
+        "Pourquoi alterner les cultures ?",
+        "Planification des cultures : comment alterner les cultures ?",
+        "Comprendre les notions de rotation et succession de cultures",
+        "Rotation et succession : deux notions complémentaires",
+        "Pourquoi la rotation stricte n’est pas indispensable en sol vivant",
+        "Critères pour choisir les cultures",
+        "Tenir compte de la saison et du marché",
+        "Choisir la culture suivante selon la culture précédente",
+        "Pourquoi connaître les familles botaniques et le type racinaire ?",
+        "L’intérêt des familles botaniques et des systèmes racinaires",
+        "Pourquoi connaître les besoins d’apports en compost ?",
+        "Équilibrer les besoins en compost",
+        "Ressources pour bien planifier les alternances",
+        "Les trois outils de planification",
+        "Exemples de successions : alternances à éviter",
+        "Les risques d’une mauvaise succession",
+        "Alternances à éviter : monoculture et même famille",
+        "Alternances à éviter : mêmes racines et cultures trop exigeantes",
+        "Exemples de successions : alternances recommandées",
+        "Les bénéfices d’une bonne succession",
+        "Alternances recommandées : famille botanique et type de racine",
+        "Alternances recommandées : besoins, durée et légumineuses",
+        "Cas particuliers et exceptions utiles",
+        "Cultures à faible impact et cultures tampon",
+        "Autre approche : la stratégie saisonnière simple",
+        "Planifier avec une stratégie saisonnière simple",
+        "Engrais verts et repos du sol : des pauses utiles",
+        "Le rôle des engrais verts",
+        "La période de repos actif",
+        "Quand intégrer un engrais vert ou une période de repos ?",
+        "À retenir : les trois principes d’une bonne alternance"
+      ],
+      "themes": [
+        "planification des cultures",
+        "rotation des cultures",
+        "succession rapide",
+        "familles botaniques",
+        "systèmes racinaires",
+        "besoins en compost",
+        "engrais verts",
+        "repos actif",
+        "calendrier saisonnier"
+      ],
+      "species": [
+        "tomate",
+        "carotte",
+        "chou",
+        "oignon",
+        "mil",
+        "sorgho"
+      ],
+      "youtube_queries_fr": [
+        "rotation et succession cultures maraîchage familles racinaires",
+        "engrais verts et planification planches permanentes"
+      ],
+      "youtube_queries_en": [
+        "crop rotation and succession planting market garden",
+        "plant families root depth crop planning biointensive"
+      ]
+    },
+    {
+      "courseId": "403_design_dune_micro_ferme",
+      "course_code": "M4.3",
+      "cursus": "maraichage",
+      "category": "Cours théorique",
+      "title": "Les principes de design d'une micro-ferme",
+      "summary": "Concevoir l'agencement spatial d'une micro-ferme bio-intensive grâce au zoning (Zones 0–1–etc.), à l'orientation des planches face au soleil et aux vents, à la proximité eau/compost/outils et à 4 modèles évolutifs (subsistance à ferme-école).",
+      "steps_count": 18,
+      "steps": [
+        "Concevoir une micro-ferme durable et efficace",
+        "Les principes de design d’une micro-ferme",
+        "Les objectifs d’une bonne organisation de l’espace",
+        "Les principes d’une organisation efficace",
+        "Réduire les déplacements et faciliter le quotidien",
+        "Utiliser la technique du zoning",
+        "Organiser la ferme par zones d’usage",
+        "Tenir compte du climat dans son organisation",
+        "Orienter et protéger les cultures face au climat",
+        "Les aménagements clés d’une micro-ferme",
+        "Stockage, abri à outils et points d’eau",
+        "Compostières, arbres fruitiers et clôture",
+        "Exemples de modèles d’organisation",
+        "Adapter le modèle à ses objectifs et à son terrain",
+        "Ferme de subsistance et ferme moyenne",
+        "Grande ferme-entreprise et ferme-école",
+        "Conclusion",
+        "Les trois piliers d’un bon design"
+      ],
+      "themes": [
+        "design micro-ferme",
+        "zoning",
+        "ergonomie travail",
+        "orientation des planches",
+        "brise-vent",
+        "ombre naturelle",
+        "gestion flux eau",
+        "ferme-école",
+        "infrastructures ferme"
+      ],
+      "species": [],
+      "youtube_queries_fr": [
+        "design micro ferme maraîchère zoning ergonomie flux",
+        "organiser parcelles eau compost brise-vent ferme agroécologique"
+      ],
+      "youtube_queries_en": [
+        "biointensive micro farm design zoning layout",
+        "planning small market garden layout water windbreaks"
+      ]
+    }
+  ]
+}

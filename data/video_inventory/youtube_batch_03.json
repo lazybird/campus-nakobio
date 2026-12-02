@@ -1,0 +1,102 @@
+{
+  "batch_id": "batch_03",
+  "generated_at": "2026-12-02",
+  "courses": {
+    "b14_carotte": [
+      {
+        "videoId": "EcdwgsOyjzg",
+        "url": "https://www.youtube.com/watch?v=EcdwgsOyjzg",
+        "title": "Produire des semences de carottes à pollinisation libre avec Helen Jensen | Bien semer, Bien manger",
+        "channel": "SeedChange",
+        "category": "cours",
+        "lang": "fr",
+        "status": "pending",
+        "reason": "Sélection participative et conduite de carottes porte-graines à pollinisation libre (sélection des racines, isolement et floraison en ombelles)."
+      },
+      {
+        "videoId": "P6WEKXUkS4Q",
+        "url": "https://www.youtube.com/watch?v=P6WEKXUkS4Q",
+        "title": "Récolter et conserver ses graines de carotte",
+        "channel": "Rustica",
+        "category": "pratique",
+        "lang": "fr",
+        "status": "pending",
+        "reason": "Gestes pratiques de récolte des ombelles mûres, extraction et séchage/conservation des semences de carotte."
+      },
+      {
+        "videoId": "PIZ1al6wRYI",
+        "url": "https://www.youtube.com/watch?v=PIZ1al6wRYI",
+        "title": "Saving Carrot Seeds. How To Harvest and Clean Them.",
+        "channel": "Midwest Gardener",
+        "category": "pratique",
+        "lang": "en",
+        "status": "pending",
+        "reason": "Distingue les variétés annuelles produisant dès la première année des bisannuelles, et montre 3 techniques manuelles de récolte, d'ébarbage et de vannage/nettoyage."
+      }
+    ],
+    "b12_mais": [
+      {
+        "videoId": "P73iVO-A9Xs",
+        "url": "https://www.youtube.com/watch?v=P73iVO-A9Xs",
+        "title": "N° 3 - Bien stocker et conserver le maïs grain - Projet Post Récolte - 2016",
+        "channel": "Helvetas Benin",
+        "category": "cours",
+        "lang": "fr",
+        "status": "pending",
+        "reason": "Formation post-récolte adaptée à l'Afrique de l'Ouest (Bénin) sur le séchage rigoureux, l'hygiène du stockage paysan et la protection naturelle contre les charançons."
+      },
+      {
+        "videoId": "X_3LDiA0Rw0",
+        "url": "https://www.youtube.com/watch?v=X_3LDiA0Rw0",
+        "title": "Braiding Seed Corn with Corn Husk Flowers",
+        "channel": "Ukwakhwa",
+        "category": "pratique",
+        "lang": "en",
+        "status": "pending",
+        "reason": "Démonstration paysanne de sélection des épis semenciers et de tressage par les spathes pour le séchage suspendu en chapelets à l'abri de l'humidité et des ravageurs."
+      },
+      {
+        "videoId": "LmLG4Q7P0bE",
+        "url": "https://www.youtube.com/watch?v=LmLG4Q7P0bE",
+        "title": "Traditional seed preservation methods Wood Ash",
+        "channel": "The Kenyan Farmer",
+        "category": "pratique",
+        "lang": "en",
+        "status": "pending",
+        "reason": "Méthode paysanne est-africaine de conservation des semences à la cendre de bois sèche (pH alcalin, dessiccation) pour bloquer charançons et moisissures sans chimie."
+      }
+    ],
+    "b13_haricot": [
+      {
+        "videoId": "pJ0ilnXmE4g",
+        "url": "https://www.youtube.com/watch?v=pJ0ilnXmE4g",
+        "title": "Perte Après Récolte: Stockage des Haricots dans un Bidon en francais (accent du Benin)",
+        "channel": "SAWBO™ Scientific Animations Without Borders",
+        "category": "cours",
+        "lang": "fr",
+        "status": "pending",
+        "reason": "Animation pédagogique ouest-africaine détaillant le séchage et l'étouffement hermétique des bruches du haricot en bidon scellé sans électricité ni pesticides."
+      },
+      {
+        "videoId": "LAkq9jXvFE8",
+        "url": "https://www.youtube.com/watch?v=LAkq9jXvFE8",
+        "title": "Comment conserver les grains et les légumes secs dans des sacs hermétiques. En Français en (France)",
+        "channel": "SAWBO™ Scientific Animations Without Borders",
+        "category": "cours",
+        "lang": "fr",
+        "status": "pending",
+        "reason": "Protocole complet d'utilisation des sacs hermétiques triple couche PICS pour priver les bruches d'oxygène et préserver la faculté germinative en climat chaud."
+      },
+      {
+        "videoId": "na3vdjWWAZM",
+        "url": "https://www.youtube.com/watch?v=na3vdjWWAZM",
+        "title": "Bruchid management video",
+        "channel": "Collaborative Crop Research Program",
+        "category": "cours",
+        "lang": "en",
+        "status": "pending",
+        "reason": "Gestion agroécologique des bruches du haricot commun sans intrants toxiques (choix variétal résistant et bonnes pratiques post-récolte)."
+      }
+    ]
+  }
+}

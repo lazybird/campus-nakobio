@@ -6,6 +6,7 @@ import path from 'node:path';
 import { SUPPORTED_LANGUAGES, DEFAULT_LANGUAGE } from '../../../utils/languages';
 import { getAvailableTranslations, PRINT_TOC_LABELS, BRAND_SLOGAN_LABELS, CURSUS_TITLE_LABELS } from '../../../utils/courseTranslations';
 import { formatPedagogicalText } from '../../../utils/formatPedagogicalText';
+import { getCourseVideos } from '../../../utils/courseVideos';
 
 export const prerender = false;
 
@@ -35,13 +36,7 @@ const courseJsonRelPath = (currentLang !== DEFAULT_LANGUAGE && fs.existsSync(lan
 
 const pagesList = course.pages || [];
 
-// Extraction et normalisation des médias au niveau cours (vidéos associées au module)
-function normalizeMediaList(mediaData: any): any[] {
-  if (!mediaData) return [];
-  if (Array.isArray(mediaData)) return mediaData;
-  return [mediaData];
-}
-
+// Vidéos associées au module (indépendantes de la langue de la page)
 let courseMedia = course.media;
 if (!courseMedia) {
   try {
@@ -53,15 +48,7 @@ if (!courseMedia) {
   } catch (e) {}
 }
 
-const langKey = currentLang.startsWith('bm') ? 'bm' : currentLang;
-const allVideos = normalizeMediaList(courseMedia)
-  .map(m => ({
-    ...m,
-    is_main: true,
-    page_title: course.title,
-    videoId: m.id || (m.url?.includes('v=') ? m.url.split('v=')[1].split('&')[0] : m.url?.split('/').pop())
-  }))
-  .filter((v: any) => !v.lang || v.lang === langKey || v.lang === currentLang);
+const allVideos = getCourseVideos(courseId, course.title, courseMedia);
 
 // Un repère (tick) pour CHAQUE partie du cours
 const totalSteps = pagesList.length;

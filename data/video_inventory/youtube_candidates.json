@@ -1,0 +1,472 @@
+{
+  "generated_at": "2026-12-02",
+  "total_candidates": 44,
+  "courses": {
+    "b23_gombo": [
+      {
+        "videoId": "WTfHxv0bjmg",
+        "url": "https://www.youtube.com/watch?v=WTfHxv0bjmg",
+        "title": "Récolte et conservation de la semence de gombo kirikou | FASA |",
+        "channel": "Jardin ROYAL",
+        "category": "pratique",
+        "lang": "fr",
+        "status": "approved",
+        "reason": "Démonstration terrain en Afrique (FASA) de récolte des gousses mûres et conservation des semences de gombo."
+      },
+      {
+        "videoId": "f_s8ocugQP4",
+        "url": "https://www.youtube.com/watch?v=f_s8ocugQP4",
+        "title": "#Comment réussir la culture du gombo (Épisode 1): Production des Semences",
+        "channel": "AGRO-SEED Consulting",
+        "category": "cours",
+        "lang": "fr",
+        "status": "approved",
+        "reason": "Cours agronomique africain (AGRO-SEED Consulting) consacré à la production de semences de gombo."
+      },
+      {
+        "videoId": "MDY0cBQYJUg",
+        "url": "https://www.youtube.com/watch?v=MDY0cBQYJUg",
+        "title": "How I Collect and Save Seeds: Okra Seed Saving Notes and Best Tips",
+        "channel": "YAJE'S GARDEN",
+        "category": "cours",
+        "lang": "en",
+        "status": "approved",
+        "reason": "Couvre la distance d'isolement variétal du gombo pour préserver la pureté et la reconnaissance de maturité des capsules."
+      },
+      {
+        "videoId": "4PEIuZPIFHI",
+        "url": "https://www.youtube.com/watch?v=4PEIuZPIFHI",
+        "title": "How to Save Okra Seed",
+        "channel": "MIgardener",
+        "category": "pratique",
+        "lang": "en",
+        "status": "approved",
+        "reason": "Tutoriel pratique complet : séchage des gousses sur pied, égrenage des capsules sèches et stockage des graines de gombo."
+      }
+    ],
+    "b24_niebe": [
+      {
+        "videoId": "tHwMg8m8D5o",
+        "url": "https://www.youtube.com/watch?v=tHwMg8m8D5o",
+        "title": "Le stockage des graines de niébé",
+        "channel": "Ferme Ainoma",
+        "category": "cours",
+        "lang": "fr",
+        "status": "approved",
+        "reason": "Présentation complète en contexte africain du stockage des graines de niébé et de la lutte contre les ravageurs (bruches)."
+      },
+      {
+        "videoId": "XMI6GcgUDAU",
+        "url": "https://www.youtube.com/watch?v=XMI6GcgUDAU",
+        "title": "La conservation du niébè avec le séchage solaire en français (accent du Burkina Faso)",
+        "channel": "SAWBO™ Scientific Animations Without Borders",
+        "category": "cours",
+        "lang": "fr",
+        "status": "approved",
+        "reason": "Animation scientifique SAWBO (version Burkina Faso) sur le séchage solaire du niébé contre la bruche sans intrants chimiques."
+      },
+      {
+        "videoId": "LAkq9jXvFE8",
+        "url": "https://www.youtube.com/watch?v=LAkq9jXvFE8",
+        "title": "Comment conserver les grains et les légumes secs dans des sacs hermétiques. En Français en (France)",
+        "channel": "SAWBO™ Scientific Animations Without Borders",
+        "category": "cours",
+        "lang": "fr",
+        "status": "approved",
+        "reason": "Guide SAWBO en français sur la conservation hermétique des légumineuses sèches (niébé) en sacs triple-couche type PICS."
+      },
+      {
+        "videoId": "HWws_lr4GyQ",
+        "url": "https://www.youtube.com/watch?v=HWws_lr4GyQ",
+        "title": "Storing cowpea seed",
+        "channel": "ICRISAT",
+        "category": "pratique",
+        "lang": "en",
+        "status": "approved",
+        "reason": "Vidéo de formation paysanne de l'ICRISAT sur la récolte, le séchage et le stockage sécurisé des semences de niébé."
+      }
+    ],
+    "b25_amarante": [
+      {
+        "videoId": "QeT0jxBYgQc",
+        "url": "https://www.youtube.com/watch?v=QeT0jxBYgQc",
+        "title": "Comment Sauvegarden les Graines d'Amarante",
+        "channel": "World Vegetable Center",
+        "category": "cours",
+        "lang": "fr",
+        "status": "approved",
+        "reason": "Tutoriel officiel du World Vegetable Center en français sur la sélection, la récolte, le battage et le nettoyage des semences d'amarante."
+      },
+      {
+        "videoId": "08m3kdPcM4M",
+        "url": "https://www.youtube.com/watch?v=08m3kdPcM4M",
+        "title": "Récolte des graines d'amaranthe tête d'éléphant🌿",
+        "channel": "Yé Woulo Permaculture",
+        "category": "pratique",
+        "lang": "fr",
+        "status": "approved",
+        "reason": "Démonstration pratique de récolte des panicules mûres et d'extraction des graines d'amarante."
+      },
+      {
+        "videoId": "uZrEf6-FboU",
+        "url": "https://www.youtube.com/watch?v=uZrEf6-FboU",
+        "title": "Amaranth - Harvesting and Winnowing Grain",
+        "channel": "EdibleAcres",
+        "category": "pratique",
+        "lang": "en",
+        "status": "approved",
+        "reason": "Démonstration détaillée de battage, tamisage fin et vannage au vent pour séparer proprement les petites graines d'amarante."
+      },
+      {
+        "videoId": "lFSNJBY7HUY",
+        "url": "https://www.youtube.com/watch?v=lFSNJBY7HUY",
+        "title": "Amaranthus Seeds Harvesting | Saving seeds from amaranthus plants in India | Garden Chronicles #10",
+        "channel": "My Lyf's Journal",
+        "category": "pratique",
+        "lang": "en",
+        "status": "approved",
+        "reason": "Récolte et extraction de graines sur amarante légume-feuille en climat tropical."
+      }
+    ],
+    "b26_morelle_noire_africaine": [
+      {
+        "videoId": "I2uhCJsCcFc",
+        "url": "https://www.youtube.com/watch?v=I2uhCJsCcFc",
+        "title": "Comment Sauvegarder les Graines de Morelle",
+        "channel": "World Vegetable Center",
+        "category": "cours",
+        "lang": "fr",
+        "status": "approved",
+        "reason": "Tutoriel officiel du World Vegetable Center en français : récolte des baies mûres de morelle noire, extraction à l'eau et séchage."
+      },
+      {
+        "videoId": "IswXd-tCJco",
+        "url": "https://www.youtube.com/watch?v=IswXd-tCJco",
+        "title": "Comment Extraire Les Graines (semences) de morelle noire ? extraction/séchage... etc",
+        "channel": "La Ferme de Tiwa",
+        "category": "pratique",
+        "lang": "fr",
+        "status": "approved",
+        "reason": "Démonstration pratique africaine d'extraction par voie humide, lavage et séchage des semences de morelle noire."
+      },
+      {
+        "videoId": "mx8fGX4MEFI",
+        "url": "https://www.youtube.com/watch?v=mx8fGX4MEFI",
+        "title": "Culture de légumes Morel noir comment obtenir la semence sans rien dépenser 2 étape",
+        "channel": "débrouillard Who Never give up",
+        "category": "pratique",
+        "lang": "fr",
+        "status": "approved",
+        "reason": "Méthode paysanne autonome d'obtention et d'extraction de semences de morelle noire à partir des baies."
+      },
+      {
+        "videoId": "HNnnyJwC1Co",
+        "url": "https://www.youtube.com/watch?v=HNnnyJwC1Co",
+        "title": "Harvesting Managu Seeds(BLACK NIGHT SHADE)",
+        "channel": "Visuals Za Leo",
+        "category": "pratique",
+        "lang": "en",
+        "status": "approved",
+        "reason": "Pratique terrain en Afrique de l'Est sur la récolte des baies de morelle noire africaine (managu), extraction et séchage."
+      }
+    ],
+    "b27_bissap": [
+      {
+        "videoId": "2forHFMrEFA",
+        "url": "https://www.youtube.com/watch?v=2forHFMrEFA",
+        "title": "Comment enlever facilement les graines du fruit du bissap,",
+        "channel": "Melni B",
+        "category": "pratique",
+        "lang": "fr",
+        "status": "approved",
+        "reason": "Geste pratique d'extraction et de séparation de la capsule de graines à partir des calices de bissap."
+      },
+      {
+        "videoId": "xo1RDfP0Zto",
+        "url": "https://www.youtube.com/watch?v=xo1RDfP0Zto",
+        "title": "Tout Savoir sur le Bissap: Récolte, Consommation et Conservation",
+        "channel": "Savoir-faire pour un monde en transition",
+        "category": "cours",
+        "lang": "fr",
+        "status": "approved",
+        "reason": "Présentation complète en contexte tropical (La Réunion) sur la récolte, l'usage et la conservation du bissap (Hibiscus sabdariffa)."
+      },
+      {
+        "videoId": "LTjLN0yIILQ",
+        "url": "https://www.youtube.com/watch?v=LTjLN0yIILQ",
+        "title": "HOW TO collect Roselle Calyxes & Seed | Southern Latitudes",
+        "channel": "Southern Latitudes",
+        "category": "pratique",
+        "lang": "en",
+        "status": "approved",
+        "reason": "Démonstration de la double récolte calices frais et capsules mûres pour prélever et conserver les graines d'Hibiscus sabdariffa."
+      },
+      {
+        "videoId": "JnOI7kCJ5wA",
+        "url": "https://www.youtube.com/watch?v=JnOI7kCJ5wA",
+        "title": "Seed saving Roselle",
+        "channel": "supersfarm",
+        "category": "pratique",
+        "lang": "en",
+        "status": "approved",
+        "reason": "Tutoriel simple sur le séchage sur pied des capsules de bissap/roselle, l'ouverture des gousses et le stockage des semences."
+      }
+    ],
+    "401_proteger_la_sante_des_plantes": [
+      {
+        "videoId": "neQ7cmWvF-4",
+        "url": "https://www.youtube.com/watch?v=neQ7cmWvF-4",
+        "title": "6 maladies des plantes causées par les champignons (maladies cryptogamiques)",
+        "channel": "AgriTV WEB",
+        "category": "cours",
+        "lang": "fr",
+        "status": "approved",
+        "reason": "Cours complet en français sur l'identification des symptômes de 6 grandes maladies fongiques (mildiou, oïdium, anthracnose, rouille, etc.) et les conditions qui les favorisent."
+      },
+      {
+        "videoId": "U_RZYtz90KU",
+        "url": "https://www.youtube.com/watch?v=U_RZYtz90KU",
+        "title": "Carences des Plantes Partie 1 : Identifier les Manques en Calcium, Magnésium, fer et Potassium.",
+        "channel": "Regrow-Market",
+        "category": "cours",
+        "lang": "fr",
+        "status": "approved",
+        "reason": "Support visuel pédagogique pour diagnostiquer les carences nutritives majeures (calcium/nécrose apicale, magnésium, fer, potassium) et éviter de les confondre avec une maladie."
+      },
+      {
+        "videoId": "Ii3nMttZOOA",
+        "url": "https://www.youtube.com/watch?v=Ii3nMttZOOA",
+        "title": "Production et Utilisation des Biopesticides à base de Végétaux fr",
+        "channel": "Agriculture Burkina Faso",
+        "category": "pratique",
+        "lang": "fr",
+        "status": "approved",
+        "reason": "Tutoriel terrain d'Afrique de l'Ouest (Burkina Faso) sur la préparation et l'application de biopesticides végétaux locaux (neem, plantes répulsives) en protection agroécologique."
+      }
+    ],
+    "a1_cest_quoi_une_graine": [
+      {
+        "videoId": "bz9q0-OkRAs",
+        "url": "https://www.youtube.com/watch?v=bz9q0-OkRAs",
+        "title": "Conseils pour produire, récolter et conserver des semences paysannes de qualité",
+        "channel": "transjardins transgardens",
+        "category": "cours",
+        "lang": "fr",
+        "status": "approved",
+        "reason": "Cours terrain (réseau Transjardins / Agrosemens en Afrique de l'Ouest) sur les principes de l'autonomie semencière : choix de semences paysannes vs F1, récolte et conservation."
+      },
+      {
+        "videoId": "hqDZcG2VJwA",
+        "url": "https://www.youtube.com/watch?v=hqDZcG2VJwA",
+        "title": "Test Graines : Viables ou Bonnes à Jeter ?! (méthode infaillible)",
+        "channel": "Les jardins de Busy",
+        "category": "pratique",
+        "lang": "fr",
+        "status": "approved",
+        "reason": "Démonstration pratique pas à pas du test de germination sur support humide (papier/tissu) et calcul du taux de viabilité avant semis."
+      },
+      {
+        "videoId": "IQ39UOdaimw",
+        "url": "https://www.youtube.com/watch?v=IQ39UOdaimw",
+        "title": "Graines F1 vs Paysannes — Un comparatif réaliste",
+        "channel": "Le potager de Roger",
+        "category": "cours",
+        "lang": "fr",
+        "status": "approved",
+        "reason": "Comparatif agronomique clair entre semences paysannes reproductibles et hybrides F1 (vigueur, homogénéité, perte de reproductibilité en F2 et adaptation locale)."
+      }
+    ],
+    "a7_extraction_sechage_tri_et_conservation": [
+      {
+        "videoId": "yhT-VFcq91E",
+        "url": "https://www.youtube.com/watch?v=yhT-VFcq91E",
+        "title": "La fin des haricots coco au potager.  Récolte, Séchage, « Piétinage » et Vannage des haricots secs",
+        "channel": "Agriculture Vivrière",
+        "category": "pratique",
+        "lang": "fr",
+        "status": "approved",
+        "reason": "Démonstration concrète en français du séchage, du battage/piétinage doux et du vannage au vent pour trier efficacement les semences à gousses sèches."
+      },
+      {
+        "videoId": "QXb78dNAP1E",
+        "url": "https://www.youtube.com/watch?v=QXb78dNAP1E",
+        "title": "Comment bien conserver ses graines potagères ?",
+        "channel": "André Abrahami",
+        "category": "cours",
+        "lang": "fr",
+        "status": "approved",
+        "reason": "Explication rigoureuse des règles de conservation : séchage complet à l'abri du soleil et de la chaleur, bocaux hermétiques et maîtrise de l'humidité."
+      },
+      {
+        "videoId": "QuLZX1F4vnE",
+        "url": "https://www.youtube.com/watch?v=QuLZX1F4vnE",
+        "title": "Locally Appropriate Seed Saving Practices [Webinar]",
+        "channel": "ECHO Asia",
+        "category": "cours",
+        "lang": "en",
+        "status": "approved",
+        "reason": "Webinaire agronomique tropical (réseau ECHO) dédié aux paysans en climat chaud et humide : séchage approprié, test de siccité, stockage hermétique et protection sans électricité."
+      }
+    ],
+    "b5_aubergine": [
+      {
+        "videoId": "mBov9HO59pA",
+        "url": "https://www.youtube.com/watch?v=mBov9HO59pA",
+        "title": "Récolte des semences d'aubergine - Dawady, Sénégal",
+        "channel": "transjardins transgardens",
+        "category": "pratique",
+        "lang": "fr",
+        "status": "approved",
+        "reason": "Vidéo tournée au Sénégal (Dawady, projet Transjardins/Agrosemens) : choix de fruits à surmaturité, broyage dans l'eau, tri par décantation et séchage à l'ombre."
+      },
+      {
+        "videoId": "yiz2vrVGq0A",
+        "url": "https://www.youtube.com/watch?v=yiz2vrVGq0A",
+        "title": "Easy Way to Collect & Save Seeds of White Garden Egg, African eggplant Seeds, Solanum Aethiopicum",
+        "channel": "YAJE'S GARDEN",
+        "category": "pratique",
+        "lang": "en",
+        "status": "approved",
+        "reason": "Tutoriel dédié spécifiquement à l'aubergine africaine Solanum aethiopicum (jaxatu/garden egg) : reconnaissance de la surmaturité jaune/orangée, extraction à l'eau et séchage."
+      },
+      {
+        "videoId": "evNIh7AAqBA",
+        "url": "https://www.youtube.com/watch?v=evNIh7AAqBA",
+        "title": "A Guide To Saving Anchia (Gboma) Seeds. Growing Anchia (Solanum macrocarpon) in the USA: seed saving",
+        "channel": "YAJE'S GARDEN",
+        "category": "pratique",
+        "lang": "en",
+        "status": "approved",
+        "reason": "Guide pratique spécifique à l'aubergine africaine Solanum macrocarpon (gboma/anchia) : maturité complète des fruits porte-graines, extraction humide et séchage des semences."
+      }
+    ],
+    "b10_pasteque": [
+      {
+        "videoId": "HkRjZF7pbF8",
+        "url": "https://www.youtube.com/watch?v=HkRjZF7pbF8",
+        "title": "Connaissez-vous la culture DU PISTACHE (EGOUSI, melon d'huile, concombre, courgette...) ?",
+        "channel": "Muriel OTOU",
+        "category": "cours",
+        "lang": "fr",
+        "status": "approved",
+        "reason": "Cours agronomique en français d'Afrique centrale sur la conduite complète de la pistache africaine / egusi (Citrullus à graines oléagineuses), incluant récolte et conservation des graines."
+      },
+      {
+        "videoId": "cZ1qsbBqd1A",
+        "url": "https://www.youtube.com/watch?v=cZ1qsbBqd1A",
+        "title": "Melon (EGUSI) Processing: From Gourds to Seeds (Step-by-step)!",
+        "channel": "NATURE'S HERITAGE NETWORK",
+        "category": "pratique",
+        "lang": "en",
+        "status": "approved",
+        "reason": "Démonstration terrain complète en Afrique de l'Ouest : récolte des courges egusi/goussi au champ, ouverture, extraction, lavage et séchage des graines."
+      },
+      {
+        "videoId": "3a2tnZwe90I",
+        "url": "https://www.youtube.com/watch?v=3a2tnZwe90I",
+        "title": "How to Grow Egusi Melon from Seeds in the USA (Citrullus lanatus, Agushi)",
+        "channel": "YAJE'S GARDEN",
+        "category": "pratique",
+        "lang": "en",
+        "status": "approved",
+        "reason": "Retour de culture complet de la pastèque à graines egusi (Citrullus lanatus, agushi) : floraison, développement des fruits et obtention de semences viables."
+      }
+    ],
+    "b14_carotte": [
+      {
+        "videoId": "EcdwgsOyjzg",
+        "url": "https://www.youtube.com/watch?v=EcdwgsOyjzg",
+        "title": "Produire des semences de carottes à pollinisation libre avec Helen Jensen | Bien semer, Bien manger",
+        "channel": "SeedChange",
+        "category": "cours",
+        "lang": "fr",
+        "status": "approved",
+        "reason": "Sélection participative et conduite de carottes porte-graines à pollinisation libre (sélection des racines, isolement et floraison en ombelles)."
+      },
+      {
+        "videoId": "P6WEKXUkS4Q",
+        "url": "https://www.youtube.com/watch?v=P6WEKXUkS4Q",
+        "title": "Récolter et conserver ses graines de carotte",
+        "channel": "Rustica",
+        "category": "pratique",
+        "lang": "fr",
+        "status": "approved",
+        "reason": "Gestes pratiques de récolte des ombelles mûres, extraction et séchage/conservation des semences de carotte."
+      },
+      {
+        "videoId": "PIZ1al6wRYI",
+        "url": "https://www.youtube.com/watch?v=PIZ1al6wRYI",
+        "title": "Saving Carrot Seeds. How To Harvest and Clean Them.",
+        "channel": "Midwest Gardener",
+        "category": "pratique",
+        "lang": "en",
+        "status": "approved",
+        "reason": "Distingue les variétés annuelles produisant dès la première année des bisannuelles, et montre 3 techniques manuelles de récolte, d'ébarbage et de vannage/nettoyage."
+      }
+    ],
+    "b12_mais": [
+      {
+        "videoId": "P73iVO-A9Xs",
+        "url": "https://www.youtube.com/watch?v=P73iVO-A9Xs",
+        "title": "N° 3 - Bien stocker et conserver le maïs grain - Projet Post Récolte - 2016",
+        "channel": "Helvetas Benin",
+        "category": "cours",
+        "lang": "fr",
+        "status": "approved",
+        "reason": "Formation post-récolte adaptée à l'Afrique de l'Ouest (Bénin) sur le séchage rigoureux, l'hygiène du stockage paysan et la protection naturelle contre les charançons."
+      },
+      {
+        "videoId": "X_3LDiA0Rw0",
+        "url": "https://www.youtube.com/watch?v=X_3LDiA0Rw0",
+        "title": "Braiding Seed Corn with Corn Husk Flowers",
+        "channel": "Ukwakhwa",
+        "category": "pratique",
+        "lang": "en",
+        "status": "approved",
+        "reason": "Démonstration paysanne de sélection des épis semenciers et de tressage par les spathes pour le séchage suspendu en chapelets à l'abri de l'humidité et des ravageurs."
+      },
+      {
+        "videoId": "LmLG4Q7P0bE",
+        "url": "https://www.youtube.com/watch?v=LmLG4Q7P0bE",
+        "title": "Traditional seed preservation methods Wood Ash",
+        "channel": "The Kenyan Farmer",
+        "category": "pratique",
+        "lang": "en",
+        "status": "approved",
+        "reason": "Méthode paysanne est-africaine de conservation des semences à la cendre de bois sèche (pH alcalin, dessiccation) pour bloquer charançons et moisissures sans chimie."
+      }
+    ],
+    "b13_haricot": [
+      {
+        "videoId": "pJ0ilnXmE4g",
+        "url": "https://www.youtube.com/watch?v=pJ0ilnXmE4g",
+        "title": "Perte Après Récolte: Stockage des Haricots dans un Bidon en francais (accent du Benin)",
+        "channel": "SAWBO™ Scientific Animations Without Borders",
+        "category": "cours",
+        "lang": "fr",
+        "status": "approved",
+        "reason": "Animation pédagogique ouest-africaine détaillant le séchage et l'étouffement hermétique des bruches du haricot en bidon scellé sans électricité ni pesticides."
+      },
+      {
+        "videoId": "LAkq9jXvFE8",
+        "url": "https://www.youtube.com/watch?v=LAkq9jXvFE8",
+        "title": "Comment conserver les grains et les légumes secs dans des sacs hermétiques. En Français en (France)",
+        "channel": "SAWBO™ Scientific Animations Without Borders",
+        "category": "cours",
+        "lang": "fr",
+        "status": "approved",
+        "reason": "Protocole complet d'utilisation des sacs hermétiques triple couche PICS pour priver les bruches d'oxygène et préserver la faculté germinative en climat chaud."
+      },
+      {
+        "videoId": "na3vdjWWAZM",
+        "url": "https://www.youtube.com/watch?v=na3vdjWWAZM",
+        "title": "Bruchid management video",
+        "channel": "Collaborative Crop Research Program",
+        "category": "cours",
+        "lang": "en",
+        "status": "approved",
+        "reason": "Gestion agroécologique des bruches du haricot commun sans intrants toxiques (choix variétal résistant et bonnes pratiques post-récolte)."
+      }
+    ]
+  }
+}
