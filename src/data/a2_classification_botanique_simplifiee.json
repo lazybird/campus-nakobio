@@ -134,13 +134,10 @@
       "title": "Tableau mémo : Qui se croise avec qui ?",
       "text": "<p>Pour savoir quoi isoler :</p><ul><li><p>Piment et Poivron : se croisent à 100% ! (Isoler impérativement)</p></li><li><p>Melon et Concombre : ne se croisent JAMAIS (Culture côte à côte possible)</p></li><li><p>Deux variétés de tomates : se croisent peu, sauf par forte chaleur</p></li><li><p>Deux variétés de maïs : se croisent très facilement avec le vent</p></li></ul><p></p>",
       "illustration_description": "Tableau récapitulatif ultra-visuel avec deux colonnes :\n- Colonne de gauche (vert ✅) : \"Peuvent être voisins sans risque\" (ex : Carotte + Tomate + Melon).\n- Colonne de droite (rouge ⚠️) : \"Danger de croisement / Isoler\" (ex : Piment doux + Piment fort / Maïs blanc + Maïs jaune).",
-      "image": "assets/images/a2_classification_botanique_simplifiee/page_13.jpg",
+      "image": "uploads/tableau-m-mo-_-qui-se-croise-avec-qui-__v02-1796317808484.png",
       "editorial": {
-        "flags": [
-          "text_review",
-          "image_review"
-        ],
-        "comment": "Oui - tu as totalement raison- cest bien mieux avec ⚠️\n\nimage: \nen lisant les titre les croix et les signe de validation sont trompeur - \nil faut inverser.\n\nAstrid : Est ce que ce serait mieux si on met \"⚠️\" à la place de la croix rouge ?"
+        "flags": [],
+        "comment": ""
       }
     },
     {
