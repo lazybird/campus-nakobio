@@ -2,8 +2,8 @@
   "id": "403_impluvium_toit_mini_bassin",
   "title": "Impluvium de toit & mini-bassin tampon maraîcher",
   "category": "Infrastructures de terrain",
-  "summary": "Collectez 500 à 680 L d'eau par m² de toit en tôle et stockez-la durablement dans un mini-bassin profond de 1,5 à 2,5 m étanché à l'argile ou à la géomembrane, sécurisé et ombragé.",
-  "total_pages": 10,
+  "summary": "Collectez 500 à 680 L d'eau par m² de toit en tôle et stockez-la sans risque sanitaire (paludisme, moustiques) grâce à une citerne fermée ou un mini-bassin profond sécurisé, ombragé et équipé de poissons larvivores.",
+  "total_pages": 12,
   "cover_image": "assets/images/constructions/403_impluvium_toit_mini_bassin/page_01.jpg",
   "pages": [
     {
@@ -71,10 +71,24 @@
     },
     {
       "page_number": 10,
-      "title": "Puiser proprement et entretenir toute l'année",
-      "text": "Ne descendez jamais marcher sur la géomembrane ou la couche d'argile avec des chaussures dures. Puisez l'eau depuis un petit palier sûr avec un siphon, une pompe à pied ou un seau fixé à une perche. ✅ Nettoyez le piège de premières pluies et inspectez les gouttières avant chaque saison des pluies pour garder une réserve d'eau abondante et saine.",
-      "illustration_description": "Aquarelle et encre sépia, format 16:9, sans aucun texte. Une maraîchère ouest-africaine puise de l'eau claire depuis l'extérieur de la clôture grâce à une pompe manuelle ou un tuyau siphon plongeant dans le bassin ombragé, pour remplir ses arrosoirs près des planches de légumes paillées en pleine terre (sans bordure en bois).",
+      "title": "Risque sanitaire : bloquer moustiques et paludisme",
+      "text": "⚠️ En climat tropical, une eau stagnante à l'air libre devient en 7 à 14 jours un nid à moustiques (paludisme, dengue). Deux solutions éprouvées (FAO / OMS) permettent d'éviter ce danger :\n• **Petits volumes ou près des maisons (≤ 20–30 m³)** : privilégiez une **citerne fermée** ou couvrez totalement le bassin d'une **bâche étanche ou moustiquaire tendue** (bloque 100 % la ponte).\n• **Bassin ouvert plus grand** : introduisez des **poissons larvivores locaux** (tilapias) qui mangent les larves de moustiques tout en produisant du poisson pour la famille !",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, sans aucun texte. Scène divisée en deux solutions anti-moustiques : à gauche, un petit réservoir/bassin fermé par une moustiquaire fine bien tendue qui bloque les moustiques à l'extérieur (coche verte) ; à droite, une coupe d'un mini-bassin clair où de petits tilapias nagent et mangent les larves de moustiques en surface (coche verte).",
       "image": "assets/images/constructions/403_impluvium_toit_mini_bassin/page_10.jpg"
+    },
+    {
+      "page_number": 11,
+      "title": "Berges propres et zéro flaque autour du bassin",
+      "text": "Même avec des poissons larvivores, les larves de moustiques survivent si elles peuvent se cacher dans les herbes au bord de l'eau. ❌ Arrachez régulièrement toute herbe aquatique ou plante flottante et gardez des berges nettes sans boue peu profonde.\n\n⚠️ Éliminez toute flaque stagnante autour du bassin (le trop-plein doit filer vers les bananiers) et **n'entrez jamais pieds nus dans l'eau** pour éviter aussi la bilharziose.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, sans aucun texte. Un maraîcher ouest-africain debout sur la berge propre et nette d'un mini-bassin retire quelques feuilles et herbes de surface avec une épuisette à long manche, sans jamais mettre les pieds dans l'eau. Autour du bassin, le sol est sec et bien drainé sans aucune flaque.",
+      "image": "assets/images/constructions/403_impluvium_toit_mini_bassin/page_11.jpg"
+    },
+    {
+      "page_number": 12,
+      "title": "Puiser proprement et entretenir toute l'année",
+      "text": "Ne descendez jamais marcher sur la géomembrane ou la couche d'argile avec des chaussures dures (ni pieds nus dans l'eau). Puisez l'eau depuis un petit palier sûr avec un siphon, une pompe à pied ou un seau fixé à une perche. ✅ Nettoyez le piège de premières pluies et inspectez les gouttières avant chaque saison des pluies pour garder une réserve d'eau abondante et saine.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, sans aucun texte. Une maraîchère ouest-africaine puise de l'eau claire depuis l'extérieur de la clôture grâce à une pompe manuelle ou un tuyau siphon plongeant dans le bassin ombragé, pour remplir ses arrosoirs près des planches de légumes paillées en pleine terre (sans bordure en bois).",
+      "image": "assets/images/constructions/403_impluvium_toit_mini_bassin/page_12.jpg"
     }
   ]
 }
