@@ -80,7 +80,13 @@
       "title": "Le test de l'ongle et la conservation longue durée",
       "text": "Pour vérifier la fin du séchage :\n- Prenez une graine et appuyez fermement votre ongle sur la coque :\n  - ✅ Si l'ongle glisse sans laisser aucune trace ni empreinte, la graine est parfaitement sèche à cœur !\n  - ❌ Si l'ongle s'enfonce ou marque la coque, séchez encore 1 ou 2 jours.\n- Rangez vos semences dans un bocal en verre hermétique avec une cuillère de cendre de bois tamisée.\n- 🌱 Les graines de pastèque ont une longévité remarquable : elles restent très fertiles pendant **5 à 10 ans** !",
       "illustration_description": "Détails de clôture :\n- Un gros plan sur un ongle pressant la graine dure sans faire d'encoche.\n- Le bocal en verre hermétique avec son étiquette : *\"Pastèque sucrée du terroir — Récolte 2026 — Germination 5 à 10 ans\"*.",
-      "image": "assets/images/b10_pasteque/page_11.jpg"
+      "image": "assets/images/b10_pasteque/page_11.jpg",
+      "editorial": {
+        "flags": [
+          "image_review"
+        ],
+        "comment": "la graine est trop grande et ronde- reverifier pour que ca ressemble a une graine de pasteque"
+      }
     },
     {
       "page_number": 12,

@@ -1,134 +1,134 @@
 {
   "id": "403_design_dune_micro_ferme",
-  "title": "Sɛnɛkɛforonin labɛncogo sariyaw",
-  "category": "Lakanali ni Labɛncogo",
-  "summary": "Yɔrɔ labɛncogo ɲuman, poronw ɲɛsincogo, finyɛkuntigɛlanw, ji siraw ɲɛnabɔcogo, siraw ani yɔrɔ bɛɛ nafa bɔli a ɲɛ ma.",
+  "title": "Nákɔ fìtini bólodali sàriyaw",
+  "category": "Kàlansen ɲɛ́fɔli",
+  "summary": "Yɔ́rɔ bólodali nɔ̀gɔnman, ntùgunw ɲɛ́sinnicogo, fɲɛ́n-balilanw, jí-sira lájɛli, sèntɛmɛsiraw àní yɔ́rɔ bɛ́ɛ nàfa bònnyali.",
   "total_pages": 18,
   "cover_image": "assets/images/maraichage/403_design_dune_micro_ferme/page_01.jpg",
   "pages": [
     {
       "page_number": 1,
-      "title": "Sɛnɛkɛforonin sabatilen ani nafatigi labɛnni",
-      "text": "**Sɛnɛkɛforonin labɛncogo** bɛ dɛmɛ don ka sɔrɔ ɲuman bɔ, ka sɛgɛn dɔgɔya, ani ka foro kɛ min bɛ mɛn waati jan.\n\nKalansen in b'a jira i la i bɛ i ka foro labɛn cogo min na k'a kɛɲɛ ni i magoɲɛfenw ani i ka dugukolo cogo ye.",
+      "title": "Kà nákɔ fìtini sàbatilen àní nàfaman bóloda",
+      "text": "**Nákɔ fìtini bólodali** bɛ́ áw dɛ̀mɛ kà sùmankɛ cáya, kà sɛ̀gɛn dɔ́gɔya àní kà nákɔ sàbatilen màra wáati jàn kɔ́nɔ.\n\nNìn kàlansen nìn bɛ́ à jìra áw lá cógo mín ná áw bɛ́ áw ká nákɔ bóloda kà bɛ̀n ní áw ká màkow àní áw ká dùgukolo yé.",
       "illustration_description": "Illustration pédagogique pour Concevoir une micro-ferme durable et efficace",
       "image": "assets/images/maraichage/403_design_dune_micro_ferme/page_01.jpg"
     },
     {
       "page_number": 2,
-      "title": "Sɛnɛkɛforonin labɛncogo sariyaw",
-      "text": "I ka sɛnɛkɛyɔrɔ labɛncogo dege, i taama siraw ɲɛnabɔcogo, san cogo jatebɔli, ani nakɔsɛnɛ foronin kɛcogo ɲuman yɔrɔ jɔli.",
+      "title": "Nákɔ fìtini bólodali sàriyaw",
+      "text": "Áw kà à kàlan cógo mín ná áw bɛ́ áw ká sɛ̀nɛyɔrɔ bóloda, kà áw ká táamaw lábɛ̀n, kà wáati-yɛlɛma jàte àní kà súnkunma sɛ̀nɛ fànkama nákɔ fìtini lábɛ̀nni màkolenw súgandi.",
       "illustration_description": "Illustration pédagogique pour Les principes de design d’une micro-ferme",
       "image": "assets/images/maraichage/403_design_dune_micro_ferme/page_02.jpg"
     },
     {
       "page_number": 3,
-      "title": "Yɔrɔ labɛncogo ɲuman laɲinaw",
-      "text": "**Nakɔsɛnɛ kɛcogo ɲuman dugukolo ɲɛnaman kan** la, yɔrɔ labɛncogo ɲuman bɛ dɛmɛ ka :\n\n- **sɛgɛn dɔgɔya** ani ka baara waati kɛ a ɲɛ ma,\n- **dugukolo lakana k'a ɲɛgɛn**,\n- **sɛnɛfenw kɛnɛya sabati**,\n- **bɛn san cogo ma** ani sɔrɔfen minnu bɛ yen.",
+      "title": "Yɔ́rɔ bólodali ɲùman láɲiniw",
+      "text": "**Súnkunma sɛ̀nɛ fànkama dùgukolo bálolen kàn** kɔ́nɔ, yɔ́rɔ bólodali ɲùman bɛ́ áw dɛ̀mɛ kà :\n\n- **sɛ̀gɛn dɔ́gɔya** àní kà báara wáati màra kà ɲɛ̀,\n- **dùgukolo lákana àní kà à ɲɛ̀**,\n- **sɛ̀nɛfɛnw kɛ́nɛya màra**,\n- **bɛ̀n ní wáati-yɛlɛma** àní sɛ̀bɛw yé mínnu bɛ́ yèn.",
       "illustration_description": "Illustration pédagogique pour Les objectifs d’une bonne organisation de l’espace",
       "image": "assets/images/maraichage/403_design_dune_micro_ferme/page_03.jpg"
     },
     {
       "page_number": 4,
-      "title": "Labɛncogo nafatigi sariyaw",
-      "text": "Labɛncogo ɲuman bɛ foro yɔrɔ bɛɛ nafa bɔ : kunkunw, dancɛw, so kɔfɛlaw, yɔrɔ minnu bɛ jɔliw kɔrɔ walima kankurun dafɛ, olu bɛ se ka kɛ nɔgɔdilayɔrɔw ye, maraliyɔrɔw, nɔgɔfenw marayɔrɔw, turumakunyɔrɔ lakananenw, furakiraw walima dancɛ jiri nafatigiw. Ni o yɔrɔw nafaw bɔra ɲuman, u bɛ cɛmancɛ yɔrɔw to sɛnɛkɛli ma.",
+      "title": "Bólodali nàfaman sàriyaw",
+      "text": "Bólodali ɲùman bɛ́ báara kɛ́ ní nákɔ yɔ́rɔ bɛ́ɛ yé : kɔ́ɔniw, dáw, bònw kɔ́fɛ̀, yɔ́rɔw fɛ́n dɔ́w kɔ́rɔ wáli kɔ̀gɔji-fɛn dáfɛ̀, òlû bɛ́ sé kà kɛ́ nɔ́gɔ mɔ̀lanw, màrayɔrɔw, fɛ́n-tɔlilen màrayɔrɔw, fálɛn-yɔrɔ làkànalenw, fúra-jiriw wáli kɔ̀gɔji nàfamanw yé. Ní ò yɔ́rɔw bɛ́ báara lá kà ɲɛ̀, cɛ́mancɛ yɔ́rɔw bɛ́ tó sɛ̀nɛ kàma.",
       "illustration_description": "Illustration pédagogique pour Les principes d’une organisation efficace",
       "image": "assets/images/maraichage/403_design_dune_micro_ferme/page_04.jpg"
     },
     {
       "page_number": 5,
-      "title": "Taamaw dɔgɔyali ani don o don baara nɔgɔyali",
-      "text": "Yɔrɔ labɛncogo ɲuman bɛ dɛmɛ ka baara kɛ teliya la, ni sɛgɛn dɔgɔman ye. Laɲina ye ka taama fuw dɔgɔya ani ka don o don baara kɛcogo nɔgɔya.\n\nSariya dɔw ka kan ka sira don :\n\n- **Ji, nɔgɔ ani minɛnw bila** sɛnɛkɛporonw gɛrɛfɛ yɛrɛ.\n- **Baarakɛyɔrɔw labɛn** cogo ɲuman na min bɛ bɛn.\n- **Sira gɛnɛnenw labɛn**, sen na taama walima buruwɛti taama bɛ se ka kɛ minnu fɛ.\n- **Maraliyɔrɔ nɔgɔmanw labɛn** minnu bɛ ye kɛnɛ kan.",
+      "title": "Kà táamaw dɔ́gɔya àní kà dòn-o-dòn báara nɔ̀gɔya",
+      "text": "Yɔ́rɔ bólodali ɲùman bɛ́ áw dɛ̀mɛ kà báara kɛ́ tɛ́liya lá, ní sɛ̀gɛn dɔ́gɔman yé. Láɲini yé kà táama fúw dɔ́gɔya àní kà dòn-o-dòn báarakɛcogo nɔ̀gɔya.\n\nSàriya dɔ́w mínnu ká kán kà tùgu :\n\n- **Kà jí, nɔ́gɔ àní báarakɛminɛnw bìla** ntùgunw dáfɛ̀ tìlennen.\n- **Kà báara yɔ́rɔw bóloda** cógo tìlennen àní sùrunman ná.\n- **Kà sèntɛmɛsiraw lábɛ̀n** mínnu láyɛ̀lɛn bɛ́, wálasa kà táama ní sèn yé wáli ní bùruwɛti yé.\n- **Kà màrayɔrɔw dílan** mínnu ká nɔ̀gɔn àní ù bɛ́ yé.",
       "illustration_description": "Illustration pédagogique pour Réduire les déplacements et faciliter le quotidien",
       "image": "assets/images/maraichage/403_design_dune_micro_ferme/page_05.jpg"
     },
     {
       "page_number": 6,
-      "title": "Yɔrɔw tilacogo (zoning) fɛɛrɛ kɛli",
-      "text": "Yɔrɔw tilacogo (zoning) ye fɛɛrɛ nɔgɔman ye min kɔrɔbɔra ka i ka sɛnɛfenw ni minɛnw tila k'a kɛɲɛ ni i ka don o don tɛmɛsiraw ye.",
+      "title": "Kà yɔ́rɔ-tìlali kɛ́cogo (zoning) tá",
+      "text": "Yɔ́rɔ-tìlali (zoning) yé kɛ́cogo nɔ̀gɔnman àní sɛ̀gɛsɛgɛlen dè yé wálasa kà áw ká sɛ̀nɛfɛnw àní báarakɛminɛnw tíla kà bɛ̀n ní áw ká dòn-o-dòn táamaw yé.",
       "illustration_description": "Illustration pédagogique pour Utiliser la technique du zoning",
       "image": "assets/images/maraichage/403_design_dune_micro_ferme/page_06.jpg"
     },
     {
       "page_number": 7,
-      "title": "Foro labɛnni k'a kɛɲɛ ni yɔrɔw kɛcogo ye",
-      "text": "**Yɔrɔw tilacogo (zoning)**, o ye ka foro fen bɛɛ bila k'a kɛɲɛ ni a kɛli cogo ye : **ni fen bɛ kɛ tuma bɛɛ, a ka kan ka surunya**.\n\nLabɛncogo misali dɔ flɛ :\n\n- **Yɔrɔ 0** : cɛmancɛ yɔrɔ ɲɛnabɔli, marali ani lafinyɛbɔyɔrɔ.\n- **Yɔrɔ 1** : sɛnɛkɛporonw minnu bɛ kɛ tuma bɛɛ, minnu mako bɛ don o don kɔlɔsili la.\n- **Yɔrɔ 2** : sɛnɛfen minnu bɛ mɛn, yiridenw, nɔgɔ binkɛnɛw, nɔgɔdilayɔrɔ.\n- **Yɔrɔ 3** : nɔgɔfenw marayɔrɔ walima foro yiriwayɔrɔ.\n\nBaara kɛcogo la :\n\n- Poron 10 foroninw bɛ lajɛ yɔrɔ 0 ani 1 lamini na walasa ka taamaw dɔgɔya.\n- Nɔgɔdilayɔrɔw ani jimarayɔrɔw bɛ se ka sɔrɔ foronin caman fɛ.\n- Jiri minnu bɛ dancɛ poronw kan, olu bɛ dɔɔni, lakanali ani sɔrɔ di.",
+      "title": "Kà nákɔ bóloda báarakɛ-yɔrɔw fɛ̀",
+      "text": "**Yɔ́rɔ-tìlali (zoning)** yé kà nákɔ fɛ́n bɛ́ɛ bìla à yɔ́rɔ lá kà bɛ̀n ní à báarakɛ tùma yé : **fɛ́n mín bɛ́ báara lá sìɲɛ cáman, ò bɛ́ bìla sùrunya lá**.\n\nBólodali mìsali fílɛ :\n\n- **Yɔ́rɔ 0** : cɛ́mancɛ yɔ́rɔ kɔ́lɔsili, màrali àní láfiɲɛli kàma.\n- **Yɔ́rɔ 1** : ntùgunw súnkunma sɛ̀nɛ fànkama kàma, mínnu màko bɛ́ dòn-o-dòn kɔ́lɔsili lá.\n- **Yɔ́rɔ 2** : sɛ̀nɛfɛn wáati-janw, jíriden-sunw, nɔ́gɔ-bìnw, nɔ́gɔ mɔ̀lan.\n- **Yɔ́rɔ 3** : fɛ́n-tɔlilen màrayɔrɔ wáli yɔ́rɔ mín bɛ́ sé kà bònnya.\n\nBáara kɔ́nɔ :\n\n- Sɛ̀nɛyɔrɔ ntùgun 10-10 bɛ́ lájɛ Yɔ́rɔ 0 àní Yɔ́rɔ 1 láfɛ wálasa kà táamaw dɔ́gɔya.\n- Nɔ́gɔ mɔ̀lanw àní jí màrayɔrɔw ká sùrun sɛ̀nɛyɔrɔ cáman ná.\n- Jíriw ntùgun sàbatilenw kàn dá fɛ̀ bɛ́ súma, làkànali àní sùmankɛ dí.",
       "illustration_description": "Illustration pédagogique pour Organiser la ferme par zones d’usage",
       "image": "assets/images/maraichage/403_design_dune_micro_ferme/page_07.jpg"
     },
     {
       "page_number": 8,
-      "title": "San cogo jatebɔli i ka labɛncogo la",
-      "text": "Tile, finyɛ, buguri ani sanji bɛ nɔ bila i ka sɔrɔ la joona. Ka nin kow don i ka labɛncogo la k'a ta a daminɛ na, o bɛ i ka sɛnɛfenw lakana waati jan.",
+      "title": "Kà wáati-yɛlɛma jàte bólodali kɔ́nɔ",
+      "text": "Tìle, fɲɛ́n, bùguri àní sánjiw bɛ́ nɔ̀ bìla áw ká sùmankɛ kàn tìlennen. Kà ò fɛ́nw jàte kàbini bólodali dámìnɛ, ò dè bɛ́ áw ká sɛ̀nɛfɛnw lákana wáati jàn kɔ́nɔ.",
       "illustration_description": "Illustration pédagogique pour Tenir compte du climat dans son organisation",
       "image": "assets/images/maraichage/403_design_dune_micro_ferme/page_08.jpg"
     },
     {
       "page_number": 9,
-      "title": "Sɛnɛfenw ɲɛsincogo ani u lakanali san cogo ma",
-      "text": "Ni yɔrɔ labɛnna ɲuman, a ka kan ka miiri sɛnɛfenw ɲɛsincogo ani u lakanali la san cogo ma :\n\n1. **Poronw ɲɛsin** tile taamacogo ma (Kɔgɔdugu–Worodugu walima Kɔrɔn–Tilebin k'a kɛɲɛ ni sɛnɛfenw ye).\n2. **Yɔrɔ nɔgɔmanw lakana** (turumakunyɔrɔw, salatiw...) ni jiri dɔɔni ye walima dɔɔnikɛlanw (filets d'ombrage) ye.\n3. **Lakana finyɛ ani buguri ma** ni finyɛkuntigɛlanw ye walima dancɛ jiriw ye.\n4. **Sanji siraw ɲɛnabɔ** ni dingɛw ye, poron kɔrɔtalenw walima jibɔsira ɲumanw ye.\n5. **Lakanayɔrɔninw jɔ** minɛnw, turumakunw walima simanw ye.\n\nKa miiri nin kow la k'a ta labɛncogo daminɛ na, o ye ka sɛnɛfenw falen ɲuman sabati ani ka tiɲɛni dɔgɔya.",
+      "title": "Kà sɛ̀nɛfɛnw ɲɛ́sin àní kà ù lákana wáati-yɛlɛma mà",
+      "text": "Ní yɔ́rɔ bólodara kà ɲɛ̀, à ká kán kà míiri sɛ̀nɛfɛnw ɲɛ́sinnicogo àní ù làkànali mà wáati-yɛlɛma mà :\n\n1. **Áw kà ntùgunw ɲɛ́sin** tìle táamacogo mà (Kɛ̀ɲɛka–Wòrodugu wáli Kɔ́rɔn–Tìlebin kà bɛ̀n ní sɛ̀nɛfɛnw yé).\n2. **Áw kà yɔ́rɔ fɛ̀gɛnmanw lákana** (fálɛn-yɔrɔw, sàladiw...) ní súma súnkunma yé wáli súma-fìlew yé.\n3. **Áw kà ù lákana fɲɛ́n àní bùguri mà** ní fɲɛ́n-balilanw yé wáli jíriw yé dá fɛ̀.\n4. **Áw kà sánji kɔ̀lɔsi** ní dìnga-siraw, ntùgun kɔ́rɔtalenw wáli jí-bɔsira ɲùman yé.\n5. **Áw kà bòn fìtiniw jɔ̀** báarakɛminɛnw, sùma fínitiniw wáli kìsɛw kàma.\n\nKà míiri nìn fɛ́nw ná kàbini bólodali tùma, ò dè bɛ́ sɛ̀nɛfɛnw bɔ̀nyali ɲùman kɛ́ àní kà tíɲɛli dɔ́gɔya.",
       "illustration_description": "Illustration pédagogique pour Orienter et protéger les cultures face au climat",
       "image": "assets/images/maraichage/403_design_dune_micro_ferme/page_09.jpg"
     },
     {
       "page_number": 10,
-      "title": "Sɛnɛkɛforonin labɛncogo nafama jɔliw",
-      "text": "Walasa ka baara kɛ nɔgɔya la don o don, sɛnɛkɛforonin mako bɛ jɔyɔrɔ nɔgɔman dɔw la minnu tɛ se ka to.",
+      "title": "Nákɔ fìtini lábɛ̀nni màkolenw",
+      "text": "Wálasa nákɔ fìtini báara kà táa ɲɛ́ dòn-o-dòn, à màko bɛ́ lábɛ̀nni nɔ̀gɔnman dɔ́w lá mínnu tɛ́ sé kà fɔ́n.",
       "illustration_description": "Illustration pédagogique pour Les aménagements clés d’une micro-ferme",
       "image": "assets/images/maraichage/403_design_dune_micro_ferme/page_10.jpg"
     },
     {
       "page_number": 11,
-      "title": "Maraliyɔrɔ, minɛnw lakanayɔrɔ ani jisɔrɔyɔrɔw",
-      "text": "Ni yɔrɔ labɛnna k'a lakana, a ka kan ka jɔyɔrɔ nafamanw labɛn sɛnɛkɛforonin ka baara ɲuman kama :\n\n- **Maraliyɔrɔ** : simanw ani minɛnw ka mara yɔrɔ jaalen na. Sɔrɔfenw ka mara dɔɔni kɔrɔ sani u ka feere walima ka yɛlɛma.\n- **Minɛnw lakanayɔrɔ** : minɛn baw ka bila tɛgɛrɛ nɔgɔman kɔrɔ ; minɛn fitininw ka dunu walima ka labɛn walasa u sɔrɔli ka nɔgɔya.\n- **Jisɔrɔyɔrɔ nɔgɔmanw** : jimarayɔrɔ ba ka fara jisɔrɔyɔrɔ fitininw kan minnu surunman bɛ sɛnɛfenw na.",
+      "title": "Màrayɔrɔ, báarakɛminɛn-bòn àní jí-yɔrɔw",
+      "text": "Ní yɔ́rɔ bólodara àní à làkànana, à ká kán kà lábɛ̀nni màkolenw kɛ́ nákɔ fìtini báara ɲùman kàma :\n\n- **Màrayɔrɔ** : kà kìsɛw àní báarakɛminɛnw lákana súmaya mà. Kà sùmankɛ màra súma lá fɔ́lɔ, kà sɔ̀rɔ kà ù fèere wáli kà ù yɛ̀lɛma.\n- **Báarakɛminɛn-bòn** : báarakɛminɛn bàw bòn kɔ́rɔ ; báarakɛminɛn fìtiniw dúlen wáli lábɛ̀nnen wálasa ù sɔ̀rɔli kà nɔ̀gɔya.\n- **Jí-yɔrɔ sùrunmanw** : jí màrayɔrɔ bà mín bɛ́ dáfa ní jí-yɔrɔ fìtiniw yé sɛ̀nɛfɛnw dáfɛ̀.",
       "illustration_description": "Illustration pédagogique pour Stockage, abri à outils et points d’eau",
       "image": "assets/images/maraichage/403_design_dune_micro_ferme/page_11.jpg"
     },
     {
       "page_number": 12,
-      "title": "Nɔgɔdilayɔrɔw, yiridenw ani kankurun (clôture)",
-      "text": "I ka labɛnw dafa ni fen nafama saba in ye :\n\n- **Nɔgɔdilayɔrɔ** : nɔgɔdilayɔrɔ 1 foronin kama, 2 foro cɛmancɛ kama, ka se 4 ma foro ba kama. A ka fisa ka nɔgɔdilayɔrɔw bila yɔrɔ dɔɔni ka mabɔ sigiyɔrɔw ani baarakɛyɔrɔw la walasa ka tanga kasa, bɛbɛw walima taama gɛlɛyaw ma, k'a sɔrɔ u sɔrɔli ka nɔgɔya ka bɔ sɛnɛkɛyɔrɔw la.\n- **Yiridenw** : poron kelen dancɛ la sani sɛnɛfenw ani wɛrɛ foronin laban na (u cɛ ka kɛ mɛtɛrɛ 1,5 ye). U bɛ dɔɔni, yiridenw ani lakanali di.\n- **Kankurun (Clôture)** : kankurun barikama, min bilalen bɛ ɲuman, ni da ye min sɔrɔli ka nɔgɔ.\n\nKa nin kow labɛn k'a ta a daminɛ na, o bɛ tanga labɛncogo kura sɔngɔgɛlɛnw ma ani ka baara nɔgɔya k'a ta a daminɛ na.",
+      "title": "Nɔ́gɔ mɔ̀lanw, jíriden-sunw àní kɔ̀gɔji",
+      "text": "Áw kà áw ká lábɛ̀nniw dáfa ní fɛ́n fànkaman sàba nìnnú yé :\n\n- **Nɔ́gɔ mɔ̀lan** : nɔ́gɔ mɔ̀lan 1 nákɔ fìtini kàma, 2 cɛ́mancɛ tá kàma, fó 4 nákɔ bà kàma. À ká ɲì kà nɔ́gɔ mɔ̀lanw bìla dànfara lá dɔ́ɔnin sìgi-yɔrɔw àní báara yɔ́rɔw lá wálasa kà kása, fɛ́n-fɛ́n mìsɛnmanw àní táama gɛ̀lɛya bàli, ǹka ù ká kán kà sùrun sɛ̀nɛyɔrɔw lá.\n- **Jíriden-sunw** : ntùgun kélen dá fɛ̀ fɔ́lɔ, kà sɔ̀rɔ kà sé sɛ̀nɛfɛnw mà, àní kélen wɛ́rɛ sɛ̀nɛyɔrɔ dábàn ná (m 1,5 cɛ́ lá). Ù bɛ́ súma, jíridenw àní làkànali dí.\n- **Kɔ̀gɔji** : fànkaman, sìgilen kà ɲɛ̀, ní dá yé mín dònni ká nɔ̀gɔn.\n\nKà míiri nìn fɛ́nw ná kàbini dámìnɛ, ò bɛ́ yɛ̀lɛmali gɛ̀lɛnmanw bàli àní kà báara nɔ̀gɔya.",
       "illustration_description": "Illustration pédagogique pour Compostières, arbres fruitiers et clôture",
       "image": "assets/images/maraichage/403_design_dune_micro_ferme/page_12.jpg"
     },
     {
       "page_number": 13,
-      "title": "Labɛncogo misali dɔw",
-      "text": "K'a kɛɲɛ ni yɔrɔ kɛnɛ ye, mɔgɔ hakɛ ani yɔrɔ laɲina ye, labɛncogo caman bɛ se ka kɛ.",
+      "title": "Bólodali mìsaliw",
+      "text": "Kà bɛ̀n ní yɔ́rɔ bɔ̀nya, mɔ̀gɔw hákɛ àní yɔ́rɔ láɲini yé, bólodali cógo cáman bɛ́ sé kà kɛ́.",
       "illustration_description": "Illustration pédagogique pour Exemples de modèles d’organisation",
       "image": "assets/images/maraichage/403_design_dune_micro_ferme/page_13.jpg"
     },
     {
       "page_number": 14,
-      "title": "Labɛncogo bɛnni i ka laɲinaw ani i ka dugukolo ma",
-      "text": "Labɛncogo ɲuman kelen pe tɛ yen : foro labɛncogo bɛ bɔ i ka **laɲinaw**, i ka **sɔrɔfenw** ani i ka **dugukolo** de la.\n\nMisali 4 lajɛ minnu bɛ se ka bɛn i magoɲɛfenw ma : baloli foro, foro cɛmancɛ, foro ba jago kama ani kalansen foro.\n\nNafaman ye ka labɛncogo kɛ min bɛ bɛn, min bɛ baara kɛ ɲuman ani min bɛ se ka yiriwa, k'a bɛn i ka kow cogo ma.",
+      "title": "Kà mìsali bɛ̀n ní áw ká láɲiniw àní áw ká dùgukolo yé",
+      "text": "Mìsali ɲùman kélen pɛ́ tɛ́ yèn : nákɔ bólodali bɛ́ táa ní áw ká **láɲiniw**, áw ká **sɛ̀bɛw** àní áw ká **dùgukolo** yé.\n\nÁw kà mìsali 4 nìnnú lájɛ wálasa kà ù bɛ̀n ní áw ká màkow yé : dú bálo nákɔ, cɛ́mancɛ nákɔ, jàwòda nákɔ bà àní kàlanso-nákɔ.\n\nFɛ́n màkolen yé kà bólodali kɛ́ mín ká tìlen, mín bɛ́ báara kɛ́ kà ɲɛ̀ àní mín bɛ́ sé kà yíriwa kà bɛ̀n ní áw ká cógoya yé.",
       "illustration_description": "Illustration pédagogique pour Adapter le modèle à ses objectifs et à son terrain",
       "image": "assets/images/maraichage/403_design_dune_micro_ferme/page_14.jpg"
     },
     {
       "page_number": 15,
-      "title": "Baloli foro ani foro cɛmancɛ",
-      "text": "**Baloli foro**\n\n- Foronin 1 (sɛnɛkɛporon 10) ani nɔgɔdilayɔrɔ 1.\n- Yiridenw dancɛ la.\n\n**Foro cɛmancɛ**\n\n- Foronin 3 (poron 10 kelen-kelen bɛɛ la) ani nɔgɔdilayɔrɔ 2.\n- Jimarayɔrɔ kelen foroninw bɛɛ kama.",
+      "title": "Dú bálo nákɔ àní cɛ́mancɛ nákɔ",
+      "text": "**Dú bálo nákɔ**\n\n- Sɛ̀nɛyɔrɔ 1 (ntùgun 10) àní nɔ́gɔ mɔ̀lan 1.\n- Jíriden-sunw dá fɛ̀.\n\n**Cɛ́mancɛ nákɔ**\n\n- Sɛ̀nɛyɔrɔ 3 (ntùgun 10-10) àní nɔ́gɔ mɔ̀lan 2.\n- Jí màrayɔrɔ jɛ̀len sɛ̀nɛyɔrɔ bɛ́ɛ kàma.",
       "illustration_description": "Illustration pédagogique pour Ferme de subsistance et ferme moyenne",
       "image": "assets/images/maraichage/403_design_dune_micro_ferme/page_15.jpg"
     },
     {
       "page_number": 16,
-      "title": "Foro ba jago kama ani kalansen foro",
-      "text": "**Foro ba jago kama**\n\n- Foronin 12 ani nɔgɔdilayɔrɔ 4 tilalen yɔrɔ la.\n- Taama nɔgɔyalen buruwɛtiw ani wotoro fitininw kama.\n\n**Kalansen foro**\n\n- Sɛnɛkɛyɔrɔ (foronin 6 ka se 12 ma).\n- Kalankɛyɔrɔ (lakanayɔrɔ, kalansenw marayɔrɔ).\n- Nɔgɔdilayɔrɔ 3 ka se 4 ma ani jiri yɔrɔ.",
+      "title": "Jàwòda nákɔ bà àní kàlanso-nákɔ",
+      "text": "**Jàwòda nákɔ bà**\n\n- Sɛ̀nɛyɔrɔ 12 àní nɔ́gɔ mɔ̀lan 4 tìlalen yɔ́rɔ bɛ́ɛ lá.\n- Táamasira nɔ̀gɔnmanw bùruwɛtiw àní wòtorow kàma.\n\n**Kàlanso-nákɔ**\n\n- Sɛ̀nɛ yɔ́rɔ (sɛ̀nɛyɔrɔ 6 fó 12).\n- Kàlan yɔ́rɔ (bòn, kàlan màrayɔrɔ).\n- Nɔ́gɔ mɔ̀lan 3 fó 4 àní jíri yɔ́rɔ.",
       "illustration_description": "Illustration pédagogique pour Grande ferme-entreprise et ferme-école",
       "image": "assets/images/maraichage/403_design_dune_micro_ferme/page_16.jpg"
     },
     {
       "page_number": 17,
-      "title": "Kuncɛli",
-      "text": "An ka jɔyɔrɔ saba segin kɛ minnu bɛ nakɔsɛnɛ foronin labɛncogo ɲuman ɲɛtaa sabati.",
+      "title": "Kùncɛli",
+      "text": "Án kà sàriya fànkaman sàba lájɛ kà sègin mínnu bɛ́ súnkunma sɛ̀nɛ fànkama nákɔ fìtini bólodali ɲɛ̀.",
       "illustration_description": "Illustration pédagogique pour Conclusion",
       "image": "assets/images/maraichage/403_design_dune_micro_ferme/page_17.jpg"
     },
     {
       "page_number": 18,
-      "title": "Labɛncogo ɲuman jɔyɔrɔ saba",
-      "text": "Labɛncogo ɲuman, o ye kɛcogo ye min bɛ bɛn ani min bɛ don o don baara nɔgɔya i ma :\n\n- **Nafabɔli** : yɔrɔ labɛn walasa ka taamaw dɔgɔya ani ka minɛnw, ji ani nɔgɔ to i gɛrɛfɛ tuma bɛɛ.\n- **Bɛnni** : labɛnni kɛ k'a kɛɲɛ ni san cogo ye, sɔrɔfen minnu bɛ yen ani dugukolo gɛlɛyaw.\n- **Yiriwali** : ka miiri labɛncogo nɔgɔman na, min bɛ se ka bonya walima ka yɛlɛma waati tɛmɛnnen kɔ.",
+      "title": "Bólodali ɲùman sàriya fànkaman sàba",
+      "text": "Bólodali ɲùman yé fɛ́ɛrɛ tìlennen àní nɔ̀gɔnman dè yé mín bɛ́ áw ká dòn-o-dòn báara nɔ̀gɔya :\n\n- **Nàfa-sɔrɔli** : kà yɔ́rɔ bóloda wálasa kà táamaw dɔ́gɔya àní kà báarakɛminɛnw, jí àní nɔ́gɔ tó bólokɔnɔ tùma bɛ́ɛ.\n- **Bɛ̀nni** : kà bólodali kɛ́ kà wáati-yɛlɛma, sɛ̀bɛw àní dùgukolo cógoya jàte.\n- **Yìriwali** : kà bólodali kɛ́ mín bɛ́ sé kà bònnya wáli kà yɛ̀lɛma wáati táamali lá.",
       "illustration_description": "Illustration pédagogique pour Les trois piliers d’un bon design",
       "image": "assets/images/maraichage/403_design_dune_micro_ferme/page_18.jpg"
     }

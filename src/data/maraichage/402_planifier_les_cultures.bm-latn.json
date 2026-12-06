@@ -1,225 +1,225 @@
 {
   "id": "402_planifier_les_cultures",
-  "title": "Sɛnɛ kɛcogo labɛnni : Sɛnɛfɛnw yɛlɛmani ani u ɲɔgɔnfarali",
-  "category": "Karamajɔli ani Labɛnni",
-  "summary": "Ka san caman sɛnɛfɛnw yɛlɛmani ani u nɔfalenni teliya dɔn kosɛbɛ, walasa dugukolo fanga kana ban abada, ani ka banaw ka tiɲɛni bali.",
+  "title": "Sɛ̀nɛfɛnw bólodali : sɛ̀nɛfɛnw fàlen-fàlen àní ù fàrali ɲɔ̀gɔn kàn",
+  "category": "Kàlansen",
+  "summary": "Kà sɛ̀nɛfɛnw fàlen-fàlen kà ɲɛ̀ sán cáman kɔ́nɔ àní wáati sùrun kɔ́nɔ, wálasa dùgukolo' kànâ sɛ̀gɛn hábada àní kà bànaw síra tìgɛ.",
   "total_pages": 31,
   "cover_image": "assets/images/maraichage/402_planifier_les_cultures/page_01.jpg",
   "pages": [
     {
       "page_number": 1,
-      "title": "Mun na an ka kan ka sɛnɛfɛnw yɛlɛma ɲɔgɔn na?",
-      "text": "**Sɛnɛfɛnw yɛlɛmani** nafa bɛ nin de la :\n\n- ka **dugukolo ɲɛnamaya ani a nɔgɔya** mara ani k'a sabati ;\n- ka **sɛnɛ sɔrɔ ani a nafa** bonya, k'a kɛ yɛlɛmani ye min bɛ yɔrɔ ani kompɔsi nɔgɔ kɛcogo ɲɛnabɔ kosɛbɛ.",
+      "title": "Mùn ná áw bɛ́ sɛ̀nɛfɛnw fàlen-fàlen ?",
+      "text": "**Sɛ̀nɛfɛnw fàlen-fàlen** nàfa ká bòn wálasa :\n\n- kà **dùgukolo' báloli ní à nɔ́gɔya** màra àní k'à bònya ;\n- kà **sùman sɔ̀rɔli ní tɔ̀nɔ** bònya fàlen-fàlenni fɛ̀ mín bɛ́ yɔ́rɔ' ní nɔ́gɔ báara kà ɲɛ̀.",
       "illustration_description": "Illustration pédagogique pour Pourquoi alterner les cultures ?",
       "image": "assets/images/maraichage/402_planifier_les_cultures/page_01.jpg"
     },
     {
       "page_number": 2,
-      "title": "Sɛnɛ kɛcogo labɛnni : Sɛnɛfɛnw bɛ yɛlɛma ɲɔgɔn na cogo di?",
-      "text": "Nin kalansen in bɛ siraw jira aw la ka aw ka sɛnɛfɛnw yɛlɛmani ani u nɔfalenni labɛn, walasa ka dugukolo nɔgɔya mara, ka banaw dɔgɔya, ani ka aw ka sɔrɔ kɛnɛya.",
+      "title": "Sɛ̀nɛfɛnw bólodali : áw bɛ́ sɛ̀nɛfɛnw fàlen-fàlen cógo dì ?",
+      "text": "Nìn kàlansen nìn bɛ́ kɛ́cogo ɲùmanw dí áw mà wálasa kà áw ká sɛ̀nɛfɛnw fàlen-fàlen bólodali kɛ́ kà ɲɛ̀, kà dùgukolo' nɔ́gɔya màra, kà bànaw dɔ́gɔya àní kà áw ká sùman sɔ̀rɔli lákana.",
       "illustration_description": "Illustration pédagogique pour Planification des cultures : comment alterner les cultures ?",
       "image": "assets/images/maraichage/402_planifier_les_cultures/page_02.jpg"
     },
     {
       "page_number": 3,
-      "title": "Sɛnɛfɛnw yɛlɛmani ani u nɔfalenni kɔrɔ faamuyali",
-      "text": "Sani aw ka aw ka sɛnɛporow labɛn, an ka danfara min bɛ san caman sɛnɛfɛnw yɛlɛmani ani tuma surun nɔfalenni cɛ, o ɲɛfɔ ka kɛnɛya.",
+      "title": "Kà sɛ̀nɛfɛnw fàlen-fàlen jàn ní tùguli sùrun fàamu",
+      "text": "Áw kà fàlen-fàlen jàn (wáati cáman kɔ́nɔ) ní tùguli sùrun (sán kélen kɔ́nɔ) fàranfasili fàamu fɔ́lɔ, kà sɔ̀rɔ kà áw ká ntùgunw bólodali kɛ́.",
       "illustration_description": "Illustration pédagogique pour Comprendre les notions de rotation et succession de cultures",
       "image": "assets/images/maraichage/402_planifier_les_cultures/page_03.jpg"
     },
     {
       "page_number": 4,
-      "title": "Yɛlɛmani ani nɔfalenni : kɔrɔ fila minnu bɛ ɲɔgɔn dafa",
-      "text": "- **Yɛlɛmani** (sɛnɛ waati caman walima san caman) : o ye sɛnɛfɛnw yɛlɛmani labɛnnen ye san caman kɔnɔ, tuma caman walasa dugukolo fanga kana ban, ani ka banaw walima bɛnɛnw dɔgɔya minnu bɛ sɛnɛfɛn suguya kelen tɔɔrɔ (ɲɛyirali : tomatisɛnɛ → karɔtisɛnɛ).\n- **Nɔfalenni** (san kelen walima tuma surun) : o ye sɛnɛfɛnw tugu-tuguli ye ɲɔgɔn kɔ yɔrɔ kelen kan san kelen kɔnɔ walima waati surun kɔnɔ (ɲɛyirali : salati → radi → sɔyɔninw).",
+      "title": "Fàlen-fàlen jàn ní tùguli sùrun : kó fìla mínnu bɛ́ ɲɔ̀gɔn dɛ̀mɛ",
+      "text": "- **Fàlen-fàlen jàn (rotation)** (wáati wàlímà sán cáman) : ò yé sɛ̀nɛfɛnw fàlen-fàlen bólodali dè yé wáati wàlímà sán cáman kɔ́nɔ, wálasa kà dùgukolo' bàli kà sɛ̀gɛn àní kà sùma súguya kélen bànaw ní báganinw dɔ́gɔya (mìsali : tàmati → karɔti).\n- **Tùguli sùrun (succession)** (sán kélen wàlímà wáati sùrun) : ò yé sɛ̀nɛfɛnw tùguli ɲɔ̀gɔn kɔ́ dè yé ntùgun kélen kàn sán kélen kɔ́nɔ (mìsali : saladi → radi → sɔ̀sɔ).",
       "illustration_description": "Illustration pédagogique pour Rotation et succession : deux notions complémentaires",
       "image": "assets/images/maraichage/402_planifier_les_cultures/page_04.jpg"
     },
     {
       "page_number": 5,
-      "title": "Mun na yɛlɛmani gɛlɛn tɛ wajibiya dugukolo ɲɛnaman kan",
-      "text": "An ka nakɔsɛnɛ kɛcogo la min bɛ dugukolo ɲɛnaman kɛnɛya, **yɛlɛmani gɛlɛn** tɛ wajibiya bawo :\n\n- **Dugukolo bɛ fisaya tuma bɛɛ** (kompɔsi, binda, nɔgɔ kɛli).\n- **Bin juguw** bɛ dɔgɔya lafinyawaatiw ani nɔgɔbinkɛnɛ sɛnɛli fɛ.\n- **Sɛnɛfɛnw suguya caman** bɛ faratiw dɔgɔya a yɛrɛma.\n\nMin nafa ka bon kosɛbɛ, o ye **nɔfalenni hakilitigiya ta** ye, ani yɛlɛmani nɔgɔman sɛnɛfɛnw suguya, u lilinw cogo ani u ka nɔgɔ mako cɛ.",
+      "title": "Mùn ná fàlen-fàlen gɛ̀lɛnman tɛ́ wájibi yé dùgukolo bálolen kàn",
+      "text": "Án ká súnkunma sɛ̀nɛ fànkama dùgukolo bálolen kàn kɔ́nɔ, **fàlen-fàlen gɛ̀lɛnman** tɛ́ wájibi yé, bàri :\n\n- **Dùgukolo' bɛ́ lábɛ̀n tùma bɛ́ɛ** (nɔ́gɔ mɔ̀len, bín-datugu, bálo kɛ́nɛyamanw).\n- **Bín júguw** bɛ́ dɔ́gɔya làfiya wáatiw ní nɔ́gɔ-sùmaw fɛ̀.\n- **Sɛ̀nɛfɛn súguya cáman** bɛ́ gɛ̀lɛyaw dɔ́gɔya à yɛ̀rɛ mà.\n\nMín nàfa ká bòn kósɛbɛ, ò yé **tùguli ɲùman** àní fàlen-fàlen nɔ̀gɔman dè yé sùma súguyaw, díli súguyaw àní nɔ́gɔ màgo cɛ́ lá.",
       "illustration_description": "Illustration pédagogique pour Pourquoi la rotation stricte n’est pas indispensable en sol vivant",
       "image": "assets/images/maraichage/402_planifier_les_cultures/page_05.jpg"
     },
     {
       "page_number": 6,
-      "title": "Sɛnɛfɛnw sugandili cogoyaw",
-      "text": "Sɛnɛfɛn sugandili bɛ bɛn bamanakow, sugu mako ani sɛnɛfɛn kɔrɔman min tun bɛ yen, o cogoyaw de ma.",
+      "title": "Sɛ̀nɛfɛnw súgandili sàriyaw",
+      "text": "Sɛ̀nɛfɛn súgandili bɛ́ táama wáati', súgu' màgo àní sɛ̀nɛfɛn tɛ̀mɛnen cógo dè kàn.",
       "illustration_description": "Illustration pédagogique pour Critères pour choisir les cultures",
       "image": "assets/images/maraichage/402_planifier_les_cultures/page_06.jpg"
     },
     {
       "page_number": 7,
-      "title": "Sɛnɛ waati ani sugu makow jateminɛni",
-      "text": "Sira fɔlɔ fila bɛ aw ka labɛnni ɲɛminɛ :\n\n**Sɛnɛ waati**\n\nSɛnɛfɛn bɛn waati bamanako ma : fɔnɛnɛ waati, tile waati walima samiɲɛ (sɛnɛfɛn minnu bɛ jima yɔrɔ sɔn).\n\n**Sugu ani feereli pɛɛnw**\n\n- Ka fɛn sɛnɛ min bɛ feere ka ɲɛ waati min na mɔgɔw mako b'a la kosɛbɛ.\n- Ka sɛnɛfɛnw suguya caman kɛ walasa ka faratiw dɔgɔya.\n- Ka tuma surun sɛnɛfɛnw (salati) ani tuma jan sɛnɛfɛnw (tomati) yɛlɛma ɲɔgɔn na.",
+      "title": "Kà wáati' ní súgu' kɔ̀lɔsi",
+      "text": "Sàriya fɔ́lɔ fìla bɛ́ áw ká bólodali ɲɛ́mɔgɔya :\n\n**Wáati'**\n\nÁw kà sɛ̀nɛfɛn' bɛ̀n wáati' mà : nɛ́nɛ wáati, fùnteni wáati wàlímà sàmiɲa tùma (sɛ̀nɛfɛnw mínnu bɛ́ súmaya mùɲu).\n\n**Súgu' ní fèere kɛ́cogo**\n\n- Kà sɛ̀nɛfɛn' sɛ̀nɛ mín bɛ́ fèere kà ɲɛ̀ tùma mín mɔ̀gɔw b'à ɲíni kósɛbɛ.\n- Kà sɛ̀nɛfɛn súguya cáman sɛ̀nɛ wálasa kà bɔ̀nɛ dɔ́gɔya.\n- Kà wáati sùrun sɛ̀nɛfɛnw (saladi) ní wáati jàn sɛ̀nɛfɛnw (tàmati) fàlen-fàlen.",
       "illustration_description": "Illustration pédagogique pour Tenir compte de la saison et du marché",
       "image": "assets/images/maraichage/402_planifier_les_cultures/page_07.jpg"
     },
     {
       "page_number": 8,
-      "title": "Ka sɛnɛfɛn nata sugandi k'a bɛn sɛnɛfɛn kɔrɔman ma",
-      "text": "Walasa ka sɛnɛfɛn nata sugandi ka ɲɛ k'a bɛn sɛnɛfɛn kɔrɔman ma, i ka kan ka **sira saba** dɔn :\n\n1. **Sɛnɛfɛn suguya** : a bɛ wajibiya ka suguya yɛlɛma.\n2. **Lilin cogo** : a bɛ wajibiya ka lilin dumanw, sanfɛ lilinw ani lilin turulenw yɛlɛma ɲɔgɔn na.\n3. **Kompɔsi mako** : a bɛ wajibiya ka sɛnɛfɛn nɔgɔmakotigiw ani minnu mako tɛ nɔgɔ la kosɛbɛ, olu yɛlɛma ɲɔgɔn na.",
+      "title": "Kà sɛ̀nɛfɛn nàtɔ súgandi kà bɛ̀n sɛ̀nɛfɛn tɛ̀mɛnen mà",
+      "text": "Wálasa kà sɛ̀nɛfɛn nàtɔ súgandi kà ɲɛ̀ kà bɛ̀n sɛ̀nɛfɛn tɛ̀mɛnen mà, à ká kán kà **kó sàba** dɔ́n dè :\n\n1. **Sùma' síya (famille botanique)** : à ká kán kà síya yɛ̀lɛma.\n2. **Díli súguya** : à ká kán kà díli dùnlenw, díli kùnfɛw àní díli jànw fàlen-fàlen.\n3. **Nɔ́gɔ màgo** : à ká kán kà sɛ̀nɛfɛn bálodunbaw ní sɛ̀nɛfɛn bálodun-dɔɔninw fàlen-fàlen.",
       "illustration_description": "Illustration pédagogique pour Choisir la culture suivante selon la culture précédente",
       "image": "assets/images/maraichage/402_planifier_les_cultures/page_08.jpg"
     },
     {
       "page_number": 9,
-      "title": "Mun na an ka kan ka sɛnɛfɛnw suguya ani u lilinw cogo dɔn?",
-      "text": "Nin sɛnɛkɛcogo fila in faamuyali bɛ a to aw bɛ se ka aw ka sɛnɛfɛnw tanga, ani ka dugukolo dunya bɛɛ nafa ta cogo ɲuman na.",
+      "title": "Mùn ná à ká kán kà sùma síyaw ní díli súguyaw dɔ́n ?",
+      "text": "Kà ò kó fìla fàamu, ò dè bɛ́ áw ká sɛ̀nɛfɛnw lákana àní kà dùgukolo' kɔ́nɔna bɛ́ɛ báara kà ɲɛ̀.",
       "illustration_description": "Illustration pédagogique pour Pourquoi connaître les familles botaniques et le type racinaire ?",
       "image": "assets/images/maraichage/402_planifier_les_cultures/page_09.jpg"
     },
     {
       "page_number": 10,
-      "title": "Sɛnɛfɛnw suguya ani u lilinw cogo nafa",
-      "text": "1. **Sɛnɛfɛnw suguya** : suguya kelen sɛnɛfɛnw bɛ bɛnɛn kelen ani bana kelen de sɔrɔ tuma caman (ɲɛyirali : milidiyu bana tomati suguya fɛnw na) ani u ka balo mako bɛ kɛ kelen ye.\n2. **Lilinw cogo** : lilin cogo wɛrɛw bɛ dugukolo yɔrɔ wɛrɛw de nafa ta (sanfɛla walima dunya). Sanfɛ lilinw ani lilin dumanw yɛlɛmani ɲɔgɔn na bɛ dɛmɛ kɛ ka dugukolo nafa tali bɛnkan.",
+      "title": "Sùma síyaw ní díli súguyaw nàfa",
+      "text": "1. **Sùma síyaw (familles botaniques)** : sùma mínnu yé síya kélen yé, báganinw ní bànaw kélen dè b'ù mìnɛ tùma cáman (mìsali : mildiou Solanacées lá), àní ù bálo màgo bɛ́ bɛ̀n.\n2. **Díli súguyaw** : díli súguya tɛ́lennenw bɛ́ bálo tà dùgukolo' yɔ́rɔ tɛ́lennenw lá (kùnfɛ wàlímà dùnlen). Kà díli kùnfɛw ní díli dùnlenw fàlen-fàlen, ò dè bɛ́ dùgukolo' báara kà bɛ̀n.",
       "illustration_description": "Illustration pédagogique pour L’intérêt des familles botaniques et des systèmes racinaires",
       "image": "assets/images/maraichage/402_planifier_les_cultures/page_10.jpg"
     },
     {
       "page_number": 11,
-      "title": "Mun na an ka kan ka kompɔsi mako dɔn?",
-      "text": "Sɛnɛfɛnw bɛɛ tɛ balo hakɛ kelen ta dugukolo la. Yɛlɛmani kɛcogo ɲuman bɛ a to aw ka sɛnɛporow fanga tɛ ban.",
+      "title": "Mùn ná à ká kán kà nɔ́gɔ màgo dɔ́n ?",
+      "text": "Sɛ̀nɛfɛnw bɛ́ɛ tɛ́ bálo hákɛ kélen tà dùgukolo' kɔ́nɔ. Kà fàlen-fàlen kɛ́ kà ɲɛ̀, ò bɛ́ áw ká ntùgunw bàli kà sɛ̀gɛn.",
       "illustration_description": "Illustration pédagogique pour Pourquoi connaître les besoins d’apports en compost ?",
       "image": "assets/images/maraichage/402_planifier_les_cultures/page_11.jpg"
     },
     {
       "page_number": 12,
-      "title": "Kompɔsi makow bɛnkan",
-      "text": "Ka **sɛnɛfɛn nɔgɔmakotigiw** ani **sɛnɛfɛn minnu mako tɛ nɔgɔ la kosɛbɛ** yɛlɛma ɲɔgɔn na, o bɛ a to dugukolo fanga bɛ mara ani ka aw ka kompɔsi kɛli nafa bonya.",
+      "title": "Kà nɔ́gɔ màgo bɛ̀n",
+      "text": "Kà **sɛ̀nɛfɛn bálodunbaw** ní **sɛ̀nɛfɛn bálodun-dɔɔninw** fàlen-fàlen, ò dè bɛ́ dùgukolo' bàli kà sɛ̀gɛn àní kà áw ká nɔ́gɔ báara kà ɲɛ̀.",
       "illustration_description": "Illustration pédagogique pour Équilibrer les besoins en compost",
       "image": "assets/images/maraichage/402_planifier_les_cultures/page_12.jpg"
     },
     {
       "page_number": 13,
-      "title": "Dɛmɛnanw walasa ka yɛlɛmaniw labɛn ka ɲɛ",
-      "text": "Walasa ka aw ka sɛnɛporow labɛn fili kɔ, aw bɛ se ka aw jigi ti dɛmɛnan saba kan minnu bɛ baara ɲuman kɛ.",
+      "title": "Báarakɛminanw wálasa kà fàlen-fàlen bólodali kɛ́ kà ɲɛ̀",
+      "text": "Wálasa kà áw ká ntùgunw bólodali kɛ́ kà sɔ̀rɔ fìli tɛ́ kɛ́, áw bɛ́ sé kà báara kɛ́ sɛ́bɛn sàba lá.",
       "illustration_description": "Illustration pédagogique pour Ressources pour bien planifier les alternances",
       "image": "assets/images/maraichage/402_planifier_les_cultures/page_13.jpg"
     },
     {
       "page_number": 14,
-      "title": "Labɛnni dɛmɛnan saba",
-      "text": "Walasa ka aw ka sɛnɛfɛn sugandili nɔgɔya ani ka nɔfalenni faratimanw tanga, aw ka aw jigi ti dɛmɛnan saba kan :\n\n1. **Sɛnɛfɛnw ɲɔgɔnfarali tabilow** : u bɛ nɔfalenni ɲumanw ani minnu man ɲi jira. U bɛ dɛmɛ kɛ ka labɛnni kɛ teliya la k'a daminɛ sɛnɛfɛn min bɛ kɛnɛ kan.\n2. **Sɛnɛfɛnw ka dɔnniya sɛbɛnw** : u bɛ kompɔsi mako, sɛnɛ waati janya ani banaw ka nɔgɔya jira. U bɛ dɛmɛ kɛ ka sɛnɛfɛn nata sugandi k'a bɛn waati, dugukolo ani sugu ma.\n3. **Sɛnɛfɛnw suguya tabilo** : a bɛ sɛnɛfɛnw tilatila u suguya ani u lilinw cogo la. A bɛ dɛmɛ kɛ walasa ka sɛnɛfɛn minnu surunman bɛ ɲɔgɔn na walima minnu lilinw bɛ dugukolo yɔrɔ kelen ɲini, olu sɛnɛli tanga ɲɔgɔn kɔ.",
+      "title": "Bólodali báarakɛminan sàba",
+      "text": "Wálasa kà áw ká sɛ̀nɛfɛn súgandili nɔ̀gɔya àní kà tùguli júguw bàli, áw kà báara kɛ́ sɛ́bɛn sàba nìnnú lá :\n\n1. **Sɛ̀nɛfɛnw fàlen-fàlen tàbulo** : à bɛ́ tùguli ɲùmanw ní tùguli júguw jìra. À bɛ́ áw dɛ̀mɛ kà bólodali kɛ́ tɛ́liya lá kà bɛ̀n sɛ̀nɛfɛn mà mín bɛ́ ntùgun' kàn síisan.\n2. **Sùmaw kùnnafoni sɛ́bɛnw** : ù bɛ́ nɔ́gɔ màgo, fálɛnni wáati àní bànaw kùnnafoni dí. Ù bɛ́ áw dɛ̀mɛ kà sɛ̀nɛfɛn nàtɔ súgandi kà bɛ̀n wáati', dùgukolo' ní súgu' mà.\n3. **Sùmaw tílali tàbulo** : à bɛ́ sɛ̀nɛfɛnw tíla sùma síya ní díli súguya mà. À bɛ́ áw dɛ̀mɛ kà sɛ̀nɛfɛn síya kélenw wàlímà díli súguya kélenw bàli kà tùgu ɲɔ̀gɔn kɔ́.",
       "illustration_description": "Illustration pédagogique pour Les trois outils de planification",
       "image": "assets/images/maraichage/402_planifier_les_cultures/page_14.jpg"
     },
     {
       "page_number": 15,
-      "title": "Nɔfalenni ɲɛyiraliw : yɛlɛmani minnu ka kan ka tanga",
-      "text": "An ka fili minnu bɛ kɛ tuma caman sɛnɛfɛnw tugu-tuguli la lajɛ sisan, ani mun na u bɛ aw ka sɛnɛporow fanga dɔgɔya.",
+      "title": "Tùguli mìsaliw : fàlen-fàlen mínnu mán ɲì",
+      "text": "Án kà fìli báw lájɛ síisan sɛ̀nɛfɛnw tùguli lá, àní mùn ná ù bɛ́ áw ká ntùgunw fànga dɔ́gɔya.",
       "illustration_description": "Illustration pédagogique pour Exemples de successions : alternances à éviter",
       "image": "assets/images/maraichage/402_planifier_les_cultures/page_15.jpg"
     },
     {
       "page_number": 16,
-      "title": "Nɔfalenni jugu faratiw",
-      "text": "Sɛnɛfɛn dɔw nɔfalenni bɛ **dugukolo fanga dɔgɔya** walima ka **banaw** (kuluw, bamasigilanw, virisiw) ani **bɛnɛnw** sabati.\n\n⚠️ **Kɔlɔsili** : fili ba naani minnu ka kan ka tanga walasa ka aw ka sɛnɛporow kɛnɛya mara, olu filɛ.",
+      "title": "Tùguli júgu bɔ̀nɛw",
+      "text": "Sɛ̀nɛfɛnw tùguli dɔ́w bɛ́ **dùgukolo' fànga dɔ́gɔya** wàlímà kà **bànaw** (champignons, bactéries, virus) àní **báganin júguw** láwuli.\n\n⚠️ **Kɔ̀lɔsili** : fìli bá náani fílɛ mínnu ká kán kà bàli wálasa kà áw ká ntùgunw kɛ́nɛya' lákana.",
       "illustration_description": "Illustration pédagogique pour Les risques d’une mauvaise succession",
       "image": "assets/images/maraichage/402_planifier_les_cultures/page_16.jpg"
     },
     {
       "page_number": 17,
-      "title": "Yɛlɛmani minnu ka kan ka tanga : sɛnɛfɛn kelen sɛnɛli ani suguya kelen",
-      "text": "1. **Sɛnɛfɛn kelen sɛnɛli** : ka sɛnɛfɛn kelen sɛnɛ siɲɛ caman ɲɔgɔn kɔ yɔrɔ kelen kan. O bɛ dugukolo fanga ban cogo kelen ma ani ka banaw ani bɛnɛn minnu bɛ o sɛnɛfɛn tɔɔrɔ sabati (ɲɛyirali : subu bana, jaba ntɔri).\n2. **Suguya kelen sɛnɛfɛnw yɛlɛmani ɲɔgɔn na** : hali ni sɛnɛfɛnw tɛ kelen ye, u bɛ bɛnɛn kelen ani bana kelen de sɔrɔ tuma caman (ɲɛyirali : tomati suguya fila walima jɛgɛ suguya fila ɲɔgɔn kɔ).",
+      "title": "Fàlen-fàlen mínnu mán ɲì : sùma kélen sɛ̀nɛni tùma bɛ́ɛ àní síya kélen",
+      "text": "1. **Sùma kélen sɛ̀nɛni tùma bɛ́ɛ (monoculture)** : kà sùma kélen sɛ̀nɛ síɲɛ cáman ntùgun kélen kàn. Ò bɛ́ dùgukolo' sɛ̀gɛn kà ò sùma' bànaw ní à báganinw cáya (mìsali : sú bàna, jàba límɔgɔ).\n2. **Sùma síya kélen fàlen-fàlenni** : háli ní sùmaw tɛ́ kélen yé, bànaw ní báganinw kélen dè b'ù mìnɛ tùma cáman (mìsali : Solanacées fìla wàlímà Cucurbitacées fìla ɲɔ̀gɔn kɔ́).",
       "illustration_description": "Illustration pédagogique pour Alternances à éviter : monoculture et même famille",
       "image": "assets/images/maraichage/402_planifier_les_cultures/page_17.jpg"
     },
     {
       "page_number": 18,
-      "title": "Yɛlɛmani minnu ka kan ka tanga : lilin kelenw ani sɛnɛfɛn nɔgɔmakotigibaaw",
-      "text": "3. **Sɛnɛfɛn minnu lilinw cogo bɛ kelen ye, olu yɛlɛmani ɲɔgɔn na** : lilin cogo kelen (lilin fɛrɛnnenw, sanfɛ lilin misɛnninw...) bɛ dugukolo dunya kelen de ɲini ani u bɛ dɛsɛ bɛnɛnw kɔrɔ cogo kelen ma tuma caman.\n4. **Sɛnɛfɛn nɔgɔmakotigibaa fila yɛlɛmani ɲɔgɔn na** : ka sɛnɛfɛn fila minnu mako bɛ balo la kosɛbɛ tugu ɲɔgɔn kɔ, lafinyawaati walima nɔgɔbinkɛnɛ tɛ, o bɛ dugukolo fanga ban kosɛbɛ. U fila bɛɛ mako bɛ kompɔsi, ji ani ladonni caman na.",
+      "title": "Fàlen-fàlen mínnu mán ɲì : díli súguya kélen àní bálodunba fìla",
+      "text": "3. **Sùma mínnu díli súguya yé kélen yé** : díli súguya kélen bɛ́ bálo tà dùgukolo' yɔ́rɔ kélen lá, àní báganinw kélen bɛ́ táa ù kàn.\n4. **Sɛ̀nɛfɛn bálodunba fìla ɲɔ̀gɔn kɔ́** : kà sɛ̀nɛfɛn bálodunba fìla tùgu ɲɔ̀gɔn kɔ́ kà sɔ̀rɔ làfiya wàlímà nɔ́gɔ-sùma tɛ́ ù cɛ́ lá, ò bɛ́ dùgukolo' sɛ̀gɛn kósɛbɛ. Ù fìla bɛ́ɛ bɛ́ nɔ́gɔ, jí ní ládɔnni cáman ɲíni.",
       "illustration_description": "Illustration pédagogique pour Alternances à éviter : mêmes racines et cultures trop exigeantes",
       "image": "assets/images/maraichage/402_planifier_les_cultures/page_18.jpg"
     },
     {
       "page_number": 19,
-      "title": "Nɔfalenni ɲɛyiraliw : yɛlɛmani minnu ka ɲi",
-      "text": "O ɲɔgɔn kɔ, ɲɔgɔnfarali nɔgɔman dɔw bɛ aw ka sɛnɛporow nɔgɔya sabati tuma jan, ani ka banaw gɛlɛya dɔgɔya.",
+      "title": "Tùguli mìsaliw : fàlen-fàlen ɲùmanw",
+      "text": "Ò kɔ́, fàlen-fàlen nɔ̀gɔman dɔ́w bɛ́ áw ká ntùgunw nɔ́gɔya bònya wáati jàn kɔ́nɔ àní kà bànaw dɔ́gɔya.",
       "illustration_description": "Illustration pédagogique pour Exemples de successions : alternances recommandées",
       "image": "assets/images/maraichage/402_planifier_les_cultures/page_19.jpg"
     },
     {
       "page_number": 20,
-      "title": "Nɔfalenni ɲuman nafaw",
-      "text": "Nɔfalenni ɲuman bɛ **dugukolo kɛnɛya** sabati, ka **banaw** dɔgɔya ani ka nafolow (ji, kompɔsi, baarakɛlaw) baarakɛcogo ɲɛnabɔ.\n\nSira duuru minnu ka kan ka batu ni ɲɛyirali kɛnɛmanw ye, olu filɛ.",
+      "title": "Tùguli ɲùman nàfaw",
+      "text": "Tùguli ɲùman bɛ́ **dùgukolo' kɛ́nɛya** bònya, kà **bànaw** dɔ́gɔya àní kà báarakɛfɛnw (jí, nɔ́gɔ, báara) báara kà ɲɛ̀.\n\nSàriya dúuru fílɛ ní ù mìsaliw yé.",
       "illustration_description": "Illustration pédagogique pour Les bénéfices d’une bonne succession",
       "image": "assets/images/maraichage/402_planifier_les_cultures/page_20.jpg"
     },
     {
       "page_number": 21,
-      "title": "Yɛlɛmani minnu ka ɲi : sɛnɛfɛn suguya ani lilin cogo",
-      "text": "1. **Sɛnɛfɛn suguya yɛlɛmali** : ka suguyaw yɛlɛma ɲɔgɔn na (ɲɛyirali : tomati suguya → tiga suguya ; tomati suguya → salati suguya ; jaba suguya → karɔti suguya) o bɛ banaw ani bɛnɛn minnu bɛ o sɛnɛfɛn tɔɔrɔ, olu ka tiɲɛni bali.\n2. **Lilin cogo yɛlɛmali** : ka sanfɛ lilin misɛnninw, lilin turulenw ani kuw yɛlɛma ɲɔgɔn na, o bɛ dugukolo dunya yɔrɔ wɛrɛw ɲini ani k'a cogo fisaya.",
+      "title": "Fàlen-fàlen ɲùmanw : sùma síya ní díli súguya",
+      "text": "1. **Kà sùma síya yɛ̀lɛma** : kà síyaw fàlen-fàlen (mìsali : Solanacées → Fabacées ; Solanacées → Astéracées ; Liliacées → Apiacées), ò dè bɛ́ bànaw ní báganin júguw síra tìgɛ.\n2. **Kà díli súguya yɛ̀lɛma** : kà díli mìsɛnmanw, díli jànw àní díli kùnbaw fàlen-fàlen, ò dè bɛ́ dùgukolo' yɔ́rɔ bɛ́ɛ báara àní kà à lábɛ̀n.",
       "illustration_description": "Illustration pédagogique pour Alternances recommandées : famille botanique et type de racine",
       "image": "assets/images/maraichage/402_planifier_les_cultures/page_21.jpg"
     },
     {
       "page_number": 22,
-      "title": "Yɛlɛmani minnu ka ɲi : makow, waati janya ani tigasuguya fɛnw",
-      "text": "3. **Sɛnɛfɛn nɔgɔmakotigiw ani minnu mako tɛ nɔgɔ la kosɛbɛ yɛlɛmali ɲɔgɔn na** : o bɛ a to dugukolo fanga tɛ ban ani ka kompɔsi ani ji makow tilatila (ɲɛyirali : nɔgɔmakotigi → nɔgɔmako cɛmancɛ → min mako tɛ nɔgɔ la kosɛbɛ walima min bɛ azɔti bila dugukolo la).\n4. **Ka tuma surun sɛnɛfɛn don tuma jan sɛnɛfɛn fila cɛ** : o bɛ waati ani yɔrɔ nafa bonya k'a sɔrɔ ka « lafinyawaati dɔ » di dugukolo ma (ɲɛyirali : tuma jan → tuma surun → tuma jan).\n5. **Ka tigasuguya fɛn min bɛ azɔti bila dugukolo la don a la** : tiga suguya fɛnw (k'u kɛ nɔgɔbinkɛnɛ ye walima k'u sɔrɔ) bɛ dugukolo nɔgɔya ni azɔti ye, min nafa bɛ sɛnɛfɛn nataw la.",
+      "title": "Fàlen-fàlen ɲùmanw : bálo màgo, wáati àní sɔ̀sɔ súguyaw",
+      "text": "3. **Kà bálodunbaw ní bálodun-dɔɔninw fàlen-fàlen** : ò bɛ́ dùgukolo' bàli kà sɛ̀gɛn àní kà nɔ́gɔ ní jí màgo tíla (mìsali : bálodunba → cɛ́mancɛ → bálodun-dɔɔnin).\n4. **Kà wáati sùrun sɛ̀nɛfɛn dòn wáati jàn fìla cɛ́ lá** : ò bɛ́ wáati' ní yɔ́rɔ' báara kà ɲɛ̀, kà làfiya dɔ́ɔnin dí dùgukolo' mà (mìsali : jàn → sùrun → jàn).\n5. **Kà sɔ̀sɔ súguya (Fabacées) dòn à lá** : ù bɛ́ dùgukolo' nɔ́gɔya ní azote yé, ò mín nàfa ká bòn sɛ̀nɛfɛn nàtɔw yé.",
       "illustration_description": "Illustration pédagogique pour Alternances recommandées : besoins, durée et légumineuses",
       "image": "assets/images/maraichage/402_planifier_les_cultures/page_22.jpg"
     },
     {
       "page_number": 23,
-      "title": "Koo kɛrɛnkɛrɛnnenw ani danfarali nafamaw",
-      "text": "Tiɲɛn na, gɛlɛya kelen tɛ sɛnɛfɛnw bɛɛ la. Dɔw bɛ nɔgɔya di aw ka sɛnɛ waatiw labɛnni na.",
+      "title": "Kó kɛ́rɛnkɛrɛnnenw mínnu nàfa ká bòn",
+      "text": "Báara kɔ́nɔ, sɛ̀nɛfɛnw bɛ́ɛ tɛ́ kélen yé. Dɔ́w bɛ́ áw ká bólodali nɔ̀gɔya kósɛbɛ.",
       "illustration_description": "Illustration pédagogique pour Cas particuliers et exceptions utiles",
       "image": "assets/images/maraichage/402_planifier_les_cultures/page_23.jpg"
     },
     {
       "page_number": 24,
-      "title": "Sɛnɛfɛn minnu tɛ dugukolo fanga ban kosɛbɛ ani sɛnɛfɛn cɛmancɛlaw",
-      "text": "Sɛnɛfɛn dɔw bɛ bɔ yɛlɛmani sariyaw la dɔɔni. Koo suguya fila minnu ka kan ka dɔn, olu filɛ :\n\n1. **Sɛnɛfɛn minnu tɛ dugukolo fanga ban kosɛbɛ (minnu bɛ sɔn ka kɛ siɲɛ caman)** : sɛnɛfɛn dɔw minnu waati ka surun kosɛbɛ, minnu mako tɛ nɔgɔ la kosɛbɛ ani banaw tɛ u minɛ nɔgɔya la, olu bɛ se ka sɛnɛ siɲɛ fila ɲɔgɔn kɔ faratiba tɛ, ni dugukolo nɔgɔman ani kɛnɛman tora (kosɛbɛ ni kompɔsi kɛra walima lafinyawaati surun kɛra u cɛ).\n2. **Sɛnɛfɛn cɛmancɛlaw walima tɛmɛsira sɛnɛfɛnw** : sɛnɛfɛn dɔw bɛ jate i n'a fɔ fɛn minnu tɛ tiɲɛni kɛ, bawo u mako tɛ nɔgɔ la kosɛbɛ, u bɛ dugukolo da ɲɛ ka ɲɛ, banaw tɛ u minɛ nɔgɔya la ani u tɛ suguya gɛlɛnw na. U bɛ se ka kɛ i n'a fɔ tɛmɛsira sɛnɛfɛn sɛnɛfɛn nɔgɔmakotigi walima faratiman fila cɛ.",
+      "title": "Sɛ̀nɛfɛn nɔ̀gɔmanw àní cɛ́mancɛ sɛ̀nɛfɛnw",
+      "text": "Sɛ̀nɛfɛn dɔ́w tɛ́ tùgu fàlen-fàlen sàriyaw bɛ́ɛ lá. Kó fìla fílɛ mínnu ká kán kà dɔ́n :\n\n1. **Sɛ̀nɛfɛn nɔ̀gɔmanw** : sùma dɔ́w wáati ká sùrun kósɛbɛ, ù tɛ́ bálo cáman dún, ù tɛ́ bàna tà jóna. Áw bɛ́ sé k'ù sɛ̀nɛ síɲɛ fìla ɲɔ̀gɔn kɔ́ kà sɔ̀rɔ bɔ̀nɛ tɛ́ kɛ́, ní dùgukolo' nɔ́gɔlen dòn kà kɛ́nɛya (kɛ̀rɛnkɛrɛnnenya lá ní áw yé nɔ́gɔ dɔ́ɔnin fàra à kàn).\n2. **Cɛ́mancɛ sɛ̀nɛfɛnw** : ù tɛ́ bálo cáman ɲíni, ù bɛ́ dùgukolo' dátugu kà ɲɛ̀, ù tɛ́ bàna tà jóna. Áw bɛ́ sé k'ù bìla sɛ̀nɛfɛn bálodunba fìla cɛ́ lá.",
       "illustration_description": "Illustration pédagogique pour Cultures à faible impact et cultures tampon",
       "image": "assets/images/maraichage/402_planifier_les_cultures/page_24.jpg"
     },
     {
       "page_number": 25,
-      "title": "Sira wɛrɛ : sɛnɛ waati labɛnni nɔgɔman",
-      "text": "Aw ka kɛcogo nɔgɔman dɔ dɔn min bɛnnen bɛ kosɛbɛ yɔrɔ bamanakow yɛlɛmali ma.",
+      "title": "Kɛ́cogo wɛ́rɛ : wáati bólodali nɔ̀gɔman",
+      "text": "Áw kà kɛ́cogo nɔ̀gɔman dɔ́ dɔ́n mín bɛ́ bɛ̀n yɔ́rɔ wáatiw yɛ̀lɛmani mà kà ɲɛ̀.",
       "illustration_description": "Illustration pédagogique pour Autre approche : la stratégie saisonnière simple",
       "image": "assets/images/maraichage/402_planifier_les_cultures/page_25.jpg"
     },
     {
       "page_number": 26,
-      "title": "Labɛnni kɛli ni sɛnɛ waati labɛnni nɔgɔman ye",
-      "text": "Labɛnni sira wɛrɛ ye ka **sɛnɛfɛn jɔnjɔn kelen sɛnɛ waati kelen bɛɛ la**. An bɛ sɛnɛfɛn sugandi min bɛnnen bɛ bamanako ma, o kɔ an b'a yɛlɛma waati nata la.\n\nNafa jɔnjɔnw ye :\n\n- **A bɛnnen bɛ yɔrɔ bamanakow ma**.\n- **Banaw bɛ dɔgɔya** waatiw yɛlɛmani barika la.\n- **Labɛnni nɔgɔman**.\n\nHali ni nɔfalenni dɔw tɛ yɛlɛmani sariya kɔrɔw batu, waati yɛlɛmali dɔrɔn bɛ se ka banaw ka tiɲɛni bali tuma caman. Aw hakili ka to ka **nɔgɔbinkɛnɛ** walima **lafinyawaati ni binda ye** don a la sɛnɛ siɲɛ 2 walima 3 bɛɛ kɔ.",
+      "title": "Kà bólodali kɛ́ ní wáati sàriya nɔ̀gɔman yé",
+      "text": "Bólodali kɛ́cogo wɛ́rɛ yé kà **sɛ̀nɛfɛn bá kélen sɛ̀nɛ wáati kélen kɔ́nɔ**. Áw bɛ́ sɛ̀nɛfɛn súgandi mín bɛ́ bɛ̀n wáati' mà, ò kɔ́ áw b'à yɛ̀lɛma wáati nàtɔ lá.\n\nÀ nàfa báw yé :\n\n- **À bɛ́ bɛ̀n yɔ́rɔ wáati' mà**.\n- **Bànaw bɛ́ dɔ́gɔya** wáatiw fàlen-fàlenni kɔ́sɔn.\n- **Bólodali ká nɔ̀gɔ**.\n\nHáli ní tùguli dɔ́w má tùgu sàriya bɛ́ɛ lá, wáati' yɛ̀lɛmani bɛ́ bànaw síra tìgɛ tùma cáman. Áw kà hákili tó kà **nɔ́gɔ-sùma (engrais vert)** wàlímà **bín-datugu làfiya** kɛ́ tùguli 2 fó 3 ó tùguli 2 fó 3.",
       "illustration_description": "Illustration pédagogique pour Planifier avec une stratégie saisonnière simple",
       "image": "assets/images/maraichage/402_planifier_les_cultures/page_26.jpg"
     },
     {
       "page_number": 27,
-      "title": "Nɔgɔbinkɛnɛw ani dugukolo lafinyali : lafinyawaati nafamaw",
-      "text": "Walasa ka dugukolo ɲɛnaman ani sɔrɔbɔlan mara tuma jan, a nafa ka bon ka dugukolo fanga lasegin waatiw don aw ka sɛnɛfɛnw cɛ.",
+      "title": "Nɔ́gɔ-sùmaw àní dùgukolo' làfiya : làfiya nàfamanw",
+      "text": "Wálasa kà dùgukolo bálolen màra wáati jàn kɔ́nɔ, à ká kán kà làfiya wáatiw dòn sɛ̀nɛfɛnw cɛ́ lá dè.",
       "illustration_description": "Illustration pédagogique pour Engrais verts et repos du sol : des pauses utiles",
       "image": "assets/images/maraichage/402_planifier_les_cultures/page_27.jpg"
     },
     {
       "page_number": 28,
-      "title": "Nɔgɔbinkɛnɛw jɔyɔrɔ",
-      "text": "**Nɔgɔbinkɛnɛw** ye sɛnɛfɛnw ye minnu bɛ dan kɛrɛnkɛrɛnnenya la walasa ka dugukolo da, k'a cogo fisaya ani k'a nɔgɔya (tiga suguya fɛnw, ɲɔ, kɛninkɛ... ), o kɔ u bɛ tigɛ ka to yen walima ka kɛ binda ye.\n\nNi lafinyawaatiw ye, u nafa ka bon walasa ka dugukolo ɲɛnaman ani nɔgɔman mara :\n\n- **U bɛ dugukolo tanga fiyɛn ani ji ka tiɲɛni ma**, k'a cogo fisaya ani ka nɔgɔ don a la.\n- **U bɛ banaw ka tiɲɛni bali**.\n- **U bɛ bin juguw faga** ani ka bin kisɛw bɔli dɔgɔya, kosɛbɛ ni kompɔsi kɛlen ma mɔ ka ɲɛ.",
+      "title": "Nɔ́gɔ-sùmaw (engrais verts) báara",
+      "text": "**Nɔ́gɔ-sùmaw (engrais verts)** yé sùmaw dè yé mínnu bɛ́ dán wálasa kà dùgukolo' dátugu, k'à lábɛ̀n àní k'à nɔ́gɔya (sɔ̀sɔ súguyaw, sàɲɔ, kɛ̀nde…), ò kɔ́ ù bɛ́ tìgɛ kà tó ntùgun' kàn wàlímà kà kɛ́ bín-datugu yé.\n\nNí làfiya wáatiw yé, ù nàfa ká bòn kósɛbɛ wálasa kà dùgukolo bálolen màra :\n\n- **Ù bɛ́ dùgukolo' lákana kòli ni cɛ̀li mà**, k'à lábɛ̀n àní kà bálo fàra à kàn.\n- **Ù bɛ́ bànaw síra tìgɛ**.\n- **Ù bɛ́ bín júguw bàli kà fálɛn**, kɛ̀rɛnkɛrɛnnenya lá ní nɔ́gɔ má mɔ̀ kà ɲɛ̀.",
       "illustration_description": "Illustration pédagogique pour Le rôle des engrais verts",
       "image": "assets/images/maraichage/402_planifier_les_cultures/page_28.jpg"
     },
     {
       "page_number": 29,
-      "title": "Lafinyawaati ɲɛnaman",
-      "text": "**Lafinyawaati ɲɛnaman** ye ka sɛnɛporo to a ka a fanga lasegin k'a sɔrɔ foyi ma sɛnɛ a kan :\n\n- **Binda sɛnɛli kɔ** **kalo 1 fo 2** kɔnɔ.\n- **Dugukolo fanga laseginni** : a bɛ banaw ka tiɲɛni bali ani ka nɔgɔ don a la ni binda ye.\n- **Binda ni palasitiki ye (ni i sɔnna)** : baxi kɛli bɛ binda mɔli teliya, ka jima mara dugukolo la ani ka bin juguw tanga. **Baxi finman** bɛ dugukolo kalan, k'a sɔrɔ **baxi jɛman** bɛ kalanya dɔgɔya ani ka fɔnɛnɛ mara.",
+      "title": "Dùgukolo' làfiya wáati",
+      "text": "**Dùgukolo' làfiya wáati** yé kà ntùgun' tó à kà làfiya kà sɔ̀rɔ sɛ̀nɛ tɛ́ kɛ́ à kàn :\n\n- **Bín-datugu kà sɔ̀rɔ sɛ̀nɛ tɛ́ kɛ́** fó **kálo 1 fó 2**.\n- **Dùgukolo' fànga sèginni** : ò bɛ́ bànaw síra tìgɛ àní kà bálo fàra dùgukolo' kàn bín-datugu fɛ̀.\n- **Bâche plastique (ní áw b'à fɛ̀)** : bâche bɛ́ bín-datugu tɔ̀lili tɛ́liya, kà súmaya màra dùgukolo' kɔ́nɔ àní kà bín júguw bàli kà fálɛn. **Bâche fìnman** bɛ́ dùgukolo' kálaya, ǹka **bâche jɛ́man** bɛ́ fùnteni dɔ́gɔya kà dùgukolo' súma màra.",
       "illustration_description": "Illustration pédagogique pour La période de repos actif",
       "image": "assets/images/maraichage/402_planifier_les_cultures/page_29.jpg"
     },
     {
       "page_number": 30,
-      "title": "Tuma juman an ka kan ka nɔgɔbinkɛnɛ walima lafinyawaati don a la?",
-      "text": "Aw ka **nɔgɔbinkɛnɛ** walima **lafinyawaati** don a la waati minnu ka ɲi kosɛbɛ :\n\n- **Sɛnɛfɛn nɔgɔmakotigibaa fila cɛ**.\n- **Waati gɛlɛn na** (samiɲɛba walima tileba).\n- **Sɛnɛfɛn nɔfalenni 2 walima 3 kɔ**.",
+      "title": "Áw bɛ́ nɔ́gɔ-sùma wàlímà làfiya wáati kɛ́ tùma jùmɛn ?",
+      "text": "Áw kà **nɔ́gɔ-sùma** wàlímà **làfiya wáati** kɛ́ wáati bɛ̀nnenw lá :\n\n- **Sɛ̀nɛfɛn bálodunba fìla cɛ́ lá**.\n- **Wáati gɛ̀lɛn lá** (sánji bá wàlímà fùnteni bá).\n- **Sɛ̀nɛfɛn tùguli 2 wàlímà 3 kɔ́**.",
       "illustration_description": "Illustration pédagogique pour Quand intégrer un engrais vert ou une période de repos ?",
       "image": "assets/images/maraichage/402_planifier_les_cultures/page_30.jpg"
     },
     {
       "page_number": 31,
-      "title": "Ka to hakili la : yɛlɛmani ɲuman sira saba",
-      "text": "Yɛlɛmani ɲuman bɛ jɔ **sira nɔgɔman saba** kan :\n\n1. **Sɛnɛfɛn suguya yɛlɛmali**.\n2. **Lilin cogo yɛlɛmali**.\n3. **Dugukolo makow bɛnkan**.\n\nAw ka aw ka labɛnni bɛn waati, sɛnɛfɛnw waati janya ani dugukolo cogo ma. Aw hakili ka to ka lafinyawaatiw don a la, ni a bɛ se ka kɛ, ni **nɔgɔbinkɛnɛw** walima **lafinyawaati ni binda ye** walasa ka dugukolo fanga lasegin a yɛrɛma.",
+      "title": "Mín ká kán kà tó hákili lá : fàlen-fàlen ɲùman sàriya sàba",
+      "text": "Fàlen-fàlen ɲùman bɛ́ táama **sàriya nɔ̀gɔman sàba** dè kàn :\n\n1. **Kà sùma síya yɛ̀lɛma**.\n2. **Kà díli súguya yɛ̀lɛma**.\n3. **Kà dùgukolo' bálo màgo bɛ̀n**.\n\nÁw kà áw ká bólodali bɛ̀n wáati', sɛ̀nɛfɛn wáati àní dùgukolo' cógo mà. Ní à bɛ́ sé kà kɛ́, áw kà **nɔ́gɔ-sùmaw** wàlímà **bín-datugu làfiya** dòn à lá wálasa dùgukolo' kà fànga sɔ̀rɔ à yɛ̀rɛ mà.",
       "illustration_description": "Illustration pédagogique pour À retenir : les trois principes d’une bonne alternance",
       "image": "assets/images/maraichage/402_planifier_les_cultures/page_31.jpg"
     }
