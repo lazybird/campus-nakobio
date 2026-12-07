@@ -27,8 +27,8 @@ export const Slide: React.FC<SlideProps> = ({ page, totalPages, lessonTitle }) =
   const pauseAfterTitleFrames = Math.ceil(page.pause_after_title_s * fps);
   const bodyStartFrame = titleFrames + pauseAfterTitleFrames;
 
-  // Effet Ken Burns subtil sur l'illustration aquarelle
-  const kenBurnsScale = interpolate(frame, [0, durationInFrames], [1.0, 1.06], {
+  // Léger mouvement organique sans jamais rogner l'illustration
+  const subtleScale = interpolate(frame, [0, durationInFrames], [1.0, 1.025], {
     extrapolateRight: "clamp",
   });
 
@@ -43,6 +43,8 @@ export const Slide: React.FC<SlideProps> = ({ page, totalPages, lessonTitle }) =
     .map((line) => line.trim())
     .filter(Boolean);
 
+  const totalChars = page.text.length;
+  const textFontSize = totalChars > 380 ? 22 : totalChars > 240 ? 25 : 28;
   const progressPct = (page.page_number / totalPages) * 100;
 
   return (
@@ -69,31 +71,32 @@ export const Slide: React.FC<SlideProps> = ({ page, totalPages, lessonTitle }) =
         </Sequence>
       )}
 
-      {/* En-tête discret avec logo Nakôbio */}
+      {/* En-tête compact avec logo Nakôbio */}
       <div
         style={{
           display: "flex",
           justifyContent: "space-between",
           alignItems: "center",
-          padding: "22px 64px 16px",
+          padding: "16px 56px 12px",
           borderBottom: `1px solid ${THEME.colors.border}`,
+          backgroundColor: THEME.colors.surface,
         }}
       >
-        <div style={{ display: "flex", alignItems: "center", gap: 20 }}>
+        <div style={{ display: "flex", alignItems: "center", gap: 18 }}>
           <Img
             src={staticFile("brand/nakobio-logo.svg")}
-            style={{ height: 40, width: "auto", display: "block" }}
+            style={{ height: 36, width: "auto", display: "block" }}
           />
           <div
             style={{
               width: 1,
-              height: 28,
+              height: 24,
               backgroundColor: THEME.colors.border,
             }}
           />
           <span
             style={{
-              fontSize: 22,
+              fontSize: 20,
               fontWeight: 700,
               color: THEME.colors.primary,
               letterSpacing: "0.02em",
@@ -104,11 +107,11 @@ export const Slide: React.FC<SlideProps> = ({ page, totalPages, lessonTitle }) =
         </div>
         <div
           style={{
-            fontSize: 20,
+            fontSize: 18,
             fontWeight: 700,
             color: THEME.colors.inkFaint,
             backgroundColor: THEME.colors.surfaceSunken,
-            padding: "6px 18px",
+            padding: "5px 16px",
             borderRadius: 999,
           }}
         >
@@ -116,101 +119,121 @@ export const Slide: React.FC<SlideProps> = ({ page, totalPages, lessonTitle }) =
         </div>
       </div>
 
-      {/* Corps en 2 colonnes : Illustration (gauche) + Texte exact (droite) */}
+      {/* Corps vertical fidèle au Campus : Titre + Grande illustration 0% recadrage + Bandeau texte */}
       <div
         style={{
           flex: 1,
+          minHeight: 0,
           display: "flex",
-          gap: 56,
-          padding: "44px 64px 52px",
-          alignItems: "center",
+          flexDirection: "column",
+          padding: "20px 56px 24px",
+          gap: 18,
         }}
       >
-        {/* Illustration aquarelle */}
+        {/* Titre de la diapositive */}
         <div
           style={{
-            flex: "0 0 48%",
-            height: "100%",
-            borderRadius: 20,
+            display: "flex",
+            alignItems: "center",
+            justifyContent: "center",
+            gap: 16,
+            opacity: titleSpring,
+            transform: `translateY(${(1 - titleSpring) * 12}px)`,
+          }}
+        >
+          <div
+            style={{
+              width: 36,
+              height: 4,
+              borderRadius: 2,
+              backgroundColor: THEME.colors.secondary,
+              flexShrink: 0,
+            }}
+          />
+          <h2
+            style={{
+              fontFamily: THEME.fonts.serif,
+              fontSize: 40,
+              fontWeight: 700,
+              lineHeight: 1.15,
+              color: THEME.colors.primary,
+              margin: 0,
+              textAlign: "center",
+            }}
+          >
+            {page.title}
+          </h2>
+          <div
+            style={{
+              width: 36,
+              height: 4,
+              borderRadius: 2,
+              backgroundColor: THEME.colors.secondary,
+              flexShrink: 0,
+            }}
+          />
+        </div>
+
+        {/* Illustration panoramique (0% recadrage) */}
+        <div
+          style={{
+            flex: 1,
+            minHeight: 0,
+            borderRadius: 18,
             overflow: "hidden",
             backgroundColor: THEME.colors.surfaceCard,
-            boxShadow: "0 14px 36px rgba(27, 35, 24, 0.10)",
+            boxShadow: "0 10px 28px rgba(27, 35, 24, 0.08)",
             border: `1px solid ${THEME.colors.border}`,
             display: "flex",
             alignItems: "center",
             justifyContent: "center",
+            padding: 12,
           }}
         >
           {page.image ? (
             <Img
               src={staticFile(page.image)}
               style={{
+                maxWidth: "100%",
+                maxHeight: "100%",
                 width: "100%",
                 height: "100%",
-                objectFit: "cover",
-                transform: `scale(${kenBurnsScale})`,
+                objectFit: "contain",
+                transform: `scale(${subtleScale})`,
               }}
             />
           ) : null}
         </div>
 
-        {/* Contenu texte */}
+        {/* Bandeau texte exact en bas */}
         <div
           style={{
-            flex: 1,
+            backgroundColor: THEME.colors.surfaceCard,
+            borderRadius: 16,
+            border: `1px solid ${THEME.colors.border}`,
+            borderLeft: `6px solid ${THEME.colors.secondary}`,
+            padding: "20px 36px",
+            boxShadow: "0 4px 16px rgba(27, 35, 24, 0.05)",
+            opacity: bodyOpacity,
             display: "flex",
             flexDirection: "column",
-            justifyContent: "center",
-            gap: 28,
+            gap: paragraphs.length > 4 ? 8 : 12,
           }}
         >
-          <h2
-            style={{
-              fontFamily: THEME.fonts.serif,
-              fontSize: 48,
-              fontWeight: 700,
-              lineHeight: 1.2,
-              color: THEME.colors.primary,
-              margin: 0,
-              opacity: titleSpring,
-              transform: `translateY(${(1 - titleSpring) * 18}px)`,
-            }}
-          >
-            {page.title}
-          </h2>
-
-          <div
-            style={{
-              width: 84,
-              height: 4,
-              borderRadius: 2,
-              backgroundColor: THEME.colors.secondary,
-            }}
-          />
-
-          <div
-            style={{
-              display: "flex",
-              flexDirection: "column",
-              gap: 18,
-              opacity: bodyOpacity,
-            }}
-          >
-            {paragraphs.map((p, idx) => (
-              <p
-                key={idx}
-                style={{
-                  fontSize: paragraphs.length > 5 ? 25 : 29,
-                  lineHeight: 1.55,
-                  color: THEME.colors.ink,
-                  margin: 0,
-                  fontWeight: 500,
-                }}
-              >
-                {p}
-              </p>
-            ))}
-          </div>
+          {paragraphs.map((p, idx) => (
+            <p
+              key={idx}
+              style={{
+                fontSize: textFontSize,
+                lineHeight: 1.42,
+                color: THEME.colors.ink,
+                margin: 0,
+                fontWeight: 500,
+              }}
+            >
+              {p}
+            </p>
+          ))}
         </div>
       </div>
 
