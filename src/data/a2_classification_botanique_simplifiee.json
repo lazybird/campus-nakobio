@@ -36,7 +36,7 @@
         "flags": [
           "image_review"
         ],
-        "comment": "Ta proposition de texte est valide-\npour l`image il vaut mieux remplacer le stomates par des concombre ou des courges.\n\nAstrid : c'est mieux ?\nJahwezi:\noui cest bon"
+        "comment": "Ta proposition de texte est valide-\npour l`image il vaut mieux remplacer le stomates par des concombre ou des courges.\n\nAstrid : c'est mieux ?\nJahwezi: Mince- il vaut mieux prendre des concombre a la place des courge (puisque dans courge il y a des especes differentes - avec les concombre ca sera plus net)"
       }
     },
     {
@@ -60,7 +60,7 @@
         "flags": [
           "image_review"
         ],
-        "comment": "Astrid : est ce que l'image est bien ?"
+        "comment": "Astrid : est ce que l'image est bien ?\nJahwezi: yes - super"
       }
     },
     {
@@ -98,7 +98,7 @@
         "flags": [
           "image_review"
         ],
-        "comment": "yes- valide\n\nles planches sont magnifiques- mais la fleur n´est pas la fleur dùn fabacae typique - il vaut mieux juste reprendre une de fleurs de haricot pas decoupe comme en haut\n\nAstrid : c'est mieux ?"
+        "comment": "les planches sont magnifiques- mais la fleur n´est pas la fleur dùn fabacae typique - il vaut mieux juste reprendre une de fleurs de haricot pas decoupe comme en haut\n\nAstrid : c'est mieux ?\nJahwezi: tu veux bien mettre une fleurs vraiment classique ferme stp- je trouve cest du au coupage de la fleurs que ca ne fait pas reconnaitre la forme de fleurs classique des haricot"
       }
     },
     {
@@ -137,8 +137,10 @@
       "illustration_description": "Tableau récapitulatif ultra-visuel avec deux colonnes :\n- Colonne de gauche (vert ✅) : \"Peuvent être voisins sans risque\" (ex : Carotte + Tomate + Melon).\n- Colonne de droite (rouge ⚠️) : \"Danger de croisement / Isoler\" (ex : Piment doux + Piment fort / Maïs blanc + Maïs jaune).",
       "image": "uploads/tableau-m-mo-_-qui-se-croise-avec-qui-__v02-1796317808484.png",
       "editorial": {
-        "flags": [],
-        "comment": ""
+        "flags": [
+          "text_review"
+        ],
+        "comment": "jahwezi: cèst l`invers: les poivrons et piments se croisent facilement- le mais se croisent a 100 pourcent avec le vent"
       }
     },
     {
