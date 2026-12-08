@@ -24,7 +24,13 @@
       "title": "La poussière dorée et le bébé graine",
       "text": "Pour fabriquer une graine vivante, deux éléments indispensables doivent se rencontrer :\n1. Une fine poussière dorée : c'est le **pollen** produit par la partie mâle de la fleur.\n2. Un œuf minuscule caché au cœur de la fleur : c'est l'**ovule** dans la partie femelle.\nQuand le pollen touche la partie femelle, l'ovule est fécondé et commence à grandir !",
       "illustration_description": "Dessin schématique épuré et poétique :\n- Grains de pollen dorés tombant comme des paillettes lumineuses sur l'entrée de la fleur femelle.\n- Au fond de la fleur, plusieurs petits ovales blancs qui s'illuminent en vert : les futures graines.",
-      "image": "assets/images/a4_la_pollinisation/page_02.jpg"
+      "image": "assets/images/a4_la_pollinisation/page_02.jpg",
+      "editorial": {
+        "flags": [
+          "image_review"
+        ],
+        "comment": "image:\nle decor en arrier plan est superflux et on dirait que la fleurs est plante directement dans la terre- la fleurs uniquement suffist- peut etre rendre plus en evidence le pollen jaune or.\nTexte: \nvalide"
+      }
     },
     {
       "page_number": 3,
