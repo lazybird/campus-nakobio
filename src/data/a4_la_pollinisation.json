@@ -163,7 +163,13 @@
       "title": "Quand et comment intervenir ?",
       "text": "Quand vous comprenez comment la plante est pollinisée, vous savez quoi faire :\n- Plante fidèle (autogame) : vous pouvez cultiver plusieurs variétés avec un simple espacement.\n- Plante voyageuse par le vent (maïs) : séparez les variétés par de longues distances ou des haies brise-vent.\n- Plante voyageuse par insectes (courges) : isolez ou protégez les fleurs avant leur ouverture !",
       "illustration_description": "Trois pictogrammes d'action :\n1. Petite haie protectrice entre deux planches.\n2. Grande distance dans le champ.\n3. Petit sachet en tulle fin protégeant une fleur de courge.",
-      "image": "assets/images/a4_la_pollinisation/page_14.jpg"
+      "image": "assets/images/a4_la_pollinisation/page_14.jpg",
+      "editorial": {
+        "flags": [
+          "text_review"
+        ],
+        "comment": "Texte:\nQuand vous comprenez comment la plante est pollinisée, vous savez quoi faire :\n\nPlante fidèle (autogame comme les haricots) : vous pouvez cultiver plusieurs variétés avec un simple espacement.\nPlante pollinise par le vent (maïs, millets) : séparez les variétés par de longues distances ou des barriere naturelle comme des foret.\nPlante pollinise par des insectes (courges, concombres...) : isolez ou protégez les fleurs avant leur ouverture !"
+      }
     },
     {
       "page_number": 15,
