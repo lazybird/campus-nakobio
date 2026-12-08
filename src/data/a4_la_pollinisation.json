@@ -10,7 +10,14 @@
       "title": "Le grand mystère de la fleur",
       "text": "Sans fleur, pas de fruit. Sans fruit, pas de graine !\nPour devenir un bon producteur de semences, vous devez comprendre comment les plantes font des bébés.\nDans ce module, nous allons regarder de tout près ce qui se passe à l'intérieur des fleurs au soleil levant.",
       "illustration_description": "Plan rapproché : une belle fleur jaune de courge baignée par les premiers rayons du soleil matinal, couverte de rosée, avec une abeille entrant à l'intérieur.",
-      "image": "assets/images/a4_la_pollinisation/page_01.jpg"
+      "image": "assets/images/a4_la_pollinisation/page_01.jpg",
+      "editorial": {
+        "flags": [
+          "text_review",
+          "image_review"
+        ],
+        "comment": "Sans fleur, pas de fruit. Sans fruit, pas de graine !\n\nTexte:\nPour devenir un bon producteur de semences, vous devez comprendre comment les plantes \"se reproduissent\" ( en lieu de: font des bébés.)\nimage:\nenlever les outils (pele et autre)"
+      }
     },
     {
       "page_number": 2,
