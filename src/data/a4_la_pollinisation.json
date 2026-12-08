@@ -177,21 +177,40 @@
       "title": "Respecter et choyer les insectes du jardin",
       "text": "Les insectes pollinisateurs sont indispensables pour obtenir des graines abondantes et bien formées.\nSi vous pulvérisez des insecticides chimiques sur vos parcelles, vous tuez vos précieux ouvriers !\nSemez des bandes de fleurs mélangées et offrez un point d'eau à l'ombre pour attirer les abeilles.",
       "illustration_description": "Une coupelle d'eau peu profonde avec des cailloux pour que les abeilles boivent sans se noyer, posée au milieu d'une bande de basilic et de cosmos fleuris.\nPanneau \"Zéro pesticide chimique ✅\".",
-      "image": "assets/images/a4_la_pollinisation/page_15.jpg"
+      "image": "assets/images/a4_la_pollinisation/page_15.jpg",
+      "editorial": {
+        "flags": [
+          "image_review"
+        ],
+        "comment": "arriere plan - \nmicroferm style nakobio- avec planche permantes paille\n(encore une fois le plants sur l image actuelle nexiste pas peut etre lui dire explicitement : planche avec: tomates, Salade, courge,...).\npartie devant - est bon - mais on enleve le panneau"
+      }
     },
     {
       "page_number": 16,
       "title": "Résumé des modes de fécondation",
       "text": "À mémoriser facilement :\n- **Haricots, niébés, pois** : Fleurs fermées, très fidèles, faciles pour débuter ✅.\n- **Tomates, piments** : Fidèles en théorie, mais prudence sous forte chaleur ⚠️.\n- **Choux, oignons, maïs, courges** : Voyageurs passionnés, demandent de la distance ou des protections ⚠️ !",
       "illustration_description": "Tableau récapitulatif coloré avec les dessins des légumes classés en 3 niveaux de difficulté de pollinisation (Vert = Très facile / Orange = Surveillance chaleur / Rouge = Précautions indispensables).",
-      "image": "assets/images/a4_la_pollinisation/page_16.jpg"
+      "image": "assets/images/a4_la_pollinisation/page_16.jpg",
+      "editorial": {
+        "flags": [
+          "text_review",
+          "image_review"
+        ],
+        "comment": "text:\ntritre: Résumé des modes de pollinisation\n\nÀ mémoriser facilement :\n\nHaricots, arachides, niébés, pois : Fleurs fermées, très fidèles, faciles pour débuter ✅.\nTomates, piments, poivrons, aubergines : Fidèles en théorie, mais prudence sous forte chaleur ⚠️.\nChoux, oignons, maïs, courges, gombos : Voyageurs passionnés, demandent de la distance ou des protections ⚠️ !\n\nImage:\n1 ligne: rajouter une plante d´arachides\n2 ligne: rajouter une plante de poirvon carre et d`une aubergine (a la place d`un piment et d`une de tomates)\n3 ligne: une plant de:  courge, mais, gombo, ognion\n\nattention l`image du choux en fleurs nest pas juste- on as deja eu ca- la tige des fleurs nest pas centre."
+      }
     },
     {
       "page_number": 17,
       "title": "Félicitations ! Vous comprenez le secret de la floraison",
       "text": "Bravo ! Vous avez percé le secret intime des fleurs de votre jardin :\n✅ Vous reconnaissez les étamines à pollen et le pistil récepteur\n✅ Vous savez que la chaleur du soleil augmente les croisements\n✅ Vous distinguez les plantes faciles des plantes voyageuses\nProchain module : comment sélectionner les meilleures plantes porte-graines sur votre parcelle !",
       "illustration_description": "Le maraîcher regarde une belle fleur épanouie avec un grand sourire d'admiration.\nAutour de lui flottent des coches vertes ✅ et une médaille symbolique d'observateur de la nature.",
-      "image": "assets/images/a4_la_pollinisation/page_17.jpg"
+      "image": "assets/images/a4_la_pollinisation/page_17.jpg",
+      "editorial": {
+        "flags": [
+          "text_review"
+        ],
+        "comment": "texte:\nTitre: Feclicoitations! Vous comprenez la pollinisation des fleurs de legume et de cereale\n\nBravo ! Vous avez percé le secret intime des fleurs de votre jardin :\n\n✅ Vous reconnaissez les étamines à pollen et le pistil récepteur\n\n✅ Vous savez que la chaleur du soleil augmente les risques de croisements\n\n✅ Vous distinguez les plantes autogame des plantes allogames\n\nProchain module : comment sélectionner les meilleures plantes porte-graines sur votre parcelle !"
+      }
     }
   ],
   "course_code": "S1.04",
