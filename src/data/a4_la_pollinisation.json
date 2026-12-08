@@ -86,7 +86,7 @@
     },
     {
       "page_number": 7,
-      "title": "Les fleurs voyageuses : l'allogamie",
+      "title": "Le pollen voyageur : l'allogamie",
       "text": "Chez d'autres plantes, le pollen de la fleur ne peut pas féconder son propre pistil.\nLa fleur exige le pollen d'une autre fleur ou d'un autre plant voisin !\nC'est ce qu'on appelle une plante **allogame** (comme le chou, l'oignon ou le maïs).\nLe pollen doit impérativement voyager d'un plant à l'autre.",
       "illustration_description": "Deux pieds de maïs voisins dans un champ : le panache supérieur (fleur mâle) libère un nuage de pollen qui vole dans l'air pour atterrir sur les soies (fleurs femelles) de l'épi du pied d'à côté.",
       "image": "assets/images/a4_la_pollinisation/page_07.jpg",
@@ -94,7 +94,7 @@
         "flags": [
           "text_review"
         ],
-        "comment": "Texte:\nTitre: \nLe pollen voyageurs des fleurs: les plants allogames"
+        "comment": "Texte:\nTitre: \nLe pollen voyageurs des fleurs: les plants allogames\n\nAstrid : je mettrai plutot \"le pollen voyageur : l'allogamie\""
       }
     },
     {
