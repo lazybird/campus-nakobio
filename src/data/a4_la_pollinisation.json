@@ -29,7 +29,7 @@
         "flags": [
           "image_review"
         ],
-        "comment": "image:\nle decor en arrier plan est superflux et on dirait que la fleurs est plante directement dans la terre- la fleurs uniquement suffist- peut etre rendre plus en evidence le pollen jaune or.\nTexte: \nvalide"
+        "comment": "image:\nle decor en arrier plan est superflux et on dirait que la fleurs est plante directement dans la terre- la fleurs uniquement suffit- peut etre rendre plus en evidence le pollen jaune or.\npuis on ne reconnais pas la fleurs qui est presente - ca serait mieux de prendre p.e. une fleurs de choux\nTexte: \nvalide"
       }
     },
     {
@@ -37,7 +37,13 @@
       "title": "Les organes mâles : les étamines",
       "text": "Regardez au cœur de la fleur :\nVous voyez ces petites tiges couronnées de têtes jaunes poudrées ?\nCe sont les **étamines**.\nCe sont les organes mâles de la plante qui fabriquent et libèrent le pollen au vent ou aux insectes.",
       "illustration_description": "Zoom pédagogique sur une étamine :\n- Tige fine (\"le filet\")\n- Tête bombée recouverte d'un tapis de poudre jaune (\"l'anthère avec le pollen\")\nAnnotation simple : \"Partie mâle (fabrique le pollen)\".",
-      "image": "assets/images/a4_la_pollinisation/page_03.jpg"
+      "image": "assets/images/a4_la_pollinisation/page_03.jpg",
+      "editorial": {
+        "flags": [
+          "image_review"
+        ],
+        "comment": "Image:\nle principe est bon - just il faut remplacer par une fleurs de legumes comme le choux"
+      }
     },
     {
       "page_number": 4,
@@ -49,7 +55,7 @@
         "flags": [
           "image_review"
         ],
-        "comment": "Image:\nplutot reprendre l`image des etamines et mettre dans le caree le pistile - ou bien avec une loupe."
+        "comment": "Image:\nplutot reprendre l`image des etamines et mettre dans le caree le pistile - ou bien avec une loupe.\npuis bien evidement ici aussi plutot prendre une fleur de choux"
       }
     },
     {
@@ -57,14 +63,26 @@
       "title": "Les fleurs \"deux-en-un\" (hermaphrodites)",
       "text": "La plupart des légumes ont des fleurs qui portent à la fois l'organe mâle et l'organe femelle sous les mêmes pétales.\nC'est ce qu'on appelle des fleurs **hermaphrodites**.\nC'est le cas de la tomate, de l'aubergine, du piment, du haricot et de la laitue.",
       "illustration_description": "Coupe transversale d'une fleur d'aubergine :\n- Au milieu : le pistil vert (femelle)\n- Tout autour en cercle protecteur : les étamines jaunes dressées (mâles).\nMention : \"Mâle et femelle réunis dans la même fleur ✅\".",
-      "image": "assets/images/a4_la_pollinisation/page_05.jpg"
+      "image": "assets/images/a4_la_pollinisation/page_05.jpg",
+      "editorial": {
+        "flags": [
+          "image_review"
+        ],
+        "comment": "Image: \ntres bien - juste changer la couleurs du fruit en violet"
+      }
     },
     {
       "page_number": 6,
       "title": "Les fleurs fidèles : l'autogamie",
       "text": "Chez certaines fleurs à deux organes, le pollen tombe tout seul sur son propre pistil sans sortir de la fleur.\nLa fleur se féconde elle-même !\nC'est ce qu'on appelle une plante **autogame** (comme le haricot, le pois ou la laitue).\nCes plantes sont faciles à multiplier car elles se croisent très peu avec les voisines.",
       "illustration_description": "Gros plan d'une fleur de haricot : les étamines secouent leur pollen directement sur le pistil à l'intérieur des pétales fermés.\nPicto cadenas : \"Fécondation fermée et protégée ✅\".",
-      "image": "assets/images/a4_la_pollinisation/page_06.jpg"
+      "image": "assets/images/a4_la_pollinisation/page_06.jpg",
+      "editorial": {
+        "flags": [
+          "text_review"
+        ],
+        "comment": "Texte: \nrajouter les tomates dans le listing\nimage:\nca ne resemble pas a une plant de haricots- changer la plante- et pour etre sur que ca soit reconnaissable- ajouter les fruits"
+      }
     },
     {
       "page_number": 7,
