@@ -11,7 +11,7 @@ Ce skill documente la recette standard pour transformer n'importe quel cours JSO
 
 1. **Single Source of Truth** : le fichier JSON du cours (`src/data/<id>.json`) est la source unique. Le texte affiché à l'écran et le texte lu par la voix off sont **strictement identiques**. Si une formulation ne sonne pas naturelle à l'oral, on corrige le JSON source.
 2. **Double voix ElevenLabs v4 (via OpenRouter `POST https://openrouter.ai/api/v1/audio/speech`)** :
-   - **Voix Titres (Femme)** : `Alice` (`Xb7hH8MSUJpSbSDYk0k2`) — validée, articulée et sans accent.
+   - **Voix Titres (Femme)** : `Mimi` (`Y54PWsHC8udAjARe8URQ`) — validée, native français de France, naturelle et sans accent.
    - **Voix Narration (Homme)** : `George` (`JBFqnCBsd6RMkjVDRZzb`) — validé, chaleureux et sans accent.
    - Modèle par défaut : `elevenlabs/eleven-v4` (~80 \$ / M caractères ≈ 0,85 \$ / cours).
    - Mode prototype gratuit : `--provider edge` (Microsoft Edge Neural TTS, 0 \$).
