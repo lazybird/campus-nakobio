@@ -122,10 +122,8 @@
       "illustration_description": "Gros plan magnifique sur une abeille couverte de grains de pollen jaunes sur ses pattes et son ventre velu, passant d'une fleur d'oignon à une autre.\nMention : \"Les meilleurs alliés du jardinier semencier !\".",
       "image": "assets/images/a4_la_pollinisation/page_10.jpg",
       "editorial": {
-        "flags": [
-          "text_review"
-        ],
-        "comment": "Text:\nenlever les \"petits coléoptères\"\n\nEn butinant de fleur en fleur, ils assurent la reproduction de vos courges, \"concombre\" (en lieu de \"piments\" ) et oignons !"
+        "flags": [],
+        "comment": ""
       }
     },
     {
@@ -145,15 +143,14 @@
     {
       "page_number": 13,
       "title": "Observer l'activité au lever du soleil",
-      "text": "Pour savoir comment se comportent vos plantes :\nFaites un tour au jardin au lever du soleil (entre 6h et 8h du matin).\nRegardez quelles fleurs sont grandes ouvertes.\nObservez quels insectes visitent vos parcelles et de quelle fleur vers quelle fleur ils volent !",
+      "text": "<p>Pour savoir comment se comportent vos plantes :</p><p>Faites un tour au jardin au lever du soleil (entre 6h et 8h du matin) et au coucher du soleil.</p><p>Regardez quelles fleurs sont grandes ouvertes.</p><p>Observez quels insectes visitent vos parcelles et de quelle fleur vers quelle fleur ils volent !</p>",
       "illustration_description": "Le paysan accroupi dans la douce lumière du matin, observant avec attention et bienveillance les allées et venues des abeilles entre ses rangées de cultures.",
       "image": "assets/images/a4_la_pollinisation/page_13.jpg",
       "editorial": {
         "flags": [
-          "text_review",
           "image_review"
         ],
-        "comment": "texte:\ntitre- rajouter aussi - le choucher de soleil\nimage:\non ne reconnais pas le plants de la planche du millieu- peut etre remplacer par les tomates.\nne pas oublier - le planches et paillage nakobio"
+        "comment": "image:\non ne reconnais pas le plants de la planche du millieu- peut etre remplacer par les tomates.\nne pas oublier - le planches et paillage nakobio"
       }
     },
     {
