@@ -122,10 +122,8 @@
       "illustration_description": "Gros plan magnifique sur une abeille couverte de grains de pollen jaunes sur ses pattes et son ventre velu, passant d'une fleur d'oignon à une autre.\nMention : \"Les meilleurs alliés du jardinier semencier !\".",
       "image": "assets/images/a4_la_pollinisation/page_10.jpg",
       "editorial": {
-        "flags": [
-          "text_review"
-        ],
-        "comment": "Text:\nenlever les \"petits coléoptères\"\n\nEn butinant de fleur en fleur, ils assurent la reproduction de vos courges, \"concombre\" (en lieu de \"piments\" ) et oignons !"
+        "flags": [],
+        "comment": ""
       }
     },
     {
