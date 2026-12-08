@@ -44,7 +44,13 @@
       "title": "L'organe femelle : le pistil",
       "text": "Au centre exact de la fleur se dresse une tige souvent plus épaisse, avec une tête collante ou gluante.\nC'est le **pistil**.\nC'est l'organe femelle : sa tête collante attrape le pollen, qui descend ensuite jusqu'à la base pour féconder les graines dans l'ovaire.",
       "illustration_description": "Zoom pédagogique sur le pistil :\n- Tête supérieure collante (\"le stigmate\") recevant un grain de pollen\n- Tube conducteur\n- Base renflée (\"l'ovaire\") contenant les futurs pépins ou graines.",
-      "image": "assets/images/a4_la_pollinisation/page_04.jpg"
+      "image": "assets/images/a4_la_pollinisation/page_04.jpg",
+      "editorial": {
+        "flags": [
+          "image_review"
+        ],
+        "comment": "Image:\nplutot reprendre l`image des etamines et mettre dans le caree le pistile - ou bien avec une loupe."
+      }
     },
     {
       "page_number": 5,
