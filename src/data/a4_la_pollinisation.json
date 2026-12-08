@@ -125,10 +125,9 @@
       "image": "assets/images/a4_la_pollinisation/page_10.jpg",
       "editorial": {
         "flags": [
-          "text_review",
-          "image_review"
+          "text_review"
         ],
-        "comment": "Text:\nEn butinant de fleur en fleur, ils assurent la reproduction de vos courges, \"concombre\" (en lieu de \"piments\" ) et oignons !\nimage :\najouter un coleopotere"
+        "comment": "Text:\nenlever les \"petits coléoptères\"\n\nEn butinant de fleur en fleur, ils assurent la reproduction de vos courges, \"concombre\" (en lieu de \"piments\" ) et oignons !"
       }
     },
     {
@@ -150,7 +149,14 @@
       "title": "Observer l'activité au lever du soleil",
       "text": "Pour savoir comment se comportent vos plantes :\nFaites un tour au jardin au lever du soleil (entre 6h et 8h du matin).\nRegardez quelles fleurs sont grandes ouvertes.\nObservez quels insectes visitent vos parcelles et de quelle fleur vers quelle fleur ils volent !",
       "illustration_description": "Le paysan accroupi dans la douce lumière du matin, observant avec attention et bienveillance les allées et venues des abeilles entre ses rangées de cultures.",
-      "image": "assets/images/a4_la_pollinisation/page_13.jpg"
+      "image": "assets/images/a4_la_pollinisation/page_13.jpg",
+      "editorial": {
+        "flags": [
+          "text_review",
+          "image_review"
+        ],
+        "comment": "texte:\ntitre- rajouter aussi - le choucher de soleil\nimage:\non ne reconnais pas le plants de la planche du millieu- peut etre remplacer par les tomates.\nne pas oublier - le planches et paillage nakobio"
+      }
     },
     {
       "page_number": 14,
