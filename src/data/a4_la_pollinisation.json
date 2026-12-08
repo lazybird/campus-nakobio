@@ -107,14 +107,12 @@
     {
       "page_number": 9,
       "title": "Les deux grands facteurs du voyage : le vent",
-      "text": "Comment voyage le pollen voyageur ?\nPremier grand facteur : le **vent**.\nLes plantes comme le maïs, le sorgho ou l'épinard ont un pollen très léger et invisible qui vole sur des centaines de mètres.\nSi votre voisin cultive un maïs différent à 200 mètres, le vent mélangera vos graines !",
+      "text": "<p>Comment voyage le pollen voyageur ?</p><p>Premier grand facteur : le <strong>vent</strong>.</p><p>Les plantes comme le maïs, le sorgho ou l'épinard ont un pollen très léger et invisible qui vole sur des centaines de mètres.</p><p>Si votre voisin cultive un maïs différent à 200 mètres ou même plus, le vent mélangera les deux variétés !</p>",
       "illustration_description": "Un champ de maïs ondulant sous une brise soutenue : une brume dorée de pollen s'envole en vague au-dessus des cultures vers une parcelle voisine.\nIndication : \"Le vent porte le pollen à plus de 200 mètres ⚠️\".",
       "image": "assets/images/a4_la_pollinisation/page_09.jpg",
       "editorial": {
-        "flags": [
-          "text_review"
-        ],
-        "comment": "texte:\nSi votre voisin cultive un maïs différent à 200 mètres,\" et meme plus\", le vent mélangera les \"deux varientes\"."
+        "flags": [],
+        "comment": ""
       }
     },
     {
