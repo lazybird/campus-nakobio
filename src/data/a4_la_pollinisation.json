@@ -8,7 +8,7 @@
     {
       "page_number": 1,
       "title": "Le grand mystère de la fleur",
-      "text": "Sans fleur, pas de fruit. Sans fruit, pas de graine !\nPour devenir un bon producteur de semences, vous devez comprendre comment les plantes font des bébés.\nDans ce module, nous allons regarder de tout près ce qui se passe à l'intérieur des fleurs au soleil levant.",
+      "text": "<p>Sans fleur, pas de fruit. Sans fruit, pas de graine !</p><p>Pour devenir un bon producteur de semences, vous devez comprendre comment les plantes se reproduisent.</p><p>Dans ce module, nous allons regarder de tout près ce qui se passe à l'intérieur des fleurs au soleil levant.</p>",
       "illustration_description": "Plan rapproché : une belle fleur jaune de courge baignée par les premiers rayons du soleil matinal, couverte de rosée, avec une abeille entrant à l'intérieur.",
       "image": "assets/images/a4_la_pollinisation/page_01.jpg",
       "editorial": {
@@ -16,7 +16,7 @@
           "text_review",
           "image_review"
         ],
-        "comment": "Sans fleur, pas de fruit. Sans fruit, pas de graine !\n\nTexte:\nPour devenir un bon producteur de semences, vous devez comprendre comment les plantes \"se reproduissent\" ( en lieu de: font des bébés.)\nimage:\nenlever les outils (pele et autre)"
+        "comment": "Sans fleur, pas de fruit. Sans fruit, pas de graine !\n\nTexte:\nPour devenir un bon producteur de semences, vous devez comprendre comment les plantes \"se reproduissent\" ( en lieu de: font des bébés.)\nimage:\nenlever les outils (pele et autre)\n\nAstrid : je propose aussi de modifier le texte pour supprimer \"au soleil levant\" car ça n'a rien à faire ici."
       }
     },
     {
@@ -68,20 +68,20 @@
         "flags": [
           "image_review"
         ],
-        "comment": "Image: \ntres bien - juste changer la couleurs du fruit en violet"
+        "comment": "Image: \ntres bien - juste changer la couleurs du fruit en violet\n\nAstrid : et revoir le nombre d'étamines car là j'ai l'impression qu'il y en a trop"
       }
     },
     {
       "page_number": 6,
       "title": "Les fleurs fidèles : l'autogamie",
-      "text": "Chez certaines fleurs à deux organes, le pollen tombe tout seul sur son propre pistil sans sortir de la fleur.\nLa fleur se féconde elle-même !\nC'est ce qu'on appelle une plante **autogame** (comme le haricot, le pois ou la laitue).\nCes plantes sont faciles à multiplier car elles se croisent très peu avec les voisines.",
+      "text": "<p>Chez certaines fleurs à deux organes, le pollen tombe tout seul sur son propre pistil sans sortir de la fleur.</p><p>La fleur se féconde elle-même !</p><p>C'est ce qu'on appelle une plante <strong>autogame</strong> (comme la tomate, le haricot, le pois ou la laitue).</p><p>Ces plantes sont faciles à multiplier car elles se croisent très peu avec les voisines.</p>",
       "illustration_description": "Gros plan d'une fleur de haricot : les étamines secouent leur pollen directement sur le pistil à l'intérieur des pétales fermés.\nPicto cadenas : \"Fécondation fermée et protégée ✅\".",
       "image": "assets/images/a4_la_pollinisation/page_06.jpg",
       "editorial": {
         "flags": [
-          "text_review"
+          "image_review"
         ],
-        "comment": "Texte: \nrajouter les tomates dans le listing\nimage:\nca ne resemble pas a une plant de haricots- changer la plante- et pour etre sur que ca soit reconnaissable- ajouter les fruits"
+        "comment": "image:\nca ne resemble pas a une plant de haricots- changer la plante- et pour etre sur que ca soit reconnaissable- ajouter les fruits"
       }
     },
     {
