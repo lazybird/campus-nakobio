@@ -1,0 +1,154 @@
+{
+  "id": "leau_et_les_plantes",
+  "title": "Water and plants",
+  "category": "Foundations & Soil",
+  "summary": "How water moves through the plant, how to spot signs of thirst or waterlogging, and how to optimize irrigation to conserve moisture in hot climates.",
+  "total_pages": 19,
+  "cover_image": "assets/images/maraichage/leau_et_les_plantes/page_01.jpg",
+  "pages": [
+    {
+      "page_number": 1,
+      "title": "Module overview: water and plants",
+      "text": "This module helps you understand how **water** enters, moves through and leaves the plant.\n\nIt also teaches you how to optimize the **irrigation** of your crops, how to tell whether a plant has too much or too little water, and how to keep moisture in the soil using simple techniques.",
+      "illustration_description": "Illustration pédagogique pour Présentation du module : l’eau et les plantes",
+      "image": "assets/images/maraichage/leau_et_les_plantes/page_01.jpg"
+    },
+    {
+      "page_number": 2,
+      "title": "Water and plants",
+      "text": "Discover the vital role of **water** in crop nutrition and good practices for preserving soil moisture.",
+      "illustration_description": "Illustration pédagogique pour L’eau et les plantes",
+      "image": "assets/images/maraichage/leau_et_les_plantes/page_02.jpg"
+    },
+    {
+      "page_number": 3,
+      "title": "How does water move through the plant?",
+      "text": "Let's follow the path of **water**, from the roots to the leaves, to understand how the plant feeds itself and regulates its temperature.",
+      "illustration_description": "Illustration pédagogique pour Comment l’eau circule dans la plante ?",
+      "image": "assets/images/maraichage/leau_et_les_plantes/page_03.jpg"
+    },
+    {
+      "page_number": 4,
+      "title": "Transport of mineral elements and trace elements",
+      "text": "Water helps carry the **mineral elements** present in the soil, such as **nitrogen (N)**, **phosphorus (P)**, **potassium (K)**, **calcium (Ca)**, **magnesium (Mg)** and **iron (Fe)**.\n\nWater also carries **trace elements** such as boron, zinc and others. These elements play an essential role in **photosynthesis** and other vital functions of the plant.",
+      "illustration_description": "Illustration pédagogique pour Le transport des éléments minéraux et oligo-éléments",
+      "image": "assets/images/maraichage/leau_et_les_plantes/page_04.jpg"
+    },
+    {
+      "page_number": 5,
+      "title": "Evapotranspiration and water movement",
+      "text": "Water enters the plant through the **roots**. It carries with it the mineral elements present in the soil and rises to the leaves through very fine tubes called **xylem vessels**.\n\nThis movement is made possible by a key phenomenon: **evapotranspiration**. Evapotranspiration is the loss of water:\n\n- through the leaves, via tiny openings called **stomata** (this is called **transpiration**);\n- and from the soil, in the form of **evaporation**.\n\nWhen water escapes through the stomata, it creates a suction effect, like a pump. The plant then draws water up from the roots to compensate for this loss: this is what makes water circulate throughout the whole plant.",
+      "illustration_description": "Illustration pédagogique pour L’évapotranspiration et la circulation de l’eau",
+      "image": "assets/images/maraichage/leau_et_les_plantes/page_05.jpg"
+    },
+    {
+      "page_number": 6,
+      "title": "Root pressure and capillarity",
+      "text": "Other phenomena support this pumping movement:\n\n- **Root pressure**: it pushes water upward.\n- **Capillarity**: it allows water to climb up through the xylem.\n\nThis system is essential for the plant to transport the water and nutrients it needs.",
+      "illustration_description": "Illustration pédagogique pour Pression racinaire et capillarité",
+      "image": "assets/images/maraichage/leau_et_les_plantes/page_06.jpg"
+    },
+    {
+      "page_number": 7,
+      "title": "The risk of dehydration",
+      "text": "⚠️ **Warning**: if **evapotranspiration** becomes too strong (in case of heat, wind or drought), the plant can lose too much water… and become **dehydrated**.",
+      "illustration_description": "Illustration pédagogique pour Le risque de déshydratation",
+      "image": "assets/images/maraichage/leau_et_les_plantes/page_07.jpg"
+    },
+    {
+      "page_number": 8,
+      "title": "The plant's leaf is like our skin",
+      "text": "In the end, a plant's leaf is a bit like our skin:\n\n- It breathes through tiny invisible openings, like the pores of the skin.\n- It lets water out, like sweat. If the air is too dry or hot, it loses too much water, just as we do when we sweat a lot.\n- If we are too hot or haven't drunk enough, we become tired: it's the same for the plant!",
+      "illustration_description": "Illustration pédagogique pour La feuille de la plante, comme notre peau",
+      "image": "assets/images/maraichage/leau_et_les_plantes/page_08.jpg"
+    },
+    {
+      "page_number": 9,
+      "title": "Protecting the leaf from stress",
+      "text": "And like our skin, the leaf needs to be protected from:\n\n- **scorching sun**;\n- **wind**;\n- **lack of water**.",
+      "illustration_description": "Illustration pédagogique pour Protéger la feuille des agressions",
+      "image": "assets/images/maraichage/leau_et_les_plantes/page_09.jpg"
+    },
+    {
+      "page_number": 10,
+      "title": "What influences water needs?",
+      "text": "Not all crops have the same water needs: let's look at the **five factors** that change the amount of water required.",
+      "illustration_description": "Illustration pédagogique pour Qu’est-ce qui influence les besoins en eau ?",
+      "image": "assets/images/maraichage/leau_et_les_plantes/page_10.jpg"
+    },
+    {
+      "page_number": 11,
+      "title": "Factors that determine water needs",
+      "text": "Water needs depend on:\n\n- **The crop**: some plants need more water than others.\n- **The growth stage**: a young seedling needs more water.\n- **The soil**: clay soil holds water while sandy soil lets it drain away.\n- **The weather**: temperature, wind, air humidity.\n- **The presence of mulch**, compost and charcoal in the soil.",
+      "illustration_description": "Illustration pédagogique pour Les facteurs qui déterminent les besoins en eau",
+      "image": "assets/images/maraichage/leau_et_les_plantes/page_11.jpg"
+    },
+    {
+      "page_number": 12,
+      "title": "How to spot signs of water stress?",
+      "text": "Learn to observe your plants and your soil to quickly tell a **lack of water** from an **excess of water**.",
+      "illustration_description": "Illustration pédagogique pour Comment repérer les signes de stress hydrique ?",
+      "image": "assets/images/maraichage/leau_et_les_plantes/page_12.jpg"
+    },
+    {
+      "page_number": 13,
+      "title": "Too little or too much water: signs to look for",
+      "text": "**If the plant lacks water:**\n\n- Soil is dry at depth.\n- Leaves are limp, droopy, falling or yellowing.\n- Slow growth.\n\n**If the plant has too much water:**\n\n- Leaves wilt even though the soil is wet.\n- Unpleasant smell: **rotting or suffocated roots**.\n- Fungi or suspicious spots.",
+      "illustration_description": "Illustration pédagogique pour Manque d’eau ou excès d’eau : les signes à observer",
+      "image": "assets/images/maraichage/leau_et_les_plantes/page_13.jpg"
+    },
+    {
+      "page_number": 14,
+      "title": "How to water well and keep water in the soil?",
+      "text": "Let's look at the essential practices to **optimize irrigation** and limit water waste on your growing beds.",
+      "illustration_description": "Illustration pédagogique pour Comment bien arroser et garder l’eau dans le sol ?",
+      "image": "assets/images/maraichage/leau_et_les_plantes/page_14.jpg"
+    },
+    {
+      "page_number": 15,
+      "title": "Good watering practices",
+      "text": "- **Water in the morning or evening**, never in full sun.\n- **Apply mulch** to retain water: straw, dry leaves, husks.\n- **Use compost** to keep moisture in the soil.\n- **Water sufficiently** so that the soil is moist at depth, not just on the surface.",
+      "illustration_description": "Illustration pédagogique pour Les bonnes pratiques d’arrosage",
+      "image": "assets/images/maraichage/leau_et_les_plantes/page_15.jpg"
+    },
+    {
+      "page_number": 16,
+      "title": "Why add charcoal to the soil?",
+      "text": "Discover how **crushed charcoal (biochar)** helps retain water and strengthen soil fertility.",
+      "illustration_description": "Illustration pédagogique pour Pourquoi ajouter du charbon dans le sol ?",
+      "image": "assets/images/maraichage/leau_et_les_plantes/page_16.jpg"
+    },
+    {
+      "page_number": 17,
+      "title": "The benefits of biochar in the soil",
+      "text": "Crushed charcoal, known as **biochar**, is an excellent ally for:\n\n- **Retaining water**: charcoal works like a sponge, holding water and nutrients in its pores. It stores moisture, then releases it slowly when the soil is dry. It can hold up to **5 times its weight in water**.\n- **Feeding the soil (supporting soil life)**: charcoal serves as a refuge for beneficial micro-organisms, such as bacteria and fungi, which help plants feed and strengthen soil life.\n- **Strengthening crop resilience**: charcoal improves water retention and soil stability, which helps plants better withstand drought.",
+      "illustration_description": "Illustration pédagogique pour Les atouts du biochar dans le sol",
+      "image": "assets/images/maraichage/leau_et_les_plantes/page_17.jpg"
+    },
+    {
+      "page_number": 18,
+      "title": "How to use crushed charcoal?",
+      "text": "Use **fully cooled charcoal**, finely crushed, as powder or in small pieces of **1 to 10 mm**.\n\n- **If you are making your own compost**: you can add a little charcoal to each layer, alternating it with brown materials (leaves, straw…) and green materials (kitchen scraps, grass clippings…), or mix it in when turning the pile from one bay to the next (see module M3.3.2). Moisten if needed (charcoal is very absorbent) and let it mature.\n- **If you already have ready-to-use compost**: add crushed charcoal at a rate of **10 to 20% of the total volume**. For example, for 1 wheelbarrow of compost (80 L), add **8 to 16 L** of charcoal, or about **1 to 2 buckets**. Mix well for even distribution.",
+      "illustration_description": "Illustration pédagogique pour Comment utiliser le charbon de bois broyé ?",
+      "image": "assets/images/maraichage/leau_et_les_plantes/page_18.jpg"
+    },
+    {
+      "page_number": 19,
+      "title": "Conclusion: observe and support your crops",
+      "text": "**Water** is essential to plant life: it enters through the roots, travels to the leaves and exits through the stomata.\n\nUnderstanding this path helps you water better, at the right time and in the right amount. With a few simple practices — observing the plant, adapting irrigation, mulching the soil, enriching the compost — you can help your crops grow better, even in dry periods.",
+      "illustration_description": "Illustration pédagogique pour Conclusion : observer et accompagner vos cultures",
+      "image": "assets/images/maraichage/leau_et_les_plantes/page_19.jpg"
+    }
+  ],
+  "course_code": "M2.2",
+  "media": [
+    {
+      "id": "SxeW4aoAV3w",
+      "type": "youtube",
+      "url": "https://www.youtube.com/watch?v=SxeW4aoAV3w",
+      "title": "Discussion autour de l’arrosage des plantes en maraîchage",
+      "lang": "fr",
+      "category": "pratique"
+    }
+  ]
+}

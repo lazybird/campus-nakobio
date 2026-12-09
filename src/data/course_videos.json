@@ -1,6 +1,6 @@
 {
   "courses": {
-    "101_fondamentaux_maraichage_sol_vivant": [
+    "fondamentaux_maraichage_sol_vivant": [
       {
         "videoId": "qh5snmaCyTc",
         "url": "https://www.youtube.com/watch?v=qh5snmaCyTc",
@@ -107,7 +107,7 @@
         "lang": "bm"
       }
     ],
-    "201_sols_vivants": [
+    "sols_vivants": [
       {
         "videoId": "RL5X0Jrmc_g",
         "url": "https://www.youtube.com/watch?v=RL5X0Jrmc_g",
@@ -144,7 +144,7 @@
         "lang": "bm"
       }
     ],
-    "202_leau_et_les_plantes": [
+    "leau_et_les_plantes": [
       {
         "videoId": "1dAW57SB-JQ",
         "url": "https://www.youtube.com/watch?v=1dAW57SB-JQ",
@@ -167,7 +167,7 @@
         "lang": "fr"
       }
     ],
-    "301_realiser_les_planches_de_cultures": [
+    "realiser_les_planches_de_cultures": [
       {
         "videoId": "YETVSTz-ZDY",
         "url": "https://www.youtube.com/watch?v=YETVSTz-ZDY",
@@ -218,7 +218,7 @@
         "lang": "bm"
       }
     ],
-    "302_mettre_en_place_lirrigation": [
+    "mettre_en_place_lirrigation": [
       {
         "videoId": "7x9KjrGwkkY",
         "url": "https://www.youtube.com/watch?v=7x9KjrGwkkY",
@@ -241,7 +241,7 @@
         "lang": "fr"
       }
     ],
-    "302a_choisir_sa_technique_dirrigation": [
+    "choisir_sa_technique_dirrigation": [
       {
         "videoId": "KmIwW7rvCSY",
         "url": "https://www.youtube.com/watch?v=KmIwW7rvCSY",
@@ -278,7 +278,7 @@
         "lang": "bm"
       }
     ],
-    "303_realiser_un_compost": [
+    "realiser_un_compost": [
       {
         "videoId": "WNVb9-kzuFA",
         "url": "https://www.youtube.com/watch?v=WNVb9-kzuFA",
@@ -322,7 +322,7 @@
         "lang": "bm"
       }
     ],
-    "303a_construction_de_la_compostiere": [
+    "construction_de_la_compostiere": [
       {
         "videoId": "b49PtNqYeQE",
         "url": "https://www.youtube.com/watch?v=b49PtNqYeQE",
@@ -338,7 +338,7 @@
         "lang": "en"
       }
     ],
-    "304_mettre_en_place_les_cultures": [
+    "mettre_en_place_les_cultures": [
       {
         "videoId": "ZZJXygerGSE",
         "url": "https://www.youtube.com/watch?v=ZZJXygerGSE",
@@ -361,7 +361,7 @@
         "lang": "bm"
       }
     ],
-    "304b_semis_directs_planche_permanente": [
+    "semis_directs_planche_permanente": [
       {
         "videoId": "YyO5tm62UJo",
         "url": "https://www.youtube.com/watch?v=YyO5tm62UJo",
@@ -398,7 +398,7 @@
         "lang": "fr"
       }
     ],
-    "304c_transplanter_les_jeunes_plants": [
+    "transplanter_les_jeunes_plants": [
       {
         "videoId": "BDsBaBWxZxc",
         "url": "https://www.youtube.com/watch?v=BDsBaBWxZxc",
@@ -414,7 +414,7 @@
         "lang": "en"
       }
     ],
-    "304d_reprise_plants_et_levee_semis": [
+    "reprise_plants_et_levee_semis": [
       {
         "videoId": "4_5hu5ZVZOY",
         "url": "https://www.youtube.com/watch?v=4_5hu5ZVZOY",
@@ -430,7 +430,7 @@
         "lang": "en"
       }
     ],
-    "305_produire_des_jeunes_plants": [
+    "produire_des_jeunes_plants": [
       {
         "videoId": "71LJlcXzkb4",
         "url": "https://www.youtube.com/watch?v=71LJlcXzkb4",
@@ -460,7 +460,7 @@
         "lang": "bm"
       }
     ],
-    "305b_mise_en_place_pepiniere_repiquage": [
+    "mise_en_place_pepiniere_repiquage": [
       {
         "videoId": "HRwCM7tBDas",
         "url": "https://www.youtube.com/watch?v=HRwCM7tBDas",
@@ -483,7 +483,7 @@
         "lang": "bm"
       }
     ],
-    "306_recolter_conserver_conditionner": [
+    "recolter_conserver_conditionner": [
       {
         "videoId": "INE31nI_iTI",
         "url": "https://www.youtube.com/watch?v=INE31nI_iTI",
@@ -506,7 +506,7 @@
         "lang": "fr"
       }
     ],
-    "401_proteger_la_sante_des_plantes": [
+    "proteger_la_sante_des_plantes": [
       {
         "videoId": "TMFZCWG1Y2w",
         "url": "https://www.youtube.com/watch?v=TMFZCWG1Y2w",
@@ -557,7 +557,7 @@
         "lang": "fr"
       }
     ],
-    "401a_fiche_bio_feuilles_de_neem": [
+    "fiche_bio_feuilles_de_neem": [
       {
         "videoId": "r10cxfHNWl4",
         "url": "https://www.youtube.com/watch?v=r10cxfHNWl4",
@@ -580,7 +580,7 @@
         "lang": "en"
       }
     ],
-    "401b_fiche_bio_extrait_fermente": [
+    "fiche_bio_extrait_fermente": [
       {
         "videoId": "B4hNvZKFbig",
         "url": "https://www.youtube.com/watch?v=B4hNvZKFbig",
@@ -603,7 +603,7 @@
         "lang": "en"
       }
     ],
-    "401c_fiche_bio_ail_cru_ecrase": [
+    "fiche_bio_ail_cru_ecrase": [
       {
         "videoId": "ZmsUXf0Y604",
         "url": "https://www.youtube.com/watch?v=ZmsUXf0Y604",
@@ -626,7 +626,7 @@
         "lang": "en"
       }
     ],
-    "402_planifier_les_cultures": [
+    "planifier_les_cultures": [
       {
         "videoId": "8A85h6IE_Lc",
         "url": "https://www.youtube.com/watch?v=8A85h6IE_Lc",
@@ -642,7 +642,7 @@
         "lang": "en"
       }
     ],
-    "403_design_dune_micro_ferme": [
+    "design_dune_micro_ferme": [
       {
         "videoId": "sml61Aesuh4",
         "url": "https://www.youtube.com/watch?v=sml61Aesuh4",
@@ -658,7 +658,7 @@
         "lang": "en"
       }
     ],
-    "a1_cest_quoi_une_graine": [
+    "cest_quoi_une_graine": [
       {
         "videoId": "g3WRtc8NcVw",
         "url": "https://www.youtube.com/watch?v=g3WRtc8NcVw",
@@ -688,7 +688,7 @@
         "lang": "fr"
       }
     ],
-    "a2_classification_botanique_simplifiee": [
+    "classification_botanique_simplifiee": [
       {
         "videoId": "c7rmw7ah5O4",
         "url": "https://www.youtube.com/watch?v=c7rmw7ah5O4",
@@ -697,7 +697,7 @@
         "lang": "fr"
       }
     ],
-    "a3_comment_choisir_ses_semences_de_depart": [
+    "comment_choisir_ses_semences_de_depart": [
       {
         "videoId": "9lggNuzqu-8",
         "url": "https://www.youtube.com/watch?v=9lggNuzqu-8",
@@ -748,7 +748,7 @@
         "lang": "fr"
       }
     ],
-    "a4_la_pollinisation": [
+    "la_pollinisation": [
       {
         "videoId": "Saq8oF1nMYQ",
         "url": "https://www.youtube.com/watch?v=Saq8oF1nMYQ",
@@ -757,7 +757,7 @@
         "lang": "fr"
       }
     ],
-    "a5_la_selection_des_plantes_porte_graines": [
+    "la_selection_des_plantes_porte_graines": [
       {
         "videoId": "dBDT1UzBnH8",
         "url": "https://www.youtube.com/watch?v=dBDT1UzBnH8",
@@ -766,7 +766,7 @@
         "lang": "fr"
       }
     ],
-    "a6_techniques_disolement": [
+    "techniques_disolement": [
       {
         "videoId": "zYNvbTXgJhg",
         "url": "https://www.youtube.com/watch?v=zYNvbTXgJhg",
@@ -782,7 +782,7 @@
         "lang": "fr"
       }
     ],
-    "a7_extraction_sechage_tri_et_conservation": [
+    "extraction_sechage_tri_et_conservation": [
       {
         "videoId": "1J77JzLi9Zs",
         "url": "https://www.youtube.com/watch?v=1J77JzLi9Zs",
@@ -812,7 +812,7 @@
         "lang": "en"
       }
     ],
-    "b10_pasteque": [
+    "pasteque": [
       {
         "videoId": "yWkGLBCES8M",
         "url": "https://www.youtube.com/watch?v=yWkGLBCES8M",
@@ -842,7 +842,7 @@
         "lang": "en"
       }
     ],
-    "b11_melon": [
+    "melon": [
       {
         "videoId": "1jilIg5CrlA",
         "url": "https://www.youtube.com/watch?v=1jilIg5CrlA",
@@ -851,7 +851,7 @@
         "lang": "fr"
       }
     ],
-    "b12_mais": [
+    "mais": [
       {
         "videoId": "46C2awt1Zqo",
         "url": "https://www.youtube.com/watch?v=46C2awt1Zqo",
@@ -881,7 +881,7 @@
         "lang": "en"
       }
     ],
-    "b13_haricot": [
+    "haricot": [
       {
         "videoId": "yylEkHJBMxU",
         "url": "https://www.youtube.com/watch?v=yylEkHJBMxU",
@@ -911,7 +911,7 @@
         "lang": "en"
       }
     ],
-    "b14_carotte": [
+    "carotte": [
       {
         "videoId": "HULD3ZlXuw8",
         "url": "https://www.youtube.com/watch?v=HULD3ZlXuw8",
@@ -941,7 +941,7 @@
         "lang": "en"
       }
     ],
-    "b15_laitue": [
+    "laitue": [
       {
         "videoId": "4sPIcsbeEgs",
         "url": "https://www.youtube.com/watch?v=4sPIcsbeEgs",
@@ -950,7 +950,7 @@
         "lang": "fr"
       }
     ],
-    "b16_radis": [
+    "radis": [
       {
         "videoId": "nQyUS_J5cQM",
         "url": "https://www.youtube.com/watch?v=nQyUS_J5cQM",
@@ -959,7 +959,7 @@
         "lang": "fr"
       }
     ],
-    "b17_betterave": [
+    "betterave": [
       {
         "videoId": "OghwHuwjQ1w",
         "url": "https://www.youtube.com/watch?v=OghwHuwjQ1w",
@@ -968,7 +968,7 @@
         "lang": "fr"
       }
     ],
-    "b18_celeri": [
+    "celeri": [
       {
         "videoId": "cQNrFupYWZA",
         "url": "https://www.youtube.com/watch?v=cQNrFupYWZA",
@@ -977,7 +977,7 @@
         "lang": "fr"
       }
     ],
-    "b19_epinard": [
+    "epinard": [
       {
         "videoId": "ZkdgMKOxGRw",
         "url": "https://www.youtube.com/watch?v=ZkdgMKOxGRw",
@@ -986,7 +986,7 @@
         "lang": "fr"
       }
     ],
-    "b1_tomate": [
+    "tomate": [
       {
         "videoId": "ZNw5nW5HpuM",
         "url": "https://www.youtube.com/watch?v=ZNw5nW5HpuM",
@@ -995,7 +995,7 @@
         "lang": "fr"
       }
     ],
-    "b20_navet": [
+    "navet": [
       {
         "videoId": "ykrvydjNpYk",
         "url": "https://www.youtube.com/watch?v=ykrvydjNpYk",
@@ -1004,7 +1004,7 @@
         "lang": "fr"
       }
     ],
-    "b21_poireau": [
+    "poireau": [
       {
         "videoId": "lME7AKWijb4",
         "url": "https://www.youtube.com/watch?v=lME7AKWijb4",
@@ -1013,7 +1013,7 @@
         "lang": "fr"
       }
     ],
-    "b22_pois": [
+    "pois": [
       {
         "videoId": "31hqpkuloUI",
         "url": "https://www.youtube.com/watch?v=31hqpkuloUI",
@@ -1022,7 +1022,7 @@
         "lang": "fr"
       }
     ],
-    "b23_gombo": [
+    "gombo": [
       {
         "videoId": "WTfHxv0bjmg",
         "url": "https://www.youtube.com/watch?v=WTfHxv0bjmg",
@@ -1052,7 +1052,7 @@
         "lang": "en"
       }
     ],
-    "b24_niebe": [
+    "niebe": [
       {
         "videoId": "tHwMg8m8D5o",
         "url": "https://www.youtube.com/watch?v=tHwMg8m8D5o",
@@ -1082,7 +1082,7 @@
         "lang": "en"
       }
     ],
-    "b25_amarante": [
+    "amarante": [
       {
         "videoId": "QeT0jxBYgQc",
         "url": "https://www.youtube.com/watch?v=QeT0jxBYgQc",
@@ -1112,7 +1112,7 @@
         "lang": "en"
       }
     ],
-    "b26_morelle_noire_africaine": [
+    "morelle_noire_africaine": [
       {
         "videoId": "I2uhCJsCcFc",
         "url": "https://www.youtube.com/watch?v=I2uhCJsCcFc",
@@ -1142,7 +1142,7 @@
         "lang": "en"
       }
     ],
-    "b27_bissap": [
+    "bissap": [
       {
         "videoId": "2forHFMrEFA",
         "url": "https://www.youtube.com/watch?v=2forHFMrEFA",
@@ -1172,7 +1172,7 @@
         "lang": "en"
       }
     ],
-    "b2_oignon": [
+    "oignon": [
       {
         "videoId": "isfsoqNhLag",
         "url": "https://www.youtube.com/watch?v=isfsoqNhLag",
@@ -1181,7 +1181,7 @@
         "lang": "fr"
       }
     ],
-    "b3_piment": [
+    "piment": [
       {
         "videoId": "V4q_B8gp4ys",
         "url": "https://www.youtube.com/watch?v=V4q_B8gp4ys",
@@ -1190,7 +1190,7 @@
         "lang": "fr"
       }
     ],
-    "b4_poivron": [
+    "poivron": [
       {
         "videoId": "V4q_B8gp4ys",
         "url": "https://www.youtube.com/watch?v=V4q_B8gp4ys",
@@ -1199,7 +1199,7 @@
         "lang": "fr"
       }
     ],
-    "b5_aubergine": [
+    "aubergine": [
       {
         "videoId": "1FNV9cHs6xw",
         "url": "https://www.youtube.com/watch?v=1FNV9cHs6xw",
@@ -1229,7 +1229,7 @@
         "lang": "en"
       }
     ],
-    "b6_choux": [
+    "choux": [
       {
         "videoId": "jXFHCJBQDk8",
         "url": "https://www.youtube.com/watch?v=jXFHCJBQDk8",
@@ -1245,7 +1245,7 @@
         "lang": "fr"
       }
     ],
-    "b7_concombre": [
+    "concombre": [
       {
         "videoId": "EZ0am2aOsiY",
         "url": "https://www.youtube.com/watch?v=EZ0am2aOsiY",
@@ -1254,7 +1254,7 @@
         "lang": "fr"
       }
     ],
-    "b8_courge": [
+    "courge": [
       {
         "videoId": "o5EQiJ0aoBI",
         "url": "https://www.youtube.com/watch?v=o5EQiJ0aoBI",
@@ -1270,7 +1270,7 @@
         "lang": "fr"
       }
     ],
-    "b9_courgette": [
+    "courgette": [
       {
         "videoId": "o5EQiJ0aoBI",
         "url": "https://www.youtube.com/watch?v=o5EQiJ0aoBI",

@@ -1,0 +1,87 @@
+{
+  "id": "bloc_terre_crue_2x9m2",
+  "title": "Construire un bloc en terre crue 2 × 9 m² (Légumes + Semences)",
+  "category": "Séchage & Bâtiments de conservation",
+  "summary": "Bâtissez le bloc post-récolte sahélien 2 × 9 m² (deux pièces 3 × 3 m en terre crue de 50–60 cm pour un déphasage de 10–14 h) réunissant deux physiques opposées : une pièce légumes fraîche ventilée et une pièce semences strictement étanche.",
+  "total_pages": 11,
+  "cover_image": "assets/images/constructions/bloc_terre_crue_2x9m2/page_01.jpg",
+  "pages": [
+    {
+      "page_number": 1,
+      "title": "Un bloc 2 × 9 m² pour deux besoins opposés",
+      "text": "Placé en Zone 0 près des planches de culture paillées, ce bâtiment réunit **deux pièces carrées de 3 × 3 m intérieurs** : **9 m² pour les légumes frais** et **9 m² pour les semences sèches**. Réunir les deux sous un même toit économise un mur central et réduit les allers-retours après récolte ✅. ⚠️ Attention : ces deux pièces obéissent à des règles opposées — frais humide ventilé côté légumes, frais sec et étanche côté semences.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, sans aucun texte. Vue extérieure chaleureuse d'un bâtiment compact en terre crue ocre à deux pièces accolées sous un grand toit double peau chaulé à larges débords, implanté à proximité de planches de maraîchage en pleine terre paillée sans aucune bordure en bois, avec une aire de lavage ombragée devant une aile et des arbres fruitiers autour.",
+      "image": "assets/images/constructions/bloc_terre_crue_2x9m2/page_01.jpg"
+    },
+    {
+      "page_number": 2,
+      "title": "Plan coté et orientation anti-soleil au Sahel",
+      "text": "Tracez deux pièces intérieures de **3 × 3 m**, séparées par une **cloison pleine centrale de 30 à 40 cm** sans aucune porte ni ouverture. Avec des murs extérieurs de **50 cm** en terre crue, l'emprise totale mesure environ **7,40 × 4,00 m** (construit d'un seul bloc ou en deux étapes : 9 m² puis + 9 m²). ✅ Orientez les **façades Est et Ouest totalement fermées** contre le soleil rasant, et ouvrez les **portes au Nord ou au Sud** à l'abri de l'Harmattan poussiéreux.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, sans aucun texte. Plan architectural vu du dessus en coupe horizontale d'un bâtiment rectangulaire à deux pièces carrées égales séparées par un mur central épais sans passage : murs extérieurs très épais, façades gauche et droite complètement aveugles face au soleil bas figuré à l'horizontale, et deux portes ouvertes sur les grands côtés opposés à l'abri du vent sec.",
+      "image": "assets/images/constructions/bloc_terre_crue_2x9m2/page_02.jpg"
+    },
+    {
+      "page_number": 3,
+      "title": "Épaisseur des murs : 50 à 60 cm, jamais 30 cm !",
+      "text": "❌ **Ne construisez jamais des murs de 30 cm au Sahel pour garder le frais !** Avec 30 cm d'épaisseur, la vague de chaleur traverse en **4 à 5 heures** et réchauffe l'intérieur en plein après-midi brûlant.\n✅ Bâtissez des murs en **terre crue (adobe) de 50 à 60 cm** : le déphasage thermique atteint **10 à 14 heures** et la température intérieure reste presque stable (**±1 à 2 °C**) ! *(Note : les voûtes nubiennes montent à 60–100 cm surtout pour reprendre la poussée mécanique de la voûte).* ",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, sans aucun texte. Coupe comparative pédagogique de deux murs en briques de terre crue sous un soleil brûlant : à gauche, un mur mince traversé de part en part par des vagues de chaleur orange avec une croix rouge ; à droite, un mur très épais en adobe qui arrête et freine les vagues orange à mi-parcours pendant que l'intérieur reste bleu frais et stable avec une coche verte.",
+      "image": "assets/images/constructions/bloc_terre_crue_2x9m2/page_03.jpg"
+    },
+    {
+      "page_number": 4,
+      "title": "Soubassement pierre, barrière anti-termites et débord",
+      "text": "L'eau de ruissellement et les termites détruisent la base des murs en terre. Montez d'abord un **soubassement en pierre ou latérite de 40 à 50 cm de haut** au-dessus du sol fini ✅. Posez au sommet du soubassement une **barrière anti-termites** continue (débord de tôle galvanisée replié vers le bas ou lit compacté de cendre et gravier). ✅ Prolongez enfin la toiture par un **débord de toit de 60 à 100 cm** tout autour pour écarter la pluie battante.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, sans aucun texte. Coupe détaillée du pied et du haut d'un mur épais en terre crue : en bas, un haut soubassement en pierres de latérite maçonnées coiffé d'une bande de tôle débordante bloquant la montée de petits termites ; en haut, un large avant-toit débordant protège la façade pendant une averse inclinée.",
+      "image": "assets/images/constructions/bloc_terre_crue_2x9m2/page_04.jpg"
+    },
+    {
+      "page_number": 5,
+      "title": "Monter l'adobe et la cloison pleine de séparation",
+      "text": "Montez les murs en **briques d'adobe** bien séchées et liées au mortier de terre à joints croisés, sur **50 à 60 cm** d'épaisseur pour supprimer tout pont thermique. Bâtissez la **cloison centrale de 30 à 40 cm** parfaitement pleine du sol jusqu'au faux-plafond : ❌ **aucune porte, gaine ni fenêtre** ne doit relier la pièce légumes humide et la pièce semences sèche. Placez l'entrée des légumes près du lavage et l'entrée des semences à l'autre bout ✅.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, sans aucun texte. Chantier villageois ouest-africain : deux maçons posent de grosses briques de terre crue en double rangée épaisse et montent un mur central massif totalement fermé entre les deux pièces carrées sur un soubassement en pierre de latérite.",
+      "image": "assets/images/constructions/bloc_terre_crue_2x9m2/page_05.jpg"
+    },
+    {
+      "page_number": 6,
+      "title": "Enduit naturel respirant : jamais de ciment pur !",
+      "text": "❌ **N'appliquez JAMAIS d'enduit au ciment pur sur un mur en terre crue !** Le ciment rigide fissure vite, bloque la respiration du mur, emprisonne l'eau et fait pourrir la terre derrière lui.\n✅ Appliquez un **enduit naturel terre + sable + paille fine** en deux couches, stabilisé avec de la **décoction de cosses de néré, du beurre de karité ou de la chaux**. Passez enfin un badigeon blanc à la chaux dehors pour réfléchir le soleil ✅.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, sans aucun texte. Comparaison en deux volets sur un mur en terre crue : à gauche, un enduit gris fissuré qui se décolle en plaques en laissant la terre mouillée dedans sous une croix rouge ; à droite, une artisane ouest-africaine applique au taloche un enduit lisse terre-paille couleur ocre stabilisé à côté de cosses brunes de néré et d'un seau de chaux blanche avec coche verte.",
+      "image": "assets/images/constructions/bloc_terre_crue_2x9m2/page_06.jpg"
+    },
+    {
+      "page_number": 7,
+      "title": "Toiture double peau ventilée et lanterneau faîtier",
+      "text": "Une tôle posée seule transforme le bâtiment en fournaise ❌. Peignez la toiture avec un **badigeon blanc de chaux + fixateur (huile ou sel)** (**tôle chaulée**) pour renvoyer le rayonnement solaire ✅. Laissez dessous un **vide d'air ventilé de 20 à 40 cm** fermé par du grillage fin contre oiseaux et chauves-souris, au-dessus d'un **faux-plafond en secco ou bambou**. ✅ Ouvrez le faîtage avec un **lanterneau pare-pluie** pour évacuer l'air chaud en continu.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, sans aucun texte. Coupe détaillée de la toiture double peau : tôle ondulée blanchie à la chaux réfléchissant les rayons du soleil, large espace d'air ventilé traversé de flèches orange vers un lanterneau faîtier surélevé pare-pluie, bordures grillagées sous les avant-toits, et en dessous un faux-plafond propre en nattes de secco et tiges de bambou.",
+      "image": "assets/images/constructions/bloc_terre_crue_2x9m2/page_07.jpg"
+    },
+    {
+      "page_number": 8,
+      "title": "Pièce 1 (9 m² Légumes) : frais et ventilé la nuit",
+      "text": "La pièce Légumes (3 × 3 m) fonctionne par **ventilation nocturne** pour évacuer la chaleur accumulée dans les murs de 50–60 cm. Installez des **entrées d'air basses ombragées** et une **sortie haute** protégées par grillage fin. ✅ Ouvrez les volets la nuit pour rafraîchir les murs et fermez tout en pleine journée chaude ! Grâce à ce renouvellement d'air maîtrisé, cette pièce abrite idéalement un ***Zeer Pot* ou une petite *ZECC*** sans saturer la pièce d'humidité.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, sans aucun texte. Vue en coupe de la pièce carrée Légumes : volets ouverts sous un ciel nocturne étoilé avec des flèches bleues d'air frais entrant par des bouches basses ombragées et sortant en haut, tandis qu'à l'intérieur un grand Zeer Pot en terre cuite et une petite chambre froide en briques à sable gardent des paniers de tomates et légumes verts au frais.",
+      "image": "assets/images/constructions/bloc_terre_crue_2x9m2/page_08.jpg"
+    },
+    {
+      "page_number": 9,
+      "title": "Pièce 2 (9 m² Semences) : étanchéité stricte",
+      "text": "La pièce Semences (3 × 3 m) suit la physique inverse : fraîcheur constante mais **zéro entrée d'air humide** ❌. Bâtissez le sol avec une **barrière anti-capillarité sur hérisson de pierres** et film plastique épais. Placez la porte **à l'opposé de l'aire de lavage** et posez tout autour du dormant un **joint en chambre à air recyclée** ✅. ❌ **N'aérez jamais cette pièce en saison des pluies** : gardez des bacs de charbon sec et des étagères décollées du sol et des murs.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, sans aucun texte. Coupe intérieure de la pièce Semences étanche : au sol, lit de pierres sous film plastique et dalle sèche ; porte pleine isolée bordée d'une bande de caoutchouc noir de chambre à air recyclée ; à l'intérieur, étagères en bois décollées du sol et du mur chargées de bocaux hermétiques et bidons à côté d'une bassine de charbon noir mat.",
+      "image": "assets/images/constructions/bloc_terre_crue_2x9m2/page_09.jpg"
+    },
+    {
+      "page_number": 10,
+      "title": "Aire de lavage ombragée, eaux grises et séchoir solaire",
+      "text": "Devant la pièce Légumes, sous l'auvent ombragé Nord ou Sud, aménagez une table de lavage et de tri avec sol en pente douce. Guidez l'eau de rinçage vers une fosse paillée plantée de **bananiers ou papayers** ✅ : zéro boue devant les murs, et des fruits en bonus ! Installez votre **séchoir solaire indirect (`C3.1`)** côté ensoleillé plein Sud, à quelques pas seulement de l'aire de tri, pour transformer aussitôt les surplus.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, sans aucun texte. Vue de la cour extérieure du bloc en terre crue : devant l'aile Légumes à l'ombre d'un large auvent, une table de lavage évacue l'eau par une rigole vers des bananiers verts paillés ; à quelques pas du côté plein soleil, un séchoir solaire indirect incliné sèche des surplus tandis que le bloc Semences reste calme à l'autre extrémité.",
+      "image": "assets/images/constructions/bloc_terre_crue_2x9m2/page_10.jpg"
+    },
+    {
+      "page_number": 11,
+      "title": "Construire en 1 ou 2 étapes et entretenir chaque année",
+      "text": "Vous pouvez démarrer selon vos moyens ✅ : **Étape 1**, montez la pièce Légumes (9 m² avec soubassement, murs 50–60 cm, toiture double peau et auvent de lavage). **Étape 2**, prolongez la toiture et accolez la pièce Semences (9 m²) contre la cloison pleine centrale. Chaque année avant l'hivernage, re-blanchissez la tôle, réparez les fissures d'enduit terre-néré et vérifiez les joints en chambre à air pour garder un bloc performant dix ans et plus ✅.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, sans aucun texte. Progression en deux vignettes reliées par une flèche dans un paysage sahélien : à gauche, la première pièce carrée en terre crue avec son auvent de lavage ombragé déjà en service ; à droite, le bloc complet de deux pièces sous son grand toit chaulé ventilé, avec deux maraîchers ouest-africains vérifiant l'enduit ocre devant leurs planches en pleine terre paillée sans bois.",
+      "image": "assets/images/constructions/bloc_terre_crue_2x9m2/page_11.jpg"
+    }
+  ]
+}

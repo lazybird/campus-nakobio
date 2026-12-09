@@ -1,0 +1,87 @@
+{
+  "id": "chambre_froide_evaporative_zecc_charbon",
+  "title": "Chambres froides évaporatives (Charbon & ZECC)",
+  "category": "Post-récolte & Froid passif",
+  "summary": "Passer à l'échelle de la ferme sans électricité grâce à deux chambres froides naturelles : le Charcoal Cooler en bois et charbon, et le ZECC durable en briques et sable.",
+  "total_pages": 11,
+  "cover_image": "assets/images/constructions/chambre_froide_evaporative_zecc_charbon/page_01.jpg",
+  "pages": [
+    {
+      "page_number": 1,
+      "title": "Passer à l'échelle de la ferme",
+      "text": "Le Zeer Pot suffit pour la famille, mais pas pour stocker plusieurs caisses de récolte. Pour une ferme maraîchère ou un groupement, on peut construire une vraie chambre froide évaporative sans électricité. Elle garde des centaines de kilos de légumes frais jusqu'au jour du marché.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, sans aucun texte. Vue d'ensemble d'une petite chambre froide évaporative de ferme sous un grand toit de paille en Afrique de l'Ouest. Des maraîchers y rangent des caisses ajourées pleines de légumes frais, à l'abri du soleil.",
+      "image": "assets/images/constructions/chambre_froide_evaporative_zecc_charbon/page_01.jpg"
+    },
+    {
+      "page_number": 2,
+      "title": "Deux modèles selon vos moyens",
+      "text": "Les deux modèles utilisent le même principe : l'air chaud traverse une paroi épaisse et mouillée, puis se refroidit en entrant. Vous avez le choix entre deux constructions : la chambre au charbon (Charcoal Cooler), très économique et rapide, ou la chambre en briques et sable (ZECC), très durable.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, sans aucun texte. Illustration côte à côte des deux modèles sous abri : à gauche, une cabine en ossature bois remplie de charbon de bois (Charcoal Cooler) ; à droite, une chambre maçonnée en briques rouges avec couvercle en paille (ZECC). Flèches d'air frais bleues.",
+      "image": "assets/images/constructions/chambre_froide_evaporative_zecc_charbon/page_02.jpg"
+    },
+    {
+      "page_number": 3,
+      "title": "Option 1 : le Charcoal Cooler (ossature)",
+      "text": "La chambre au charbon est une petite cabine construite avec des poteaux en bois traité contre les termites. On fixe un double grillage métallique sur les quatre murs, espacé de 10 à 15 cm. On remplit cet espace avec de gros morceaux de charbon de bois bien tassés.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, sans aucun texte. Détail constructif d'un mur de Charcoal Cooler : poteaux en bois solide, double grillage métallique formant une cage de 12 cm d'épaisseur, remplie de gros morceaux noirs de charbon de bois. Deux artisans versent le charbon par le haut.",
+      "image": "assets/images/constructions/chambre_froide_evaporative_zecc_charbon/page_03.jpg"
+    },
+    {
+      "page_number": 4,
+      "title": "Charcoal Cooler : arrosage goutte-à-goutte",
+      "text": "En haut de la cabine, placez un bidon ou un réservoir d'eau relié à des tuyaux percés tout autour du sommet des murs. L'eau coule goutte à goutte sur le charbon et descend lentement jusqu'en bas. Le vent traverse le charbon humide et rafraîchit toute la pièce intérieure.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, sans aucun texte. Schéma en coupe du Charcoal Cooler : un réservoir d'eau posé en hauteur alimente des tuyaux perforés au sommet des parois de charbon. Des gouttes bleues descendent dans le charbon et des flèches bleues montrent l'air frais entrant dans la chambre.",
+      "image": "assets/images/constructions/chambre_froide_evaporative_zecc_charbon/page_04.jpg"
+    },
+    {
+      "page_number": 5,
+      "title": "Charcoal Cooler : atouts et limites",
+      "text": "✅ Atouts : rapide à monter, très léger et accessible avec des matériaux locaux. ⚠️ Limites : le bois et le grillage vieillissent avec l'humidité constante. Il faut utiliser du gros charbon (pas de poussière qui bouche l'air) et vérifier les termites régulièrement.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, sans aucun texte. Gros plan comparatif : à gauche, gros morceaux de charbon bien aérés dans un grillage propre avec une coche verte ✅ ; à droite, poussière de charbon tassée et bois abîmé avec une croix rouge ❌.",
+      "image": "assets/images/constructions/chambre_froide_evaporative_zecc_charbon/page_05.jpg"
+    },
+    {
+      "page_number": 6,
+      "title": "Option 2 : la chambre ZECC (base)",
+      "text": "Le ZECC (Zero Energy Cool Chamber) est une chambre rectangulaire en briques cuites, très solide et durable. Commencez par construire un sol plat et surélevé en briques sur une couche de sable, pour isoler de la chaleur du terrain et éviter l'eau de pluie.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, sans aucun texte. Un maçon ouest-africain pose un socle rectangulaire bien droit en briques cuites rouges sur un lit de sable nivelé, à l'ombre d'arbres. Niveau à bulle et truelle posés à côté.",
+      "image": "assets/images/constructions/chambre_froide_evaporative_zecc_charbon/page_06.jpg"
+    },
+    {
+      "page_number": 7,
+      "title": "ZECC : la double paroi de briques",
+      "text": "Montez deux murs parallèles en briques cuites poreuses (sans enduit ni ciment étanche), en laissant un espace libre de 7,5 cm entre les deux. Remplissez cet intervalle avec du sable fin et propre. Arrosez ce sable matin et soir pour qu'il reste toujours frais et humide.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, sans aucun texte. Vue en coupe et perspective d'une chambre ZECC : double mur de briques rouges espacés, remplis de sable fin humide au milieu. Des gouttes d'eau bleues pénètrent dans le sable depuis un tuyau ou un arrosoir.",
+      "image": "assets/images/constructions/chambre_froide_evaporative_zecc_charbon/page_07.jpg"
+    },
+    {
+      "page_number": 8,
+      "title": "ZECC : le couvercle isolant",
+      "text": "Pour fermer le haut du ZECC, fabriquez un couvercle léger en cadre de bambou ou de bois recouvert de paille sèche et de sacs de jute. Humidifiez aussi la toile de jute par temps très chaud. Ce couvercle garde la fraîcheur à l'intérieur et bloque l'air chaud.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, sans aucun texte. Un maraîcher ferme le dessus de la chambre ZECC avec un cadre léger en bambou garni de paille tressée et recouvert d'une toile de jute humide. Intérieur ombragé contenant des caisses de légumes.",
+      "image": "assets/images/constructions/chambre_froide_evaporative_zecc_charbon/page_08.jpg"
+    },
+    {
+      "page_number": 9,
+      "title": "L'abri ombragé indispensable",
+      "text": "Que vous choisissiez le Charcoal Cooler ou le ZECC, un grand toit ombragé au-dessus est obligatoire ! Un hangar ouvert en bois et paille protège la chambre du soleil direct et des grosses pluies, tout en laissant passer le vent qui active l'évaporation.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, sans aucun texte. Plan large d'une chambre ZECC installée sous un large hangar ouvert en poteaux de bois et toit de chaume débordant largement. Le soleil tape sur le toit, tandis que la chambre reste entièrement dans l'ombre ventilée.",
+      "image": "assets/images/constructions/chambre_froide_evaporative_zecc_charbon/page_09.jpg"
+    },
+    {
+      "page_number": 10,
+      "title": "Claies propres et hygiène intérieure",
+      "text": "Ne posez jamais les légumes directement sur le sol humide de la chambre. Rangez-les dans des caisses plastiques ajourées ou sur des claies surélevées pour que l'air circule partout. Retirez chaque matin tout légume abîmé et nettoyez régulièrement l'intérieur à l'eau claire.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, sans aucun texte. Vue intérieure d'une chambre froide évaporative propre et bien rangée : des étagères en bois surélevées portent des caisses ajourées remplies de tomates, carottes et légumes-feuilles. Flèches bleues montrant l'air circulant entre les caisses.",
+      "image": "assets/images/constructions/chambre_froide_evaporative_zecc_charbon/page_10.jpg"
+    },
+    {
+      "page_number": 11,
+      "title": "Bien choisir selon vos volumes",
+      "text": "Choisissez selon vos besoins : ✅ Zeer Pot pour petits volumes ; ✅ Charcoal Cooler rapide et économique ; ✅ ZECC en briques très durable. Le principe reste toujours le même (eau + air = froid) : adaptez librement la taille et les matériaux disponibles sur votre ferme.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, sans aucun texte. Frise visuelle comparative de gauche à droite en trois vignettes : 1) Un Zeer Pot avec un petit panier ; 2) Un Charcoal Cooler en bois et charbon avec plusieurs caisses ; 3) Un ZECC en briques rouges solide avec plusieurs caisses empilées sous un abri.",
+      "image": "assets/images/constructions/chambre_froide_evaporative_zecc_charbon/page_11.jpg"
+    }
+  ]
+}
