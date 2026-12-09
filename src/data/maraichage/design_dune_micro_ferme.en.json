@@ -1,0 +1,179 @@
+{
+  "id": "design_dune_micro_ferme",
+  "title": "Design principles for a micro-farm",
+  "category": "Protection & Design",
+  "summary": "Ergonomic spatial layout, bed orientation, windbreaks, water flow management, pathways, and making the most of every zone.",
+  "total_pages": 18,
+  "cover_image": "assets/images/maraichage/design_dune_micro_ferme/page_01.jpg",
+  "pages": [
+    {
+      "page_number": 1,
+      "title": "Designing a sustainable and efficient micro-farm",
+      "text": "The **design of a micro-farm** helps you produce better, tire yourself less, and build a farm that lasts over time.\n\nThis module shows you how to organize your farm according to your needs and your land.",
+      "illustration_description": "Illustration pédagogique pour Concevoir une micro-ferme durable et efficace",
+      "image": "assets/images/maraichage/design_dune_micro_ferme/page_01.jpg"
+    },
+    {
+      "page_number": 2,
+      "title": "Design principles for a micro-farm",
+      "text": "Learn how to structure your production area, organize your movements, take the climate into account, and choose the key features of a bio-intensive micro-farm.",
+      "illustration_description": "Illustration pédagogique pour Les principes de design d’une micro-ferme",
+      "image": "assets/images/maraichage/design_dune_micro_ferme/page_02.jpg"
+    },
+    {
+      "page_number": 3,
+      "title": "The goals of good space organization",
+      "text": "In a **bio-intensive market gardening system on living soil**, good space organization makes it possible to:\n\n- **reduce physical effort** and optimize working time,\n- **protect and improve the soil**,\n- **ensure crop health**,\n- **adapt to the climate** and to the available resources.",
+      "illustration_description": "Illustration pédagogique pour Les objectifs d’une bonne organisation de l’espace",
+      "image": "assets/images/maraichage/design_dune_micro_ferme/page_03.jpg"
+    },
+    {
+      "page_number": 4,
+      "title": "The principles of an efficient layout",
+      "text": "A good design makes use of every corner of the farm: corners, borders, the backs of buildings, and the spaces under certain structures or near fences can host compost bins, storage areas, organic matter stockpiles, sheltered nurseries, medicinal plants, or useful hedges. When well used, these spaces free up the central areas for cultivation.",
+      "illustration_description": "Illustration pédagogique pour Les principes d’une organisation efficace",
+      "image": "assets/images/maraichage/design_dune_micro_ferme/page_04.jpg"
+    },
+    {
+      "page_number": 5,
+      "title": "Reducing travel and making daily work easier",
+      "text": "Good space organization lets you work faster and with less effort. The goal is to cut unnecessary movements and make everyday tasks easier.\n\nA few principles to apply:\n\n- **Place water, compost, and tools** right next to the growing beds.\n- **Organize work areas** in a logical and compact way.\n- **Plan clear pathways**, accessible on foot or with a wheelbarrow.\n- **Create simple, visible storage spaces**.",
+      "illustration_description": "Illustration pédagogique pour Réduire les déplacements et faciliter le quotidien",
+      "image": "assets/images/maraichage/design_dune_micro_ferme/page_05.jpg"
+    },
+    {
+      "page_number": 6,
+      "title": "Using the zoning technique",
+      "text": "Zoning is a simple, proven method for distributing your crops and equipment according to how often you pass by them each day.",
+      "illustration_description": "Illustration pédagogique pour Utiliser la technique du zoning",
+      "image": "assets/images/maraichage/design_dune_micro_ferme/page_06.jpg"
+    },
+    {
+      "page_number": 7,
+      "title": "Organizing the farm by usage zones",
+      "text": "**Zoning** means placing each element of the farm according to how often it is used: **the more often it is used, the closer it is**.\n\nHere is a typical layout:\n\n- **Zone 0**: central area for management, storage, and rest.\n- **Zone 1**: intensive growing beds requiring daily attention.\n- **Zone 2**: long-cycle crops, fruit trees, green manures, compost area.\n- **Zone 3**: storage of organic matter or expansion space.\n\nIn practice:\n\n- Plots of 10 beds are grouped around zones 0 and 1 to limit travel.\n- Compost bins and water reserves are accessible to several plots.\n- Trees on permanent beds along the edges provide shade, protection, and production.",
+      "illustration_description": "Illustration pédagogique pour Organiser la ferme par zones d’usage",
+      "image": "assets/images/maraichage/design_dune_micro_ferme/page_07.jpg"
+    },
+    {
+      "page_number": 8,
+      "title": "Taking the climate into account in your layout",
+      "text": "Sun, wind, dust, and rain directly affect your harvests. Building these factors into the design from the start protects your crops over the long term.",
+      "illustration_description": "Illustration pédagogique pour Tenir compte du climat dans son organisation",
+      "image": "assets/images/maraichage/design_dune_micro_ferme/page_08.jpg"
+    },
+    {
+      "page_number": 9,
+      "title": "Orienting and protecting crops from the climate",
+      "text": "Once the space is well organized, you need to think about the orientation and protection of crops against the climate:\n\n1. **Orient the beds** according to the path of the sun (North–South or East–West depending on the crops).\n2. **Protect sensitive areas** (nurseries, lettuces, etc.) with natural shade or shade nets.\n3. **Shelter from wind and dust** with windbreak hedges or trees along the borders.\n4. **Manage rainwater** with ditches, raised beds, or good drainage.\n5. **Set up small shelters** for tools, seedlings, or seeds.\n\nThinking about these elements from the design stage ensures good crop growth and limits losses.",
+      "illustration_description": "Illustration pédagogique pour Orienter et protéger les cultures face au climat",
+      "image": "assets/images/maraichage/design_dune_micro_ferme/page_09.jpg"
+    },
+    {
+      "page_number": 10,
+      "title": "Key features of a micro-farm",
+      "text": "To run smoothly day to day, a micro-farm relies on a few simple but essential pieces of infrastructure.",
+      "illustration_description": "Illustration pédagogique pour Les aménagements clés d’une micro-ferme",
+      "image": "assets/images/maraichage/design_dune_micro_ferme/page_10.jpg"
+    },
+    {
+      "page_number": 11,
+      "title": "Storage, tool shed, and water points",
+      "text": "Once the space is organized and protected, you need to plan the essential structures for the micro-farm to function well:\n\n- **Storage**: seeds and tools kept away from moisture. Harvests kept in the shade before sale or processing.\n- **Tool shed**: large tools under a simple roof; small tools hung or stored so they stay within reach.\n- **Accessible water points**: a main reserve complemented by small water points close to the crops.",
+      "illustration_description": "Illustration pédagogique pour Stockage, abri à outils et points d’eau",
+      "image": "assets/images/maraichage/design_dune_micro_ferme/page_11.jpg"
+    },
+    {
+      "page_number": 12,
+      "title": "Compost bins, fruit trees, and fencing",
+      "text": "Complete your layout with three structuring elements:\n\n- **Compost bin**: 1 compost bin for a small farm, 2 for a medium one, up to 4 for a large one. It is advisable to place compost bins slightly away from living areas and frequently used work areas to avoid problems with odors, insects, or foot traffic, while making sure they remain easily accessible from the growing areas.\n- **Fruit trees**: one bed along the border before the crops and another at the end of the plot (spaced 1.5 m apart). They provide shade, fruit, and protection.\n- **Fence**: sturdy, well placed, with an easily accessible gate.\n\nAnticipating these elements avoids costly reorganizations and makes the system run more smoothly from the start.",
+      "illustration_description": "Illustration pédagogique pour Compostières, arbres fruitiers et clôture",
+      "image": "assets/images/maraichage/design_dune_micro_ferme/page_12.jpg"
+    },
+    {
+      "page_number": 13,
+      "title": "Examples of layout models",
+      "text": "Depending on the available area, the number of people, and the purpose of the site, several configurations are possible.",
+      "illustration_description": "Illustration pédagogique pour Exemples de modèles d’organisation",
+      "image": "assets/images/maraichage/design_dune_micro_ferme/page_13.jpg"
+    },
+    {
+      "page_number": 14,
+      "title": "Adapting the model to your goals and your land",
+      "text": "There is no single right model: the layout of a farm depends on your **goals**, your **resources**, and your **land**.\n\nDiscover 4 concrete examples to adapt to your needs: a subsistence farm, a medium-sized farm, a large commercial farm, and a training farm.\n\nWhat matters is to design a system that is coherent, functional, and scalable, adapted to your realities.",
+      "illustration_description": "Illustration pédagogique pour Adapter le modèle à ses objectifs et à son terrain",
+      "image": "assets/images/maraichage/design_dune_micro_ferme/page_14.jpg"
+    },
+    {
+      "page_number": 15,
+      "title": "Subsistence farm and medium-sized farm",
+      "text": "**Subsistence farm**\n\n- 1 plot (10 growing beds) and 1 compost bin.\n- Fruit trees along the border.\n\n**Medium-sized farm**\n\n- 3 plots (10 beds each) and 2 compost bins.\n- Shared water reserve for all plots.",
+      "illustration_description": "Illustration pédagogique pour Ferme de subsistance et ferme moyenne",
+      "image": "assets/images/maraichage/design_dune_micro_ferme/page_15.jpg"
+    },
+    {
+      "page_number": 16,
+      "title": "Large commercial farm and training farm",
+      "text": "**Large commercial farm**\n\n- 12 plots and 4 compost bins distributed across the site.\n- Easy circulation for wheelbarrows and carts.\n\n**Training farm**\n\n- Production area (6 to 12 plots).\n- Training area (shelter, teaching storage).\n- 3 to 4 compost bins and a tree-planted area.",
+      "illustration_description": "Illustration pédagogique pour Grande ferme-entreprise et ferme-école",
+      "image": "assets/images/maraichage/design_dune_micro_ferme/page_16.jpg"
+    },
+    {
+      "page_number": 17,
+      "title": "Conclusion",
+      "text": "Let's recap the three pillars behind the success of a bio-intensive micro-farm design.",
+      "illustration_description": "Illustration pédagogique pour Conclusion",
+      "image": "assets/images/maraichage/design_dune_micro_ferme/page_17.jpg"
+    },
+    {
+      "page_number": 18,
+      "title": "The three pillars of good design",
+      "text": "A good design is a coherent and practical system that simplifies your daily work:\n\n- **Efficiency**: organize the space to reduce travel and keep tools, water, and compost always within reach.\n- **Adaptation**: design while taking into account the climate, the available resources, and the constraints of the land.\n- **Scalability**: think of a flexible design, able to grow or adjust over time.",
+      "illustration_description": "Illustration pédagogique pour Les trois piliers d’un bon design",
+      "image": "assets/images/maraichage/design_dune_micro_ferme/page_18.jpg"
+    }
+  ],
+  "course_code": "M4.3",
+  "media": [
+    {
+      "id": "lLlEsyMOvgw",
+      "type": "youtube",
+      "url": "https://www.youtube.com/watch?v=lLlEsyMOvgw",
+      "title": "Nakôbio - Reportage sur terrain Formation maraîchage bio intensif",
+      "lang": "fr",
+      "category": "cours"
+    },
+    {
+      "id": "YiOZqseRFUc",
+      "type": "youtube",
+      "url": "https://www.youtube.com/watch?v=YiOZqseRFUc",
+      "title": "Maraîchage bio-intensif – Épisode 14 : Expérience et retour au bio",
+      "lang": "bm",
+      "category": "podcast"
+    },
+    {
+      "id": "R4VtiU9lFSA",
+      "type": "youtube",
+      "url": "https://www.youtube.com/watch?v=R4VtiU9lFSA",
+      "title": "Maraîchage bio-intensif – Épisode 15 : Encouragement et bonnes pratiques",
+      "lang": "bm",
+      "category": "podcast"
+    },
+    {
+      "id": "sZJlazwGDWU",
+      "type": "youtube",
+      "url": "https://www.youtube.com/watch?v=sZJlazwGDWU",
+      "title": "Maraîchage bio-intensif – Épisode 5 : Femmes et famille",
+      "lang": "bm",
+      "category": "podcast"
+    },
+    {
+      "id": "_0Ss6_qARY4",
+      "type": "youtube",
+      "url": "https://www.youtube.com/watch?v=_0Ss6_qARY4",
+      "title": "Maraîchage bio-intensif – Épisode 17 : Dédicaces et projets futurs",
+      "lang": "bm",
+      "category": "podcast"
+    }
+  ]
+}

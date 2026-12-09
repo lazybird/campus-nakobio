@@ -1,0 +1,80 @@
+{
+  "id": "principes_bioclimatiques",
+  "title": "Les principes du bâti bioclimatique",
+  "category": "Bâti bioclimatique",
+  "summary": "Concevez vos bâtiments agricoles comme des outils actifs qui travaillent avec le soleil, le vent et la fraîcheur nocturne pour protéger vos récoltes sans électricité.",
+  "total_pages": 10,
+  "cover_image": "assets/images/constructions/principes_bioclimatiques/page_01.jpg",
+  "pages": [
+    {
+      "page_number": 1,
+      "title": "Le bâtiment : un outil agricole actif",
+      "text": "Un bon bâtiment agricole n'est pas une simple boîte fermée. C'est un outil vivant qui vous aide à travailler. Il garde vos récoltes au frais, protège vos semences et abrite vos outils. Bien conçu, il fonctionne grâce au soleil et au vent, sans consommer d'électricité.",
+      "illustration_description": "Aquarelle lumineuse à l'encre sépia, format 16:9, style carnet naturaliste ouest-africain. Au centre, un bâtiment agricole en terre crue ocre avec un grand toit débordant en paille et tôle, entouré d'arbres fruitiers et de planches de maraîchage en terre nue paillée (sans aucune bordure en bois). Un soleil doré brille dans le ciel et de douces flèches bleues montrent l'air frais traversant le bâtiment. Zéro texte dans l'image.",
+      "image": "assets/images/constructions/principes_bioclimatiques/page_01.jpg"
+    },
+    {
+      "page_number": 2,
+      "title": "S'implanter en Zone 0, au cœur du jardin",
+      "text": "Placez votre bâtiment en Zone 0, au centre de vos activités. Vous réduisez ainsi les allers-retours épuisants avec des caisses lourdes. Restez proche du point d'eau, du compost et de la pépinière. ✅ Un bon emplacement vous fait gagner du temps et de l'énergie chaque jour.",
+      "illustration_description": "Vue aérienne oblique en aquarelle et encre sépia, format 16:9. Au centre d'un jardin maraîcher ouest-africain verdoyant, un bâtiment en terre crue sert de point central. Des sentiers en terre battue rayonnent vers un puits avec arrosoirs, un tas de compost et des planches de cultures paillées en terre nue (sans planches de bois). Des flèches douces en pointillés relient les zones. Zéro texte dans l'image.",
+      "image": "assets/images/constructions/principes_bioclimatiques/page_02.jpg"
+    },
+    {
+      "page_number": 3,
+      "title": "Observer le soleil avant de bâtir",
+      "text": "Le soleil est votre premier allié, mais il peut aussi surchauffer vos locaux. Avant de creuser les fondations, observez sa course du matin au soir. Notez où se trouve l'ombre des grands arbres. En connaissant le trajet du soleil, vous placez chaque mur et chaque ouverture au bon endroit.",
+      "illustration_description": "Illustration pédagogique aquarelle et encre sépia, format 16:9. Un maraîcher et une maraîchère en tenue ouest-africaine observent le ciel sur un terrain nu près d'un grand manguier. Un arc en pointillés dorés dans le ciel trace la course du soleil de l'est à l'ouest avec trois positions du soleil. Des ombres portées violettes s'étirent sur le sol. Zéro texte dans l'image.",
+      "image": "assets/images/constructions/principes_bioclimatiques/page_03.jpg"
+    },
+    {
+      "page_number": 4,
+      "title": "Protéger les façades Est et Ouest",
+      "text": "Le soleil du matin (Est) et de l'après-midi (Ouest) est bas et très brûlant. ❌ Évitez de placer de grandes fenêtres sur ces deux côtés. Préférez des murs pleins, épais et aveugles à l'Est et à l'Ouest. Plantez aussi des arbres ou des grimpantes pour créer une ombre naturelle.",
+      "illustration_description": "Schéma architectural en aquarelle et encre sépia, format 16:9. Une maison agricole rectangulaire en terre crue vue de trois-quarts. Ses petits côtés sont des murs pleins sans fenêtre, protégés par des arbres feuillus qui bloquent les rayons rasants orange d'un soleil bas. Une croix rouge discrète sur un symbole de fenêtre barrée côté soleil bas, et une coche verte sur le mur plein ombragé. Zéro texte dans l'image.",
+      "image": "assets/images/constructions/principes_bioclimatiques/page_04.jpg"
+    },
+    {
+      "page_number": 5,
+      "title": "Ouvrir au Nord et au Sud avec des débords",
+      "text": "Placez vos portes et fenêtres sur les façades Nord et Sud. Sur ces côtés, le soleil est plus haut dans le ciel. Un large débord de toit suffit alors à bloquer les rayons directs. ✅ Votre local reste lumineux pour travailler, tout en restant bien protégé de la chaleur.",
+      "illustration_description": "Coupe architecturale simple en aquarelle et encre sépia, format 16:9. Un bâtiment en terre crue vu de profil avec un grand débord de toit. Les rayons dorés d'un soleil haut dans le ciel sont arrêtés par l'avancée du toit, gardant le mur et la fenêtre dans une ombre fraîche. Une lumière douce et indirecte entre dans la pièce. Coche verte discrète. Zéro texte dans l'image.",
+      "image": "assets/images/constructions/principes_bioclimatiques/page_05.jpg"
+    },
+    {
+      "page_number": 6,
+      "title": "Capter l'air frais côté ombre",
+      "text": "L'air qui passe sur un sol nu et brûlant arrive déjà chaud. Pour rafraîchir votre bâtiment, créez une zone d'ombre végétale devant les entrées d'air. Des arbustes, une haie vive ou des plantes grimpantes abaissent la température de l'air avant qu'il n'entre chez vous.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9. À gauche, des rayons de soleil chauffent une terre nue et des flèches rouges montent. À droite, devant la fenêtre basse d'un local en terre crue, une haie d'arbustes verts et une pergola de plantes grimpantes créent une ombre fraîche : des flèches bleues passent à travers le feuillage et entrent doucement dans le bâtiment. Zéro texte dans l'image.",
+      "image": "assets/images/constructions/principes_bioclimatiques/page_06.jpg"
+    },
+    {
+      "page_number": 7,
+      "title": "L'inertie thermique : le bouclier de terre",
+      "text": "Des murs épais en terre crue ou en pierre agissent comme une éponge à chaleur. Le jour, ils absorbent lentement la chaleur du soleil sans la laisser entrer. C'est le déphasage thermique. ✅ Quand la chaleur traverse enfin le mur, la nuit fraîche est déjà arrivée.",
+      "illustration_description": "Illustration en coupe d'un mur très épais en terre crue, aquarelle et encre sépia, format 16:9. À l'extérieur à gauche, un soleil brûlant envoie des vagues de chaleur rouges qui s'enfoncent lentement et s'atténuent au milieu du mur épais. À l'intérieur à droite, des paniers de légumes frais reposent dans une ambiance bleutée fraîche et paisible. Zéro texte dans l'image.",
+      "image": "assets/images/constructions/principes_bioclimatiques/page_07.jpg"
+    },
+    {
+      "page_number": 8,
+      "title": "La ventilation naturelle : chasser l'air chaud",
+      "text": "L'air chaud est léger : il monte naturellement vers le plafond. L'air frais est plus lourd : il reste près du sol. En plaçant des ouvertures basses côté ombre et des sorties hautes sous le toit, vous créez un courant d'air naturel qui évacue la chaleur sans ventilateur.",
+      "illustration_description": "Vue en coupe d'un bâtiment agricole en aquarelle et encre sépia, format 16:9. Des flèches bleues entrent par une ouverture basse côté ombragé, traversent la pièce au niveau du sol, se réchauffent en virant à l'orange puis montent vers des aérations hautes sous la toiture pour s'échapper vers le ciel. Zéro texte dans l'image.",
+      "image": "assets/images/constructions/principes_bioclimatiques/page_08.jpg"
+    },
+    {
+      "page_number": 9,
+      "title": "Piloter son bâtiment jour et nuit",
+      "text": "Un bâtiment bioclimatique se pilote avec des gestes simples. Le jour, fermez les volets pour garder la fraîcheur à l'intérieur et bloquer l'air brûlant. La nuit, ouvrez grand les fenêtres et aérations pour laisser entrer l'air frais et refroidir les murs jusqu'au matin.",
+      "illustration_description": "Image divisée en deux scènes côte à côte, aquarelle et encre sépia, format 16:9. À gauche, sous un grand soleil jaune, le bâtiment en terre a ses volets en bois fermés, bloquant des flèches rouges dehors. À droite, sous un ciel bleu nuit avec un croissant de lune et des étoiles, les volets sont grands ouverts et des flèches bleu clair entrent rafraîchir l'intérieur. Zéro texte dans l'image.",
+      "image": "assets/images/constructions/principes_bioclimatiques/page_09.jpg"
+    },
+    {
+      "page_number": 10,
+      "title": "Des principes universels, à adapter chez vous",
+      "text": "Ces règles fonctionnent partout, en zone sèche comme en zone humide. En climat sec, privilégiez des murs épais et peu ouverts ; en climat humide, la ventilation traversante et de grands débords. Comprenez ces principes physiques pour inventer votre propre abri avec les matériaux de votre ferme.",
+      "illustration_description": "Double paysage en aquarelle et encre sépia, format 16:9. À gauche, un climat sahélien sec avec un bâtiment aux murs épais en banco ocre et petites ouvertures. À droite, un climat tropical humide et verdoyant avec un bâtiment très aéré, grand toit débordant en paille et larges claustras laissant passer le vent (flèches bleues). Zéro texte dans l'image.",
+      "image": "assets/images/constructions/principes_bioclimatiques/page_10.jpg"
+    }
+  ]
+}

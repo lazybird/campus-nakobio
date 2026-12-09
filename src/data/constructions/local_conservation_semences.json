@@ -1,0 +1,80 @@
+{
+  "id": "local_conservation_semences",
+  "title": "Local de conservation des semences",
+  "category": "Semences & Séchage",
+  "summary": "Construire une cellule fraîche et sèche en terre crue pour garder vos semences vivantes et fertiles d'une saison à l'autre.",
+  "total_pages": 10,
+  "cover_image": "assets/images/constructions/local_conservation_semences/page_01.jpg",
+  "pages": [
+    {
+      "page_number": 1,
+      "title": "Protéger le trésor de la ferme",
+      "text": "Une bonne semence est vivante, mais elle dort. Pour bien germer, elle craint deux ennemis : la chaleur et l'humidité. En comprenant ce principe simple (garder au frais et bien au sec), vous pourrez aménager ou inventer votre propre rangement avec les matériaux de votre ferme ✅.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, zéro texte. Vue chaleureuse de l'intérieur d'une petite pièce en terre crue en Afrique de l'Ouest, avec des étagères en bois portant des canaris en terre cuite scellés et des bocaux en verre remplis de graines colorées (gombo, niébé, tomate, mil). Lumière douce filtrant par une petite ouverture haute.",
+      "image": "assets/images/constructions/local_conservation_semences/page_01.jpg"
+    },
+    {
+      "page_number": 2,
+      "title": "La règle d'or : SEC et FRAIS",
+      "text": "Pour les légumes frais, il faut du froid humide. Pour les semences, c'est l'inverse : il faut du frais et du sec ✅. L'humidité réveille la graine trop tôt, fait pousser les moisissures et tue la germination ❌.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, zéro texte. Scène divisée en deux : à gauche, un bocal de graines dans un espace sec et frais avec un symbole coche verte ; à droite, des graines humides couvertes de gouttelettes et de moisissure sous un symbole croix rouge.",
+      "image": "assets/images/constructions/local_conservation_semences/page_02.jpg"
+    },
+    {
+      "page_number": 3,
+      "title": "Séparer la zone humide et la zone sèche",
+      "text": "Ne stockez jamais vos semences dans la même pièce que le lavage des légumes ou le refroidisseur évaporatif ⚠️. L'eau qui s'évapore augmente l'humidité de l'air. Séparez toujours les deux zones par un mur plein et une porte qui ferme bien.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, zéro texte. Coupe architecturale simple d'un bâtiment en terre crue divisé en deux pièces par un mur épais. À gauche, zone humide avec bacs d'eau et légumes frais (gouttes bleues). À droite, pièce fermée et sèche avec étagères de bocaux de semences, séparée par une porte pleine.",
+      "image": "assets/images/constructions/local_conservation_semences/page_03.jpg"
+    },
+    {
+      "page_number": 4,
+      "title": "Une cellule isotherme en terre crue",
+      "text": "Construisez le local semences avec des murs épais en banco ou briques de terre crue. La terre crue bloque la chaleur du soleil et stabilise la température jour et nuit. Ajoutez un toit ombragé et bien étanche pour éviter toute gouttière.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, zéro texte. Extérieur d'une petite cellule en banco épais sous un grand toit débordant en chaume ou tôle isolée, entourée d'arbres donnant de l'ombre. Un soleil fort brille au-dessus, mais des flèches montrent la chaleur repoussée par le toit et les murs épais.",
+      "image": "assets/images/constructions/local_conservation_semences/page_04.jpg"
+    },
+    {
+      "page_number": 5,
+      "title": "Un sol sec et des étagères surélevées",
+      "text": "L'humidité remonte souvent par le sol. Posez votre local sur une petite fondation surélevée en pierres ou en gravier, avec un sol bien sec. Rangez tous vos contenants sur des étagères décollées du sol et des murs ✅.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, zéro texte. Coupe basse de la pièce montrant un soubassement en pierres sèches qui bloque l'humidité du sol, un plancher sec, et une étagère robuste en bois surélevée sur quatre pieds avec des bocaux et sacs bien rangés loin du mur.",
+      "image": "assets/images/constructions/local_conservation_semences/page_05.jpg"
+    },
+    {
+      "page_number": 6,
+      "title": "Le charbon de bois, éponge à humidité",
+      "text": "Placez des bacs ouverts remplis de charbon de bois sec ou de biochar dans les angles de la pièce. Le charbon absorbe naturellement l'humidité en trop dans l'air ✅. Une fois par mois, faites sécher ce charbon au soleil pour le recharger.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, zéro texte. Gros plan dans un coin du local en terre crue : une grande bassine ouverte remplie de morceaux de charbon de bois noir mat, avec de petites flèches fines bleu pâle convergeant vers le charbon pour illustrer l'absorption de l'humidité ambiante.",
+      "image": "assets/images/constructions/local_conservation_semences/page_06.jpg"
+    },
+    {
+      "page_number": 7,
+      "title": "Des dessiccants naturels dans les bocaux",
+      "text": "Pour garder les graines bien sèches dans chaque bocal, ajoutez un petit sachet de tissu contenant un dessiccant naturel : du riz blanc grillé puis refroidi, de la cendre tamisée bien sèche ou du charbon pilé ✅. C'est simple, local et très efficace.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, zéro texte. Vue rapprochée d'un bocal en verre transparent ouvert : au fond, un petit pochon en tissu coton noué rempli de riz grillé doré, entouré de graines de niébé et de gombo bien sèches. À côté, un petit bol de cendre fine et un bol de charbon sec.",
+      "image": "assets/images/constructions/local_conservation_semences/page_07.jpg"
+    },
+    {
+      "page_number": 8,
+      "title": "Des contenants hermétiques et locaux",
+      "text": "L'air humide et les insectes ne doivent pas entrer. Utilisez des bocaux en verre avec joint, des bidons propres bien vissés, des sacs triple couche ou des canaris en terre cuite scellés avec de la cire d'abeille ou de l'argile ✅.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, zéro texte. Alignement pédagogique sur une table en bois de quatre contenants fermés : un canari en terre cuite dont le couvercle est scellé à la cire dorée, un bocal en verre à couvercle vissé, un bidon propre bien fermé et un sac plastique épais multicouche ligaturé.",
+      "image": "assets/images/constructions/local_conservation_semences/page_08.jpg"
+    },
+    {
+      "page_number": 9,
+      "title": "Bien sécher avant de fermer",
+      "text": "Ne fermez jamais une graine encore humide dans un bocal hermétique ❌. Elle pourrirait très vite. Faites toujours sécher vos semences à l'ombre et à l'air libre jusqu'à ce qu'elles cassent net sous la dent ou l'ongle, puis rangez-les.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, zéro texte. Mains d'une maraîchère ouest-africaine testant une graine sèche sur une natte tressée posée à l'ombre d'un arbre. À côté, des graines bien sèches versées proprement dans un bocal en verre propre.",
+      "image": "assets/images/constructions/local_conservation_semences/page_09.jpg"
+    },
+    {
+      "page_number": 10,
+      "title": "Contrôler régulièrement son stock",
+      "text": "Visitez votre local semences une fois par mois. Vérifiez qu'il n'y a ni fuite d'eau, ni traces d'insectes, ni odeur de moisi ✅. N'ouvrez les bocaux que par temps sec, puis refermez-les aussitôt pour garder vos semences fortes.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, zéro texte. Un maraîcher ouest-africain inspecte calmement un bocal de semences à la lumière douce devant ses étagères bien ordonnées dans le local en banco, avec un panier de charbon sec au sol et un symbole coche verte.",
+      "image": "assets/images/constructions/local_conservation_semences/page_10.jpg"
+    }
+  ]
+}
