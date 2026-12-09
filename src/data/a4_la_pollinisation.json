@@ -202,9 +202,10 @@
       "image": "assets/images/a4_la_pollinisation/page_17.jpg",
       "editorial": {
         "flags": [
-          "text_review"
+          "text_review",
+          "image_review"
         ],
-        "comment": "texte:\nTitre: Feclicoitations! Vous comprenez la pollinisation des fleurs de legume et de cereale\n\nBravo ! Vous avez percé le secret intime des fleurs de votre jardin :\n\n✅ Vous reconnaissez les étamines à pollen et le pistil récepteur\n\n✅ Vous savez que la chaleur du soleil augmente les risques de croisements\n\n✅ Vous distinguez les plantes autogame des plantes allogames\n\nProchain module : comment sélectionner les meilleures plantes porte-graines sur votre parcelle !"
+        "comment": "texte:\nTitre: Feclicoitations! Vous comprenez la pollinisation des fleurs de legume et de cereale\n\nBravo ! Vous avez percé le secret intime des fleurs de votre jardin :\n\n✅ Vous reconnaissez les étamines à pollen et le pistil récepteur\n\n✅ Vous savez que la chaleur du soleil augmente les risques de croisements\n\n✅ Vous distinguez les plantes autogame des plantes allogames\n\nProchain module : comment sélectionner les meilleures plantes porte-graines sur votre parcelle !\n\nImage:\nenlever la medaille\nles deux planche en arrier plan- remplir une avec des courge et une avec des piments"
       }
     }
   ],
