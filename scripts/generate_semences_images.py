@@ -133,6 +133,6 @@ def process_semences_module(module_file):
 if __name__ == "__main__":
     if len(sys.argv) < 2:
         print("Usage: python3 scripts/generate_semences_images.py <module_json_file_in_src_data>")
-        print("Exemple: python3 scripts/generate_semences_images.py a2_classification_botanique_simplifiee.json")
+        print("Exemple: python3 scripts/generate_semences_images.py classification_botanique_simplifiee.json")
         sys.exit(1)
     process_semences_module(sys.argv[1])

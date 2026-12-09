@@ -13,8 +13,8 @@ from PIL import Image
 
 REF_DIR = ".dev/2025-10-13 - Images formation semences"
 TARGET_MODULES = [
-    "public/assets/images/a2_classification_botanique_simplifiee",
-    "public/assets/images/a3_comment_choisir_ses_semences_de_depart"
+    "public/assets/images/classification_botanique_simplifiee",
+    "public/assets/images/comment_choisir_ses_semences_de_depart"
 ]
 BACKUP_DIR = ".dev/backup_pre_recalibration"
 
