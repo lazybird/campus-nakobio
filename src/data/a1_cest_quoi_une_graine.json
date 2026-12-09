@@ -31,7 +31,7 @@
       "title": "Les semences de chaque légume ont leur propre durée de vie",
       "text": "La conservation du taux de germination n'est pas la même selon les espèces :\n- Certaines graines vieillissent très vite (1 à 2 ans), comme l'oignon ou le panais.\n- D'autres restent vivantes très longtemps (4 à 8 ans), comme la courge, la tomate ou le gombo.\nAttention : plus une graine est vieille, moins elle a de chances de germer.",
       "illustration_description": "Comparaison visuelle de deux sachets ou jarres :\n- À gauche : dessin d'un oignon avec une étiquette \"1 à 2 ans seulement ⚠️\".\n- À droite : dessin d'une courge et d'une tomate avec une étiquette \"4 à 8 ans de vie ✅\".",
-      "image": "uploads/toutes-les-graines-n-ont-pas-le-m-me--ge_v03-1796222504025.png",
+      "image": "assets/images/a1_cest_quoi_une_graine/page_04.jpg",
       "editorial": {
         "flags": [],
         "comment": ""
@@ -42,7 +42,7 @@
       "title": "Pourquoi faire un test avant de semer ?",
       "text": "Avant de gaspiller votre temps, votre compost, et votre eau, sur toute une planche de culture, vérifiez vos graines!\nUn simple test permet de savoir, à l'avance, si vos semences vont bien lever.\nC'est ce qu'on appelle le **test de germination**.",
       "illustration_description": "Scène sur une table maraîchère : le paysan prépare un test avec sérieux devant lui.\nBulle de pensée au-dessus de sa tête montrant une planche de culture avec plein de manques (levée irrégulière barrée d'une croix rouge ❌) à côté d'une belle planche homogène et verte validée d'un crochet vert ✅.",
-      "image": "uploads/pourquoi-faire-un-test-avant-de-semer-_-1796222616366.png",
+      "image": "assets/images/a1_cest_quoi_une_graine/page_05.jpg",
       "editorial": {
         "flags": [],
         "comment": ""
@@ -74,7 +74,7 @@
       "title": "Étape 3 : Compter les graines qui germent",
       "text": "Au bout de 4 à 8 jours (selon les légumes), ouvrez le tissu et comptez les graines qui ont sorti une petite racine.\n- 8 à 10 graines germées sur 10 : excellent! Vos semences sont vigoureuses.\n- 5 à 7 graines germées sur 10 : moyen. Semez un peu plus serré.\n- Moins de 5 graines germées : le lot est trop fatigué, évitez de l'utiliser.",
       "illustration_description": "Gros plan sur le tissu ouvert révélant 8 graines avec de jolies racines blanches qui pointent et 2 graines non réveillées.\nUn compteur en gros caractères : \"8 / 10 = 80% ✅ Excellent pour le semis !\".",
-      "image": "uploads/page_09-1795533242708.jpg"
+      "image": "assets/images/a1_cest_quoi_une_graine/page_09.jpg"
     },
     {
       "page_number": 10,
@@ -130,12 +130,12 @@
       "title": "Semer de nouveau régulièrement pour garder la force",
       "text": "La meilleure façon de conserver une semence, c'est de la faire vivre!\nSemez de nouveau vos variétés locales, chaque année, ou tous les deux ans.\nEn vivant au champ, la plante s'habitue au climat qui change, aux fortes chaleurs, et aux maladies de votre terroir.",
       "illustration_description": "Dessin cyclique avec 3 flèches formant une boucle :\n1. Récolte de belles semences au champ\n2. Conservation soignée au village pendant la saison sèche\n3. Semis et floraison en saison des pluies\nTitre de la boucle : \"Le cycle perpétuel de la semence vivante\".",
-      "image": "uploads/resemer-r-guli-rement-pour-garder-la-force_v02-1796224176105.png",
+      "image": "assets/images/a1_cest_quoi_une_graine/page_17.jpg",
       "editorial": {
         "flags": [
           "image_review"
         ],
-        "comment": "la tomate est rester un peut bizzare - on peut la refaire stp.\nAstrid : c'est mieux ?\nJahwezi: sorry- pas vraiement - les fleurs et feuilles vers le haut de la plants sont trop grandes - autant pour la plant sur la quelle elle recolte  que sur celle derrier"
+        "comment": "la tomate est rester un peut bizzare - on peut la refaire stp.\nAstrid : c'est mieux ?\nJahwezi: sorry- pas vraiement - les fleurs et feuilles vers le haut de la plants sont trop grandes - autant pour la plant sur la quelle elle recolte  que sur celle derrier\n\n[IA 2026-12-09] Illustration régénérée selon vos retours et contrôlée visuellement — à valider par Jahwezi/Astrid."
       }
     },
     {
