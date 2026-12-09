@@ -8,9 +8,7 @@ import { getAvailableTranslations, PRINT_TOC_LABELS, BRAND_SLOGAN_LABELS, CURSUS
 import { formatPedagogicalText } from '../../utils/formatPedagogicalText';
 import { getCourseVideos } from '../../utils/courseVideos';
 
-export async function getStaticPaths() {
-  const dataDir = path.resolve('./src/data');
-  const allJsonFiles = fs.readdirSync(dataDir).filter(f => f.endsWith('.json') && f !== 'catalog.json' && f !== 'course_videos.json');
+export const prerender = false;
 
 const { id } = Astro.params;
 const courseId = id || '';
