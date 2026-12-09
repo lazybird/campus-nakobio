@@ -49,24 +49,29 @@ Nakôbio (cursus Maraîchage & Semences), **quel que soit l'outil utilisé**
 
 ## 3. Règles Agronomiques & Pédagogiques Strictes (Nakôbio)
 
-1. **ZÉRO planche en bois / ZÉRO coffrage** :
+1. **ZÉRO planche en bois / ZÉRO coffrage + Paillage systématique (y compris passe-pieds)** :
    - En maraîchage bio-intensif Nakôbio, une *« planche de culture »* est une
      **bande de pleine terre vivante** paillée directement au sol, séparée par
-     de simples passe-pieds en terre ou en paillis.
+     des **passe-pieds également paillés** (paille sèche dorée/jaunie, jamais de sol nu ni de bordures en bois).
    - **Interdiction absolue** de dessiner des planches de bois, caissons,
      coffrages, bordures en briques ou bacs surélevés (erreur fréquente des IA
      qui traduisent littéralement le mot *« planche »* par du bois).
-2. **ZÉRO texte dans l'image (symboles pédagogiques autorisés)** :
-   - **Aucun** mot, lettre, titre, légende ou étiquette de texte ne doit apparaître dans l'illustration (les cours sont traduits en plusieurs langues : français, anglais, allemand, bamanankan, n'ko).
+2. **Cultures et infrastructures en mode Nakôbio** :
+   - **Tomates** : toujours plantées en **1 seule ligne** par planche permanente (jamais 2 lignes côte à côte).
+   - **Pépinières** : représenter des **bacs en bidons recyclés** (demi-bidons) pour les semis en pépinière, et non des planches de semis génériques.
+   - **Semences et récipients** : respecter la **taille et morphologie réelles des graines** (ex. graines de tomate très petites, plates et blanchâtres/veloutées, jamais de gros haricots). Varier les récipients (bocaux en verre, bouteilles en plastique recyclées, petites calebasses) plutôt que d'utiliser systématiquement de grandes calebasses.
+   - **Exactitude botanique & zéro plante générique** : toujours dessiner de **vraies espèces reconnaissables** (feuillage, fleurs et fruits caractéristiques : tomate, piment, poivron carré, aubergine violette à 5 étamines, haricot avec gousses, chou, courge, gombo, arachide, maïs, oignon). Ne jamais inventer de « plantes génériques » non identifiables.
+3. **ZÉRO texte dans l'image et ZÉRO élément parasite** :
+   - **Aucun** mot, lettre, titre, légende, panneau flottant, médaille ou étiquette de texte ne doit apparaître dans l'illustration (les cours sont traduits en plusieurs langues : français, anglais, allemand, bamanankan, n'ko).
    - **À conserver impérativement** : les symboles pédagogiques universels et éléments graphiques non-textuels (flèches de flux, coches vertes ✓, croix rouges ✗, icônes soleil/nuage, cadran d'horloge, grille de calendrier sans mots). Ne jamais les supprimer.
-3. **Contexte géographique & représentation humaine ouest-africaine** :
-   - **Personnages (agriculteurs, agricultrices, mains)** : privilégier systématiquement des personnes **ouest-africaines** — traits du visage africains naturels, peau **brun clair à brun chaud** (rendue en lavis d'aquarelle doux terre de Sienne / ombre naturelle, jamais pâle ni caricaturale), vêtements pratiques du quotidien rural ouest-africain.
+4. **Contexte géographique & représentation humaine ouest-africaine** :
+   - **Personnages (agriculteurs, agricultrices, mains)** : privilégier systématiquement des personnes **ouest-africaines** — traits du visage africains naturels, peau **brun clair à brun chaud** (rendue en lavis d'aquarelle doux terre de Sienne / ombre naturelle, jamais pâle ni caricaturale), vêtements pratiques et simples du quotidien rural ouest-africain (pantalon, chemise simple).
    - **Environnement** : sols tropicaux / sahéliens (terre chaude, latérite, sol humifère), outils locaux, végétaux et paysages d'Afrique de l'Ouest.
-4. **Compostière d'hivernage (méthode Nakôbio)** :
+5. **Compostière d'hivernage (méthode Nakôbio)** :
    - Dans les modules dédiés au compost (`303_realiser_un_compost`, `303a_construction_de_la_compostiere`) et toute slide mentionnant le grillage : représenter systématiquement une **compostière CARRÉE (ou rectangulaire à compartiments carrés) en grillage métallique** maintenue par des piquets aux coins — **jamais de forme circulaire / cylindrique**.
    - Ne jamais confondre une **barrique / fût / bidon** (utilisée pour le thé de compost, les purins ou extraits fermentés) avec une compostière.
    - Dans d'autres contextes où le bois est cohérent avec le propos du cours, une compostière en bois est tolérée, mais jamais en contradiction avec un cours qui enseigne le grillage.
-5. **Fidélité pédagogique** :
+6. **Fidélité pédagogique** :
    - Lorsqu'on reprend un schéma de cours existant, conserver exactement la
      logique technique (coupes de sol, racines, circulation de l'eau, étapes du
      compost, outils) sans inventer d'éléments parasites.
@@ -113,8 +118,9 @@ Garde tous les autres éléments inchangés. STRICTEMENT ZÉRO TEXTE, ZÉRO PLAN
 ## 5. Checklist Qualité Avant Validation
 
 Avant d'intégrer une illustration sur le Campus Nakôbio, vérifier :
-- [ ] **Zéro texte** : aucune lettre, chiffre ou étiquette résiduelle.
-- [ ] **Zéro bois / coffrage** : les planches de culture sont en pleine terre vivante paillée.
+- [ ] **Zéro texte & zéro élément parasite** : aucune lettre, chiffre, étiquette, panneau flottant ou médaille résiduelle.
+- [ ] **Zéro bois / coffrage + paillage complet** : les planches de culture sont en pleine terre vivante paillée, y compris dans les passe-pieds.
+- [ ] **Standards terrain Nakôbio** : 1 seule ligne de tomates par planche, pépinières en bacs de bidons, espèces botaniques réelles et reconnaissables, taille réaliste des graines et récipients variés (bocaux, bouteilles, petites calebasses).
 - [ ] **Palette chaude** : papier crème (`#FBF5ED`/`#F8EDE4`), encre sépia, verts olive doux (pas de vert fluo ni de fond blanc clinique).
 - [ ] **Bords fondus** : les 4 bords s'estompent doucement vers le blanc (`#FFFFFF`).
 - [ ] **Format 16:9** : cadrage paysage équilibré, cohérent avec les autres slides.
