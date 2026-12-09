@@ -1,0 +1,282 @@
+{
+  "id": "realiser_un_compost",
+  "title": "Kompost herstellen & eine Kompostanlage bauen",
+  "category": "Techniken & Praktiken",
+  "summary": "Schritt-für-Schritt-Anleitung zur Herstellung von Regenzeit-Kompost (grün/braun/Mist, Feuchtigkeit, Temperaturanstieg) sowie zum Bau einer lokal gefertigten Kompostanlage aus Holz oder Drahtgitter.",
+  "total_pages": 35,
+  "cover_image": "assets/images/maraichage/realiser_un_compost/page_01.jpg",
+  "pages": [
+    {
+      "page_number": 1,
+      "title": "Einführung in die Kompostherstellung",
+      "text": "Wir zeigen Ihnen, wie Sie **Ihren Kompost** in einem **bio-intensiven Gemüsebaubetrieb auf lebendigem Boden** anlegen.",
+      "illustration_description": "Illustration pédagogique pour Introduction à la fabrication du compost",
+      "image": "assets/images/maraichage/realiser_un_compost/page_01.jpg"
+    },
+    {
+      "page_number": 2,
+      "title": "Was ist Kompost?",
+      "text": "Beim Kompostieren werden Abfälle oder **organische Materialien** durch das **Bodenleben** zersetzt und in ein **fruchtbares Substrat** umgewandelt, das für den Anbau genutzt werden kann.",
+      "illustration_description": "Illustration pédagogique pour Le compost, qu’est-ce que c’est ?",
+      "image": "assets/images/maraichage/realiser_un_compost/page_02.jpg"
+    },
+    {
+      "page_number": 3,
+      "title": "Benötigte Werkzeuge",
+      "text": "Um Ihren Kompost herzustellen und anzuwenden, benötigen Sie folgende Werkzeuge:\n\n- **1 Metermaß**\n- **1 Schaufel oder 1 Hacke**\n- **1 Gießkanne**\n- **1 leeres Fass**\n- **1 Stock** zum Umrühren",
+      "illustration_description": "Illustration pédagogique pour Outils nécessaires",
+      "image": "assets/images/maraichage/realiser_un_compost/page_03.jpg"
+    },
+    {
+      "page_number": 4,
+      "title": "Die grünen Zutaten",
+      "text": "Für den Kompost benötigen Sie **1,5 m³ grüne Zutaten**, die reich an Stickstoff sind, zum Beispiel:\n\n- **Küchenabfälle**\n- **Jätgut**\n- **Mähgut von Gründüngung**\n- **Strauchblätter**",
+      "illustration_description": "Illustration pédagogique pour Les ingrédients verts",
+      "image": "assets/images/maraichage/realiser_un_compost/page_04.jpg"
+    },
+    {
+      "page_number": 5,
+      "title": "Die braunen Materialien",
+      "text": "Planen Sie außerdem **1,5 m³ braune Materialien** ein, die reich an Kohlenstoff sind, zum Beispiel:\n\n- **Laub**\n- **Zweige**\n- **trockene Ernterückstände**\n- **Erdnussschalen**",
+      "illustration_description": "Illustration pédagogique pour Les matériaux bruns",
+      "image": "assets/images/maraichage/realiser_un_compost/page_05.jpg"
+    },
+    {
+      "page_number": 6,
+      "title": "Starter und Holzkohle",
+      "text": "Sie benötigen außerdem zwei wesentliche Zusatzstoffe:\n\n- **5 Eimer Starter**: Kuhdung, Kuhurin, Erde oder alter Kompost.\n- **Holzkohle**: das Volumen **eines großen Sacks (Typ 100-kg-Sack)** Holzkohlepulver oder kleiner Holzkohlestücke.",
+      "illustration_description": "Illustration pédagogique pour Démarreur et charbon",
+      "image": "assets/images/maraichage/realiser_un_compost/page_06.jpg"
+    },
+    {
+      "page_number": 7,
+      "title": "Dauer und Organisation der Arbeit",
+      "text": "Das Anlegen des Komposts erfolgt in **6 Schritten**.\n\nWenn das gesamte Material bereitliegt, dauert die Arbeit für **zwei Personen nicht länger als einen Tag**.",
+      "illustration_description": "Illustration pédagogique pour Durée et organisation du chantier",
+      "image": "assets/images/maraichage/realiser_un_compost/page_07.jpg"
+    },
+    {
+      "page_number": 8,
+      "title": "Schritt 1: Die Kompostierung starten",
+      "text": "Beginnen Sie Ihren ersten Haufen im **1. Fach** der Kompostanlage, indem Sie die verschiedenen Schichten organischen Materials sorgfältig abwechseln.",
+      "illustration_description": "Illustration pédagogique pour Étape 1 : Lancer la fabrication de compost",
+      "image": "assets/images/maraichage/realiser_un_compost/page_08.jpg"
+    },
+    {
+      "page_number": 9,
+      "title": "Braune Materialien, grüne Materialien und Starter abwechseln",
+      "text": "Schichten Sie nacheinander **braune Materialien** und **grüne Materialien** auf und geben Sie nach jeder Schicht einen **an Mikroorganismen reichen Starter** hinzu: entweder Kuhdung oder Kuhurin oder einen Eimer alten Kompost.",
+      "illustration_description": "Illustration pédagogique pour Alterner matériaux bruns, verts et démarreur",
+      "image": "assets/images/maraichage/realiser_un_compost/page_09.jpg"
+    },
+    {
+      "page_number": 10,
+      "title": "Erste Schicht: braunes Material",
+      "text": "Die erste, **30 cm** hohe Schicht besteht aus **braunem Material**.\n\nStreuen Sie darüber **einen Eimer** eines der verfügbaren Starter.",
+      "illustration_description": "Illustration pédagogique pour Première couche : matière brune",
+      "image": "assets/images/maraichage/realiser_un_compost/page_10.jpg"
+    },
+    {
+      "page_number": 11,
+      "title": "Zweite Schicht: grünes Material",
+      "text": "Die zweite, **30 cm** hohe Schicht besteht aus **grünem Material**.\n\nStreuen Sie anschließend **einen Eimer** Ihres Starters darüber.",
+      "illustration_description": "Illustration pédagogique pour Deuxième couche : matière verte",
+      "image": "assets/images/maraichage/realiser_un_compost/page_11.jpg"
+    },
+    {
+      "page_number": 12,
+      "title": "Den Haufen auf 5 bis 6 Schichten aufbauen",
+      "text": "Wiederholen Sie den Vorgang, bis Sie **5 bis 6 Schichten von je 30 cm** haben, und schließen Sie immer mit dem Material ab, das am reichlichsten verfügbar ist.",
+      "illustration_description": "Illustration pédagogique pour Monter le tas sur 5 à 6 couches",
+      "image": "assets/images/maraichage/realiser_un_compost/page_12.jpg"
+    },
+    {
+      "page_number": 13,
+      "title": "Schritt 2: Ins nächste Fach umsetzen und den Kompost mischen",
+      "text": "Nach einer ersten Zersetzungsphase versorgt das Umsetzen des Haufens den Kompost mit Sauerstoff und sorgt für eine gleichmäßige Umwandlung.",
+      "illustration_description": "Illustration pédagogique pour Étape 2 : Transférer de compartiment et mélanger le compost",
+      "image": "assets/images/maraichage/realiser_un_compost/page_13.jpg"
+    },
+    {
+      "page_number": 14,
+      "title": "Die Volumenabnahme beobachten",
+      "text": "Nach **2 bis 3 Wochen** hat das Volumen des rohen organischen Materials deutlich abgenommen: Das zeigt, dass die Zersetzung gut voranschreitet.",
+      "illustration_description": "Illustration pédagogique pour Observer la diminution de volume",
+      "image": "assets/images/maraichage/realiser_un_compost/page_14.jpg"
+    },
+    {
+      "page_number": 15,
+      "title": "Mit der Holzkohle ins 2. Fach umsetzen",
+      "text": "Setzen Sie den Kompost mit der Schaufel in das **2. Fach** um und geben Sie dabei **die Hälfte des Sacks Holzkohle** hinzu.\n\nDie Außenseite des Haufens muss in die Mitte gelangen und das Zentrum nach außen.",
+      "illustration_description": "Illustration pédagogique pour Transférer dans le 2e compartiment avec le charbon",
+      "image": "assets/images/maraichage/realiser_un_compost/page_15.jpg"
+    },
+    {
+      "page_number": 16,
+      "title": "Die Mischung homogenisieren",
+      "text": "Mischen Sie das gesamte Material und die Holzkohle gründlich durch, um einen **gleichmäßigen Haufen** zu erhalten.",
+      "illustration_description": "Illustration pédagogique pour Homogénéiser le mélange",
+      "image": "assets/images/maraichage/realiser_un_compost/page_16.jpg"
+    },
+    {
+      "page_number": 17,
+      "title": "Das 1. Fach neu befüllen",
+      "text": "Sobald das **1. Fach** leer ist, starten Sie eine neue Kompostierung wie in Schritt 1 beschrieben.",
+      "illustration_description": "Illustration pédagogique pour Relancer le 1er compartiment",
+      "image": "assets/images/maraichage/realiser_un_compost/page_17.jpg"
+    },
+    {
+      "page_number": 18,
+      "title": "Schritt 3: Den Kompost fertigstellen",
+      "text": "Das Umsetzen ins **3. Fach** schließt die Reifung des Komposts ab und hält zugleich einen kontinuierlichen Produktionszyklus aufrecht.",
+      "illustration_description": "Illustration pédagogique pour Étape 3 : Finaliser le compost",
+      "image": "assets/images/maraichage/realiser_un_compost/page_18.jpg"
+    },
+    {
+      "page_number": 19,
+      "title": "Erneute Volumenabnahme nach 2 bis 3 Wochen",
+      "text": "Nach **2 bis 3 Wochen** hat der Kompost im **2. Fach** erneut an Volumen verloren.",
+      "illustration_description": "Illustration pédagogique pour Nouvelle baisse de volume après 2 à 3 semaines",
+      "image": "assets/images/maraichage/realiser_un_compost/page_19.jpg"
+    },
+    {
+      "page_number": 20,
+      "title": "Ins 3. Fach umsetzen",
+      "text": "Setzen Sie ihn in das **3. Fach** um und geben Sie die **zweite Hälfte des Sacks Holzkohle** hinzu.\n\nDie äußeren Bereiche müssen in die Mitte gelangen und umgekehrt. Am Ende muss die Mischung **sehr homogen** sein.",
+      "illustration_description": "Illustration pédagogique pour Transférer dans le 3e compartiment",
+      "image": "assets/images/maraichage/realiser_un_compost/page_20.jpg"
+    },
+    {
+      "page_number": 21,
+      "title": "Das 1. Fach ins 2. Fach weiterführen",
+      "text": "Setzen Sie wie in Schritt 2 den Inhalt des **1. Fachs** in das **2. Fach** um und geben Sie die Hälfte eines Sacks Holzkohle hinzu.",
+      "illustration_description": "Illustration pédagogique pour Faire avancer le 1er compartiment vers le 2e",
+      "image": "assets/images/maraichage/realiser_un_compost/page_21.jpg"
+    },
+    {
+      "page_number": 22,
+      "title": "Das 1. Fach wieder befüllen",
+      "text": "Sobald das **1. Fach** frei ist, schichten Sie die Zutaten erneut auf (braunes Material, grünes Material und Starter).",
+      "illustration_description": "Illustration pédagogique pour Recharger le 1er compartiment",
+      "image": "assets/images/maraichage/realiser_un_compost/page_22.jpg"
+    },
+    {
+      "page_number": 23,
+      "title": "Die Rotation zwischen den 3 Fächern aufrechterhalten",
+      "text": "Leeren Sie nach **2 bis 3 Wochen** das **2. Fach** in das **3.** und anschließend das **1.** in das **2.**\n\nSobald das 1. Fach leer ist, schichten Sie die Zutaten erneut auf, und so weiter.",
+      "illustration_description": "Illustration pédagogique pour Maintenir la rotation entre les 3 compartiments",
+      "image": "assets/images/maraichage/realiser_un_compost/page_23.jpg"
+    },
+    {
+      "page_number": 24,
+      "title": "Schritt 4: Die Kompostanlage weiter befüllen",
+      "text": "Nutzen Sie die gesamte Regenzeit, um einen ausreichenden Vorrat an fruchtbarem Kompost für Ihre Anbaubeete anzulegen.",
+      "illustration_description": "Illustration pédagogique pour Étape 4 : Continuer à alimenter la compostière",
+      "image": "assets/images/maraichage/realiser_un_compost/page_24.jpg"
+    },
+    {
+      "page_number": 25,
+      "title": "Produktionsziel: 5 m³ Kompost",
+      "text": "Nun, da Sie die Technik des **Regenzeit-Komposts** kennen, wiederholen Sie diese Arbeitsschritte während der gesamten Regenzeit, bis Sie **5 m³ Kompost** erhalten haben.",
+      "illustration_description": "Illustration pédagogique pour Objectif de production : 5 m³ de compost",
+      "image": "assets/images/maraichage/realiser_un_compost/page_25.jpg"
+    },
+    {
+      "page_number": 26,
+      "title": "Schritt 5: Komposttee herstellen",
+      "text": "Zusätzlich zum festen Kompost können Sie einen lebendigen Flüssigdünger herstellen, der sich sehr einfach am Fuß der Kulturen ausbringen lässt.",
+      "illustration_description": "Illustration pédagogique pour Étape 5 : Préparer du jus de compost",
+      "image": "assets/images/maraichage/realiser_un_compost/page_26.jpg"
+    },
+    {
+      "page_number": 27,
+      "title": "Dosierung des Komposttees",
+      "text": "Geben Sie **2 Eimer Kompost** in das Fass und fügen Sie **20 Eimer Wasser** hinzu: Regenwasser, **Bohrloch-** oder Brunnenwasser.\n\n⚠️ **Wichtiger Hinweis**: Vermeiden Sie Wasser aus dem öffentlichen Netz, da es ein Desinfektionsmittel enthalten kann, das den Mikroorganismen schadet.",
+      "illustration_description": "Illustration pédagogique pour Dosage du jus de compost",
+      "image": "assets/images/maraichage/realiser_un_compost/page_27.jpg"
+    },
+    {
+      "page_number": 28,
+      "title": "Ziehenlassen und Umrühren der Mischung",
+      "text": "Rühren Sie die Mischung **3-mal** um (zum Beispiel **1-mal täglich an 3 Tagen**).\n\nNach **3 Tagen** ist Ihr **Komposttee** einsatzbereit.",
+      "illustration_description": "Illustration pédagogique pour Macération et brassage du mélange",
+      "image": "assets/images/maraichage/realiser_un_compost/page_28.jpg"
+    },
+    {
+      "page_number": 29,
+      "title": "Schritt 6: Den Kompost anwenden",
+      "text": "Erfahren Sie, zu welchen Schlüsselzeitpunkten im Kulturzyklus Sie Ihren festen Kompost und Ihren Komposttee ausbringen.",
+      "illustration_description": "Illustration pédagogique pour Étape 6 : Utiliser le compost",
+      "image": "assets/images/maraichage/realiser_un_compost/page_29.jpg"
+    },
+    {
+      "page_number": 30,
+      "title": "An jede Kulturphase angepasste Gaben",
+      "text": "**Kompost** und **Komposttee** können in verschiedenen Phasen des Kulturzyklus eingesetzt werden, um den Boden zu ernähren und das Pflanzenwachstum zu unterstützen.",
+      "illustration_description": "Illustration pédagogique pour Des apports adaptés à chaque phase de culture",
+      "image": "assets/images/maraichage/realiser_un_compost/page_30.jpg"
+    },
+    {
+      "page_number": 31,
+      "title": "Die Beete vor der Kultur verbessern",
+      "text": "Bringen Sie den **Kompost** als Bodenverbesserer auf die Beete aus, um die **Anbaubeete** vorzubereiten.",
+      "illustration_description": "Illustration pédagogique pour Amender les planches avant culture",
+      "image": "assets/images/maraichage/realiser_un_compost/page_31.jpg"
+    },
+    {
+      "page_number": 32,
+      "title": "Komposttee zur Blüte ausbringen",
+      "text": "Gießen Sie den **Komposttee** auf den Boden, sobald die **Blüte** beginnt.",
+      "illustration_description": "Illustration pédagogique pour Appliquer le jus de compost à la floraison",
+      "image": "assets/images/maraichage/realiser_un_compost/page_32.jpg"
+    },
+    {
+      "page_number": 33,
+      "title": "Komposttee zur Fruchtbildung ausbringen",
+      "text": "Gießen Sie den **Komposttee** auf den Boden, sobald die **Früchte und das Gemüse** zu wachsen beginnen.",
+      "illustration_description": "Illustration pédagogique pour Appliquer le jus de compost à la fructification",
+      "image": "assets/images/maraichage/realiser_un_compost/page_33.jpg"
+    },
+    {
+      "page_number": 34,
+      "title": "Abfälle, die unbedingt auszuschließen sind",
+      "text": "⚠️ **Achtung**: Der Kompost ist kein Mülleimer; nicht alle Abfälle werden zersetzt, und sie können dem Kompost und dem Bodenleben sogar schaden.\n\n**Batterien, Plastikflaschen, Plastiktüten**: Alles, was nicht organisch ist, hat in Ihrer Kompostanlage nichts verloren.",
+      "illustration_description": "Illustration pédagogique pour Les déchets à exclure absolument",
+      "image": "assets/images/maraichage/realiser_un_compost/page_34.jpg"
+    },
+    {
+      "page_number": 35,
+      "title": "Bereit für Ihre Regenzeit-Kompostproduktion",
+      "text": "**Glückwunsch!** Sie kennen nun die Technik, um Ihren **Regenzeit-Kompost** herzustellen und in Ihren Kulturen des **bio-intensiven Gemüsebaus auf lebendigem Boden** einzusetzen.",
+      "illustration_description": "Illustration pédagogique pour Prêt à produire votre compost d’hivernage",
+      "image": "assets/images/maraichage/realiser_un_compost/page_35.jpg"
+    }
+  ],
+  "course_code": "M3.3",
+  "media": [
+    {
+      "id": "rtnGHwvWlKU",
+      "type": "youtube",
+      "url": "https://www.youtube.com/watch?v=rtnGHwvWlKU",
+      "title": "Maraîchage bio-intensif – Épisode 10 : Le compost naturel",
+      "lang": "bm",
+      "category": "podcast"
+    },
+    {
+      "id": "TFsCoeTlj8A",
+      "type": "youtube",
+      "url": "https://www.youtube.com/watch?v=TFsCoeTlj8A",
+      "title": "Maraîchage bio-intensif – Épisode 12 : Exploiter le compost",
+      "lang": "bm",
+      "category": "podcast"
+    },
+    {
+      "id": "nYAaVBeJXck",
+      "type": "youtube",
+      "url": "https://www.youtube.com/watch?v=nYAaVBeJXck",
+      "title": "Maraîchage bio-intensif – Épisode 13 : Avantages du compost",
+      "lang": "bm",
+      "category": "podcast"
+    }
+  ]
+}

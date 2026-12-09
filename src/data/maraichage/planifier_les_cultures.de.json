@@ -1,0 +1,246 @@
+{
+  "id": "planifier_les_cultures",
+  "title": "Anbauplanung: Fruchtfolgen und Mischkulturen",
+  "category": "Schutz & Planung",
+  "summary": "Mehrjährige Fruchtfolgen und schnelle Folgekulturen beherrschen, um den Boden nie auszulaugen und den Krankheitszyklus zu unterbrechen.",
+  "total_pages": 31,
+  "cover_image": "assets/images/maraichage/planifier_les_cultures/page_01.jpg",
+  "pages": [
+    {
+      "page_number": 1,
+      "title": "Warum Kulturen abwechseln?",
+      "text": "Der **Kulturwechsel** ist nützlich, um:\n\n- das **Bodenleben und die Bodenfruchtbarkeit** zu erhalten und zu steigern;\n- **Ertrag und Rentabilität** zu steigern, durch Wechsel, die den Platz und die Kompostgaben optimal nutzen.",
+      "illustration_description": "Illustration pédagogique pour Pourquoi alterner les cultures ?",
+      "image": "assets/images/maraichage/planifier_les_cultures/page_01.jpg"
+    },
+    {
+      "page_number": 2,
+      "title": "Anbauplanung: Wie wechselt man die Kulturen ab?",
+      "text": "Dieses Modul liefert Ihnen die Schlüssel, um Ihre Fruchtfolgen und Folgekulturen so zu organisieren, dass die Bodenfruchtbarkeit erhalten bleibt, Krankheiten eingedämmt werden und Ihre Ernten gesichert sind.",
+      "illustration_description": "Illustration pédagogique pour Planification des cultures : comment alterner les cultures ?",
+      "image": "assets/images/maraichage/planifier_les_cultures/page_02.jpg"
+    },
+    {
+      "page_number": 3,
+      "title": "Die Begriffe Fruchtfolge und Folgekultur verstehen",
+      "text": "Bevor Sie Ihre Anbaubeete planen, klären wir den Unterschied zwischen der Fruchtfolge über mehrere Saisons und der Folgekultur in einem kurzen Zyklus.",
+      "illustration_description": "Illustration pédagogique pour Comprendre les notions de rotation et succession de cultures",
+      "image": "assets/images/maraichage/planifier_les_cultures/page_03.jpg"
+    },
+    {
+      "page_number": 4,
+      "title": "Fruchtfolge und Folgekultur: zwei sich ergänzende Begriffe",
+      "text": "- **Die Fruchtfolge** (mehrere Saisons oder Jahre): Sie ist der geplante Wechsel der Kulturen über mehrere Saisons oder Jahre, häufig um die Auslaugung des Bodens zu vermeiden und Krankheiten oder Schädlinge, die auf eine Pflanzenfamilie spezialisiert sind, einzudämmen (z. B.: Tomatenkultur → Karottenkultur).\n- **Die Folgekultur** (ein Jahr oder kurzer Zyklus): Sie ist die Aufeinanderfolge von Kulturen auf derselben Fläche im Lauf eines Jahres oder in kurzen Zyklen (z. B.: Salat → Radieschen → Buschbohnen).",
+      "illustration_description": "Illustration pédagogique pour Rotation et succession : deux notions complémentaires",
+      "image": "assets/images/maraichage/planifier_les_cultures/page_04.jpg"
+    },
+    {
+      "page_number": 5,
+      "title": "Warum eine strikte Fruchtfolge im lebendigen Boden nicht zwingend nötig ist",
+      "text": "In unserem speziellen Kontext des bio-intensiven Gemüsebaus auf lebendigem Boden ist eine **strikte Fruchtfolge** nicht zwingend erforderlich, denn:\n\n- **Der Boden wird laufend verbessert** (Kompost, dauerhafte Bodenbedeckung, organische Gaben).\n- **Die Beikräuter** (auch Unkräuter genannt) werden durch Pausen und Gründüngungskulturen begrenzt.\n- **Die Vielfalt der Kulturen** verringert die Risiken auf natürliche Weise.\n\nEntscheidend ist vor allem die **durchdachte Folgekultur** und der einfache Wechsel zwischen Pflanzenfamilien, Wurzeltypen und Nährstoffansprüchen.",
+      "illustration_description": "Illustration pédagogique pour Pourquoi la rotation stricte n’est pas indispensable en sol vivant",
+      "image": "assets/images/maraichage/planifier_les_cultures/page_05.jpg"
+    },
+    {
+      "page_number": 6,
+      "title": "Kriterien für die Kulturwahl",
+      "text": "Die Wahl einer Kultur richtet sich zugleich nach dem Klima, der Marktnachfrage und den Eigenschaften der Vorkultur.",
+      "illustration_description": "Illustration pédagogique pour Critères pour choisir les cultures",
+      "image": "assets/images/maraichage/planifier_les_cultures/page_06.jpg"
+    },
+    {
+      "page_number": 7,
+      "title": "Jahreszeit und Markt berücksichtigen",
+      "text": "Zwei erste Kriterien leiten Ihre Planung:\n\n**Die Jahreszeit**\n\nPassen Sie die Kultur an das vorherrschende Klima der Saison an: kühle Jahreszeit, heiße Jahreszeit oder Regenzeit (feuchtigkeitsverträgliche Kulturen).\n\n**Der Markt und die Vermarktungsstrategie**\n\n- Produzieren Sie das, was sich gut verkauft, wenn die Nachfrage hoch ist.\n- Diversifizieren Sie, um die Risiken zu streuen.\n- Wechseln Sie Kulturen mit kurzem Zyklus (Salat) und langem Zyklus (Tomate) ab.",
+      "illustration_description": "Illustration pédagogique pour Tenir compte de la saison et du marché",
+      "image": "assets/images/maraichage/planifier_les_cultures/page_07.jpg"
+    },
+    {
+      "page_number": 8,
+      "title": "Die Folgekultur anhand der Vorkultur wählen",
+      "text": "Um die richtige Kultur in Abhängigkeit von der Vorkultur auszuwählen, müssen Sie über **drei Schlüsselkriterien** Bescheid wissen:\n\n1. **Die Pflanzenfamilie**: Die Familie muss gewechselt werden.\n2. **Der Wurzeltyp**: Tiefwurzler, Flachwurzler und Pfahlwurzler sollten sich abwechseln.\n3. **Der Kompostbedarf**: Starkzehrer und genügsame Kulturen sollten sich abwechseln.",
+      "illustration_description": "Illustration pédagogique pour Choisir la culture suivante selon la culture précédente",
+      "image": "assets/images/maraichage/planifier_les_cultures/page_08.jpg"
+    },
+    {
+      "page_number": 9,
+      "title": "Warum Pflanzenfamilien und Wurzeltyp kennen?",
+      "text": "Wer diese beiden agronomischen Merkmale versteht, kann seine Kulturen schützen und die gesamte Bodentiefe harmonisch nutzen.",
+      "illustration_description": "Illustration pédagogique pour Pourquoi connaître les familles botaniques et le type racinaire ?",
+      "image": "assets/images/maraichage/planifier_les_cultures/page_09.jpg"
+    },
+    {
+      "page_number": 10,
+      "title": "Der Nutzen von Pflanzenfamilien und Wurzelsystemen",
+      "text": "1. **Pflanzenfamilien**: Pflanzen derselben Familie teilen häufig dieselben Schädlinge und Krankheiten (z. B.: Mehltau bzw. Kraut- und Braunfäule bei Nachtschattengewächsen) sowie dieselben Nährstoffansprüche.\n2. **Wurzelsysteme**: Unterschiedliche Wurzelsysteme erschließen unterschiedliche Bodenschichten (Oberfläche oder Tiefe). Der Wechsel von flach und tief wurzelnden Kulturen trägt dazu bei, die Bodennutzung auszugleichen.",
+      "illustration_description": "Illustration pédagogique pour L’intérêt des familles botaniques et des systèmes racinaires",
+      "image": "assets/images/maraichage/planifier_les_cultures/page_10.jpg"
+    },
+    {
+      "page_number": 11,
+      "title": "Warum den Kompostbedarf kennen?",
+      "text": "Nicht alle Kulturen entziehen dem Boden die gleiche Menge an Nährstoffen. Wer den Wechsel gut dosiert, vermeidet es, die Anbaubeete auszulaugen.",
+      "illustration_description": "Illustration pédagogique pour Pourquoi connaître les besoins d’apports en compost ?",
+      "image": "assets/images/maraichage/planifier_les_cultures/page_11.jpg"
+    },
+    {
+      "page_number": 12,
+      "title": "Den Kompostbedarf ausgleichen",
+      "text": "Der Wechsel von **Starkzehrern** und **Schwachzehrern** (genügsamen Kulturen) verteilt die Beanspruchung des Bodens und optimiert Ihre Kompostgaben.",
+      "illustration_description": "Illustration pédagogique pour Équilibrer les besoins en compost",
+      "image": "assets/images/maraichage/planifier_les_cultures/page_12.jpg"
+    },
+    {
+      "page_number": 13,
+      "title": "Hilfsmittel für eine gute Planung des Kulturwechsels",
+      "text": "Um Ihre Beete fehlerfrei zu organisieren, können Sie sich auf drei praktische Referenzwerkzeuge stützen.",
+      "illustration_description": "Illustration pédagogique pour Ressources pour bien planifier les alternances",
+      "image": "assets/images/maraichage/planifier_les_cultures/page_13.jpg"
+    },
+    {
+      "page_number": 14,
+      "title": "Die drei Planungswerkzeuge",
+      "text": "Um Ihre Kulturwahl zu erleichtern und riskante Abfolgen zu vermeiden, stützen Sie sich auf drei Hauptwerkzeuge:\n\n1. **Kombinationstabellen für Kulturen**: Sie zeigen empfohlene und nicht empfohlene Abfolgen an. Damit planen Sie schnell ausgehend von der aktuellen Kultur.\n2. **Pflanzensteckbriefe**: Sie geben den Kompostbedarf, die Dauer des Zyklus und die Krankheitsanfälligkeit an. Sie helfen zu entscheiden, welche Kultur je nach Jahreszeit, Boden und Markt folgen kann.\n3. **Klassifikationstabelle der Pflanzen**: Sie ordnet die Kulturen nach Pflanzenfamilie und Wurzeltyp. Sie dient dazu, den Anbau zu nah verwandter Kulturen oder von Kulturen mit Wurzelsystemen, die dieselben Bodenschichten beanspruchen, zu vermeiden.",
+      "illustration_description": "Illustration pédagogique pour Les trois outils de planification",
+      "image": "assets/images/maraichage/planifier_les_cultures/page_14.jpg"
+    },
+    {
+      "page_number": 15,
+      "title": "Beispiele für Folgekulturen: zu vermeidende Abfolgen",
+      "text": "Sehen wir uns nun die häufigsten Fehler in der Aufeinanderfolge der Kulturen an und warum sie Ihre Beete schwächen.",
+      "illustration_description": "Illustration pédagogique pour Exemples de successions : alternances à éviter",
+      "image": "assets/images/maraichage/planifier_les_cultures/page_15.jpg"
+    },
+    {
+      "page_number": 16,
+      "title": "Die Risiken einer schlechten Abfolge",
+      "text": "Manche Kulturabfolgen **laugen den Boden aus** oder fördern das Auftreten von **Krankheiten** (Pilze, Bakterien, Viren) und **Schädlingen**.\n\n⚠️ **Achtung**: Hier sind die vier wichtigsten Fehler, die es zu vermeiden gilt, um die Gesundheit Ihrer Anbaubeete zu erhalten.",
+      "illustration_description": "Illustration pédagogique pour Les risques d’une mauvaise succession",
+      "image": "assets/images/maraichage/planifier_les_cultures/page_16.jpg"
+    },
+    {
+      "page_number": 17,
+      "title": "Zu vermeidende Abfolgen: Monokultur und gleiche Familie",
+      "text": "1. **Die Monokultur**: dieselbe Pflanze mehrmals hintereinander auf derselben Fläche anbauen. Das laugt den Boden einseitig aus und begünstigt kulturspezifische Krankheiten und Schädlinge (z. B.: Kohlhernie, Zwiebelfliege).\n2. **Der Wechsel zwischen Pflanzen derselben Pflanzenfamilie**: Auch wenn die Pflanzen verschieden sind, teilen sie häufig dieselben Schädlinge und Krankheiten (z. B.: zwei Nachtschattengewächse oder zwei Kürbisgewächse hintereinander).",
+      "illustration_description": "Illustration pédagogique pour Alternances à éviter : monoculture et même famille",
+      "image": "assets/images/maraichage/planifier_les_cultures/page_17.jpg"
+    },
+    {
+      "page_number": 18,
+      "title": "Zu vermeidende Abfolgen: gleiche Wurzeln und zu anspruchsvolle Kulturen",
+      "text": "3. **Der Wechsel zwischen Pflanzen mit demselben Wurzeltyp**: Ein gleicher Wurzeltyp (flach streichende Wurzeln, feine Flachwurzeln …) beansprucht dieselbe Bodentiefe und weist häufig dieselben Schwächen gegenüber Schädlingen auf.\n4. **Der Wechsel zwischen zwei sehr anspruchsvollen Kulturen**: Zwei nährstoffhungrige Kulturen ohne Ruhephase oder Gründüngung hintereinander auszubringen, laugt den Boden stark aus. Beide verlangen viel Kompost, Wasser und Pflege.",
+      "illustration_description": "Illustration pédagogique pour Alternances à éviter : mêmes racines et cultures trop exigeantes",
+      "image": "assets/images/maraichage/planifier_les_cultures/page_18.jpg"
+    },
+    {
+      "page_number": 19,
+      "title": "Beispiele für Folgekulturen: empfohlene Abfolgen",
+      "text": "Umgekehrt stärken manche einfachen Kombinationen die Fruchtbarkeit Ihrer Beete nachhaltig und verringern den Krankheitsdruck.",
+      "illustration_description": "Illustration pédagogique pour Exemples de successions : alternances recommandées",
+      "image": "assets/images/maraichage/planifier_les_cultures/page_19.jpg"
+    },
+    {
+      "page_number": 20,
+      "title": "Die Vorteile einer guten Abfolge",
+      "text": "Eine gute Abfolge fördert die **Bodengesundheit**, dämmt **Krankheiten** ein und optimiert den Einsatz der Ressourcen (Wasser, Kompost, Arbeitskraft).\n\nHier sind die fünf zu befolgenden Prinzipien mit konkreten Beispielen.",
+      "illustration_description": "Illustration pédagogique pour Les bénéfices d’une bonne succession",
+      "image": "assets/images/maraichage/planifier_les_cultures/page_20.jpg"
+    },
+    {
+      "page_number": 21,
+      "title": "Empfohlene Abfolgen: Pflanzenfamilie und Wurzeltyp",
+      "text": "1. **Die Pflanzenfamilie wechseln**: Der Wechsel der Familien (z. B.: Nachtschattengewächse → Hülsenfrüchtler; Nachtschattengewächse → Korbblütler; Liliengewächse → Doldenblütler) durchbricht die Zyklen spezifischer Krankheiten und Schädlinge.\n2. **Den Wurzeltyp wechseln**: Der Wechsel von feinen Flachwurzeln, Pfahlwurzeln und Knollen beansprucht unterschiedliche Bodentiefen und verbessert die Bodenstruktur.",
+      "illustration_description": "Illustration pédagogique pour Alternances recommandées : famille botanique et type de racine",
+      "image": "assets/images/maraichage/planifier_les_cultures/page_21.jpg"
+    },
+    {
+      "page_number": 22,
+      "title": "Empfohlene Abfolgen: Bedarf, Dauer und Leguminosen",
+      "text": "3. **Starkzehrer und genügsame Kulturen abwechseln**: Das verhindert die Auslaugung des Bodens und verteilt den Bedarf an Kompost und Wasser (z. B.: Starkzehrer → Mittelzehrer → Schwachzehrer oder Stickstoffsammler).\n4. **Eine schnelle Kultur zwischen zwei lange Kulturen setzen**: Das optimiert Zeit und Fläche und gönnt dem Boden zugleich eine „relative Ruhe“ (z. B.: lang → kurz → lang).\n5. **Eine stickstoffbindende Leguminose einführen**: Hülsenfrüchtler (als Gründüngung oder zur Ernte) reichern den Boden mit Stickstoff an, der den Folgekulturen zugutekommt.",
+      "illustration_description": "Illustration pédagogique pour Alternances recommandées : besoins, durée et légumineuses",
+      "image": "assets/images/maraichage/planifier_les_cultures/page_22.jpg"
+    },
+    {
+      "page_number": 23,
+      "title": "Sonderfälle und nützliche Ausnahmen",
+      "text": "In der Praxis unterliegen nicht alle Kulturen denselben Zwängen. Manche bieten mehr Spielraum in Ihrem Kalender.",
+      "illustration_description": "Illustration pédagogique pour Cas particuliers et exceptions utiles",
+      "image": "assets/images/maraichage/planifier_les_cultures/page_23.jpg"
+    },
+    {
+      "page_number": 24,
+      "title": "Kulturen mit geringer Auswirkung und Pufferkulturen",
+      "text": "Manche Kulturen entziehen sich teilweise den allgemeinen Regeln des Wechsels. Hier zwei Fälle, die man kennen sollte:\n\n1. **Kulturen mit geringer Auswirkung (Verträglichkeit bei Wiederholung)**: Manche Pflanzen mit sehr kurzem Zyklus, geringen Ansprüchen und geringer Krankheitsanfälligkeit können ohne großes Risiko zweimal hintereinander angebaut werden, sofern der Boden fruchtbar und gesund bleibt (vor allem mit einer zwischengeschalteten Kompostgabe oder einer kurzen Pause).\n2. **Pufferkulturen oder Übergangskulturen**: Manche Pflanzen gelten als neutral, da sie wenig Ansprüche haben, den Boden gut bedecken, wenig krankheitsanfällig sind und nicht zu problematischen Familien gehören. Sie können als Übergangskultur zwischen zwei anspruchsvolleren oder riskanteren Kulturen eingesetzt werden.",
+      "illustration_description": "Illustration pédagogique pour Cultures à faible impact et cultures tampon",
+      "image": "assets/images/maraichage/planifier_les_cultures/page_24.jpg"
+    },
+    {
+      "page_number": 25,
+      "title": "Ein anderer Ansatz: die einfache saisonale Strategie",
+      "text": "Entdecken Sie eine pragmatische Methode, die sich besonders gut an lokale Klimaschwankungen anpasst.",
+      "illustration_description": "Illustration pédagogique pour Autre approche : la stratégie saisonnière simple",
+      "image": "assets/images/maraichage/planifier_les_cultures/page_25.jpg"
+    },
+    {
+      "page_number": 26,
+      "title": "Mit einer einfachen saisonalen Strategie planen",
+      "text": "Eine andere Planungsstrategie besteht darin, pro Saison eine **Hauptkultur** anzubauen. Man wählt eine dem Klima angepasste Kultur und wechselt in der nächsten Saison.\n\nDie wichtigsten Vorteile sind:\n\n- **Angepasst an die lokalen Klimabedingungen**.\n- **Weniger Krankheiten** dank des Wechsels der Jahreszeiten.\n- **Vereinfachte Planung**.\n\nAuch wenn manche Abfolgen die klassischen Wechselregeln nicht einhalten, genügt der Wechsel der Jahreszeit oft, um Krankheitszyklen zu durchbrechen. Denken Sie daran, alle 2 bis 3 Zyklen eine **Gründüngung** oder eine **Ruhephase unter Mulch** einzuplanen.",
+      "illustration_description": "Illustration pédagogique pour Planifier avec une stratégie saisonnière simple",
+      "image": "assets/images/maraichage/planifier_les_cultures/page_26.jpg"
+    },
+    {
+      "page_number": 27,
+      "title": "Gründüngung und Bodenruhe: nützliche Pausen",
+      "text": "Um einen lebendigen und langfristig produktiven Boden zu erhalten, ist es wichtig, zwischen Ihren Kulturen Regenerationsphasen einzuplanen.",
+      "illustration_description": "Illustration pédagogique pour Engrais verts et repos du sol : des pauses utiles",
+      "image": "assets/images/maraichage/planifier_les_cultures/page_27.jpg"
+    },
+    {
+      "page_number": 28,
+      "title": "Die Rolle der Gründüngung",
+      "text": "**Gründüngungen** sind Kulturen, die gezielt gesät werden, um den Boden zu bedecken, zu strukturieren und anzureichern (Leguminosen, Hirse, Sorghum …) und die anschließend gemäht und vor Ort belassen oder als Mulch verwendet werden.\n\nZusammen mit den Ruhephasen sind sie unerlässlich, um den Boden lebendig und fruchtbar zu halten:\n\n- **Sie schützen vor Erosion**, strukturieren den Boden und liefern organische Substanz.\n- **Sie unterbrechen Krankheitszyklen**.\n- **Sie ersticken unerwünschte Kräuter** und bremsen die Keimung von Beikrautsamen, vor allem wenn der ausgebrachte Kompost nicht gut ausgereift ist.",
+      "illustration_description": "Illustration pédagogique pour Le rôle des engrais verts",
+      "image": "assets/images/maraichage/planifier_les_cultures/page_28.jpg"
+    },
+    {
+      "page_number": 29,
+      "title": "Die aktive Ruhephase",
+      "text": "Die **aktive Ruhephase** besteht darin, das Anbaubeet ohne Produktion regenerieren zu lassen:\n\n- **Mulchen ohne Kultur** für **1 bis 2 Monate**.\n- **Regeneration des Bodens**: Sie unterbricht Krankheitszyklen und liefert mit dem Mulch organische Substanz.\n- **Plastikabdeckung (optional)**: Eine Plane beschleunigt die Kompostierung des Mulchs, hält die Feuchtigkeit im Boden und verhindert unerwünschte Pflanzen. Eine **schwarze Plane** erwärmt den Boden, während eine **weiße Plane** die Erwärmung begrenzt und eine kühlere Temperatur erhält.",
+      "illustration_description": "Illustration pédagogique pour La période de repos actif",
+      "image": "assets/images/maraichage/planifier_les_cultures/page_29.jpg"
+    },
+    {
+      "page_number": 30,
+      "title": "Wann eine Gründüngung oder eine Ruhephase einplanen?",
+      "text": "Planen Sie eine **Gründüngung** oder eine **Ruhephase** zu den günstigsten Zeitpunkten ein:\n\n- **Zwischen zwei anspruchsvollen Kulturen**.\n- **In schwierigen Jahreszeiten** (starke Regenfälle oder große Hitze).\n- **Nach 2 oder 3 Folgekulturen**.",
+      "illustration_description": "Illustration pédagogique pour Quand intégrer un engrais vert ou une période de repos ?",
+      "image": "assets/images/maraichage/planifier_les_cultures/page_30.jpg"
+    },
+    {
+      "page_number": 31,
+      "title": "Merksätze: die drei Prinzipien eines guten Kulturwechsels",
+      "text": "Ein guter Kulturwechsel beruht auf **drei einfachen Prinzipien**:\n\n1. **Die Pflanzenfamilie wechseln**.\n2. **Den Wurzeltyp variieren**.\n3. **Die Bedürfnisse des Bodens ausgleichen**.\n\nPassen Sie Ihre Strategie an die Jahreszeit, die Dauer der Kulturen und den Zustand des Bodens an. Denken Sie daran, wenn möglich Pausen mit **Gründüngung** oder **Ruhephasen unter Mulch** einzuplanen, um die Erde auf natürliche Weise zu regenerieren.",
+      "illustration_description": "Illustration pédagogique pour À retenir : les trois principes d’une bonne alternance",
+      "image": "assets/images/maraichage/planifier_les_cultures/page_31.jpg"
+    }
+  ],
+  "course_code": "M4.2",
+  "media": [
+    {
+      "id": "9lggNuzqu-8",
+      "type": "youtube",
+      "url": "https://www.youtube.com/watch?v=9lggNuzqu-8",
+      "title": "Interview du formateur Siaka : Semences et maraîchage bio intensif",
+      "lang": "fr",
+      "category": "cours"
+    },
+    {
+      "id": "2NAJHGvCtB4",
+      "type": "youtube",
+      "url": "https://www.youtube.com/watch?v=2NAJHGvCtB4",
+      "title": "Maraîchage bio-intensif – Épisode 16 : Souveraineté des semences",
+      "lang": "bm",
+      "category": "podcast"
+    }
+  ]
+}

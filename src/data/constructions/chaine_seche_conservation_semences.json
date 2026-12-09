@@ -1,0 +1,80 @@
+{
+  "id": "chaine_seche_conservation_semences",
+  "title": "Chaîne sèche (Dry Chain) & conservation des semences",
+  "category": "Séchage & Bâtiments de conservation",
+  "summary": "Maîtrisez la Chaîne Sèche (Dry Chain) sans électricité : règle de Harrington, cible 5–8 % d'eau, test du sel en bocal, dessiccants calibrés 1:1 (zéolithe réactivable, biochar, riz grillé), contenants étanches et local sec anti-humidité.",
+  "total_pages": 10,
+  "cover_image": "assets/images/constructions/chaine_seche_conservation_semences/page_01.jpg",
+  "pages": [
+    {
+      "page_number": 1,
+      "title": "La Chaîne Sèche : conserver sans réfrigérateur",
+      "text": "Une fois vos semences extraites, lavées et triées (cours `S1.07`), le plus difficile commence : les garder vivantes d'une année sur l'autre sous climat chaud. Sans électricité, une chambre froide tombe en panne. ✅ La **Chaîne Sèche** (*Dry Chain*) suit une logique simple : sécher la graine une seule fois au niveau cible, puis l'enfermer dans un contenant totalement étanche pour bloquer l'humidité pour toujours.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, sans aucun texte. Vue d'ensemble claire d'une étagère dans une pièce fraîche en terre crue ouest-africaine : des bocaux en verre à joint, un bidon plastique propre bien vissé, un sac épais ligaturé et un canari ciré abritent des graines colorées, protégés par un bouclier symbolique contre des gouttes d'eau grises à l'extérieur et une coche verte.",
+      "image": "assets/images/constructions/chaine_seche_conservation_semences/page_01.jpg"
+    },
+    {
+      "page_number": 2,
+      "title": "La règle de Harrington et la cible 5–8 % d'eau",
+      "text": "La vie d'une graine dépend de deux facteurs : la chaleur et l'eau interne. Selon la **règle de Harrington**, gardez la somme **température (°F) + humidité relative (%) inférieure à 100** (`T(°F) + HR(%) < 100`) ✅. Chaque baisse de **1 % d'humidité interne** double la durée de vie de la graine, et chaque baisse de **5 °C** la double aussi ! Pour les semences potagères (tomate, gombo, oignon, piment), visez **5 à 8 % d'eau**.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, sans aucun texte. Illustration pédagogique simple en deux balances : à gauche, une grosse goutte d'eau réduite avec une flèche vers le bas à côté d'une plante germant vigoureusement ; à droite, un thermomètre calme à l'ombre fraîche d'un mur épais en terre crue devant un bocal de graines saines avec une coche verte.",
+      "image": "assets/images/constructions/chaine_seche_conservation_semences/page_02.jpg"
+    },
+    {
+      "page_number": 3,
+      "title": "Pourquoi l'air libre ne suffit pas toujours",
+      "text": "Une graine sèche agit comme une éponge : elle capte la vapeur d'eau de l'air jusqu'à s'équilibrer avec lui. Le pré-séchage à l'ombre ventilée (**toujours sous 35 °C** ⚠️) amène les graines vers 9 à 12 % d'eau en saison sèche. Mais dès que l'air devient humide (près d'un fleuve ou en hivernage), impossible de descendre à 5–8 % à l'air libre ❌. Il faut vérifier le taux d'humidité, puis finir en boîte fermée avec un dessiccant.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, sans aucun texte. Comparaison en deux temps : à gauche, des graines sur une claie à l'ombre sous un air humide symbolisé par de fines vagues bleues qui entrent dans les graines ; à droite, les mêmes graines enfermées dans un bocal étanche avec un sachet de dessiccant sec qui attire les gouttelettes loin des graines.",
+      "image": "assets/images/constructions/chaine_seche_conservation_semences/page_03.jpg"
+    },
+    {
+      "page_number": 4,
+      "title": "Le test terrain du sel en bocal (Salt Test)",
+      "text": "Sans appareil coûteux, vérifiez vos semences grâce au **test du sel** dans un bocal sec et propre. Versez **1/4 à 1/3 de sel sec non iodé**, complétez jusqu'aux **2/3 avec vos graines**, fermez et agitez **2 à 3 minutes**, puis attendez **10 à 15 minutes**.\n⚠️ Si le sel **colle aux parois** du verre, l'air interne dépasse **75 % d'humidité relative** (graines à plus de **13–15 % d'eau**) : ❌ **interdiction de sceller**, reséchez vos graines ! Si le sel glisse librement, le lot est prêt pour la finition ou le stockage ✅.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, sans aucun texte. Gros plan comparatif sur deux bocaux en verre transparent contenant du sel blanc au fond et des graines de gombo : à gauche, des grains de sel collent en paquets contre les parois vitrées sous une croix rouge ; à droite, le sel reste sec et libre tout au fond sans coller au verre sous une coche verte.",
+      "image": "assets/images/constructions/chaine_seche_conservation_semences/page_04.jpg"
+    },
+    {
+      "page_number": 5,
+      "title": "La zéolithe (Drying Beads) : ratio 1:1 et réactivation",
+      "text": "Les perles de **zéolithe** (*Drying Beads*) sont le dessiccant le plus précis de la Chaîne Sèche : elles descendent vos graines à **5–6 % d'eau** sans aucune chaleur ✅. Placez un sachet en coton de perles sèches dans le contenant hermétique avec un **ratio de 1:1 en poids** (1 kg de zéolithe pour 1 kg de graines) pendant 24 à 72 heures, puis retirez le sachet. ✅ Une fois saturées d'eau, réactivez vos perles indéfiniment dans un plat métal à **200–250 °C pendant 2 heures**, puis laissez refroidir en boîte fermée.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, sans aucun texte. Cycle en deux étapes : à gauche, un bocal hermétique contenant des graines et un petit sachet noué rempli de billes claires de zéolithe absorbant l'eau ; à droite, ces mêmes billes étalées dans un plat en métal chauffé au-dessus de braises maîtrisées pour les régénérer et libérer la vapeur, avant de les enfermer dans une boîte métallique.",
+      "image": "assets/images/constructions/chaine_seche_conservation_semences/page_05.jpg"
+    },
+    {
+      "page_number": 6,
+      "title": "Dessiccants locaux calibrés : biochar, riz grillé, cendre",
+      "text": "Si vous n'avez pas de zéolithe, utilisez des dessiccants paysans préparés à chaud puis refroidis en bocal fermé. Mettez-les dans un **sachet coton** respirant au **ratio 1:1 en poids** avec les graines :\n- **Charbon de bois ou biochar** sec finement concassé.\n- **Riz blanc grillé** à sec sans brûler puis refroidi en pot fermé.\n- **Cendre fine tamisée** bien sèche et propre.\n✅ Changez ou re-séchez les sachets tous les 2 à 3 mois si l'air extérieur reste humide.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, sans aucun texte. Sur une table en bois ombragée, une maraîchère ouest-africaine prépare trois petits pochons en tissu coton cousus et posés à côté de trois bols en terre cuite : charbon de bois concassé noir mat, riz blanc légèrement grillé et cendre grise très fine tamisée, devant un bocal de graines de tomate.",
+      "image": "assets/images/constructions/chaine_seche_conservation_semences/page_06.jpg"
+    },
+    {
+      "page_number": 7,
+      "title": "Contenants vraiment hermétiques à la vapeur d'eau",
+      "text": "Un sac en tissu ou un plastique mince laisse toujours passer la vapeur d'eau ❌. Dès que les graines atteignent 5 à 8 % d'eau, enfermez-les dans un contenant étanche aux gaz :\n- **Bidon HDPE** épais à bouchon vissé avec joint ou **bocal en verre** à joint caoutchouc.\n- **Sac triple couche PICS** (deux sacs plastiques épais internes noués séparément dans un sac tissé externe) ✅.\n- **Canari en terre cuite ciré** (parois cirées à la cire d'abeille pour boucher les pores, couvercle scellé à la cire ou argile grasse).",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, sans aucun texte. Alignement pédagogique de quatre contenants fermés sur une natte propre : un bidon blanc épais à bouchon vissé, un bocal en verre à joint caoutchouc orange, un sac triple couche PICS à deux doublures internes visibles ligaturées et un canari traditionnel en terre cuite lustré de cire dorée au couvercle scellé.",
+      "image": "assets/images/constructions/chaine_seche_conservation_semences/page_07.jpg"
+    },
+    {
+      "page_number": 8,
+      "title": "Aménager le local sec : sol et étagères anti-rongeurs",
+      "text": "L'humidité du sol remonte dans les murs et pourrit les réserves par le bas. Construisez le sol du local semences avec une **barrière anti-capillarité** (lit de pierres, film plastique épais et chape sèche) ✅. Installez des étagères décollées de **15 à 20 cm du sol** et de **10 cm des murs** pour éviter la condensation contre la terre. ✅ Fixez des **collerettes anti-rongeurs** (cônes en tôle retournés) autour de chaque pied d'étagère pour bloquer rats et souris ❌.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, sans aucun texte. Coupe technique détaillée du bas d'un local sec en terre crue : au sol, une couche de grosses pierres sous un film plastique épais et une chape lisse sèche ; au-dessus, une étagère en bois posée à distance du sol et du mur, avec de larges cônes métalliques retournés fixés autour de chaque pied pour stopper un petit rongeur au sol.",
+      "image": "assets/images/constructions/chaine_seche_conservation_semences/page_08.jpg"
+    },
+    {
+      "page_number": 9,
+      "title": "Bacs de charbon et règle d'or en hivernage",
+      "text": "Posez de grands bacs ouverts de **charbon de bois ou biochar sec** dans les coins du local pour capter la moindre trace d'humidité, et régénérez ce charbon au soleil chaque mois en saison sèche ✅.\n⚠️ **RÈGLE D'OR : ne JAMAIS aérer le local semences pendant l'hivernage !**\nEn saison des pluies, l'air extérieur chargé d'eau (80 à 95 % HR) entre dès qu'on ouvre la porte, re-mouille aussitôt les murs, le charbon sec et vos lots de graines ❌.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, sans aucun texte. Scène didactique devant la porte fermée du local semences : dehors, la pluie tropicale tombe et des vagues d'air humide chargées de gouttelettes rebondissent sur une porte épaisse hermétiquement fermée (croix rouge sur l'ouverture sous la pluie) ; dedans au sec, deux bassines de charbon noir mat gardent l'air calme et sec autour des bocaux.",
+      "image": "assets/images/constructions/chaine_seche_conservation_semences/page_09.jpg"
+    },
+    {
+      "page_number": 10,
+      "title": "Routine d'ouverture et contrôle de germination",
+      "text": "N'ouvrez le local et vos contenants qu'aux heures les plus sèches (milieu d'après-midi par temps sec), prenez la dose utile et refermez tout de suite ✅. Avant la saison de semis, testez la germination de chaque lot sur 50 ou 100 graines posées sur un tissu humide. En combinant séchage doux sous 35 °C, test du sel, dessiccant 1:1 et local étanche, vos semences gardent leur vigueur pendant **2 à 5 ans sans électricité** ✅.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, sans aucun texte. Scène lumineuse en milieu d'après-midi sec : une agricultrice ouest-africaine ouvre brièvement un bocal dans son local semences bien rangé pendant qu'à l'extérieur un petit test de germination sur linge humide montre de jeunes pousses vertes vigoureuses, avec une coche verte de réussite.",
+      "image": "assets/images/constructions/chaine_seche_conservation_semences/page_10.jpg"
+    }
+  ]
+}

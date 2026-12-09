@@ -8,8 +8,8 @@ Fonctionnalités avancées :
     et ne régénère QUE les cours modifiés ou dont le PDF est manquant.
   - Option --force / -f : force la régénération intégrale de tous les cours.
   - Sélection ciblée :
-      * Par numéro ou code de cours : --courses b14,101,a1 ou --courses 14,302
-      * Par identifiant ou nom : --course b14_carotte
+      * Par code pédagogique de cours : --courses s2.14,m1.1,m3.2
+      * Par identifiant ou slug : --course carotte
       * Par cursus : --cursus {semences,maraichage}
       * Par langue : --lang {fr,bm-nko,bm-latn,en,de}
   - Rendu haute fidélité Chrome Headless avec police N'ko locale, RTL et mise en page A4 Premium.
@@ -18,7 +18,7 @@ Fonctionnalités avancées :
 Usage :
   python3 .dev/scripts/generate_pdf.py                     # Mode incrémental intelligent (ne fait que les modifiés)
   python3 .dev/scripts/generate_pdf.py -f                  # Force la régénération complète
-  python3 .dev/scripts/generate_pdf.py -c b14,101,m3.2     # Génère uniquement les cours listés
+  python3 .dev/scripts/generate_pdf.py -c carotte,m1.1,m3.2 # Génère uniquement les cours listés
   python3 .dev/scripts/generate_pdf.py -l bm-nko           # Génère uniquement la langue N'ko
 """
 
@@ -61,7 +61,7 @@ def build_pdf_filename(cursus: str, course_code: str, title: str, lang: str) -> 
     lang_code = LANG_FILE_CODES.get(lang, lang)
     clean_code = re.sub(r"[^a-zA-Z0-9.-]", "", course_code)
     clean_title = slugify(title) or "cours"
-    return f"{lang_code}_{clean_code}_{clean_title}.pdf"
+    return f"{lang_code}_{clean_code}_{clean_title}.pdf" if clean_code else f"{lang_code}_{clean_title}.pdf"
 
 def compute_source_hash(file_path: Path) -> str:
     try:
@@ -115,7 +115,7 @@ def find_all_courses():
     # 1. Semences (src/data)
     semences_dir = BASE_DIR / "src" / "data"
     for f in sorted(semences_dir.glob("*.json")):
-        if f.name == "catalog.json":
+        if f.name in ("catalog.json", "course_videos.json"):
             continue
         try:
             content = json.loads(f.read_text(encoding="utf-8"))
@@ -124,7 +124,7 @@ def find_all_courses():
         parts = f.stem.split(".")
         course_id = parts[0]
         lang = parts[1] if len(parts) == 2 else "fr"
-        code = content.get("course_code") or course_id.split("_")[0].upper()
+        code = content.get("course_code") or ""
         title = content.get("title", course_id)
         
         pdf_name = build_pdf_filename("semences", code, title, lang)
@@ -155,7 +155,7 @@ def find_all_courses():
         parts = f.stem.split(".")
         course_id = parts[0]
         lang = parts[1] if len(parts) == 2 else "fr"
-        code = content.get("course_code") or course_id.split("_")[0].upper()
+        code = content.get("course_code") or ""
         title = content.get("title", course_id)
         
         pdf_name = build_pdf_filename("maraichage", code, title, lang)
@@ -183,7 +183,7 @@ def matches_query(query: str, course: dict) -> bool:
     cid = course["id"].lower()
     code = course.get("code", "").lower()
     
-    # Égalité directe (b14_carotte, s2.14, m1.1)
+    # Égalité directe (carotte, s2.14, m1.1)
     if q == cid or q == code:
         return True
     if cid.startswith(q) or code.startswith(q):
@@ -191,13 +191,9 @@ def matches_query(query: str, course: dict) -> bool:
     if q in cid:
         return True
     
-    # Extraction purement numérique (ex: '14' matche 'b14' ou 's2.14')
+    # Extraction purement numérique sur le code pédagogique (ex: '14' matche 's2.14')
     q_digits = re.sub(r"[^\d]", "", q)
-    if q_digits:
-        cid_prefix = cid.split("_")[0]
-        cid_digits = re.sub(r"[^\d]", "", cid_prefix)
-        if q_digits == cid_digits:
-            return True
+    if q_digits and code:
         code_digits = re.sub(r"[^\d]", "", code)
         if q_digits == code_digits or code_digits.endswith(q_digits):
             return True
@@ -213,15 +209,15 @@ def generate_pdf_for_course(chrome_bin, course):
     # On identifie les fichiers existants qui partagent le même Code de cours et la même Langue (ex: fr_S2.14_*.pdf)
     lang_code = LANG_FILE_CODES.get(course["lang"], course["lang"])
     clean_code = re.sub(r"[^a-zA-Z0-9.-]", "", course["code"])
-    old_pattern = f"{lang_code}_{clean_code}_*.pdf"
-    
-    for old_pdf in out_file.parent.glob(old_pattern):
-        if old_pdf.name != out_file.name and old_pdf.is_file():
-            try:
-                old_pdf.unlink()
-                print(f"\n   ♻️ Ancien fichier remplacé : {old_pdf.name}")
-            except Exception:
-                pass
+    if clean_code:
+        old_pattern = f"{lang_code}_{clean_code}_*.pdf"
+        for old_pdf in out_file.parent.glob(old_pattern):
+            if old_pdf.name != out_file.name and old_pdf.is_file():
+                try:
+                    old_pdf.unlink()
+                    print(f"\n   ♻️ Ancien fichier remplacé : {old_pdf.name}")
+                except Exception:
+                    pass
 
     cmd = [
         chrome_bin,
@@ -254,14 +250,14 @@ def main():
 Exemples :
   %(prog)s                         # Génère uniquement les fichiers modifiés ou manquants
   %(prog)s -f                      # Force la régénération de TOUS les cours
-  %(prog)s -c b14,101,302          # Génère les cours 14, 101 et 302
+  %(prog)s -c carotte,m1.1,m3.2    # Génère les cours listés
   %(prog)s -l bm-nko               # Génère uniquement les variantes N'ko
   %(prog)s --cursus maraichage     # Génère uniquement le maraîchage
         """
     )
     parser.add_argument("-f", "--force", action="store_true", help="Forcer la régénération de tous les PDF (ignore le cache)")
-    parser.add_argument("-c", "--courses", type=str, help="Numéro(s) ou ID(s) de cours séparés par virgule (ex: b14,101,a1 ou 14,302)")
-    parser.add_argument("--course", type=str, help="ID unique du cours (ex: b14_carotte)")
+    parser.add_argument("-c", "--courses", type=str, help="Code(s) ou slug(s) de cours séparés par virgule (ex: carotte,m1.1,s1.01)")
+    parser.add_argument("--course", type=str, help="ID unique du cours (ex: carotte)")
     parser.add_argument("-l", "--lang", type=str, help="Filtrer par langue (ex: fr, bm-nko, bm-latn, en, de)")
     parser.add_argument("--cursus", choices=["semences", "maraichage"], help="Filtrer par cursus")
     args = parser.parse_args()

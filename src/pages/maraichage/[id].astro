@@ -268,7 +268,7 @@ if (totalSteps > 1) {
           </div>
         </div>
         <div class="print-banner-meta">
-          <span class="print-code-pill">{course.course_code || courseId.split('_')[0].toUpperCase()}</span>
+          {course.course_code && <span class="print-code-pill">{course.course_code}</span>}
         </div>
       </div>
 

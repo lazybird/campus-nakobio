@@ -17,7 +17,7 @@ Vocabulaire :
 Réponds STRICTEMENT par un JSON valide avec {"pages": [{"page_number": 11, "title": "...", "text": "..."}, ...]}.
 """
 
-with open('src/data/maraichage/101_fondamentaux_maraichage_sol_vivant.json') as f:
+with open('src/data/maraichage/fondamentaux_maraichage_sol_vivant.json') as f:
     fr_data = json.load(f)
 
 pages_to_translate = fr_data['pages'][10:30]
@@ -43,7 +43,7 @@ if r.status_code == 200:
         translated_pages = res.get("pages", [])
         print(f"Reçu {len(translated_pages)} pages traduites en N'ko !", flush=True)
         
-        with open('src/data/maraichage/101_fondamentaux_maraichage_sol_vivant.bm-nko.json', 'r') as f_nko:
+        with open('src/data/maraichage/fondamentaux_maraichage_sol_vivant.bm-nko.json', 'r') as f_nko:
             nko_data = json.load(f_nko)
             
         trans_dict = {p["page_number"]: p for p in translated_pages}
@@ -54,7 +54,7 @@ if r.status_code == 200:
                 p["text"] = trans_dict[num]["text"]
                 print(f"✓ P{num} mis à jour en N'ko: {p['title'][:40]}")
                 
-        with open('src/data/maraichage/101_fondamentaux_maraichage_sol_vivant.bm-nko.json', 'w') as f_nko:
+        with open('src/data/maraichage/fondamentaux_maraichage_sol_vivant.bm-nko.json', 'w') as f_nko:
             json.dump(nko_data, f_nko, ensure_ascii=False, indent=2)
             
         print("Sauvegarde terminée avec succès !")

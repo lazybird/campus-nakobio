@@ -92,7 +92,7 @@ export function buildPdfFileName(cursusName: string, courseCode: string, title: 
   const langCode = LANG_FILE_CODES[lang] || lang;
   const cleanCode = courseCode.replace(/[^a-zA-Z0-9.-]/g, '');
   const cleanTitle = slugify(title) || 'cours';
-  return `${langCode}_${cleanCode}_${cleanTitle}.pdf`;
+  return cleanCode ? `${langCode}_${cleanCode}_${cleanTitle}.pdf` : `${langCode}_${cleanTitle}.pdf`;
 }
 
 /**
@@ -101,13 +101,15 @@ export function buildPdfFileName(cursusName: string, courseCode: string, title: 
 export function getAvailableTranslations(dataDir: string, courseId: string, basePath: string): AvailableTranslation[] {
   const translations: AvailableTranslation[] = [];
   const cursusName = basePath.includes('maraichage') ? 'maraichage' : 'semences';
+  let defaultCourseCode = '';
 
-  // Vérifier la version par défaut (ex: b14_carotte.json)
+  // Vérifier la version par défaut (ex: carotte.json)
   const defaultPath = path.join(dataDir, `${courseId}.json`);
   if (fs.existsSync(defaultPath)) {
     try {
       const content: CourseData = JSON.parse(fs.readFileSync(defaultPath, 'utf-8'));
-      const courseCode = content.course_code || courseId.split('_')[0].toUpperCase();
+      const courseCode = content.course_code || '';
+      defaultCourseCode = courseCode;
       const title = content.title || courseId;
       const pdfFileName = buildPdfFileName(cursusName, courseCode, title, DEFAULT_LANGUAGE);
       translations.push({
@@ -124,14 +126,14 @@ export function getAvailableTranslations(dataDir: string, courseId: string, base
     }
   }
 
-  // Vérifier les variantes linguistiques (ex: b14_carotte.en.json, b14_carotte.bm-nko.json)
+  // Vérifier les variantes linguistiques (ex: carotte.en.json, carotte.bm-nko.json)
   for (const [langCode, config] of Object.entries(SUPPORTED_LANGUAGES)) {
     if (langCode === DEFAULT_LANGUAGE) continue;
     const langFilePath = path.join(dataDir, `${courseId}.${langCode}.json`);
     if (fs.existsSync(langFilePath)) {
       try {
         const content: CourseData = JSON.parse(fs.readFileSync(langFilePath, 'utf-8'));
-        const courseCode = content.course_code || courseId.split('_')[0].toUpperCase();
+        const courseCode = content.course_code || defaultCourseCode;
         const title = content.title || courseId;
         const pdfFileName = buildPdfFileName(cursusName, courseCode, title, langCode);
         translations.push({
