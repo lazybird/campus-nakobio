@@ -1,0 +1,814 @@
+---
+import type { CourseAudioManifest } from '../utils/courseAudio';
+import { formatAudioDuration } from '../utils/courseAudio';
+
+interface Props {
+  courseTitle: string;
+  lang?: string;
+  coverImage?: string;
+  manifest: CourseAudioManifest | null;
+}
+
+const { courseTitle, lang = 'fr', coverImage = '', manifest } = Astro.props;
+const isStudio = Boolean(manifest && manifest.pages.length > 0);
+const totalDurationLabel = isStudio && manifest ? formatAudioDuration(manifest.total_duration_s) : '';
+const serializedManifest = manifest ? JSON.stringify(manifest) : 'null';
+---
+
+<section
+  class:list={['course-audio-card', 'no-print', { 'is-fallback': !isStudio }]}
+  id="course-audio-card"
+  aria-label="Lecteur audio du cours"
+  data-mode={isStudio ? 'studio' : 'speech'}
+  data-lang={lang}
+  data-course-title={courseTitle}
+  data-cover-image={coverImage}
+>
+  <div class="audio-card-main">
+    <button
+      type="button"
+      class="audio-play-btn"
+      id="audio-hero-play"
+      aria-label="Écouter ce cours"
+      aria-pressed="false"
+    >
+      <svg class="icon-play" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <polygon points="6 4 20 12 6 20 6 4"></polygon>
+      </svg>
+      <svg class="icon-pause" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <rect x="6" y="4" width="4" height="16" rx="1"></rect>
+        <rect x="14" y="4" width="4" height="16" rx="1"></rect>
+      </svg>
+    </button>
+
+    <div class="audio-card-info">
+      <div class="audio-card-top-row">
+        <span class="audio-card-title">Écouter ce cours</span>
+        {isStudio ? (
+          <span class="audio-mode-badge audio-mode-badge--studio">
+            <span aria-hidden="true">🎧</span> Voix studio • {totalDurationLabel}
+          </span>
+        ) : (
+          <span class="audio-mode-badge audio-mode-badge--speech">
+            <span aria-hidden="true">🔊</span> Lecture vocale
+          </span>
+        )}
+      </div>
+      <div class="audio-chapter-status" id="audio-hero-status">
+        {isStudio && manifest
+          ? `Partie 1 / ${manifest.pages.length} — ${manifest.pages[0]?.title || courseTitle}`
+          : 'Appuyez sur Lecture pour écouter le cours partie par partie'}
+      </div>
+
+      {isStudio && (
+        <div class="audio-progress-row">
+          <span class="audio-time" id="audio-time-current">0:00</span>
+          <input
+            type="range"
+            class="audio-seek-slider"
+            id="audio-hero-seek"
+            min="0"
+            max="100"
+            value="0"
+            step="0.1"
+            aria-label="Progression dans la partie en cours"
+          />
+          <span class="audio-time" id="audio-time-total">0:00</span>
+        </div>
+      )}
+    </div>
+
+    <div class="audio-card-controls">
+      <button type="button" class="audio-ctrl-btn" id="audio-hero-prev" title="Partie précédente" aria-label="Partie précédente">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <rect x="5" y="5" width="2.5" height="14" rx="1"></rect>
+          <polygon points="19 5 9 12 19 19 19 5"></polygon>
+        </svg>
+      </button>
+      <button type="button" class="audio-ctrl-btn" id="audio-hero-next" title="Partie suivante" aria-label="Partie suivante">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <polygon points="5 5 15 12 5 19 5 5"></polygon>
+          <rect x="16.5" y="5" width="2.5" height="14" rx="1"></rect>
+        </svg>
+      </button>
+      <button type="button" class="audio-speed-btn" id="audio-hero-speed" title="Vitesse de lecture" aria-label="Changer la vitesse de lecture">
+        1×
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- Mini-lecteur sticky en bas d'écran pendant la lecture -->
+<aside
+  class="course-audio-sticky no-print"
+  id="course-audio-sticky"
+  aria-label="Contrôles de lecture audio"
+  hidden
+>
+  <div class="sticky-progress-track">
+    <div class="sticky-progress-fill" id="audio-sticky-fill"></div>
+  </div>
+  <div class="container sticky-inner">
+    <button
+      type="button"
+      class="audio-play-btn audio-play-btn--sm"
+      id="audio-sticky-play"
+      aria-label="Lecture / Pause"
+      aria-pressed="false"
+    >
+      <svg class="icon-play" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <polygon points="6 4 20 12 6 20 6 4"></polygon>
+      </svg>
+      <svg class="icon-pause" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <rect x="6" y="4" width="4" height="16" rx="1"></rect>
+        <rect x="14" y="4" width="4" height="16" rx="1"></rect>
+      </svg>
+    </button>
+
+    <div class="sticky-meta">
+      <div class="sticky-chapter-label" id="audio-sticky-chapter">Partie 1</div>
+      <div class="sticky-chapter-title" id="audio-sticky-title">{courseTitle}</div>
+    </div>
+
+    <div class="sticky-controls">
+      {isStudio && (
+        <button type="button" class="audio-ctrl-btn audio-ctrl-btn--sm" id="audio-sticky-back10" title="Reculer de 10 secondes" aria-label="Reculer de 10 secondes">
+          -10s
+        </button>
+      )}
+      <button type="button" class="audio-ctrl-btn audio-ctrl-btn--sm" id="audio-sticky-prev" title="Partie précédente" aria-label="Partie précédente">
+        ⏮
+      </button>
+      <button type="button" class="audio-ctrl-btn audio-ctrl-btn--sm" id="audio-sticky-next" title="Partie suivante" aria-label="Partie suivante">
+        ⏭
+      </button>
+      {isStudio && (
+        <button type="button" class="audio-ctrl-btn audio-ctrl-btn--sm" id="audio-sticky-fwd10" title="Avancer de 10 secondes" aria-label="Avancer de 10 secondes">
+          +10s
+        </button>
+      )}
+      <button type="button" class="audio-speed-btn audio-speed-btn--sm" id="audio-sticky-speed" title="Vitesse de lecture">
+        1×
+      </button>
+      <button type="button" class="audio-ctrl-btn audio-ctrl-btn--sm audio-close-btn" id="audio-sticky-close" title="Arrêter et fermer le lecteur" aria-label="Fermer le lecteur audio">
+        ✕
+      </button>
+    </div>
+  </div>
+</aside>
+
+<script id="course-audio-manifest-data" type="application/json" set:html={serializedManifest}></script>
+
+<script>
+  (function initCourseAudioPlayer() {
+    const card = document.getElementById('course-audio-card');
+    if (!card) return;
+
+    const mode = card.dataset.mode || 'speech';
+    const pageLang = card.dataset.lang || 'fr';
+    const courseTitle = card.dataset.courseTitle || document.title;
+    const coverImage = card.dataset.coverImage || '';
+
+    const manifestEl = document.getElementById('course-audio-manifest-data');
+    let manifest: any = null;
+    try {
+      manifest = manifestEl?.textContent ? JSON.parse(manifestEl.textContent) : null;
+    } catch {
+      manifest = null;
+    }
+
+    // If fallback mode and browser has no speechSynthesis, hide card cleanly
+    if (mode === 'speech' && !('speechSynthesis' in window)) {
+      card.style.display = 'none';
+      return;
+    }
+
+    const heroPlay = document.getElementById('audio-hero-play') as HTMLButtonElement | null;
+    const heroPrev = document.getElementById('audio-hero-prev') as HTMLButtonElement | null;
+    const heroNext = document.getElementById('audio-hero-next') as HTMLButtonElement | null;
+    const heroSpeed = document.getElementById('audio-hero-speed') as HTMLButtonElement | null;
+    const heroStatus = document.getElementById('audio-hero-status');
+    const heroSeek = document.getElementById('audio-hero-seek') as HTMLInputElement | null;
+    const timeCurrent = document.getElementById('audio-time-current');
+    const timeTotal = document.getElementById('audio-time-total');
+
+    const sticky = document.getElementById('course-audio-sticky');
+    const stickyPlay = document.getElementById('audio-sticky-play') as HTMLButtonElement | null;
+    const stickyPrev = document.getElementById('audio-sticky-prev') as HTMLButtonElement | null;
+    const stickyNext = document.getElementById('audio-sticky-next') as HTMLButtonElement | null;
+    const stickyBack10 = document.getElementById('audio-sticky-back10') as HTMLButtonElement | null;
+    const stickyFwd10 = document.getElementById('audio-sticky-fwd10') as HTMLButtonElement | null;
+    const stickySpeed = document.getElementById('audio-sticky-speed') as HTMLButtonElement | null;
+    const stickyClose = document.getElementById('audio-sticky-close') as HTMLButtonElement | null;
+    const stickyChapter = document.getElementById('audio-sticky-chapter');
+    const stickyTitle = document.getElementById('audio-sticky-title');
+    const stickyFill = document.getElementById('audio-sticky-fill');
+
+    const speeds = [1, 1.25, 1.5, 0.85];
+    let speedIdx = 0;
+    let currentIndex = 0;
+    let isPlaying = false;
+    let activePhase: 'title' | 'body' = 'title';
+    let pauseTimer: number | null = null;
+
+    // Collect chapters from DOM (for highlighting, scrolling, and speech fallback)
+    const slideSections = Array.from(document.querySelectorAll<HTMLElement>('.slide-unit'));
+    const totalChapters = manifest ? manifest.pages.length : slideSections.length;
+    if (totalChapters === 0) {
+      card.style.display = 'none';
+      return;
+    }
+
+    const audio = new Audio();
+    audio.preload = 'metadata';
+
+    function formatTime(sec: number): string {
+      if (!isFinite(sec) || sec < 0) return '0:00';
+      const m = Math.floor(sec / 60);
+      const s = Math.floor(sec % 60);
+      return `${m}:${s.toString().padStart(2, '0')}`;
+    }
+
+    function getChapterTitle(idx: number): string {
+      if (manifest && manifest.pages[idx]) return manifest.pages[idx].title || `Partie ${idx + 1}`;
+      const el = slideSections[idx]?.querySelector('.step-meta-name');
+      return el?.textContent?.trim() || `Partie ${idx + 1}`;
+    }
+
+    function getChapterPageNumber(idx: number): number {
+      if (manifest && manifest.pages[idx]) return manifest.pages[idx].page_number ?? idx + 1;
+      return idx + 1;
+    }
+
+    function updatePlayingUI() {
+      card?.classList.toggle('is-playing', isPlaying);
+      sticky?.classList.toggle('is-playing', isPlaying);
+      heroPlay?.setAttribute('aria-pressed', String(isPlaying));
+      stickyPlay?.setAttribute('aria-pressed', String(isPlaying));
+
+      const pageNum = getChapterPageNumber(currentIndex);
+      const chTitle = getChapterTitle(currentIndex);
+      if (heroStatus) heroStatus.textContent = `Partie ${pageNum} / ${totalChapters} — ${chTitle}`;
+      if (stickyChapter) stickyChapter.textContent = `Partie ${pageNum} / ${totalChapters}`;
+      if (stickyTitle) stickyTitle.textContent = chTitle;
+
+      // Highlight active slide section & per-chapter buttons
+      slideSections.forEach((sec, idx) => {
+        const isActive = idx === currentIndex && (isPlaying || !sticky?.hidden);
+        sec.classList.toggle('is-audio-active', isActive);
+        const btn = sec.querySelector<HTMLButtonElement>('.chapter-audio-btn');
+        if (btn) {
+          const btnPlaying = idx === currentIndex && isPlaying;
+          btn.classList.toggle('is-playing', btnPlaying);
+          btn.setAttribute('aria-pressed', String(btnPlaying));
+          btn.title = btnPlaying ? 'Mettre en pause' : `Écouter la partie ${idx + 1}`;
+        }
+      });
+
+      // Media Session metadata
+      if ('mediaSession' in navigator) {
+        navigator.mediaSession.metadata = new MediaMetadata({
+          title: `${pageNum}. ${chTitle}`,
+          artist: 'Campus Nakôbio',
+          album: courseTitle,
+          artwork: coverImage
+            ? [{ src: coverImage.startsWith('/') ? coverImage : `/${coverImage}`, sizes: '512x512', type: 'image/jpeg' }]
+            : [],
+        });
+        navigator.mediaSession.playbackState = isPlaying ? 'playing' : 'paused';
+      }
+    }
+
+    function scrollToChapter(idx: number) {
+      const sec = slideSections[idx];
+      if (!sec) return;
+      const rect = sec.getBoundingClientRect();
+      // Only scroll smoothly if chapter header is outside comfortable viewport
+      if (rect.top < 70 || rect.top > window.innerHeight * 0.65) {
+        sec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
+
+    function clearPauseTimer() {
+      if (pauseTimer !== null) {
+        window.clearTimeout(pauseTimer);
+        pauseTimer = null;
+      }
+    }
+
+    // ---- Studio MP3 playback ----
+    function playStudioChapter(idx: number, phase: 'title' | 'body' = 'title', shouldScroll = true) {
+      if (!manifest || idx < 0 || idx >= manifest.pages.length) {
+        stopPlayback(false);
+        return;
+      }
+      clearPauseTimer();
+      currentIndex = idx;
+      activePhase = phase;
+      const page = manifest.pages[idx];
+      const src = phase === 'title' ? page.title_audio : page.body_audio;
+
+      if (!src) {
+        if (phase === 'title' && page.body_audio) {
+          playStudioChapter(idx, 'body', shouldScroll);
+        } else if (idx + 1 < manifest.pages.length) {
+          playStudioChapter(idx + 1, 'title', true);
+        } else {
+          stopPlayback(false);
+        }
+        return;
+      }
+
+      if (sticky) sticky.hidden = false;
+      audio.src = src;
+      audio.playbackRate = speeds[speedIdx];
+      audio.play().then(() => {
+        isPlaying = true;
+        updatePlayingUI();
+        if (shouldScroll) scrollToChapter(idx);
+      }).catch(() => {
+        isPlaying = false;
+        updatePlayingUI();
+      });
+    }
+
+    audio.addEventListener('timeupdate', () => {
+      if (!isFinite(audio.duration) || audio.duration <= 0) return;
+      const pct = (audio.currentTime / audio.duration) * 100;
+      if (heroSeek) heroSeek.value = String(pct);
+      if (stickyFill) stickyFill.style.width = `${pct}%`;
+      if (timeCurrent) timeCurrent.textContent = formatTime(audio.currentTime);
+      if (timeTotal) timeTotal.textContent = formatTime(audio.duration);
+    });
+
+    audio.addEventListener('ended', () => {
+      if (!manifest) return;
+      const page = manifest.pages[currentIndex];
+      if (activePhase === 'title' && page?.body_audio) {
+        const delayMs = Math.round((page.pause_after_title_s ?? 0.65) * 1000);
+        pauseTimer = window.setTimeout(() => {
+          playStudioChapter(currentIndex, 'body', false);
+        }, delayMs);
+      } else if (currentIndex + 1 < manifest.pages.length) {
+        const delayMs = Math.round((page?.pause_after_body_s ?? 1.1) * 1000);
+        pauseTimer = window.setTimeout(() => {
+          playStudioChapter(currentIndex + 1, 'title', true);
+        }, delayMs);
+      } else {
+        stopPlayback(false);
+      }
+    });
+
+    // ---- Web Speech fallback ----
+    function playSpeechChapter(idx: number, shouldScroll = true) {
+      if (idx < 0 || idx >= slideSections.length) {
+        stopPlayback(false);
+        return;
+      }
+      window.speechSynthesis.cancel();
+      currentIndex = idx;
+      const sec = slideSections[idx];
+      const titleText = sec.querySelector('.step-meta-name')?.textContent?.trim() || '';
+      const bodyText = sec.querySelector('.slide-pedagogical-content')?.textContent?.trim() || '';
+      const fullText = `${titleText}. ${bodyText}`.replace(/\s+/g, ' ').trim();
+
+      const utter = new SpeechSynthesisUtterance(fullText);
+      utter.lang = pageLang === 'bm-latn' || pageLang === 'bm-nko' ? 'fr-FR' : pageLang;
+      utter.rate = speeds[speedIdx];
+
+      utter.onstart = () => {
+        isPlaying = true;
+        if (sticky) sticky.hidden = false;
+        updatePlayingUI();
+        if (shouldScroll) scrollToChapter(idx);
+      };
+      utter.onend = () => {
+        if (!isPlaying) return;
+        if (currentIndex + 1 < slideSections.length) {
+          playSpeechChapter(currentIndex + 1, true);
+        } else {
+          stopPlayback(false);
+        }
+      };
+      utter.onerror = () => {
+        isPlaying = false;
+        updatePlayingUI();
+      };
+
+      window.speechSynthesis.speak(utter);
+    }
+
+    // ---- Unified Controls ----
+    function togglePlay() {
+      if (mode === 'studio') {
+        if (isPlaying) {
+          clearPauseTimer();
+          audio.pause();
+          isPlaying = false;
+          updatePlayingUI();
+        } else if (audio.src && audio.currentTime > 0 && !audio.ended) {
+          audio.play().then(() => {
+            isPlaying = true;
+            if (sticky) sticky.hidden = false;
+            updatePlayingUI();
+          });
+        } else {
+          playStudioChapter(currentIndex, 'title', true);
+        }
+      } else {
+        if (isPlaying) {
+          window.speechSynthesis.cancel();
+          isPlaying = false;
+          updatePlayingUI();
+        } else {
+          playSpeechChapter(currentIndex, true);
+        }
+      }
+    }
+
+    function stopPlayback(hideSticky = true) {
+      clearPauseTimer();
+      if (mode === 'studio') {
+        audio.pause();
+        audio.currentTime = 0;
+      } else if ('speechSynthesis' in window) {
+        window.speechSynthesis.cancel();
+      }
+      isPlaying = false;
+      if (hideSticky && sticky) sticky.hidden = true;
+      updatePlayingUI();
+    }
+
+    function goToChapter(idx: number) {
+      const clamped = Math.max(0, Math.min(totalChapters - 1, idx));
+      if (mode === 'studio') {
+        playStudioChapter(clamped, 'title', true);
+      } else {
+        playSpeechChapter(clamped, true);
+      }
+    }
+
+    function cycleSpeed() {
+      speedIdx = (speedIdx + 1) % speeds.length;
+      const rate = speeds[speedIdx];
+      const label = `${rate}×`;
+      if (heroSpeed) heroSpeed.textContent = label;
+      if (stickySpeed) stickySpeed.textContent = label;
+      if (mode === 'studio') {
+        audio.playbackRate = rate;
+      } else if (isPlaying) {
+        playSpeechChapter(currentIndex, false);
+      }
+    }
+
+    function seekRelative(deltaSec: number) {
+      if (mode !== 'studio' || !isFinite(audio.duration)) return;
+      audio.currentTime = Math.max(0, Math.min(audio.duration, audio.currentTime + deltaSec));
+    }
+
+    // Inject compact per-chapter play buttons into each .slide-step-header-bar
+    slideSections.forEach((sec, idx) => {
+      const headerBar = sec.querySelector('.slide-step-header-bar');
+      if (!headerBar || headerBar.querySelector('.chapter-audio-btn')) return;
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'chapter-audio-btn no-print';
+      btn.title = `Écouter la partie ${idx + 1}`;
+      btn.setAttribute('aria-label', `Écouter la partie ${idx + 1}`);
+      btn.setAttribute('aria-pressed', 'false');
+      btn.innerHTML = `<svg class="ch-icon-play" width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg><svg class="ch-icon-pause" width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="4" width="4" height="16" rx="1"></rect><rect x="14" y="4" width="4" height="16" rx="1"></rect></svg>`;
+      btn.addEventListener('click', () => {
+        if (idx === currentIndex && isPlaying) {
+          togglePlay();
+        } else {
+          goToChapter(idx);
+        }
+      });
+      headerBar.appendChild(btn);
+    });
+
+    // Bind UI events
+    heroPlay?.addEventListener('click', togglePlay);
+    stickyPlay?.addEventListener('click', togglePlay);
+    heroPrev?.addEventListener('click', () => goToChapter(currentIndex - 1));
+    stickyPrev?.addEventListener('click', () => goToChapter(currentIndex - 1));
+    heroNext?.addEventListener('click', () => goToChapter(currentIndex + 1));
+    stickyNext?.addEventListener('click', () => goToChapter(currentIndex + 1));
+    heroSpeed?.addEventListener('click', cycleSpeed);
+    stickySpeed?.addEventListener('click', cycleSpeed);
+    stickyBack10?.addEventListener('click', () => seekRelative(-10));
+    stickyFwd10?.addEventListener('click', () => seekRelative(10));
+    stickyClose?.addEventListener('click', () => stopPlayback(true));
+
+    heroSeek?.addEventListener('input', () => {
+      if (mode !== 'studio' || !isFinite(audio.duration)) return;
+      const pct = parseFloat(heroSeek.value);
+      audio.currentTime = (pct / 100) * audio.duration;
+    });
+
+    // Media Session lock-screen controls
+    if ('mediaSession' in navigator) {
+      navigator.mediaSession.setActionHandler('play', () => { if (!isPlaying) togglePlay(); });
+      navigator.mediaSession.setActionHandler('pause', () => { if (isPlaying) togglePlay(); });
+      navigator.mediaSession.setActionHandler('previoustrack', () => goToChapter(currentIndex - 1));
+      navigator.mediaSession.setActionHandler('nexttrack', () => goToChapter(currentIndex + 1));
+      navigator.mediaSession.setActionHandler('seekbackward', () => seekRelative(-10));
+      navigator.mediaSession.setActionHandler('seekforward', () => seekRelative(10));
+    }
+  })();
+</script>
+
+<style is:global>
+  .course-audio-card {
+    margin: 1.5rem 0 1.25rem;
+    padding: 1rem 1.25rem;
+    background: linear-gradient(135deg, #fffdf6 0%, #f4f7f1 100%);
+    border: 1.5px solid rgba(47, 74, 52, 0.2);
+    border-radius: 16px;
+    box-shadow: 0 4px 16px rgba(47, 74, 52, 0.06);
+    transition: border-color 0.25s ease, box-shadow 0.25s ease;
+  }
+
+  .course-audio-card.is-playing {
+    border-color: #2f4a34;
+    box-shadow: 0 6px 22px rgba(47, 74, 52, 0.14);
+  }
+
+  .audio-card-main {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+
+  .audio-play-btn {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: none;
+    background: #2f4a34;
+    color: #fffdf6;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    flex-shrink: 0;
+    box-shadow: 0 4px 12px rgba(47, 74, 52, 0.28);
+    transition: transform 0.18s ease, background 0.18s ease;
+  }
+
+  .audio-play-btn:hover {
+    background: #233827;
+    transform: scale(1.04);
+  }
+
+  .audio-play-btn--sm {
+    width: 40px;
+    height: 40px;
+  }
+
+  .audio-play-btn .icon-pause,
+  .course-audio-card.is-playing .audio-play-btn .icon-play,
+  .course-audio-sticky.is-playing .audio-play-btn .icon-play {
+    display: none;
+  }
+
+  .course-audio-card.is-playing .audio-play-btn .icon-pause,
+  .course-audio-sticky.is-playing .audio-play-btn .icon-pause {
+    display: block;
+  }
+
+  .audio-card-info {
+    flex: 1;
+    min-width: 210px;
+  }
+
+  .audio-card-top-row {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    flex-wrap: wrap;
+    margin-bottom: 0.2rem;
+  }
+
+  .audio-card-title {
+    font-family: 'Quicksand', sans-serif;
+    font-weight: 700;
+    font-size: 1rem;
+    color: #2f4a34;
+  }
+
+  .audio-mode-badge {
+    font-size: 0.78rem;
+    font-weight: 600;
+    padding: 0.15rem 0.6rem;
+    border-radius: 999px;
+  }
+
+  .audio-mode-badge--studio {
+    background: rgba(47, 74, 52, 0.1);
+    color: #2f4a34;
+  }
+
+  .audio-mode-badge--speech {
+    background: rgba(200, 104, 50, 0.12);
+    color: #a85021;
+  }
+
+  .audio-chapter-status {
+    font-size: 0.88rem;
+    color: #4b5563;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 100%;
+  }
+
+  .audio-progress-row {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 0.45rem;
+  }
+
+  .audio-time {
+    font-size: 0.75rem;
+    font-variant-numeric: tabular-nums;
+    color: #6b7280;
+    min-width: 32px;
+  }
+
+  .audio-seek-slider {
+    flex: 1;
+    accent-color: #2f4a34;
+    height: 5px;
+    cursor: pointer;
+  }
+
+  .audio-card-controls {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+  }
+
+  .audio-ctrl-btn,
+  .audio-speed-btn {
+    border: 1px solid rgba(47, 74, 52, 0.2);
+    background: #ffffff;
+    color: #2f4a34;
+    border-radius: 10px;
+    height: 36px;
+    min-width: 36px;
+    padding: 0 0.55rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 0.82rem;
+    transition: background 0.15s ease, border-color 0.15s ease;
+  }
+
+  .audio-ctrl-btn:hover,
+  .audio-speed-btn:hover {
+    background: #eef3ec;
+    border-color: #2f4a34;
+  }
+
+  /* Per-chapter play button */
+  .chapter-audio-btn {
+    margin-left: auto;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    border: 1px solid rgba(47, 74, 52, 0.25);
+    background: #fffdf6;
+    color: #2f4a34;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: background 0.15s ease, color 0.15s ease, transform 0.15s ease;
+  }
+
+  .chapter-audio-btn:hover,
+  .chapter-audio-btn.is-playing {
+    background: #2f4a34;
+    color: #fffdf6;
+    border-color: #2f4a34;
+    transform: scale(1.05);
+  }
+
+  .chapter-audio-btn .ch-icon-pause,
+  .chapter-audio-btn.is-playing .ch-icon-play {
+    display: none;
+  }
+
+  .chapter-audio-btn.is-playing .ch-icon-pause {
+    display: block;
+  }
+
+  /* Active chapter highlight */
+  .slide-unit.is-audio-active {
+    outline: 2px solid rgba(47, 74, 52, 0.45);
+    outline-offset: 6px;
+    border-radius: 16px;
+    background: rgba(244, 247, 241, 0.45);
+    transition: outline-color 0.25s ease, background 0.25s ease;
+  }
+
+  /* Sticky bottom mini-player */
+  .course-audio-sticky {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 950;
+    background: rgba(255, 253, 246, 0.96);
+    backdrop-filter: blur(10px);
+    border-top: 1px solid rgba(47, 74, 52, 0.18);
+    box-shadow: 0 -6px 24px rgba(0, 0, 0, 0.1);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+
+  .course-audio-sticky[hidden] {
+    display: none;
+  }
+
+  .sticky-progress-track {
+    height: 3px;
+    background: rgba(47, 74, 52, 0.12);
+    width: 100%;
+  }
+
+  .sticky-progress-fill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #2f4a34, #c86832);
+    transition: width 0.15s linear;
+  }
+
+  .sticky-inner {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.6rem 1rem;
+  }
+
+  .sticky-meta {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .sticky-chapter-label {
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #c86832;
+  }
+
+  .sticky-chapter-title {
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: #1f2937;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .sticky-controls {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    flex-shrink: 0;
+  }
+
+  .audio-ctrl-btn--sm,
+  .audio-speed-btn--sm {
+    height: 32px;
+    min-width: 32px;
+    padding: 0 0.45rem;
+    font-size: 0.76rem;
+    border-radius: 8px;
+  }
+
+  .audio-close-btn {
+    color: #6b7280;
+  }
+
+  @media (max-width: 640px) {
+    .course-audio-card {
+      padding: 0.85rem 1rem;
+    }
+    .audio-card-controls {
+      width: 100%;
+      justify-content: flex-end;
+    }
+    #audio-sticky-back10,
+    #audio-sticky-fwd10 {
+      display: none;
+    }
+  }
+</style>

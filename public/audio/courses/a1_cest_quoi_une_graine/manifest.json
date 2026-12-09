@@ -1,0 +1,206 @@
+{
+  "id": "a1_cest_quoi_une_graine",
+  "lang": "fr",
+  "title": "C'est quoi une graine ?",
+  "total_duration_s": 386.85,
+  "pages": [
+    {
+      "page_number": 1,
+      "title": "La graine, le trésor du paysan",
+      "title_audio": "/audio/courses/a1_cest_quoi_une_graine/audio/page_01_title.mp3",
+      "body_audio": "/audio/courses/a1_cest_quoi_une_graine/audio/page_01_body.mp3",
+      "title_duration_s": 2.48,
+      "pause_after_title_s": 0.65,
+      "body_duration_s": 12.64,
+      "pause_after_body_s": 1.1,
+      "duration_s": 16.87
+    },
+    {
+      "page_number": 2,
+      "title": "Les 3 trésors cachés dans la graine",
+      "title_audio": "/audio/courses/a1_cest_quoi_une_graine/audio/page_02_title.mp3",
+      "body_audio": "/audio/courses/a1_cest_quoi_une_graine/audio/page_02_body.mp3",
+      "title_duration_s": 2.32,
+      "pause_after_title_s": 0.65,
+      "body_duration_s": 19.12,
+      "pause_after_body_s": 1.1,
+      "duration_s": 23.19
+    },
+    {
+      "page_number": 3,
+      "title": "Le sommeil de la graine",
+      "title_audio": "/audio/courses/a1_cest_quoi_une_graine/audio/page_03_title.mp3",
+      "body_audio": "/audio/courses/a1_cest_quoi_une_graine/audio/page_03_body.mp3",
+      "title_duration_s": 1.6,
+      "pause_after_title_s": 0.65,
+      "body_duration_s": 19.68,
+      "pause_after_body_s": 1.1,
+      "duration_s": 23.03
+    },
+    {
+      "page_number": 4,
+      "title": "Les semences de chaque légume ont leur propre durée de vie",
+      "title_audio": "/audio/courses/a1_cest_quoi_une_graine/audio/page_04_title.mp3",
+      "body_audio": "/audio/courses/a1_cest_quoi_une_graine/audio/page_04_body.mp3",
+      "title_duration_s": 2.96,
+      "pause_after_title_s": 0.65,
+      "body_duration_s": 19.12,
+      "pause_after_body_s": 1.1,
+      "duration_s": 23.83
+    },
+    {
+      "page_number": 5,
+      "title": "Pourquoi faire un test avant de semer ?",
+      "title_audio": "/audio/courses/a1_cest_quoi_une_graine/audio/page_05_title.mp3",
+      "body_audio": "/audio/courses/a1_cest_quoi_une_graine/audio/page_05_body.mp3",
+      "title_duration_s": 2.0,
+      "pause_after_title_s": 0.65,
+      "body_duration_s": 14.4,
+      "pause_after_body_s": 1.1,
+      "duration_s": 18.15
+    },
+    {
+      "page_number": 6,
+      "title": "Matériel pour le test de germination",
+      "title_audio": "/audio/courses/a1_cest_quoi_une_graine/audio/page_06_title.mp3",
+      "body_audio": "/audio/courses/a1_cest_quoi_une_graine/audio/page_06_body.mp3",
+      "title_duration_s": 2.24,
+      "pause_after_title_s": 0.65,
+      "body_duration_s": 13.84,
+      "pause_after_body_s": 1.1,
+      "duration_s": 17.83
+    },
+    {
+      "page_number": 7,
+      "title": "Étape 1 : Disposer les graines sur le tissu humide",
+      "title_audio": "/audio/courses/a1_cest_quoi_une_graine/audio/page_07_title.mp3",
+      "body_audio": "/audio/courses/a1_cest_quoi_une_graine/audio/page_07_body.mp3",
+      "title_duration_s": 3.44,
+      "pause_after_title_s": 0.65,
+      "body_duration_s": 14.96,
+      "pause_after_body_s": 1.1,
+      "duration_s": 20.15
+    },
+    {
+      "page_number": 8,
+      "title": "Étape 2 : Couvrir et placer à l'ombre tiède",
+      "title_audio": "/audio/courses/a1_cest_quoi_une_graine/audio/page_08_title.mp3",
+      "body_audio": "/audio/courses/a1_cest_quoi_une_graine/audio/page_08_body.mp3",
+      "title_duration_s": 3.36,
+      "pause_after_title_s": 0.65,
+      "body_duration_s": 16.8,
+      "pause_after_body_s": 1.1,
+      "duration_s": 21.91
+    },
+    {
+      "page_number": 9,
+      "title": "Étape 3 : Compter les graines qui germent",
+      "title_audio": "/audio/courses/a1_cest_quoi_une_graine/audio/page_09_title.mp3",
+      "body_audio": "/audio/courses/a1_cest_quoi_une_graine/audio/page_09_body.mp3",
+      "title_duration_s": 2.8,
+      "pause_after_title_s": 0.65,
+      "body_duration_s": 20.96,
+      "pause_after_body_s": 1.1,
+      "duration_s": 25.51
+    },
+    {
+      "page_number": 10,
+      "title": "Les trois ennemis mortels de la graine",
+      "title_audio": "/audio/courses/a1_cest_quoi_une_graine/audio/page_10_title.mp3",
+      "body_audio": "/audio/courses/a1_cest_quoi_une_graine/audio/page_10_body.mp3",
+      "title_duration_s": 2.16,
+      "pause_after_title_s": 0.65,
+      "body_duration_s": 19.84,
+      "pause_after_body_s": 1.1,
+      "duration_s": 23.75
+    },
+    {
+      "page_number": 11,
+      "title": "La règle d'or : sécher avant de stocker",
+      "title_audio": "/audio/courses/a1_cest_quoi_une_graine/audio/page_11_title.mp3",
+      "body_audio": "/audio/courses/a1_cest_quoi_une_graine/audio/page_11_body.mp3",
+      "title_duration_s": 2.96,
+      "pause_after_title_s": 0.65,
+      "body_duration_s": 16.8,
+      "pause_after_body_s": 1.1,
+      "duration_s": 21.51
+    },
+    {
+      "page_number": 12,
+      "title": "Choisir des récipients bien étanches",
+      "title_audio": "/audio/courses/a1_cest_quoi_une_graine/audio/page_12_title.mp3",
+      "body_audio": "/audio/courses/a1_cest_quoi_une_graine/audio/page_12_body.mp3",
+      "title_duration_s": 2.32,
+      "pause_after_title_s": 0.65,
+      "body_duration_s": 17.6,
+      "pause_after_body_s": 1.1,
+      "duration_s": 21.67
+    },
+    {
+      "page_number": 13,
+      "title": "Chasser les insectes avec de la cendre",
+      "title_audio": "/audio/courses/a1_cest_quoi_une_graine/audio/page_13_title.mp3",
+      "body_audio": "/audio/courses/a1_cest_quoi_une_graine/audio/page_13_body.mp3",
+      "title_duration_s": 2.32,
+      "pause_after_title_s": 0.65,
+      "body_duration_s": 17.52,
+      "pause_after_body_s": 1.1,
+      "duration_s": 21.59
+    },
+    {
+      "page_number": 14,
+      "title": "Les feuilles de neem, répulsif naturel",
+      "title_audio": "/audio/courses/a1_cest_quoi_une_graine/audio/page_14_title.mp3",
+      "body_audio": "/audio/courses/a1_cest_quoi_une_graine/audio/page_14_body.mp3",
+      "title_duration_s": 2.8,
+      "pause_after_title_s": 0.65,
+      "body_duration_s": 18.88,
+      "pause_after_body_s": 1.1,
+      "duration_s": 23.43
+    },
+    {
+      "page_number": 15,
+      "title": "Où placer vos réserves ?",
+      "title_audio": "/audio/courses/a1_cest_quoi_une_graine/audio/page_15_title.mp3",
+      "body_audio": "/audio/courses/a1_cest_quoi_une_graine/audio/page_15_body.mp3",
+      "title_duration_s": 1.36,
+      "pause_after_title_s": 0.65,
+      "body_duration_s": 16.72,
+      "pause_after_body_s": 1.1,
+      "duration_s": 19.83
+    },
+    {
+      "page_number": 16,
+      "title": "Étiquetez toujours vos graines !",
+      "title_audio": "/audio/courses/a1_cest_quoi_une_graine/audio/page_16_title.mp3",
+      "body_audio": "/audio/courses/a1_cest_quoi_une_graine/audio/page_16_body.mp3",
+      "title_duration_s": 1.881,
+      "pause_after_title_s": 0.65,
+      "body_duration_s": 16.509,
+      "pause_after_body_s": 1.1,
+      "duration_s": 20.14
+    },
+    {
+      "page_number": 17,
+      "title": "Semer de nouveau régulièrement pour garder la force",
+      "title_audio": "/audio/courses/a1_cest_quoi_une_graine/audio/page_17_title.mp3",
+      "body_audio": "/audio/courses/a1_cest_quoi_une_graine/audio/page_17_body.mp3",
+      "title_duration_s": 3.082,
+      "pause_after_title_s": 0.65,
+      "body_duration_s": 14.289,
+      "pause_after_body_s": 1.1,
+      "duration_s": 19.121
+    },
+    {
+      "page_number": 18,
+      "title": "Félicitations ! Vous connaissez le secret des graines",
+      "title_audio": "/audio/courses/a1_cest_quoi_une_graine/audio/page_18_title.mp3",
+      "body_audio": "/audio/courses/a1_cest_quoi_une_graine/audio/page_18_body.mp3",
+      "title_duration_s": 3.161,
+      "pause_after_title_s": 0.65,
+      "body_duration_s": 20.428,
+      "pause_after_body_s": 1.1,
+      "duration_s": 25.339
+    }
+  ]
+}

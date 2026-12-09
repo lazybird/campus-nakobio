@@ -1,0 +1,129 @@
+{
+  "id": "408_sechoir_solaire_indirect",
+  "lang": "fr",
+  "title": "Construire et piloter un séchoir solaire indirect",
+  "total_duration_s": 348.36,
+  "pages": [
+    {
+      "page_number": 1,
+      "title": "Pourquoi préférer le séchage solaire indirect ?",
+      "title_audio": "/audio/courses/408_sechoir_solaire_indirect/audio/page_01_title.mp3",
+      "body_audio": "/audio/courses/408_sechoir_solaire_indirect/audio/page_01_body.mp3",
+      "title_duration_s": 2.769,
+      "pause_after_title_s": 0.65,
+      "body_duration_s": 24.842,
+      "pause_after_body_s": 1.1,
+      "duration_s": 29.361
+    },
+    {
+      "page_number": 2,
+      "title": "Le principe du tirage naturel par thermosiphon",
+      "title_audio": "/audio/courses/408_sechoir_solaire_indirect/audio/page_02_title.mp3",
+      "body_audio": "/audio/courses/408_sechoir_solaire_indirect/audio/page_02_body.mp3",
+      "title_duration_s": 2.847,
+      "pause_after_title_s": 0.65,
+      "body_duration_s": 25.313,
+      "pause_after_body_s": 1.1,
+      "duration_s": 29.91
+    },
+    {
+      "page_number": 3,
+      "title": "Orientation et dimensions du capteur au Sahel",
+      "title_audio": "/audio/courses/408_sechoir_solaire_indirect/audio/page_03_title.mp3",
+      "body_audio": "/audio/courses/408_sechoir_solaire_indirect/audio/page_03_body.mp3",
+      "title_duration_s": 3.082,
+      "pause_after_title_s": 0.65,
+      "body_duration_s": 27.089,
+      "pause_after_body_s": 1.1,
+      "duration_s": 31.921
+    },
+    {
+      "page_number": 4,
+      "title": "L'absorbeur noir mat, l'isolant et le lit de galets",
+      "title_audio": "/audio/courses/408_sechoir_solaire_indirect/audio/page_04_title.mp3",
+      "body_audio": "/audio/courses/408_sechoir_solaire_indirect/audio/page_04_body.mp3",
+      "title_duration_s": 3.709,
+      "pause_after_title_s": 0.65,
+      "body_duration_s": 26.122,
+      "pause_after_body_s": 1.1,
+      "duration_s": 31.581
+    },
+    {
+      "page_number": 5,
+      "title": "Fixer le film plastique anti-UV sous tasseaux",
+      "title_audio": "/audio/courses/408_sechoir_solaire_indirect/audio/page_05_title.mp3",
+      "body_audio": "/audio/courses/408_sechoir_solaire_indirect/audio/page_05_body.mp3",
+      "title_duration_s": 3.082,
+      "pause_after_title_s": 0.65,
+      "body_duration_s": 25.809,
+      "pause_after_body_s": 1.1,
+      "duration_s": 30.641
+    },
+    {
+      "page_number": 6,
+      "title": "Armoire étanche et cheminée noire",
+      "title_audio": "/audio/courses/408_sechoir_solaire_indirect/audio/page_06_title.mp3",
+      "body_audio": "/audio/courses/408_sechoir_solaire_indirect/audio/page_06_body.mp3",
+      "title_duration_s": 2.429,
+      "pause_after_title_s": 0.65,
+      "body_duration_s": 28.369,
+      "pause_after_body_s": 1.1,
+      "duration_s": 32.548
+    },
+    {
+      "page_number": 7,
+      "title": "Les claies : 4 à 6 niveaux et zéro métal acide",
+      "title_audio": "/audio/courses/408_sechoir_solaire_indirect/audio/page_07_title.mp3",
+      "body_audio": "/audio/courses/408_sechoir_solaire_indirect/audio/page_07_body.mp3",
+      "title_duration_s": 3.709,
+      "pause_after_title_s": 0.65,
+      "body_duration_s": 28.369,
+      "pause_after_body_s": 1.1,
+      "duration_s": 33.828
+    },
+    {
+      "page_number": 8,
+      "title": "Découpe fine et températures cibles par légume",
+      "title_audio": "/audio/courses/408_sechoir_solaire_indirect/audio/page_08_title.mp3",
+      "body_audio": "/audio/courses/408_sechoir_solaire_indirect/audio/page_08_body.mp3",
+      "title_duration_s": 3.004,
+      "pause_after_title_s": 0.65,
+      "body_duration_s": 32.366,
+      "pause_after_body_s": 1.1,
+      "duration_s": 37.12
+    },
+    {
+      "page_number": 9,
+      "title": "Piloter la trappe, tester et refroidir 30 minutes",
+      "title_audio": "/audio/courses/408_sechoir_solaire_indirect/audio/page_09_title.mp3",
+      "body_audio": "/audio/courses/408_sechoir_solaire_indirect/audio/page_09_body.mp3",
+      "title_duration_s": 3.553,
+      "pause_after_title_s": 0.65,
+      "body_duration_s": 25.391,
+      "pause_after_body_s": 1.1,
+      "duration_s": 30.694
+    },
+    {
+      "page_number": 10,
+      "title": "Alerte vitale : jamais vos semences dans ce séchoir",
+      "title_audio": "/audio/courses/408_sechoir_solaire_indirect/audio/page_10_title.mp3",
+      "body_audio": "/audio/courses/408_sechoir_solaire_indirect/audio/page_10_body.mp3",
+      "title_duration_s": 3.709,
+      "pause_after_title_s": 0.65,
+      "body_duration_s": 26.514,
+      "pause_after_body_s": 1.1,
+      "duration_s": 31.973
+    },
+    {
+      "page_number": 11,
+      "title": "Hygiène, conditionnement et entretien d'atelier",
+      "title_audio": "/audio/courses/408_sechoir_solaire_indirect/audio/page_11_title.mp3",
+      "body_audio": "/audio/courses/408_sechoir_solaire_indirect/audio/page_11_body.mp3",
+      "title_duration_s": 3.161,
+      "pause_after_title_s": 0.65,
+      "body_duration_s": 23.876,
+      "pause_after_body_s": 1.1,
+      "duration_s": 28.787
+    }
+  ]
+}

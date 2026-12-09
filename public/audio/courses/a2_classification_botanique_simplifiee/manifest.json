@@ -1,0 +1,184 @@
+{
+  "id": "a2_classification_botanique_simplifiee",
+  "lang": "fr",
+  "title": "Classification botanique simplifiée",
+  "total_duration_s": 329.53,
+  "pages": [
+    {
+      "page_number": 1,
+      "title": "Éviter les mauvaises surprises au champ",
+      "title_audio": "/audio/courses/a2_classification_botanique_simplifiee/audio/page_01_title.mp3",
+      "body_audio": "/audio/courses/a2_classification_botanique_simplifiee/audio/page_01_body.mp3",
+      "title_duration_s": 1.959,
+      "pause_after_title_s": 0.65,
+      "body_duration_s": 13.871,
+      "pause_after_body_s": 1.1,
+      "duration_s": 17.58
+    },
+    {
+      "page_number": 2,
+      "title": "Comme une grande famille humaine",
+      "title_audio": "/audio/courses/a2_classification_botanique_simplifiee/audio/page_02_title.mp3",
+      "body_audio": "/audio/courses/a2_classification_botanique_simplifiee/audio/page_02_body.mp3",
+      "title_duration_s": 1.802,
+      "pause_after_title_s": 0.65,
+      "body_duration_s": 19.148,
+      "pause_after_body_s": 1.1,
+      "duration_s": 22.7
+    },
+    {
+      "page_number": 3,
+      "title": "La règle d'or des croisements",
+      "title_audio": "/audio/courses/a2_classification_botanique_simplifiee/audio/page_03_title.mp3",
+      "body_audio": "/audio/courses/a2_classification_botanique_simplifiee/audio/page_03_body.mp3",
+      "title_duration_s": 1.802,
+      "pause_after_title_s": 0.65,
+      "body_duration_s": 12.042,
+      "pause_after_body_s": 1.1,
+      "duration_s": 15.594
+    },
+    {
+      "page_number": 4,
+      "title": "Première famille : Les Cucurbitacées (la famille des courges)",
+      "title_audio": "/audio/courses/a2_classification_botanique_simplifiee/audio/page_04_title.mp3",
+      "body_audio": "/audio/courses/a2_classification_botanique_simplifiee/audio/page_04_body.mp3",
+      "title_duration_s": 4.049,
+      "pause_after_title_s": 0.65,
+      "body_duration_s": 12.277,
+      "pause_after_body_s": 1.1,
+      "duration_s": 18.076
+    },
+    {
+      "page_number": 5,
+      "title": "Attention aux espèces dans la famille des courges !",
+      "title_audio": "/audio/courses/a2_classification_botanique_simplifiee/audio/page_05_title.mp3",
+      "body_audio": "/audio/courses/a2_classification_botanique_simplifiee/audio/page_05_body.mp3",
+      "title_duration_s": 2.586,
+      "pause_after_title_s": 0.65,
+      "body_duration_s": 27.324,
+      "pause_after_body_s": 1.1,
+      "duration_s": 31.66
+    },
+    {
+      "page_number": 6,
+      "title": "Deuxième famille : Les Solanacées (la famille de la tomate)",
+      "title_audio": "/audio/courses/a2_classification_botanique_simplifiee/audio/page_06_title.mp3",
+      "body_audio": "/audio/courses/a2_classification_botanique_simplifiee/audio/page_06_body.mp3",
+      "title_duration_s": 4.049,
+      "pause_after_title_s": 0.65,
+      "body_duration_s": 10.527,
+      "pause_after_body_s": 1.1,
+      "duration_s": 16.326
+    },
+    {
+      "page_number": 7,
+      "title": "Piments et poivrons : même espèce !",
+      "title_audio": "/audio/courses/a2_classification_botanique_simplifiee/audio/page_07_title.mp3",
+      "body_audio": "/audio/courses/a2_classification_botanique_simplifiee/audio/page_07_body.mp3",
+      "title_duration_s": 2.429,
+      "pause_after_title_s": 0.65,
+      "body_duration_s": 13.949,
+      "pause_after_body_s": 1.1,
+      "duration_s": 18.128
+    },
+    {
+      "page_number": 8,
+      "title": "Troisième famille : Les Fabacées (les petits pois et haricots)",
+      "title_audio": "/audio/courses/a2_classification_botanique_simplifiee/audio/page_08_title.mp3",
+      "body_audio": "/audio/courses/a2_classification_botanique_simplifiee/audio/page_08_body.mp3",
+      "title_duration_s": 4.441,
+      "pause_after_title_s": 0.65,
+      "body_duration_s": 17.084,
+      "pause_after_body_s": 1.1,
+      "duration_s": 23.275
+    },
+    {
+      "page_number": 9,
+      "title": "Les haricots préfèrent rester fidèles",
+      "title_audio": "/audio/courses/a2_classification_botanique_simplifiee/audio/page_09_title.mp3",
+      "body_audio": "/audio/courses/a2_classification_botanique_simplifiee/audio/page_09_body.mp3",
+      "title_duration_s": 2.273,
+      "pause_after_title_s": 0.65,
+      "body_duration_s": 14.211,
+      "pause_after_body_s": 1.1,
+      "duration_s": 18.234
+    },
+    {
+      "page_number": 10,
+      "title": "Quatrième famille : Les Brassicacées (la famille des choux)",
+      "title_audio": "/audio/courses/a2_classification_botanique_simplifiee/audio/page_10_title.mp3",
+      "body_audio": "/audio/courses/a2_classification_botanique_simplifiee/audio/page_10_body.mp3",
+      "title_duration_s": 3.971,
+      "pause_after_title_s": 0.65,
+      "body_duration_s": 12.434,
+      "pause_after_body_s": 1.1,
+      "duration_s": 18.155
+    },
+    {
+      "page_number": 11,
+      "title": "Les choux aiment se mélanger",
+      "title_audio": "/audio/courses/a2_classification_botanique_simplifiee/audio/page_11_title.mp3",
+      "body_audio": "/audio/courses/a2_classification_botanique_simplifiee/audio/page_11_body.mp3",
+      "title_duration_s": 1.802,
+      "pause_after_title_s": 0.65,
+      "body_duration_s": 16.771,
+      "pause_after_body_s": 1.1,
+      "duration_s": 20.323
+    },
+    {
+      "page_number": 12,
+      "title": "Pourquoi donner un nom précis aux semences ?",
+      "title_audio": "/audio/courses/a2_classification_botanique_simplifiee/audio/page_12_title.mp3",
+      "body_audio": "/audio/courses/a2_classification_botanique_simplifiee/audio/page_12_body.mp3",
+      "title_duration_s": 2.351,
+      "pause_after_title_s": 0.65,
+      "body_duration_s": 18.051,
+      "pause_after_body_s": 1.1,
+      "duration_s": 22.152
+    },
+    {
+      "page_number": 13,
+      "title": "Tableau mémo : Qui se croise avec qui ?",
+      "title_audio": "/audio/courses/a2_classification_botanique_simplifiee/audio/page_13_title.mp3",
+      "body_audio": "/audio/courses/a2_classification_botanique_simplifiee/audio/page_13_body.mp3",
+      "title_duration_s": 2.691,
+      "pause_after_title_s": 0.65,
+      "body_duration_s": 20.193,
+      "pause_after_body_s": 1.1,
+      "duration_s": 24.634
+    },
+    {
+      "page_number": 14,
+      "title": "Comment appliquer cela sur votre parcelle ?",
+      "title_audio": "/audio/courses/a2_classification_botanique_simplifiee/audio/page_14_title.mp3",
+      "body_audio": "/audio/courses/a2_classification_botanique_simplifiee/audio/page_14_body.mp3",
+      "title_duration_s": 2.194,
+      "pause_after_title_s": 0.65,
+      "body_duration_s": 17.162,
+      "pause_after_body_s": 1.1,
+      "duration_s": 21.106
+    },
+    {
+      "page_number": 15,
+      "title": "L'astuce du maraîcher : le calendrier décalé",
+      "title_audio": "/audio/courses/a2_classification_botanique_simplifiee/audio/page_15_title.mp3",
+      "body_audio": "/audio/courses/a2_classification_botanique_simplifiee/audio/page_15_body.mp3",
+      "title_duration_s": 3.161,
+      "pause_after_title_s": 0.65,
+      "body_duration_s": 13.166,
+      "pause_after_body_s": 1.1,
+      "duration_s": 18.077
+    },
+    {
+      "page_number": 16,
+      "title": "Félicitations ! Vous parlez le langage des familles",
+      "title_audio": "/audio/courses/a2_classification_botanique_simplifiee/audio/page_16_title.mp3",
+      "body_audio": "/audio/courses/a2_classification_botanique_simplifiee/audio/page_16_body.mp3",
+      "title_duration_s": 3.161,
+      "pause_after_title_s": 0.65,
+      "body_duration_s": 18.599,
+      "pause_after_body_s": 1.1,
+      "duration_s": 23.51
+    }
+  ]
+}

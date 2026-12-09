@@ -7,18 +7,22 @@ import '../styles/theme.css';
 interface Props {
   title: string;
   description?: string;
+  lang?: string;
+  dir?: 'ltr' | 'rtl';
 }
 
 const { 
   title, 
-  description = "Plateforme de formation agroécologique : Production de semences paysannes et Maraîchage bio-intensif en sol vivant." 
+  description = "Plateforme de formation agroécologique : Production de semences paysannes et Maraîchage bio-intensif en sol vivant.",
+  lang = "fr",
+  dir = "ltr",
 } = Astro.props;
 
 const currentPath = Astro.url.pathname;
 ---
 
 <!doctype html>
-<html lang="fr" data-theme="nakobio">
+<html lang={lang} dir={dir} data-theme="nakobio">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -33,12 +37,31 @@ const currentPath = Astro.url.pathname;
     <meta property="og:type" content="website" />
   </head>
   <body>
+    <a href="#main-content" class="skip-to-content">Aller au contenu principal</a>
     <CmsToolbar />
     <Navbar currentPath={currentPath} />
-    <main>
+    <main id="main-content">
       <slot />
     </main>
     <Footer currentPath={currentPath} />
+
+    <style is:global>
+      .skip-to-content {
+        position: absolute;
+        left: -9999px;
+        top: 0;
+        z-index: 10000;
+        background: var(--color-primary, #2F4A34);
+        color: #ffffff;
+        padding: 0.75rem 1.25rem;
+        font-weight: 600;
+        text-decoration: none;
+        border-radius: 0 0 8px 0;
+      }
+      .skip-to-content:focus {
+        left: 0;
+      }
+    </style>
 
     <!-- Script d'apparition progressive au scroll -->
     <script>
