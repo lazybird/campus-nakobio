@@ -8,15 +8,12 @@
     {
       "page_number": 1,
       "title": "Éviter les mauvaises surprises au champ",
-      "text": "Pourquoi deux concombres, plantés à côté d'un melon, ne donnent aucun problème, alors que deux piments différents changent complètement de goût ?  \nDans ce module, vous allez apprendre à reconnaître les familles de plantes, pour protéger la pureté de vos semences.",
+      "text": "Pourquoi un concombre planté à côté d'un melon ne donne aucun problème, alors que deux piments différents changent complètement de goût ?  \nDans ce module, vous allez apprendre à reconnaître les familles de plantes, pour protéger la pureté de vos semences.",
       "illustration_description": "Plan moyen : deux paysans observant avec curiosité deux parcelles voisines. Au milieu, un panneau avec un point d'interrogation et deux légumes illustrés (concombre et melon) avec un grand sourire complice.",
-      "image": "uploads/-viter-les-mauvaises-surprises-au-champ_v03-1796224813002.png",
+      "image": "assets/images/a2_classification_botanique_simplifiee/page_01.jpg",
       "editorial": {
-        "flags": [
-          "text_review",
-          "image_review"
-        ],
-        "comment": "Jahwezi: cest bon- juste il faudrait qúon change l`image aussi dans le cataloque\net pour le texte:\nPourquoi UN (en lieu de DEUX) concombres, plantés à côté d'un melon, ne donnent aucun problème, alors que deux piments différents changent complètement de goût ?"
+        "flags": [],
+        "comment": "Jahwezi: cest bon- juste il faudrait qúon change l`image aussi dans le cataloque\net pour le texte:\nPourquoi UN (en lieu de DEUX) concombres, plantés à côté d'un melon, ne donnent aucun problème, alors que deux piments différents changent complètement de goût ?\n\n[Appliqué] Texte corrigé au singulier (« un concombre planté... ne donne ») et miniature catalogue mise à jour."
       }
     },
     {
@@ -31,7 +28,7 @@
       "title": "La règle d'or des croisements",
       "text": "Retenez cette règle fondamentale :  \nLe croisement naturel se fait uniquement entre variétés d'une même espèce.  \nEntre espèces, ou familles différentes, la nature pose une barrière protectrice.",
       "illustration_description": "Schéma clair avec pictogrammes :\n- Deux variétés de tomates qui échangent du pollen : flèche verte avec mention \"Se croisent facilement ⚠️\".\n- Une tomate et une carotte côte à côte : grand bouclier infranchissable avec mention \"Croisement impossible ❌\".",
-      "image": "uploads/la-r-gle-d-or-des-croisements-1796225494307.png",
+      "image": "assets/images/a2_classification_botanique_simplifiee/page_03.jpg",
       "editorial": {
         "flags": [
           "image_review"
@@ -44,7 +41,7 @@
       "title": "Première famille : Les Cucurbitacées (la famille des courges)",
       "text": "Reconnaissables à leurs grandes feuilles rugueuses, et leurs tiges qui rampent ou grimpent,  \nC'est la famille des **Cucurbitacées**.  \nElle regroupe les courges, les courgettes, les concombres, les pastèques, et les melons.",
       "illustration_description": "Vue d'ensemble d'une liane vigoureuse au sol portant des feuilles palmées et une belle fleur jaune en cloche. Autour, vignettes montrant un concombre, une tranche de pastèque, un melon et une courge locale.",
-      "image": "uploads/premi-re-famille-_-les-cucurbitac-es--la-famille-des-courges-_v02-1795532512082.png",
+      "image": "assets/images/a2_classification_botanique_simplifiee/page_04.jpg",
       "editorial": {
         "flags": [],
         "comment": ""
@@ -55,7 +52,7 @@
       "title": "Attention aux espèces dans la famille des courges !",
       "text": "Dans la famille des courges : le concombre, la courge, et la pastèque sont des espèces différentes. Elles ne se croisent pas entre elles.  \nPar exemple : le concombre ne se croise jamais avec la courge, ni la pastèque.  \nAu sein d'une même espèce, deux variétés plantées à côté risquent fortement de se croiser.  \nPar exemple : deux variétés de melons cultivées à côté se croisent facilement.  \nDeux variétés plantées côte à côte vont toujours se croiser !",
       "illustration_description": "Tableau visuel simple :\n- Concombre ↔️ Melon = Croix rouge \"Pas de croisement ✅\"\n- Melon de variété A ↔️ Melon de variété B = Flèche d'avertissement \"Croisement immédiat ⚠️\".",
-      "image": "uploads/attention-aux-esp-ces-dans-la-famille-des-courges---1796227331930.png",
+      "image": "assets/images/a2_classification_botanique_simplifiee/page_05.jpg",
       "editorial": {
         "flags": [
           "image_review"
@@ -68,7 +65,7 @@
       "title": "Deuxième famille : Les Solanacées (la famille de la tomate)",
       "text": "Ce sont des plantes aux fleurs en forme de petites étoiles :  \nC'est la famille des **Solanacées**.  \nElle regroupe la tomate, l'aubergine, le piment, le poivron, et la pomme de terre.",
       "illustration_description": "Gros plan sur une jolie fleur de tomate en étoile à 5 pétales jaunes pointus. Autour, disposition harmonieuse d'un piment rouge vif, d'une tomate bien mûre et d'une aubergine violette brillante.",
-      "image": "uploads/deuxi-me-famille-_-les-solanac-es--la-famille-de-la-tomate-_v02-1796316529182.png"
+      "image": "assets/images/a2_classification_botanique_simplifiee/page_06.jpg"
     },
     {
       "page_number": 7,
@@ -82,7 +79,7 @@
       "title": "Troisième famille : Les Fabacées (les petits pois et haricots)",
       "text": "Leurs fleurs ressemblent à des petits papillons, et leurs graines grandissent dans des gousses.  \nC'est la famille des **Fabacées** (ou légumineuses).  \nElle regroupe le niébé (vigna), l'arachide, le haricot, et le pois.  \nCes plantes ont le pouvoir d'enrichir votre sol en nourriture !",
       "illustration_description": "Rameau de niébé en fleur :\n- Zoom sur la fleur en papillon\n- Longue gousse suspendue contenant les graines\n- Petit médaillon sous terre montrant les petites billes (nodosités) sur les racines qui nourrissent la terre.",
-      "image": "uploads/troisi-me-famille-_-les-fabac-es--les-mange-tout-et-haricots-_v02-1796316714345.png",
+      "image": "assets/images/a2_classification_botanique_simplifiee/page_08.jpg",
       "editorial": {
         "flags": [],
         "comment": ""
@@ -93,7 +90,7 @@
       "title": "Les haricots préfèrent rester fidèles",
       "text": "Bonne nouvelle pour le paysan :  \nChez la plupart des haricots et niébés, la fleur se féconde elle-même, avant même de s'ouvrir !  \nC'est ce qu'on appelle une plante **autogame**.  \nLes risques de croisement avec le voisin sont donc beaucoup plus faibles, que chez les courges.",
       "illustration_description": "Coupe en gros plan d'une fleur de haricot encore fermée comme un cocon : les organes mâles déposent déjà le pollen directement sur l'organe femelle à l'abri du vent et des insectes.\nPicto : cadenas fermé \"Fidélité garantie ✅\".",
-      "image": "uploads/les-haricots-pr-f-rent-rester-fid-les_v02-1796316967615.png",
+      "image": "assets/images/a2_classification_botanique_simplifiee/page_09.jpg",
       "editorial": {
         "flags": [
           "image_review"
@@ -106,7 +103,7 @@
       "title": "Quatrième famille : Les Brassicacées (la famille des choux)",
       "text": "Leurs fleurs ont 4 pétales, disposés en forme de croix.  \nC'est la famille des **Brassicacées** (les choux).  \nElle regroupe le chou cabu, le chou feuille (sukuma wiki), le radis, et la moutarde.",
       "illustration_description": "Gros plan sur une hampe florale de chou portant des fleurs jaunes à 4 pétales nettement disposés en croix (+).\nEn bas, une pomme de chou cabu et des feuilles de chou cavalier.",
-      "image": "uploads/quatri-me-famille-_-les-brassicac-es--la-famille-des-choux-_v03-1796317208548.png",
+      "image": "assets/images/a2_classification_botanique_simplifiee/page_10.jpg",
       "editorial": {
         "flags": [],
         "comment": ""
@@ -117,7 +114,7 @@
       "title": "Les choux aiment se mélanger",
       "text": "À l'inverse du haricot, le chou refuse souvent son propre pollen.  \nIl a besoin du vent, des abeilles, et d'autres insectes pollinisateurs pour apporter le pollen d'autres pieds de choux :  \nC'est ce qu'on appelle une plante allogame.  \nTous les choux de la même espèce se croisent très facilement entre eux !",
       "illustration_description": "Rafale de vent et insectes transportant des nuages de pollen doré entre plusieurs plants de choux en fleurs espacés dans un champ.",
-      "image": "uploads/les-choux-aiment-se-m-langer_v02-1796317432483.png",
+      "image": "assets/images/a2_classification_botanique_simplifiee/page_11.jpg",
       "editorial": {
         "flags": [],
         "comment": ""
@@ -128,19 +125,17 @@
       "title": "Pourquoi donner un nom précis aux semences ?",
       "text": "Le mot courant peut tromper. Quand on dit \"courge\", cela peut désigner trois espèces totalement différentes, qui ne se mélangent pas.  \nLes semenciers utilisent donc parfois deux mots précis, pour désigner l'espèce exacte.  \nMais sur votre parcelle, un bon carnet, et des étiquettes claires, suffisent pour vous repérer !",
       "illustration_description": "Carnet de culture ouvert avec des dessins simples de feuilles et de fruits, annoté avec soin :\n- \"Courge calebasse locale\"\n- \"Courge musquée sucrée\"\nChacune sur sa ligne bien distincte.",
-      "image": "uploads/pourquoi-donner-un-nom-pr-cis-aux-semences-__v02-1796317613822.png"
+      "image": "assets/images/a2_classification_botanique_simplifiee/page_12.jpg"
     },
     {
       "page_number": 13,
       "title": "Tableau mémo : Qui se croise avec qui ?",
-      "text": "Pour savoir quoi isoler :  \n- Piment et Poivron : se croisent à 100 % ! (Isoler impérativement).  \n- Melon et Concombre : ne se croisent jamais. (Culture côte à côte possible).  \n- Deux variétés de tomates : se croisent peu, sauf par forte chaleur.  \n- Deux variétés de maïs : se croisent très facilement, avec le vent.",
+      "text": "Pour savoir quoi isoler :  \n- Piment et Poivron : se croisent facilement, grâce aux insectes. (À isoler soigneusement).  \n- Melon et Concombre : ne se croisent jamais. (Culture côte à côte possible).  \n- Deux variétés de tomates : se croisent peu, sauf par forte chaleur.  \n- Deux variétés de maïs : se croisent à 100 % avec le vent ! (Isoler impérativement).",
       "illustration_description": "Tableau récapitulatif ultra-visuel avec deux colonnes :\n- Colonne de gauche (vert ✅) : \"Peuvent être voisins sans risque\" (ex : Carotte + Tomate + Melon).\n- Colonne de droite (rouge ⚠️) : \"Danger de croisement / Isoler\" (ex : Piment doux + Piment fort / Maïs blanc + Maïs jaune).",
-      "image": "uploads/tableau-m-mo-_-qui-se-croise-avec-qui-__v02-1796317808484.png",
+      "image": "assets/images/a2_classification_botanique_simplifiee/page_13.jpg",
       "editorial": {
-        "flags": [
-          "text_review"
-        ],
-        "comment": "jahwezi: cèst l`invers: les poivrons et piments se croisent facilement- le mais se croisent a 100 pourcent avec le vent"
+        "flags": [],
+        "comment": "jahwezi: cèst l`invers: les poivrons et piments se croisent facilement- le mais se croisent a 100 pourcent avec le vent\n\n[Appliqué] Correction effectuée : piments/poivrons se croisent facilement (via insectes), maïs se croise à 100 % avec le vent."
       }
     },
     {
@@ -148,7 +143,7 @@
       "title": "Comment appliquer cela sur votre parcelle ?",
       "text": "Pour produire des graines pures :  \n- Regroupez vos cultures par famille, sur votre plan de jardin.  \n- Ne cultivez qu'UNE seule variété pour la production de semence, en même temps, sur la même parcelle.  \n- Si vous voulez deux variétés différentes, séparez-les d'une grande distance, ou semez-les à des mois différents.",
       "illustration_description": "Plan vu du dessus d'un potager maraîcher divisé en planches de culture :\n- Planche 1 : Une variété unique de tomate sélectionnée pour les graines.\n- Planche 2 : Des oignons.\n- Planche 3 : Des haricots.\nToutes les planches sont bien ordonnées et espacées.",
-      "image": "uploads/comment-appliquer-cela-sur-votre-parcelle-__v02-1796388173275.png",
+      "image": "assets/images/a2_classification_botanique_simplifiee/page_14.jpg",
       "editorial": {
         "flags": [],
         "comment": ""
@@ -159,7 +154,7 @@
       "title": "L'astuce du maraîcher : le calendrier décalé",
       "text": "Vous n'avez pas assez d'espace pour éloigner vos cultures de plusieurs centaines de mètres ?  \nDécalez simplement la date de semis !  \nSi la première variété finit de fleurir, avant que la deuxième ne commence à ouvrir ses fleurs, aucun croisement n'est possible.",
       "illustration_description": "Frise chronologique sur 4 mois :\n- Mois 1 et 2 : Variété A en fleurs, Variété B à peine semée (en herbe).\n- Mois 3 et 4 : Variété A en fruits bien formés (fleurs fanées), Variété B qui commence à fleurir.\nMention : \"Zéro croisement grâce au temps ✅\".",
-      "image": "uploads/l-astuce-du-mara-cher-_-le-calendrier-d-cal-_v02-1796392063414.png",
+      "image": "assets/images/a2_classification_botanique_simplifiee/page_15.jpg",
       "editorial": {
         "flags": [],
         "comment": "Yes - valide\njaunir un peu le paillage - sinon cest tres bien\n\nAstrid : c'est mieux ?"
@@ -170,7 +165,7 @@
       "title": "Félicitations ! Vous parlez le langage des familles",
       "text": "Bravo ! Vous avez compris comment les plantes s'associent :  \nVous savez que seules les plantes d'une même espèce se croisent.  \nVous savez que piment et poivron doivent être bien surveillés.  \nVous savez décaler vos cultures dans le temps, pour protéger vos graines.  \nProchain module : comment choisir les meilleures semences de départ, pour démarrer son autonomie !",
       "illustration_description": "Le maraîcher montre fièrement un panneau en bois planté au bout de sa planche indiquant la famille et la variété, avec le pouce levé 👍.\nPlusieurs légumes des 4 familles forment une couronne protectrice tout autour du dessin.",
-      "image": "uploads/f-licitations---vous-parlez-le-langage-des-familles_v02-1796393036409.png",
+      "image": "assets/images/a2_classification_botanique_simplifiee/page_16.jpg",
       "editorial": {
         "flags": [
           "image_review"
