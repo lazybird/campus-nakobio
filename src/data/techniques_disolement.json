@@ -193,7 +193,13 @@
       "title": "Félicitations ! Vos variétés sont en parfaite sécurité",
       "text": "<p>Bravo ! Vous maîtrisez les techniques d'isolement des semenciers :</p><p>✅ Vous savez appliquez l'isolement dans l'espace pour les plants allogames qui sont polliniser par le vent et les insectes</p><p>✅ Vous savez utiliser le décalage des périodes de semis</p><p>✅ Vous savez protéger une fleur ou un planche complete avec une moustiquaire</p><p>Prochain module : la récolte, l'extraction, le séchage et la conservation des graines !</p>",
       "illustration_description": "Le maraîcher contemple ses parcelles protégées avec calme et sérénité.\nAu-dessus, un bouclier doré symbolisant la pureté variétale préservée, entouré de coches vertes ✅.",
-      "image": "assets/images/techniques_disolement/page_16.jpg"
+      "image": "assets/images/techniques_disolement/page_16.jpg",
+      "editorial": {
+        "flags": [
+          "image_review"
+        ],
+        "comment": "design de microferme avec planches permanantes paille etc. il y a qqs minitunnels et la personne est satisfait.\nattetion aux plants dans les planches (la il y a des fruits en leiu des plants)\nenlever le bouclier"
+      }
     }
   ],
   "course_code": "S1.06",
