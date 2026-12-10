@@ -64,7 +64,7 @@
     {
       "page_number": 9,
       "title": "Retirer le sachet dès la nouaison",
-      "text": "Dès que les pétales de la fleur fanent et tombent, vous apercevez un petit fruit vert qui commence à grossir :\nLa fécondation est réussie !\nRetirez délicatement le sachet en tulle pour que le fruit profite du soleil et grandisse sans contrainte.\nNouez immédiatement un ruban de couleur au pédoncule pour ne pas l'oublier !",
+      "text": "<p>Dès que les pétales de la fleur fanent et tombent, vous apercevez un petit fruit vert qui commence à grossir :</p><p>La fécondation est réussie !</p><p>Retirez délicatement le sachet pour que le fruit profite du soleil et grandisse sans contrainte.</p><p>Nouez immédiatement un ruban de couleur a la tige pour ne pas l'oublier !</p>",
       "illustration_description": "Deux images successives :\n1. Les pétales sont secs, une petite bille verte (mini-fruit) apparaît. On retire le sac.\n2. Un ruban rouge est noué autour du pédoncule du fruit avec la mention : \"Graine pure garantie ✅\".",
       "image": "assets/images/techniques_disolement/page_09.jpg"
     },
