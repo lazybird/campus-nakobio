@@ -180,12 +180,18 @@
       "title": "Choisir la technique adaptée à sa situation",
       "text": "<p>Comment choisir votre solution ?</p><ul><li><p><strong>Grand champ dégagé</strong> : misez sur la distance (isolement dans l'espace) ✅.</p></li><li><p><strong>Petite parcelle villageoise</strong> : combinez le décalage des dates de semis et les haies végétales ✅.</p></li><li><p><strong>Maraîchage intensif serré</strong> : utilisez les sachets pour des fleurs individuelles et des bouquets pour vos meilleurs plantes ou les mini-tunnels d'isolement ✅.</p></li></ul><p>À chaque jardin sa solution pratique !</p>",
       "illustration_description": "Schéma décisionnel clair montrant les trois types de maraîchers choisissant chacun leur méthode avec le sourire selon la taille de leur terrain.",
-      "image": "assets/images/techniques_disolement/page_15.jpg"
+      "image": "assets/images/techniques_disolement/page_15.jpg",
+      "editorial": {
+        "flags": [
+          "image_review"
+        ],
+        "comment": "pour la conclusion  ca serait bien de reprendre l`image de chacue technique en petit\n(isolement en espace, isolement en temps, haies, mecaniques)"
+      }
     },
     {
       "page_number": 16,
       "title": "Félicitations ! Vos variétés sont en parfaite sécurité",
-      "text": "Bravo ! Vous maîtrisez les techniques d'isolement des semenciers :\n✅ Vous savez calculer les distances pour le vent et les insectes\n✅ Vous savez utiliser le décalage des périodes de semis\n✅ Vous savez protéger une fleur ou un rang complet avec une moustiquaire\nProchain module : la récolte, l'extraction, le séchage et la conservation des graines !",
+      "text": "<p>Bravo ! Vous maîtrisez les techniques d'isolement des semenciers :</p><p>✅ Vous savez appliquez l'isolement dans l'espace pour les plants allogames qui sont polliniser par le vent et les insectes</p><p>✅ Vous savez utiliser le décalage des périodes de semis</p><p>✅ Vous savez protéger une fleur ou un planche complete avec une moustiquaire</p><p>Prochain module : la récolte, l'extraction, le séchage et la conservation des graines !</p>",
       "illustration_description": "Le maraîcher contemple ses parcelles protégées avec calme et sérénité.\nAu-dessus, un bouclier doré symbolisant la pureté variétale préservée, entouré de coches vertes ✅.",
       "image": "assets/images/techniques_disolement/page_16.jpg"
     }
