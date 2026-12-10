@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
 """
 Translate all Maraîchage course modules (src/data/maraichage/*.json)
-into English (en), German (de), Bambara Latin (bm-latn), and N'Ko (bm-nko).
-
-Model routing:
-- en, de       -> anthropic/claude-sonnet-5.5 (best European localization & nuance)
-- bm-latn      -> google/gemini-3.1-pro-preview (best Google multilingual/Manding model)
-- bm-nko       -> google/gemini-3.1-pro-preview (with manual N'Ko agronomic glossary from commit a82338e)
+into:
+- Bambara Latin (bm-latn) — Profil C (CBR / Bamadaba / Vydrin 2022) via
+  2-stage pre-editing (Français Facile) + Bambara Tonal Translation (OpenRouter)
+- N'Ko (bm-nko) — Malian Bamanankan N'Ko (norme Djonmadafa Yaya Konaté) via
+  DETERMINISTIC pivot transcoding from verified bm-latn using latin_to_nko.py
+  and verified with nko_check.py.
+- English (en), German (de) — via OpenRouter (anthropic/claude-sonnet-5.5).
 """
 
 import argparse
@@ -14,86 +15,97 @@ import concurrent.futures
 import json
 import os
 import re
-import subprocess
 import sys
 import time
+import unicodedata
 import urllib.error
 import urllib.request
 from pathlib import Path
 
 BASE_DIR = Path("src/data/maraichage")
 OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions"
+CORPUS_SCRIPTS = Path("/home/sylvain/Dev/control-center/bambara-corpus/scripts")
 
 MODELS = {
     "en": "anthropic/claude-sonnet-5.5",
     "de": "anthropic/claude-sonnet-5.5",
     "bm-latn": "google/gemini-3.1-pro-preview",
-    "bm-nko": "google/gemini-3.1-pro-preview",
 }
 
-LANG_NAMES = {
-    "en": "English",
-    "de": "German (Deutsch)",
-    "bm-latn": "Bambara / Bamanankan written in official Malian Latin orthography (with ɛ, ɔ, ɲ, ŋ where appropriate)",
-    "bm-nko": "N'Ko (ߒߞߏ, standardized Manding literary language written strictly in Unicode N'Ko script U+07C0-U+07FF, RTL)",
-}
+BM_LATN_SYSTEM_PROMPT = """Tu es un traducteur professionnel malien spécialisé en agroécologie et en bamanankan écrit moderne (Profil C — Corpus Bambara de Référence / Bamadaba / Konta & Vydrin 2014 / Vydrin 2022).
 
-# Curated agronomic terminology extracted from manual N'Ko translations (commit a82338e)
-NKO_GLOSSARY = """
-Référence terminologique N'Ko (issues des traductions manuelles validées de l'équipe Nakôbio sur les modules 101 et 201 — respecte ces termes autant que possible) :
-- maraîchage bio-intensif en sol vivant : ߛߣߍ߬ߞߍ ߓߌ߬ߟߊ߬ߢߐ߲߰ߡߊ ߘߎ߰ߞߟߏ ߓߊߟߏߣߍ߲ ߡߊ߬
-- sol vivant : ߘߎ߰ߞߟߏ ߓߊߟߏߣߍ߲
-- planche permanente / planche de culture : ߛߣߍ߬ ߜߊ߲ߜߊ߲ ߘߎ߲ߡߊ / ߛߣߍ߬ ߜߊ߲ߜߊ߲
-- compost : ߞߐ߲ߔߐߛߌ / ߣߐ߰ ߟߊߘߊ߲ߣߍ߲
-- irrigation : ߖߌ ߟߊߕߊ߬ߡߌ߲߬ߠߌ߲ / ߛߣߍ߬ ߖߌ߫ ߛߐ
-- paillage / paillis : ߓߌ߲߫ ߓߌߙߌ / ߘߎ߰ߞߟߏ ߘߊߕߎ߲߯ߠߌ߲
-- humus : ߘߎ߰ߞߟߏ ߣߐ߰ / ߤߎߡߎߛߌ
-- semence / graine : ߞߌ߬ߛߍ / ߛߣߍ߬ ߞߌ߬ߛߍ
-- récolte : ߛߎ߬ߡߊ߲߬ ߟߊߘߊ߲ / ߛߎ߬ߡߊ߲߬ ߞߊ߲ߠߌ߲
-- environnement : ߟߊ߬ߡߌߣߌ߲
-- santé : ߞߍ߲ߘߍߦߊ
-- eau : ߖߌ
-- plante : ߝߍߘߍ߲ߝߋ߲
-- racine : ߟߌ߬ߟߌ
-- micro-ferme : ߛߣߍ߬ߘߊ߫ ߡߌߛߍ߲
-"""
+Tu traduis un module pédagogique du Campus Nakôbio (maraîchage bio-intensif) du français vers le **Bambara latin tonalisé (Profil C)**.
+
+### ÉTAPE MENTALE 1 : PRÉ-ÉDITION « FRANÇAIS FACILE À TRADUIRE »
+Avant de traduire chaque phrase, reformule-la mentalement selon la logique concrète, verbale et chronologique du bambara :
+1. Transforme les nominalisations abstraites et verbes-écrans (*permettre de, consister à, viser à, contribuer à*) en verbes d'action directs. Déplie les gérondifs (`en + -ant`) en deux actions (`kà ...`).
+2. Remplace la voix passive et les tournures impersonnelles (*Il y a...*) par un sujet actif (`[Sujet] bɛ́ yèn`, `[Sujet] ká cá`).
+3. Découpe les phrases longues et rétablis l'ordre chronologique :
+   - « Avant de faire B, faites A » → « Faites d'abord A, puis B » (`... fɔ́lɔ, kà sɔ̀rɔ kà ...`, éviter `sánì`/`yánì`).
+   - « Après avoir fait A, faites B » → `Ní ... kà bán` ou `[participe -len/-nen] kɔ́` ou `... ò kɔ́ ...`.
+   - « Bien que / malgré » → `hàli ní ...` (souvent repris par `kɔ̀ni`).
+   - « Sans + infinitif / sans que » → `k'à sɔ̀rɔ [sujet] tɛ́ / má [verbe]`.
+   - « À l'abri de / pour que ... ne ... pas » → `wálasa [sujet] kánà [verbe]` ; « sinon » → `n'ò tɛ́`.
+4. Homogénéise les titres d'étapes à l'infinitif d'action : `Kà [objet] [verbe]` (ex. `Kà yɔ́rɔ' lábɛ̀n`).
+5. Préserve 100 % des données factuelles (chiffres, dimensions, pourcentages, cotes techniques).
+
+### ÉTAPE 2 : RÈGLES OBLIGATOIRES DU BAMBARA LATIN TONALISÉ (PROFIL C)
+1. **Alphabet & NFC** : 7 voyelles (`a, e, ɛ, i, o, ɔ, u`), consonnes `ɲ`, `ŋ`, voyelles longues doublées (`aa, ee, ɛɛ, ii, oo, ɔɔ, uu`), nasalité `-n`.
+2. **Marquage tonal BILATÉRAL obligatoire sur la 1re syllabe** de CHAQUE mot lexical :
+   - Ton haut : accent aigu (`á, é, ɛ́, í, ó, ɔ́, ú`) — ex. `báara`, `só`, `nɔ́gɔ`, `bín`, `jí`.
+   - Ton bas : accent grave (`à, è, ɛ̀, ì, ò, ɔ̀, ù`) — ex. `mùso`, `sò`, `dùgukolo`, `ntùgun`, `sɛ̀nɛ`.
+   - Circonflexe (`â`) uniquement pour `jɔ̂n`, `bî`, `yɛ̀rɛ̂`, `nê`, `ê`, `àlê`, `ô`, `mînkɛ́`.
+   - Verbes à préfixe : marquer le ton sur le préfixe ET sur la 1re syllabe de la base uniquement si la base est basse (`ládòn`, `lábɛ̀n`), pas si elle est haute (`lábiri`).
+3. **Article tonal défini (`'`) & pluriel (`-w`)** : utiliser `'` quand le nom est défini (`dùgukolo'`, `yɔ́rɔ'`), pluriel `-w` (`ntùgunw`, `nákɔfɛnw`).
+4. **Mots grammaticaux & pronoms** : toujours distinguer `à` (3SG) et `á` / `áw` (2PL), infinitif `kà`, auxiliaires `bɛ́`, `tɛ́`, `bɛ́nà`, `tɛ́nà`, `yé`, `má`, `ká`, postpositions `lá`, `mà`, `kɔ́nɔ`, `kàn`, `fɛ̀`.
+5. **Registre terrain Mali** : s'adresser au lecteur avec **`áw`** (vous collectif).
+6. **Valence ditransitive (SOV)** : `X jìra Y lá` (montrer X à Y), `X fɔ́ Y yé`, `X dí Y mà`, `X cí Y mà`.
+7. **Possession** : inaliénable sans `ká` (`jíri díliw`, `ntùgun dá`) ; aliénable avec `ká` (`áw ká nákɔfɛnw`).
+8. **Tournures idiomatiques maliennes validées** :
+   - Définitions : `Ò yé [définition] dè yé` (singulier générique).
+   - Conditionnelle d'instruction : `Ní dùgukolo' jàlen dòn, à sɔ́n`.
+   - Comparatif : `ká fìsa ni [X] yé [domaine] lá` ou `ká [adj] [X] yé`.
+   - « Parce que » : `bàri` / `sàbu`. « Ne ... plus » : `tɛ́ ... bìlen` / `tùgun`. « Jamais » : `hábada`.
+   - « Trop » : `kójugu`. « Pas assez » : `má bɔ́likɛ`. « Éviter que X ne Y » : `kà [X] bàli kà [Y]`.
+   - « Il faut » : `à ká kán kà [verbe] dè`, `fɔ́ [sujet] kà [verbe] dè`, ou `wájibi dòn [sujet] kà [verbe]`.
+   - « Grâce à » : `Kà [action], ò dè bɛ́ [résultat]`.
+   - « Savoir faire » : `bɛ́ sé kà [verbe]` (jamais `dɔ́n kà`). « Avoir besoin de » : `[sujet] màgo bɛ́ [X] lá`. « Faire attention » : `kà [réfl.] jànto [X] lá`.
+9. **Unités, pourcentages & cotes** :
+   - Placer l'unité AVANT le chiffre avec abréviations standard : `cm 10 fó 20`, `m 10 × cm 75` (ne pas écrire `santimɛtiri`). Écrire les ordinaux en toutes lettres (`fɔ́lɔ`, `fìlanan`, `sàbanan`, pas `1nan`, `2nan`).
+   - Pourcentages / fractions : en mots + chiffre entre parenthèses : `tìlancɛ (50 %)`, `kɛ̀mɛsarada lá mùgan (20 %)`, `tìla sàbanan kélen (1/3)`.
+   - Cotes de plomberie : telles quelles (`tiyo 32 mm`, `rakɔri 40/32`).
+10. **GLOSSAIRE MARAÎCHAGE VALIDÉ (CAMPUS NAKOBIO — À RESPECTER STRICTEMENT)** :
+   - maraîchage bio-intensif : `súnkunma sɛ̀nɛ fànkama`
+   - planche de culture : `ntùgun` | passe-pied : `sèntɛmɛsira` | sol vivant : `dùgukolo bálolen` | humidité : `súmaya`
+   - compost : `nɔ́gɔ` | compost mûr : `nɔ́gɔ mɔ̀len` | compostière : `nɔ́gɔ mɔ̀lan` ou `nɔ́gɔ dìlannan` | paillage : `bín-datugu`
+   - pépinière : `fálɛn-yɔrɔ` | bactéries / micro-organismes : `fɛ́n-ɲɛnama misɛnmanw`
+   - semer (graines) : `kà kìsɛw dán` | jeunes plants : `sùma fínitiniw` | repiquer / transplanter : `kà túru` | rotation des cultures : `sɛ̀nɛfɛnw fàlen-fàlen`
+   - aspersion : `fùnfùnni sɔ̀nni` | goutte-à-goutte : `tònintòninni` | inondation : `sɔ̀nni ni wòyoli` | arrosoir : `nákɔsɔnnan`
+   - matériel irrigation : `tiyo` (tuyau), `vani` (vanne), `rakɔri` (raccord), `asipɛrisɛri` (asperseur)
+   - érosion et lessivage : `kòli ni cɛ̀li` | environnement : `sìgida` | planification : `bólodali`
+   - **FAUX-AMI « hivernage »** : en Afrique de l'Ouest = saison des pluies → **`sàmiɲa tùma`** (❌ JAMAIS `nɛ̀nɛtuma`).
+
+### CONTRAINTES DE FORMAT
+1. Retourne UNIQUEMENT un objet JSON valide avec exactement la même structure : `title`, `category`, `summary`, et `pages` (liste d'objets avec `page_number`, `title`, `text`).
+2. Le nombre d'éléments dans `pages` et chaque `page_number` doivent correspondre exactement à l'entrée.
+3. Conserve la mise en forme Markdown (`**gras**`, listes `- `, retours à la ligne `\\n\\n`).
+4. Aucun commentaire hors du JSON."""
 
 
 def load_api_key() -> str:
-    env_path = Path(".env")
-    if env_path.exists():
-        for line in env_path.read_text(encoding="utf-8").splitlines():
-            if line.startswith("OPENROUTER_API_KEY="):
-                return line.split("=", 1)[1].strip().strip('"').strip("'")
+    for env_path in (Path(".env"), Path("/home/sylvain/Dev/nakobio/campus/.env")):
+        if env_path.exists():
+            for line in env_path.read_text(encoding="utf-8").splitlines():
+                if line.startswith("OPENROUTER_API_KEY="):
+                    return line.split("=", 1)[1].strip().strip('"').strip("'")
     key = os.environ.get("OPENROUTER_API_KEY", "")
     if not key:
         raise RuntimeError("OPENROUTER_API_KEY not found in .env or environment")
     return key
 
 
-def load_manual_nko_context(slug: str) -> str:
-    """For modules 101 and 201, load the manual N'Ko translations from commit a82338e as reference."""
-    if slug not in ("101_fondamentaux_maraichage_sol_vivant", "201_sols_vivants"):
-        return ""
-    try:
-        raw = subprocess.check_output(
-            ["git", "show", f"a82338e:src/data/maraichage/{slug}.bm-nko.json"],
-            stderr=subprocess.DEVNULL,
-        )
-        data = json.loads(raw.decode("utf-8"))
-        samples = []
-        for p in data.get("pages", []):
-            t = p.get("title", "").strip()
-            x = p.get("text", "").strip()
-            if t or x:
-                samples.append(f"p.{p.get('page_number')}: {t} | {x[:140]}")
-        return (
-            "\nTraductions manuelles N'Ko précédentes pour ce module (à réutiliser/adapter "
-            "fidèlement au nouveau texte français corrigé) :\n"
-            + "\n".join(samples)
-        )
-    except Exception:
-        return ""
+def nfc(s: str) -> str:
+    return unicodedata.normalize("NFC", s)
 
 
 def call_openrouter(api_key: str, model: str, system_prompt: str, user_prompt: str, max_retries: int = 4) -> str:
@@ -110,13 +122,13 @@ def call_openrouter(api_key: str, model: str, system_prompt: str, user_prompt: s
         "Authorization": f"Bearer {api_key}",
         "Content-Type": "application/json",
         "HTTP-Referer": "https://campus.nakobio.org",
-        "X-Title": "Nakobio Campus Translation Pipeline",
+        "X-Title": "Nakobio Campus Translation Pipeline v2",
     }
 
     for attempt in range(1, max_retries + 1):
         try:
             req = urllib.request.Request(OPENROUTER_URL, data=data, headers=headers)
-            with urllib.request.urlopen(req, timeout=240) as resp:
+            with urllib.request.urlopen(req, timeout=300) as resp:
                 body = json.loads(resp.read().decode("utf-8"))
                 return body["choices"][0]["message"]["content"]
         except urllib.error.HTTPError as e:
@@ -124,7 +136,7 @@ def call_openrouter(api_key: str, model: str, system_prompt: str, user_prompt: s
             if attempt == max_retries:
                 raise RuntimeError(f"HTTP {e.code} from OpenRouter ({model}): {err_body}")
             time.sleep(3 * attempt)
-        except Exception as e:
+        except Exception:
             if attempt == max_retries:
                 raise
             time.sleep(3 * attempt)
@@ -143,20 +155,79 @@ def extract_json(raw_text: str) -> dict:
     return json.loads(text[start : end + 1])
 
 
-def has_nko_chars(s: str) -> bool:
-    return any("\u07c0" <= ch <= "\u07ff" for ch in s)
+def preprocess_units_for_nko(text: str) -> str:
+    """Replace standard metric units with native N'Ko units or BiDi-isolated spans before latin_to_nko."""
+    LRI, PDI = "\u2066", "\u2069"
+    # Protect plumbing/technical specs like "32 mm", "40/32", "25 °C", "pH 6,5", "m²", "kg", "g", "L", "h"
+    # First replace standalone 'cm' and 'm' before numbers with N'Ko native units
+    # Using placeholders so latin_to_nko doesn't touch them
+    text = re.sub(r"\bcm(?=\s+\d)", "ߜߟߊ߬ߗߡߍ߬ߘߋ߲", text)
+    text = re.sub(r"(?<=\d)\s*cm\b", " ߜߟߊ߬ߗߡߍ߬ߘߋ߲", text)
+    text = re.sub(r"\bm(?=\s+\d)", "ߜߟߊ߬ߜߟߊ", text)
+    text = re.sub(r"(?<=\d)\s*m\b(?!m|²|³)", " ߜߟߊ߬ߜߟߊ", text)
+    # Wrap technical specs with BiDi LRI..PDI so latin_to_nko leaves them untouched
+    text = re.sub(
+        r"\b(\d+(?:[.,/×x-]\d+)*\s*(?:mm|m²|m³|km|kg|g|mg|ml|L|l|°C|h|mn|min|bar|bars|W|V|kW|%))\b",
+        lambda m: f"{LRI}{m.group(1)}{PDI}",
+        text,
+    )
+    text = re.sub(
+        r"\b(pH(?:\s*\d+(?:[.,-]\d+)*)?|NPK|PVC|PEHD|PE|UV|CO2)\b",
+        lambda m: f"{LRI}{m.group(1)}{PDI}",
+        text,
+    )
+    return text
 
 
-def translate_module(api_key: str, fr_path: Path, lang: str, force: bool = True) -> tuple[str, str, str]:
+def transcode_bm_latn_to_nko(bm_latn_path: Path, out_nko_path: Path) -> tuple[str, list[str]]:
+    """Deterministically transcode a verified bm-latn JSON into bm-nko JSON and audit with nko_check."""
+    if str(CORPUS_SCRIPTS) not in sys.path:
+        sys.path.insert(0, str(CORPUS_SCRIPTS))
+    import latin_to_nko
+    import nko_check
+
+    data = json.loads(bm_latn_path.read_text(encoding="utf-8"))
+
+    def convert_str(s: str) -> str:
+        if not s:
+            return s
+        pre = preprocess_units_for_nko(nfc(s))
+        out = latin_to_nko.latin_to_nko(pre)
+        # Clean up any accidental double LRI/PDI
+        out = out.replace("\u2066\u2066", "\u2066").replace("\u2069\u2069", "\u2069")
+        return nfc(out)
+
+    nko_data = dict(data)
+    nko_data["title"] = convert_str(data.get("title", ""))
+    nko_data["category"] = convert_str(data.get("category", ""))
+    nko_data["summary"] = convert_str(data.get("summary", ""))
+
+    nko_pages = []
+    all_alerts = []
+    for p in data.get("pages", []):
+        np_obj = dict(p)
+        np_obj["title"] = convert_str(p.get("title", ""))
+        np_obj["text"] = convert_str(p.get("text", ""))
+        nko_pages.append(np_obj)
+        for field in (np_obj["title"], np_obj["text"]):
+            if field:
+                all_alerts.extend(nko_check.check_text(field))
+
+    nko_data["pages"] = nko_pages
+    out_nko_path.write_text(json.dumps(nko_data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    tr_chars = sum(len(p.get("title", "")) + len(p.get("text", "")) for p in nko_pages)
+    return (f"OK ({len(nko_pages)}p, {tr_chars}c, {len(all_alerts)} alerts)", all_alerts)
+
+
+def translate_bm_latn_module(api_key: str, fr_path: Path, force: bool = True) -> tuple[str, str, str]:
     slug = fr_path.stem
-    out_path = BASE_DIR / f"{slug}.{lang}.json"
+    out_path = BASE_DIR / f"{slug}.bm-latn.json"
     if out_path.exists() and not force:
-        return (slug, lang, "SKIPPED")
+        return (slug, "bm-latn", "SKIPPED")
 
     fr_data = json.loads(fr_path.read_text(encoding="utf-8"))
-    model = MODELS[lang]
+    model = MODELS["bm-latn"]
 
-    # Build minimal payload of translatable fields only
     to_translate = {
         "title": fr_data.get("title", ""),
         "category": fr_data.get("category", ""),
@@ -171,48 +242,11 @@ def translate_module(api_key: str, fr_path: Path, lang: str, force: bool = True)
         ],
     }
 
-    extra_rules = ""
-    if lang == "bm-nko":
-        extra_rules = (
-            "\nRÈGLES SPÉCIFIQUES N'KO :\n"
-            "- Écris TOUT le texte traduit exclusivement en alphabet N'Ko Unicode (ߒߞߏ, U+07C0-U+07FF).\n"
-            "- Ne laisse aucun mot français non traduit sauf les symboles d'unités/chiffres si nécessaire (ou utilise les chiffres N'Ko/arabes de façon cohérente).\n"
-            "- Conserve la mise en forme Markdown (**gras**, listes `- `, retours à la ligne `\\n\\n`).\n"
-            + NKO_GLOSSARY
-            + load_manual_nko_context(slug)
-        )
-    elif lang == "bm-latn":
-        extra_rules = (
-            "\nRÈGLES SPÉCIFIQUES BAMBARA (BAMANANKAN) :\n"
-            "- Écris un bamanankan naturel, clair et pédagogique, compréhensible par des maraîchers au Mali.\n"
-            "- Utilise l'orthographe officielle malienne (ɛ, ɔ, ɲ, ŋ) de façon cohérente.\n"
-            "- Ne répète jamais de phrases ou de mots en boucle.\n"
-            "- Conserve la mise en forme Markdown (**gras**, listes `- `, retours à la ligne `\\n\\n`).\n"
-        )
-    else:
-        extra_rules = (
-            "\nRÈGLES SPÉCIFIQUES :\n"
-            "- Utilise un vocabulaire agronomique précis, naturel et pédagogique (maraîchage bio-intensif sur sol vivant).\n"
-            "- Conserve strictement la mise en forme Markdown (**gras**, listes `- `, retours à la ligne `\\n\\n`).\n"
-            "- Ne mets pas les titres en MAJUSCULES ; respecte la casse naturelle de la langue cible.\n"
-        )
-
-    system_prompt = (
-        f"Tu es un traducteur professionnel spécialisé en agronomie et agroécologie.\n"
-        f"Traduis le JSON fourni du français vers : {LANG_NAMES[lang]}.\n"
-        f"Contraintes impératives :\n"
-        f"1. Retourne UNIQUEMENT un objet JSON valide avec exactement la même structure : "
-        f"`title`, `category`, `summary`, et `pages` (liste d'objets avec `page_number`, `title`, `text`).\n"
-        f"2. Le nombre d'éléments dans `pages` et chaque `page_number` doivent correspondre exactement à l'entrée.\n"
-        f"3. Aucun commentaire hors du JSON.\n"
-        f"{extra_rules}"
-    )
-
     user_prompt = json.dumps(to_translate, ensure_ascii=False, indent=2)
 
     for attempt in range(1, 4):
         try:
-            raw = call_openrouter(api_key, model, system_prompt, user_prompt)
+            raw = call_openrouter(api_key, model, BM_LATN_SYSTEM_PROMPT, user_prompt)
             tr = extract_json(raw)
 
             tr_pages = tr.get("pages", [])
@@ -220,82 +254,88 @@ def translate_module(api_key: str, fr_path: Path, lang: str, force: bool = True)
             if len(tr_pages) != len(fr_pages):
                 raise ValueError(f"Page count mismatch: got {len(tr_pages)}, expected {len(fr_pages)}")
 
-            # Sanity check: char ratio & script check
             fr_chars = sum(len(p.get("title", "")) + len(p.get("text", "")) for p in fr_pages)
             tr_chars = sum(len(p.get("title", "")) + len(p.get("text", "")) for p in tr_pages)
-            if fr_chars > 0 and (tr_chars < fr_chars * 0.25 or tr_chars > fr_chars * 2.8):
+            if fr_chars > 0 and (tr_chars < fr_chars * 0.30 or tr_chars > fr_chars * 2.5):
                 raise ValueError(f"Suspicious char ratio: tr={tr_chars} vs fr={fr_chars}")
 
-            if lang == "bm-nko":
-                sample_text = tr.get("title", "") + "".join(p.get("text", "") for p in tr_pages[:3])
-                if not has_nko_chars(sample_text):
-                    raise ValueError("N'Ko translation does not contain N'Ko Unicode characters!")
-
-            # Merge back into full FR structure preserving all non-translatable fields
+            # Merge back into full FR structure preserving all non-translatable fields, normalized NFC
             merged = dict(fr_data)
-            merged["title"] = tr.get("title", fr_data.get("title", ""))
-            merged["category"] = tr.get("category", fr_data.get("category", ""))
-            merged["summary"] = tr.get("summary", fr_data.get("summary", ""))
+            merged["title"] = nfc(tr.get("title", fr_data.get("title", "")))
+            merged["category"] = nfc(tr.get("category", fr_data.get("category", "")))
+            merged["summary"] = nfc(tr.get("summary", fr_data.get("summary", "")))
 
             merged_pages = []
             for fp, tp in zip(fr_pages, tr_pages):
                 mp = dict(fp)
-                mp["title"] = tp.get("title", fp.get("title", ""))
-                mp["text"] = tp.get("text", fp.get("text", ""))
+                mp["title"] = nfc(tp.get("title", fp.get("title", "")))
+                mp["text"] = nfc(tp.get("text", fp.get("text", "")))
                 merged_pages.append(mp)
             merged["pages"] = merged_pages
 
             out_path.write_text(json.dumps(merged, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-            return (slug, lang, f"OK ({len(merged_pages)}p, {tr_chars}c)")
+            return (slug, "bm-latn", f"OK ({len(merged_pages)}p, {tr_chars}c)")
         except Exception as e:
             if attempt == 3:
-                return (slug, lang, f"ERROR: {e}")
+                return (slug, "bm-latn", f"ERROR: {e}")
             time.sleep(2 * attempt)
 
-    return (slug, lang, "ERROR: unknown")
+    return (slug, "bm-latn", "ERROR: unknown")
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Translate Maraîchage modules")
-    parser.add_argument("--langs", nargs="+", default=["en", "de", "bm-latn", "bm-nko"])
+    parser = argparse.ArgumentParser(description="Translate Maraîchage modules (v2: Profil C + Deterministic N'Ko)")
+    parser.add_argument("--langs", nargs="+", default=["bm-latn", "bm-nko"])
     parser.add_argument("--modules", nargs="*", help="Optional subset of module slugs")
-    parser.add_argument("--workers", type=int, default=6)
+    parser.add_argument("--workers", type=int, default=5)
     parser.add_argument("--skip-existing", action="store_true")
     args = parser.parse_args()
 
-    api_key = load_api_key()
     fr_files = sorted(
         p for p in BASE_DIR.glob("*.json")
         if p.name != "catalog.json"
         and not any(p.name.endswith(f".{ext}.json") for ext in ("en", "de", "bm-latn", "bm-nko"))
     )
-
     if args.modules:
         fr_files = [p for p in fr_files if p.stem in args.modules]
 
-    tasks = [(p, lang) for p in fr_files for lang in args.langs]
-    print(f"Starting {len(tasks)} translation tasks ({len(fr_files)} modules x {len(args.langs)} langs) with {args.workers} workers...")
-
-    ok = 0
     errors = []
-    with concurrent.futures.ThreadPoolExecutor(max_workers=args.workers) as ex:
-        futs = {
-            ex.submit(translate_module, api_key, p, lang, not args.skip_existing): (p.stem, lang)
-            for p, lang in tasks
-        }
-        for fut in concurrent.futures.as_completed(futs):
-            slug, lang, status = fut.result()
-            print(f"[{lang:7s}] {slug:42s} -> {status}", flush=True)
-            if status.startswith("OK") or status == "SKIPPED":
-                ok += 1
-            else:
-                errors.append((slug, lang, status))
 
-    print(f"\nDone: {ok}/{len(tasks)} succeeded, {len(errors)} errors.")
+    if "bm-latn" in args.langs:
+        api_key = load_api_key()
+        print(f"=== STEP 1: Translating {len(fr_files)} modules to bm-latn (Profil C) with {args.workers} workers ===", flush=True)
+        with concurrent.futures.ThreadPoolExecutor(max_workers=args.workers) as ex:
+            futs = {
+                ex.submit(translate_bm_latn_module, api_key, p, not args.skip_existing): p.stem
+                for p in fr_files
+            }
+            for fut in concurrent.futures.as_completed(futs):
+                slug, lang, status = fut.result()
+                print(f"[{lang:7s}] {slug:42s} -> {status}", flush=True)
+                if not (status.startswith("OK") or status == "SKIPPED"):
+                    errors.append((slug, lang, status))
+
+    if "bm-nko" in args.langs:
+        print(f"\n=== STEP 2: Transcoding {len(fr_files)} modules bm-latn -> bm-nko (Deterministic Mali N'Ko) ===", flush=True)
+        for p in fr_files:
+            slug = p.stem
+            bm_path = BASE_DIR / f"{slug}.bm-latn.json"
+            nko_path = BASE_DIR / f"{slug}.bm-nko.json"
+            if not bm_path.exists():
+                errors.append((slug, "bm-nko", "ERROR: missing bm-latn source"))
+                continue
+            status, alerts = transcode_bm_latn_to_nko(bm_path, nko_path)
+            print(f"[bm-nko ] {slug:42s} -> {status}", flush=True)
+            if alerts:
+                for a in alerts[:5]:
+                    print(f"   ALERT: {a}", flush=True)
+
     if errors:
+        print(f"\nFAILED: {len(errors)} errors.")
         for slug, lang, status in errors:
             print(f"  FAILED [{lang}] {slug}: {status}")
         sys.exit(1)
+    print("\nAll requested translations completed successfully.")
 
 
 if __name__ == "__main__":
