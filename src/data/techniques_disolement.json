@@ -86,12 +86,14 @@
     {
       "page_number": 7,
       "title": "Troisième méthode : l'isolement mécanique (le voile)",
-      "text": "<p>Quand on ne peut ni éloigner dans l'espace, ni décaler dans le temps :</p><p>On pose une barrière physique que les insectes ne peuvent pas traverser.</p><p>C'est ce qu'on appelle <strong>l'isolement mécanique</strong>.</p><p>Pour ça vous pouvez utiliser un <strong>voile moustiquaire</strong> ou filet anti-insectes..</p>",
+      "text": "<p>Quand on ne peut ni éloigner dans l'espace, ni décaler dans le temps :</p><p>On pose une barrière physique que les insectes ne peuvent pas traverser.</p><p>C'est ce qu'on appelle <strong>l'isolement mécanique</strong>.</p><p>On utilise un <strong>voile moustiquaire</strong> (filet anti-insectes).</p>",
       "illustration_description": "Gros plan sur un morceau de voile moustiquaire tenu en main : le tissu laisse passer l'air et la lumière du soleil, mais les mailles sont trop serrées pour laisser passer la moindre fourmi ou abeille.",
       "image": "assets/images/techniques_disolement/page_07.jpg",
       "editorial": {
-        "flags": [],
-        "comment": "rendre plus visible une planche de piments en arrier plan et remplacer la plante de tomate devant par une plant de poivron"
+        "flags": [
+          "image_review"
+        ],
+        "comment": "enlever la plante de tomate devant"
       }
     },
     {
@@ -103,7 +105,7 @@
     },
     {
       "page_number": 9,
-      "title": "Retirer le sachet dès l'apparition du fruit.",
+      "title": "Retirer le sachet dès la nouaison",
       "text": "<p>Dès que les pétales de la fleur fanent et tombent, vous apercevez un petit fruit vert qui commence à grossir :</p><p>La fécondation est réussie !</p><p>Retirez délicatement le sachet pour que le fruit profite du soleil et grandisse sans contrainte.</p><p>Nouez immédiatement un ruban de couleur a la tige pour ne pas l'oublier !</p>",
       "illustration_description": "Deux images successives :\n1. Les pétales sont secs, une petite bille verte (mini-fruit) apparaît. On retire le sac.\n2. Un ruban rouge est noué autour du pédoncule du fruit avec la mention : \"Graine pure garantie ✅\".",
       "image": "assets/images/techniques_disolement/page_09.jpg"
@@ -111,9 +113,15 @@
     {
       "page_number": 10,
       "title": "La cage moustiquaire sur une planche complète",
-      "text": "Si vous voulez récolter un bol entier de graines de tomates ou de piments :\nConstruisez une cage ou un mini-tunnel sur votre planche !\nPlantez des arceaux en bambou ou en fer à béton souple au-dessus de vos plants.\nRecouvrez l'ensemble avec une grande moustiquaire et enterrez bien les bords dans la terre pour qu'aucun insecte ne passe dessous.",
+      "text": "<p>Si vous voulez garder la pureté variétale de vos légumes, construisez une cage ou un mini-tunnel sur votre planche !</p><p>Plantez des arceaux en bambou ou en fer à béton souple au-dessus de vos plants.</p><p>Recouvrez l'ensemble avec une grande moustiquaire et enterrez bien les bords dans la terre pour qu'aucun insecte ne passe dessous.</p>",
       "illustration_description": "Une planche maraîchère couverte d'un tunnel en arceaux recouvert d'un voile moustiquaire blanc bien tendu. Au sol, les bords du tissu sont recouverts de pelletées de terre bien tassées.",
-      "image": "assets/images/techniques_disolement/page_10.jpg"
+      "image": "assets/images/techniques_disolement/page_10.jpg",
+      "editorial": {
+        "flags": [
+          "image_review"
+        ],
+        "comment": "refaire le planches autour en mode nakobio\nfaire deux minitunnel:\nun avec plantes de piments (une ligne et paillage)\net la deuxieme avec des poivrons (1 une ligne et paillage)"
+      }
     },
     {
       "page_number": 11,
