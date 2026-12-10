@@ -75,7 +75,13 @@
       "title": "Comment réaliser en pratique le décalage dans le temps",
       "text": "Pour réussir l'isolement dans le temps :\n1. Semez votre première variété au début de la saison.\n2. Attendez plusieurs semaines pour semer la deuxième variété.\nQuand la première variété finit de fleurir et commence à sécher ses graines, la deuxième variété n'ouvre que ses tout premiers boutons.\nLe pollen ne peut jamais se mélanger !",
       "illustration_description": "Frise temporelle sur 3 mois montrant le cycle décalé des deux variétés :\nMois 1 (Semis A), Mois 2 (Floraison A + Semis B), Mois 3 (Graines A mûres + Floraison B).",
-      "image": "assets/images/techniques_disolement/page_06.jpg"
+      "image": "assets/images/techniques_disolement/page_06.jpg",
+      "editorial": {
+        "flags": [
+          "image_review"
+        ],
+        "comment": "Arriere plan - microferme nakobio\ndevant deux planche paille avec chacune une ligne de concombre\nla premiere avec des petites plantules de concombre et la deuxiemme avec des plants de concombre en fleurs avec des fruits"
+      }
     },
     {
       "page_number": 7,
