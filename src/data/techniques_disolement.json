@@ -128,21 +128,39 @@
       "title": "Le défi des plantes allogames sous abri",
       "text": "⚠️ Attention avec les plantes qui ont BESOIN des insectes (comme les courges ou les concombres) :\nSi vous les enfermez sous une moustiquaire, les abeilles ne peuvent plus entrer.\nLa fleur femelle ne recevra aucun pollen et le fruit pourrira sans faire de graines !\nPour ces plantes sous abri, vous devez faire le travail de l'abeille vous-même : c'est la **pollinisation manuelle** !",
       "illustration_description": "Fleur femelle de courge sous moustiquaire non visitée : le mini-fruit jaunit et commence à pourrir à l'extrémité avec un picto déçu ❌.\nBulle : \"Sans insecte ni maraîcher, pas de fécondation !\".",
-      "image": "assets/images/techniques_disolement/page_11.jpg"
+      "image": "assets/images/techniques_disolement/page_11.jpg",
+      "editorial": {
+        "flags": [
+          "image_review"
+        ],
+        "comment": "reutiler le dessign de microferm\nune serre couvert avec un filet moustiqaire - assez fin- avec des plantes de courge qui se vont polliniser par une personne - il a donc une fleurs male de courge dans la main et est agroupi devant une fleurs femelle. on voit sur les plantes deja qqs fruits marquer avec un ruban de couleurs"
+      }
     },
     {
       "page_number": 12,
       "title": "La technique de l'ouverture alternée des tunnels",
       "text": "Voici une astuce remarquable pour cultiver deux variétés de courges ou courgettes dans le même potager :\nPlacez la Variété 1 sous le Tunnel A, et la Variété 2 sous le Tunnel B.\n- **Jour 1** : Vous ouvrez le Tunnel A dès 6h du matin pour les abeilles, et vous laissez le Tunnel B fermé.\n- **Jour 2** : Vous faites l'inverse ! Vous fermez le Tunnel A et vous ouvrez le Tunnel B.\nLes abeilles ne mélangent jamais les pollens des deux variétés !",
       "illustration_description": "Schéma à deux compartiments :\n- Lundi : Tunnel A ouvert (abeilles au travail) / Tunnel B fermé (protégé).\n- Mardi : Tunnel A fermé (protégé) / Tunnel B ouvert (abeilles au travail).\nMention : \"Zéro croisement entre les deux variétés ✅\".",
-      "image": "assets/images/techniques_disolement/page_12.jpg"
+      "image": "assets/images/techniques_disolement/page_12.jpg",
+      "editorial": {
+        "flags": [
+          "image_review"
+        ],
+        "comment": "dessign microferme nakobio,\npaillage, planche permanantes\net puis changer les couverture des tunnels avec une filet moustiqaire - dans les tunnels deux varietes de courges (il y a des fleurs et des fruits) differents - plante  que en une ligne par planche -"
+      }
     },
     {
       "page_number": 13,
       "title": "Règle d'or de l'ouverture alternée : les horaires",
       "text": "Si vous utilisez la méthode des tunnels alternés :\nOuvrez impérativement le tunnel très tôt le matin (au lever du soleil) car c'est là que les fleurs s'ouvrent et que les abeilles travaillent le plus !\nRefermez le tunnel en fin de journée quand la chaleur retombe et que les fleurs sont fanées.\nVérifiez qu'aucune abeille n'est restée prisonnière à l'intérieur avant de refermer !",
       "illustration_description": "Le maraîcher soulève le voilage d'un tunnel dans la lumière dorée de l'aube. Une petite horloge indique 6h30 du matin.",
-      "image": "assets/images/techniques_disolement/page_13.jpg"
+      "image": "assets/images/techniques_disolement/page_13.jpg",
+      "editorial": {
+        "flags": [
+          "image_review"
+        ],
+        "comment": "changer les planches dans le tunnel  en planche pailleè avec des courges (1 Ligne par planche)- ici cest al meme varietes sur toutes les planches)"
+      }
     },
     {
       "page_number": 14,
