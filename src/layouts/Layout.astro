@@ -47,19 +47,21 @@ const currentPath = Astro.url.pathname;
 
     <style is:global>
       .skip-to-content {
-        position: absolute;
-        left: -9999px;
+        position: fixed;
+        inset-inline-start: 0;
         top: 0;
+        transform: translateY(-120%);
         z-index: 10000;
         background: var(--color-primary, #2F4A34);
         color: #ffffff;
         padding: 0.75rem 1.25rem;
         font-weight: 600;
         text-decoration: none;
-        border-radius: 0 0 8px 0;
+        border-end-end-radius: 8px;
+        transition: transform 0.15s ease;
       }
       .skip-to-content:focus {
-        left: 0;
+        transform: translateY(0);
       }
     </style>
 
