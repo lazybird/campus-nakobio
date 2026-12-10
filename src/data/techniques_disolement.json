@@ -36,7 +36,13 @@
       "title": "Les distances pour les insectes et pour le vent",
       "text": "<p>La distance dépend de la façon dont le pollen voyage :</p><ul><li><p><strong>Insectes</strong> (courges, oignons, choux) : séparez les parcelles d'au moins 300 à 500 mètres.</p></li><li><p><strong>Vent</strong> (maïs, épinard) : le pollen vole très loin ! Il faut au moins 500 mètres à 1 kilomètre d'éloignement.</p></li><li><p><strong>Fleurs fidèles</strong> (tomate, niébé) : quelques dizaines de mètres suffisent, ou une simple barrière végétale.</p></li></ul><p></p>",
       "illustration_description": "Schéma récapitulatif avec 3 repères :\n1. Une abeille volant avec une ligne pointillée de 500 m.\n2. Une bourrasque de vent emportant le pollen de maïs avec une ligne pointillée de 1 km ⚠️.\n3. Un plant de haricot avec une ligne de 10 à 20 m ✅.",
-      "image": "assets/images/techniques_disolement/page_03.jpg"
+      "image": "assets/images/techniques_disolement/page_03.jpg",
+      "editorial": {
+        "flags": [
+          "image_review"
+        ],
+        "comment": "enlever les ognion de l ´image\net rajouter des fleurs et fruits sur les plants d`haricots"
+      }
     },
     {
       "page_number": 4,
