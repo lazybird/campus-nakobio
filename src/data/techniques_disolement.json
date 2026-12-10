@@ -10,19 +10,31 @@
       "title": "Protéger la pureté de nos semences",
       "text": "<p>Au village ou sur le périmètre maraîcher, beaucoup de voisins cultivent des légumes proches des vôtres.</p><p>Si le vent ou les abeilles transportent le pollen entre deux variétés différentes, elles vont se croiser et ne pourront pas être utilisées pour la production de semences !</p><p>Pour garder une semence fidèle à elle-même, nous devons l'isoler.</p><p>Dans ce module, nous allons découvrir 3 façons très simples d'empêcher les mélanges indésirables !</p>",
       "illustration_description": "Deux parcelles de courges voisines séparées : un point d'interrogation et un panneau de garde stylisé symbolisant la protection entre les deux cultures.",
-      "image": "assets/images/techniques_disolement/page_01.jpg"
+      "image": "assets/images/techniques_disolement/page_01.jpg",
+      "editorial": {
+        "flags": [
+          "image_review"
+        ],
+        "comment": "il faut enlever le point d`interrogation et le bouclier et rajouter le paillage"
+      }
     },
     {
       "page_number": 2,
       "title": "Première méthode : l'isolement dans l'espace (la distance)",
       "text": "La façon la plus naturelle d'éviter les croisements est d'éloigner les parcelles !\nSi deux variétés de la même espèce sont plantées assez loin l'une de l'autre, le pollen de l'une ne pourra pas atteindre l'autre.\nC'est ce qu'on appelle **l'isolement dans l'espace**.\nMais à quelle distance faut-il les séparer ?",
       "illustration_description": "Vue aérienne d'un domaine maraîcher montrant deux parcelles éloignées avec une flèche de mesure entre les deux.",
-      "image": "assets/images/techniques_disolement/page_02.jpg"
+      "image": "assets/images/techniques_disolement/page_02.jpg",
+      "editorial": {
+        "flags": [
+          "image_review"
+        ],
+        "comment": "Transformer les jardins dans le style dessign de micro ferme nakobio- avec planche permanantes paille : 10 planches plus haies d `arbres fruitiers et de plants de legumes habituelle comme: tometes, piments, aubergine, choux, salade, concombre, courge, mais, millets.\nle decor est bon."
+      }
     },
     {
       "page_number": 3,
       "title": "Les distances pour les insectes et pour le vent",
-      "text": "La distance dépend de la façon dont le pollen voyage :\n- **Insectes** (courges, oignons, choux) : séparez les parcelles d'au moins 300 à 500 mètres.\n- **Vent** (maïs, épinard) : le pollen vole très loin ! Il faut au moins 500 mètres à 1 kilomètre d'éloignement.\n- **Fleurs fidèles** (tomate, niébé) : quelques dizaines de mètres suffisent sous nos climats, ou une simple barrière végétale.",
+      "text": "<p>La distance dépend de la façon dont le pollen voyage :</p><ul><li><p><strong>Insectes</strong> (courges, oignons, choux) : séparez les parcelles d'au moins 300 à 500 mètres.</p></li><li><p><strong>Vent</strong> (maïs, épinard) : le pollen vole très loin ! Il faut au moins 500 mètres à 1 kilomètre d'éloignement.</p></li><li><p><strong>Fleurs fidèles</strong> (tomate, niébé) : quelques dizaines de mètres suffisent, ou une simple barrière végétale.</p></li></ul><p></p>",
       "illustration_description": "Schéma récapitulatif avec 3 repères :\n1. Une abeille volant avec une ligne pointillée de 500 m.\n2. Une bourrasque de vent emportant le pollen de maïs avec une ligne pointillée de 1 km ⚠️.\n3. Un plant de haricot avec une ligne de 10 à 20 m ✅.",
       "image": "assets/images/techniques_disolement/page_03.jpg"
     },
@@ -52,7 +64,13 @@
       "title": "Troisième méthode : l'isolement mécanique (le voile)",
       "text": "<p>Quand on ne peut ni éloigner dans l'espace, ni décaler dans le temps :</p><p>On pose une barrière physique que les insectes ne peuvent pas traverser.</p><p>C'est ce qu'on appelle <strong>l'isolement mécanique</strong>.</p><p>On utilise un <strong>voile moustiquaire</strong> (filet anti-insectes).</p>",
       "illustration_description": "Gros plan sur un morceau de voile moustiquaire tenu en main : le tissu laisse passer l'air et la lumière du soleil, mais les mailles sont trop serrées pour laisser passer la moindre fourmi ou abeille.",
-      "image": "assets/images/techniques_disolement/page_07.jpg"
+      "image": "assets/images/techniques_disolement/page_07.jpg",
+      "editorial": {
+        "flags": [
+          "image_review"
+        ],
+        "comment": "enlever la plante de tomate devant"
+      }
     },
     {
       "page_number": 8,
