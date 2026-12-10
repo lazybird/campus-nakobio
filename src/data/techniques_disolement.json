@@ -49,14 +49,26 @@
       "title": "Les haies vivantes : le brise-vent et le piège à abeilles",
       "text": "<p>Si votre terrain est trop petit pour respecter 500 mètres de distance :</p><p>Plantez une haie dense adaptée à votre région avec plusieurs étages entre vos parcelles !</p><p>La haie diversifiée peut être composée d'arbres fruitiers différents et de graminées hautes.</p><p>La haie brise le souffle du vent et retient le pollen volant.</p><p>De plus, en semant beaucoup de fleurs mellifères autour de la haie, les abeilles butinent sur place et ne vont pas plus loin !</p>",
       "illustration_description": "Coupe transversale de terrain :\nUne haie dense et haute (bananiers, vétiver ou arbustes locaux) dressée entre deux petites planches. Le vent et les insectes sont déviés ou arrêtés au niveau de la haie.",
-      "image": "assets/images/techniques_disolement/page_04.jpg"
+      "image": "assets/images/techniques_disolement/page_04.jpg",
+      "editorial": {
+        "flags": [
+          "image_review"
+        ],
+        "comment": "la haies  avec vents et abbaille est tres bien- mais il faut reprendre les planches nakobio"
+      }
     },
     {
       "page_number": 5,
       "title": "Deuxième méthode : l'isolement dans le temps (le décalage)",
-      "text": "Si vous manquez de place pour éloigner vos parcelles :\nFaites fleurir vos légumes à des moments différents !\nC'est ce qu'on appelle **l'isolement dans le temps**.\nSi deux variétés de la même espèce ne sont jamais fleuries en même temps, aucun croisement n'est possible, même si elles sont plantées côte à côte !",
+      "text": "<p>Si vous manquez de place pour éloigner vos parcelles :</p><p>Faites fleurir vos légumes à des moments différents !</p><p>C'est ce qu'on appelle <strong>l'isolement dans le temps</strong>.</p><p>Si deux variétés de la même espèce ne fleurissent jamais en même temps, aucun croisement n'est possible, même si elles sont plantées côte à côte !</p>",
       "illustration_description": "Calendrier illustré montrant deux variétés de laitue sur la même planche :\n- Variété A : Déjà en fleurs jaunes et graines (fin de cycle).\n- Variété B : Au tout premier stade de jeunes feuilles vertes (pas encore de fleurs).",
-      "image": "assets/images/techniques_disolement/page_05.jpg"
+      "image": "assets/images/techniques_disolement/page_05.jpg",
+      "editorial": {
+        "flags": [
+          "image_review"
+        ],
+        "comment": "refaire les planche nakobio\nune planche paille, plante correctement en deux ligne de choux pomme et a cote une planche paille avec les choux pomme en fleurs- attenion a ce que ca resemmble a un porte graine de choux pomme.\narrier plan - style microferme (jardins avec 10 planches paille, arbre fruitier..)"
+      }
     },
     {
       "page_number": 6,
