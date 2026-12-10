@@ -1,254 +1,254 @@
 {
   "id": "sols_vivants",
   "title": "Dùgukolo bálolenw",
-  "category": "Jùbaju ni dùgukolo",
-  "summary": "Áw kà dùgukolo' kɔ́nɔ ɲɛ́namaya' fàamu (tùmuw, kùnkunw, fɛ́n-ɲɛnama mìsɛnmanw, nɔ́gɔ) àní ntùgun kùdalenw bɛ́ áw ká sɛ̀nɛfɛnw bálo cógo mín ná súnkunma kɛ́cogo lá.",
+  "category": "Jùw ni Dùgukolo",
+  "summary": "Áw kà dùgukolo kɔ́nɔ fɛ́n-ɲɛnamaw fámu (ntùmutumaw, gùbaw, bàkiteriw, ɲámugu) àní ntùgun tòkàn-tòkanw bɛ́ áw ká sɛ̀nɛfɛnw bálo cɔ́gɔ mìn nà.",
   "total_pages": 35,
   "cover_image": "assets/images/maraichage/sols_vivants/page_01.jpg",
   "pages": [
     {
       "page_number": 1,
-      "title": "Kàlansɛbɛn' kùnɲɛfɔli : dùgukolo bálolen",
-      "text": "Án bɛ́nà à jìra áw lá **ntùgunw** bɛ́ **dùgukolo' bálolen** tó cógo mín ná, wálasa sùmaw ni nákɔfɛnw kà kɛ́nɛya kà fálɛn kà ɲɛ̀.",
-      "illustration_description": "Kàlan jà' : Kàlansɛbɛn' kùnɲɛfɔli : dùgukolo bálolen",
+      "title": "Kà kàlan' ɲɛ́fɔ: dùgukolo bálolen'",
+      "text": "Án bɛ́nà à jìra áw lá, **ntùgunw** bɛ́ **dùgukolo bálolen'** tòkàn cɔ́gɔ mìn nà, wálasa kà túrufɛnw ni nákɔfɛnw kɛ́nɛya' ni ù mɔ̀li' ɲà.",
+      "illustration_description": "Illustration pédagogique pour Présentation du module : le sol vivant",
       "image": "assets/images/maraichage/sols_vivants/page_01.jpg"
     },
     {
       "page_number": 2,
-      "title": "Wálasa dùgukolo' kà nɔ́gɔya, à ká kán kà kɛ́ bálolen yé",
-      "text": "Án kà à dɔ́n fɛ́n mínnu bɛ́ dùgukolo' kɔ́nɔ àní fɛ́n mín ná à **kɔ́nɔ ɲɛ́namaya'** yé wájibi yé dùgukolo' nɔ́gɔyali lá.",
-      "illustration_description": "Kàlan jà' : Wálasa dùgukolo' kà nɔ́gɔya, à ká kán kà kɛ́ bálolen yé",
+      "title": "Wálasa dùgukolo' kà ɲà, fɔ́ à kà kɛ́ dùgukolo bálolen' dè yé",
+      "text": "Án kà dùgukolo' lábɛn-cɔgɔ' lájɛ, àní mìn b'à tò à kɔ́nɔ **fɛ́n-ɲɛnamaw ká báara'** yé wájibi yé à ɲàli' lá.",
+      "illustration_description": "Illustration pédagogique pour Pour que le sol soit fertile, il faut qu’il soit vivant",
       "image": "assets/images/maraichage/sols_vivants/page_02.jpg"
     },
     {
       "page_number": 3,
-      "title": "Nákɔfɛnw màkoyaw",
-      "text": "Wálasa nákɔfɛnw kà fálɛn kà kɛ́nɛya, ù màko bɛ́ **yéelen**, **jí** àní **bálofɛnw** lá.\n\nÙ bɛ́ ù yɛ̀rɛ bálo dùgukolo' sánfɛla lá (**cm 10 fó 20** dùnna lá).",
-      "illustration_description": "Kàlan jà' : Nákɔfɛnw màkoyaw",
+      "title": "Nákɔfɛnw màgow",
+      "text": "Wálasa kà mɔ̀ àní kà kɛ́nɛya, nákɔfɛnw màgo bɛ́ **tìle'**, **jí'** àní **bálo-ɲumanw** lá.\n\nÙ bɛ́ ù bálo dùgukolo' sánfɛla' dè lá (dùnnya cm 10 fó 20).",
+      "illustration_description": "Illustration pédagogique pour Les besoins des plantes maraîchères",
       "image": "assets/images/maraichage/sols_vivants/page_03.jpg"
     },
     {
       "page_number": 4,
-      "title": "Dùgukolo nɔ́gɔma' ká fà nɔ́gɔ lá",
-      "text": "Dùgukolo nɔ́gɔma' ká fà **nɔ́gɔ (imisi)** lá, mín bɛ́ bɔ́ **bín ni fɛ́n-tɔlilenw** ná (sɛ̀nɛfɛnw tɔ̀w, búluw, bàganninin sàninw, bɔ̀w…).",
-      "illustration_description": "Kàlan jà' : Dùgukolo nɔ́gɔma' ká fà nɔ́gɔ lá",
+      "title": "Dùgukolo ɲùman' ká ɲámugu sɔ̀rɔli",
+      "text": "Dùgukolo ɲùman' bɛ́ **ɲámugu** cáman sɔ̀rɔ, mìn bɛ́ bɔ́ **fɛ́n-ɲɛnamaw tòw tìɲɛni'** lá (sɛ̀nɛfɛnw tòw, fìraw, kɔ̀rɔbɔrɔ sàlenw, bɔ̀w...).",
+      "illustration_description": "Illustration pédagogique pour La richesse en humus d’un sol fertile",
       "image": "assets/images/maraichage/sols_vivants/page_04.jpg"
     },
     {
       "page_number": 5,
-      "title": "Nɔ́gɔ dùgukolo' sánfɛla lá",
-      "text": "Dùgukolo nɔ́gɔma' ká fà **nɔ́gɔ (imisi)** lá, mín bɛ́ bɔ́ **bín ni fɛ́n-tɔlilenw** ná (sɛ̀nɛfɛnw tɔ̀w, búluw, bàganninin sàninw, bɔ̀w…).",
-      "illustration_description": "Kàlan jà' : Nɔ́gɔ dùgukolo' sánfɛla lá",
+      "title": "Ɲámugu' bɛ́ dùgukolo' sánfɛla' lá",
+      "text": "Dùgukolo ɲùman' bɛ́ **ɲámugu** cáman sɔ̀rɔ, mìn bɛ́ bɔ́ **fɛ́n-ɲɛnamaw tòw tìɲɛni'** lá (sɛ̀nɛfɛnw tòw, fìraw, kɔ̀rɔbɔrɔ sàlenw, bɔ̀w...).",
+      "illustration_description": "Illustration pédagogique pour L’humus dans la couche superficielle du sol",
       "image": "assets/images/maraichage/sols_vivants/page_05.jpg"
     },
     {
       "page_number": 6,
-      "title": "Fɛ́n mínnu bɛ́ dùgukolo' lá",
-      "text": "Dùgukolo' dìlannen dòn ni nìn fɛ́nw yé :\n\n- **fɛ́n gɛ̀lɛnw** ínafɔ bín ni fɛ́n-tɔlilenw àní kábakuruw ;\n- **jí** mín kɔ́nɔ dùgukolo bálofɛnw bɛ́ ;\n- àní **fìɲɛ**.",
-      "illustration_description": "Kàlan jà' : Fɛ́n mínnu bɛ́ dùgukolo' lá",
+      "title": "Dùgukolo' lábɛn-cɔgɔ'",
+      "text": "Dùgukolo' lábɛnnen bɛ́ ni fɛ́nw yé:\n\n- **fɛ́n gɛ̀lɛnw** ì n'à fɔ́ fɛ́n-ɲɛnamaw tòw ni kàbaw ;\n- **jí'** mìn kɔ́nɔ dùgukolo nàfanw bɛ́ ;\n- àní **fìɲɛ'**.",
+      "illustration_description": "Illustration pédagogique pour La composition physique du sol",
       "image": "assets/images/maraichage/sols_vivants/page_06.jpg"
     },
     {
       "page_number": 7,
-      "title": "Dùgukolo' fɛ́n-ɲɛnama mìsɛnmanw : bakiteriw ni miseliyɔmu",
-      "text": "Fɛ́n-ɲɛnamaw fána bɛ́ dùgukolo' kɔ́nɔ :\n\n- **fɛ́n-ɲɛnama mìsɛnmanw**, ɲɛ́ gánsan tɛ́ sé kà mínnu yé, ínafɔ **bakiteriw** àní **kùnkun** jùru jɛ́manw, mínnu bɛ́ wéele kò **miseliyɔmu**.",
-      "illustration_description": "Kàlan jà' : Dùgukolo' fɛ́n-ɲɛnama mìsɛnmanw : bakiteriw ni miseliyɔmu",
+      "title": "Dùgukolo' kɔ́nɔ fɛ́n-ɲɛnama misɛnmanw: bàkiteriw ni miseliyɔmu",
+      "text": "Fɛ́n-ɲɛnamaw fána bɛ́ sɔ̀rɔ dùgukolo' kɔ́nɔ:\n\n- **fɛ́n-ɲɛnama misɛnmanw** mìnw tɛ́ yé ni ɲɛ́' yé, ì n'à fɔ́ **bàkiteriw** àní **gùba** jùlu jɛ́manw, mìnw bɛ́ wéle kó **miseliyɔmu**.",
+      "illustration_description": "Illustration pédagogique pour Les micro-organismes du sol : bactéries et mycélium",
       "image": "assets/images/maraichage/sols_vivants/page_07.jpg"
     },
     {
       "page_number": 8,
-      "title": "Bàganninin fítiniw : akariyɛnw, nematɔdiw ni tùmuninw",
-      "text": "Fɛ́n-ɲɛnama fítiniw fána bɛ́ dùgukolo' kɔ́nɔ (mm dɔ́ɔninw) :\n\n- **akariyɛnw** ;\n- tùmunin fítiniw mínnu bɛ́ wéele kò **nematɔdiw** ;\n- **bàganninin dènw**.",
-      "illustration_description": "Kàlan jà' : Bàganninin fítiniw : akariyɛnw, nematɔdiw ni tùmuninw",
+      "title": "Bágo misɛnmanw: akariyɛnw, nematɔdiw ni kɔ̀rɔbɔrɔ-denw",
+      "text": "Fɛ́n-ɲɛnama misɛnman dɔ́w fána bɛ́ sɔ̀rɔ dùgukolo' kɔ́nɔ (mìnw jànya' yé milimɛtiri dàmakeleni yé):\n\n- **akariyɛnw** ;\n- ntùmutuma misɛnmanw mìnw bɛ́ wéle kó **nematɔdiw** ;\n- **kɔ̀rɔbɔrɔ-denw**.",
+      "illustration_description": "Illustration pédagogique pour La mésofaune : acariens, nématodes et larves",
       "image": "assets/images/maraichage/sols_vivants/page_08.jpg"
     },
     {
       "page_number": 9,
-      "title": "Dùgukolo' bàgannininw",
-      "text": "Bàganninin wɛ́rɛw fána bɛ́ dùgukolo' kɔ́nɔ, ínafɔ :\n\n- **kɔlɔpɔritiw** àní **tùmuw** ;\n- **bàgabagaw** àní **mɛ́nɛmɛnɛw** ;\n- **sèn-camanw** àní **ntàlenw**.",
-      "illustration_description": "Kàlan jà' : Dùgukolo' bàgannininw",
+      "title": "Dùgukolo' kɔ́nɔ bágo misɛnmanw (kòlokuru-ntanw)",
+      "text": "Dùgukolo' kɔ́nɔ bágo misɛnmanw (**kòlokuru-ntanw**) fána bɛ́ sɔ̀rɔ yèn, ì n'à fɔ́:\n\n- **kùrukutubaw** ni **ntùmutumaw** ;\n- **ntòw** ni **mìniminiw** ;\n- **ntògontogoniw** ni **ntàlananw**.",
+      "illustration_description": "Illustration pédagogique pour Les petits animaux (invertébrés) du sol",
       "image": "assets/images/maraichage/sols_vivants/page_09.jpg"
     },
     {
       "page_number": 10,
-      "title": "Sìgida bálolen mín ká fà fɛ́n súguya cáman lá",
-      "text": "Ò yé **sìgida bálolen** dè yé mín ká fà fɛ́n súguya cáman lá, kɛ́len-kɛ́len bɛ́ɛ bɛ́ à ká báara kɛ́, hálì kɔ̀nkɔnninw!",
-      "illustration_description": "Kàlan jà' : Sìgida bálolen mín ká fà fɛ́n súguya cáman lá",
+      "title": "Sìgida ɲùman mìn kɔ́nɔ fɛ́nw ká cá",
+      "text": "Ò yé **sìgida ɲùman dè yé mìn kɔ́nɔ fɛ́nw ká cá** àní bɛ́ɛ b'à jɔ̀yɔrɔ' fá, hàli kòtòkoto' !",
+      "illustration_description": "Illustration pédagogique pour Un écosystème riche et varié",
       "image": "assets/images/maraichage/sols_vivants/page_10.jpg"
     },
     {
       "page_number": 11,
-      "title": "Dùgukolo' kɔ́nɔ ɲɛ́namaya' bɛ̀nkan'",
-      "text": "Ò yé **sìgida bálolen** dè yé mín ká fà fɛ́n súguya cáman lá, kɛ́len-kɛ́len bɛ́ɛ bɛ́ à ká báara kɛ́, hálì kɔ̀nkɔnninw!",
-      "illustration_description": "Kàlan jà' : Dùgukolo' kɔ́nɔ ɲɛ́namaya' bɛ̀nkan'",
+      "title": "Dùgukolo' kɔ́nɔ bálo' bɛ́nni'",
+      "text": "Ò yé **sìgida ɲùman dè yé mìn kɔ́nɔ fɛ́nw ká cá** àní bɛ́ɛ b'à jɔ̀yɔrɔ' fá, hàli kòtòkoto' !",
+      "illustration_description": "Illustration pédagogique pour L’équilibre de la vie dans le sol",
       "image": "assets/images/maraichage/sols_vivants/page_11.jpg"
     },
     {
       "page_number": 12,
-      "title": "Dùgukolo' kɔ́nɔ ɲɛ́namaya' dè yé nɔ́gɔyali fànga yé",
-      "text": "Nìn fɛ́nw bɛ́ɛ bɛ́ báara kɛ́ ɲɔ̀gɔn fɛ̀ wálasa kà dùgukolo' làkura, kà à kɛ́nɛya, kà à tó **súmayalen, fìɲɛma àní jɔ̀len** wálasa sùmaw kà fálɛn.\n\nNìn **ɲɛ́namaya báara** nìn dè bɛ́ dùgukolo' nɔ́gɔya.",
-      "illustration_description": "Kàlan jà' : Dùgukolo' kɔ́nɔ ɲɛ́namaya' dè yé nɔ́gɔyali fànga yé",
+      "title": "Fɛ́n-ɲɛnamaw ká báara', ò dè bɛ́ dùgukolo' láɲà",
+      "text": "Nìn fɛ́nw bɛ́ɛ bɛ́ báara kɛ́ ɲɔ́gɔn fɛ̀ wálasa kà dùgukolo' lákura, k'à tò kɛ́nɛya' lá, k'à tò à **súmayalen, fìɲɛmalen àní sàbatinen** wálasa túrufɛnw kà mɔ̀.\n\nNìn **fɛ́n-ɲɛnamaw ká báara'** dè bɛ́ dùgukolo' láɲà.",
+      "illustration_description": "Illustration pédagogique pour L’activité biologique, moteur de la fertilité",
       "image": "assets/images/maraichage/sols_vivants/page_12.jpg"
     },
     {
       "page_number": 13,
-      "title": "Ntùgunw kɛ́cogo' bɛ́ dùgukolo' bálolen tó cógo dí ?",
-      "text": "Án kà à lájɛ sísàn **ntùgun kùdalenw** àní **sèntɛmɛsiraw ni bín-datugu** bɛ́ dùgukolo' kɔ́nɔ ɲɛ́namaya' màra cógo mín ná kà dùgukolo' nɔ́gɔya.",
-      "illustration_description": "Kàlan jà' : Ntùgunw kɛ́cogo' bɛ́ dùgukolo' bálolen tó cógo dí ?",
+      "title": "Ntùgunw bɛ́ dùgukolo bálolen' tòkàn cɔ́gɔ mìn nà?",
+      "text": "Án k'à lájɛ sísɛn, **ntùgun tòkàn-tòkanw** àní **sèntɛmɛsira bín-datugulenw** bɛ́ nìn fɛ́n-ɲɛnamaw ká báara' tòkàn cɔ́gɔ mìn nà, kà dùgukolo' láɲà.",
+      "illustration_description": "Illustration pédagogique pour Comment le système des planches de culture maintient le sol vivant ?",
       "image": "assets/images/maraichage/sols_vivants/page_13.jpg"
     },
     {
       "page_number": 14,
-      "title": "Kà dùgukolo nɔ́gɔma' làjɛn ntùgunw kàn",
-      "text": "Dáminɛ lá, dùgukolo nɔ́gɔma mìsɛn dɔ́ bɛ́ fòro' sánfɛla lá. Ní áw yé **sèntɛmɛsiraw** sèn, áw bɛ́ ò dùgukolo' tà kà à kɛ́ **ntùgunw** kàn.\n\nÒ bɛ́ síra dí kà dùgukolo nɔ́gɔma' bɛ́ɛ làjɛn sùmaw bɛ́nà fálɛn yɔ́rɔ mín ná.",
-      "illustration_description": "Kàlan jà' : Kà dùgukolo nɔ́gɔma' làjɛn ntùgunw kàn",
+      "title": "Kà dùgukolo ɲùman' lájɛ̀n ntùgunw kàn",
+      "text": "À dàminɛ' lá, dùgukolo ɲùman fàran misɛnman dɔ́ bɛ́ fòro' kàn. Kà **sèntɛmɛsiraw** sèn, mɔ̀gɔ bɛ́ ò dùgukolo' bɔ́ yèn k'à kɛ́ **ntùgunw** kàn.\n\nÒ bɛ́ à tò dùgukolo ɲùman' bɛ́ɛ bɛ́ lájɛ̀n túrufɛnw mɔ̀-yɔrɔ' lá.",
+      "illustration_description": "Illustration pédagogique pour Concentrer la terre fertile sur les planches",
       "image": "assets/images/maraichage/sols_vivants/page_14.jpg"
     },
     {
       "page_number": 15,
-      "title": "Kà dùgukolo nɔ́gɔma' kɛ́ ntùgunw kàn",
-      "text": "Dáminɛ lá, dùgukolo nɔ́gɔma mìsɛn dɔ́ bɛ́ fòro' sánfɛla lá. Ní áw yé **sèntɛmɛsiraw** sèn, áw bɛ́ ò dùgukolo' tà kà à kɛ́ **ntùgunw** kàn.\n\nÒ bɛ́ síra dí kà dùgukolo nɔ́gɔma' bɛ́ɛ làjɛn sùmaw bɛ́nà fálɛn yɔ́rɔ mín ná.",
-      "illustration_description": "Kàlan jà' : Kà dùgukolo nɔ́gɔma' kɛ́ ntùgunw kàn",
+      "title": "Kà dùgukolo ɲùman' lábɛ̀n ntùgunw kàn",
+      "text": "À dàminɛ' lá, dùgukolo ɲùman fàran misɛnman dɔ́ bɛ́ fòro' kàn. Kà **sèntɛmɛsiraw** sèn, mɔ̀gɔ bɛ́ ò dùgukolo' bɔ́ yèn k'à kɛ́ **ntùgunw** kàn.\n\nÒ bɛ́ à tò dùgukolo ɲùman' bɛ́ɛ bɛ́ lájɛ̀n túrufɛnw mɔ̀-yɔrɔ' lá.",
+      "illustration_description": "Illustration pédagogique pour Mise en place de la terre fertile sur les planches",
       "image": "assets/images/maraichage/sols_vivants/page_15.jpg"
     },
     {
       "page_number": 16,
-      "title": "Bín-datugu' nàfa' sèntɛmɛsiraw kɔ́nɔ",
-      "text": "**Bín-datugu** sèntɛmɛsiraw kɔ́nɔ yé fɛ́n wájibi dè yé :\n\n- À bɛ́ **jí màra** ínafɔ fùu, wálasa kà dùgukolo' súmaya màra.\n- À bɛ́ **jí wòyoli dɔ́gɔya** ní sánji bá nàna, ò bɛ́ dùgukolo' kòli ni cɛ̀li bàli.",
-      "illustration_description": "Kàlan jà' : Bín-datugu' nàfa' sèntɛmɛsiraw kɔ́nɔ",
+      "title": "Bín-datugu' jɔ̀yɔrɔ' sèntɛmɛsiraw lá",
+      "text": "**Bín-datugu' (mulch)** kɛ́li' sèntɛmɛsiraw lá yé wájibi yé:\n\n- À bɛ́ **jí' mìnà** ì n'à fɔ́ éponzi, wálasa kà dùgukolo' tò à súmayalen.\n- À bɛ́ **jí' wòyoli' dɔ́gɔya** sánji bàw tùma, ò bɛ́ kòli ni cɛ̀li' dɔ́gɔya.",
+      "illustration_description": "Illustration pédagogique pour Le rôle du paillage dans les passe-pieds",
       "image": "assets/images/maraichage/sols_vivants/page_16.jpg"
     },
     {
       "page_number": 17,
-      "title": "Bín-datugu', fùu mín bɛ́ jí màra",
-      "text": "**Bín-datugu** sèntɛmɛsiraw kɔ́nɔ yé fɛ́n wájibi dè yé :\n\n- À bɛ́ **jí màra** ínafɔ fùu, wálasa kà dùgukolo' súmaya màra.\n- À bɛ́ **jí wòyoli dɔ́gɔya** ní sánji bá nàna, ò bɛ́ dùgukolo' kòli ni cɛ̀li bàli.",
-      "illustration_description": "Kàlan jà' : Bín-datugu', fùu mín bɛ́ jí màra",
+      "title": "Bín-datugu', éponzi mìn bɛ́ jí' mìnà",
+      "text": "**Bín-datugu' (mulch)** kɛ́li' sèntɛmɛsiraw lá yé wájibi yé:\n\n- À bɛ́ **jí' mìnà** ì n'à fɔ́ éponzi, wálasa kà dùgukolo' tò à súmayalen.\n- À bɛ́ **jí' wòyoli' dɔ́gɔya** sánji bàw tùma, ò bɛ́ kòli ni cɛ̀li' dɔ́gɔya.",
+      "illustration_description": "Illustration pédagogique pour Le paillage, une éponge qui retient l’eau",
       "image": "assets/images/maraichage/sols_vivants/page_17.jpg"
     },
     {
       "page_number": 18,
-      "title": "Bín-datugu' bɛ́ kòli ni cɛ̀li bàli",
-      "text": "**Bín-datugu** sèntɛmɛsiraw kɔ́nɔ yé fɛ́n wájibi dè yé :\n\n- À bɛ́ **jí màra** ínafɔ fùu, wálasa kà dùgukolo' súmaya màra.\n- À bɛ́ **jí wòyoli dɔ́gɔya** ní sánji bá nàna, ò bɛ́ dùgukolo' kòli ni cɛ̀li bàli.",
-      "illustration_description": "Kàlan jà' : Bín-datugu' bɛ́ kòli ni cɛ̀li bàli",
+      "title": "Bín-datugu' bɛ́ kòli ni cɛ̀li' kɛ́lɛ",
+      "text": "**Bín-datugu' (mulch)** kɛ́li' sèntɛmɛsiraw lá yé wájibi yé:\n\n- À bɛ́ **jí' mìnà** ì n'à fɔ́ éponzi, wálasa kà dùgukolo' tò à súmayalen.\n- À bɛ́ **jí' wòyoli' dɔ́gɔya** sánji bàw tùma, ò bɛ́ kòli ni cɛ̀li' dɔ́gɔya.",
+      "illustration_description": "Illustration pédagogique pour Le paillage contre l’érosion",
       "image": "assets/images/maraichage/sols_vivants/page_18.jpg"
     },
     {
       "page_number": 19,
-      "title": "Kà súmaya' àní dùgukolo' jɔ̀cogo màra ni bín-datugu' yé",
-      "text": "**Bín-datugu** sèntɛmɛsiraw kɔ́nɔ yé fɛ́n wájibi dè yé :\n\n- À bɛ́ **jí màra** ínafɔ fùu, wálasa kà dùgukolo' súmaya màra.\n- À bɛ́ **jí wòyoli dɔ́gɔya** ní sánji bá nàna, ò bɛ́ dùgukolo' kòli ni cɛ̀li bàli.",
-      "illustration_description": "Kàlan jà' : Kà súmaya' àní dùgukolo' jɔ̀cogo màra ni bín-datugu' yé",
+      "title": "Kà súmaya' ni dùgukolo' lábɛn-cɔgɔ' tòkàn kà bɔ́ bín-datugu' lá",
+      "text": "**Bín-datugu' (mulch)** kɛ́li' sèntɛmɛsiraw lá yé wájibi yé:\n\n- À bɛ́ **jí' mìnà** ì n'à fɔ́ éponzi, wálasa kà dùgukolo' tò à súmayalen.\n- À bɛ́ **jí' wòyoli' dɔ́gɔya** sánji bàw tùma, ò bɛ́ kòli ni cɛ̀li' dɔ́gɔya.",
+      "illustration_description": "Illustration pédagogique pour Préserver l’humidité et la structure grâce au paillage",
       "image": "assets/images/maraichage/sols_vivants/page_19.jpg"
     },
     {
       "page_number": 20,
-      "title": "Fɛ́n-ɲɛnama mìsɛnmanw báara' bín-datugu' kàn",
-      "text": "**Fɛ́n-ɲɛnama mìsɛnmanw** (bakiteriw àní kùnkun jùrumaw) bɛ́ ù yɛ̀rɛ bálo **bín-datugu'** lá mín bɛ́ sèntɛmɛsiraw kɔ́nɔ.",
-      "illustration_description": "Kàlan jà' : Fɛ́n-ɲɛnama mìsɛnmanw báara' bín-datugu' kàn",
+      "title": "Fɛ́n-ɲɛnama misɛnmanw jɔ̀yɔrɔ' bín-datugu' kàn",
+      "text": "**Fɛ́n-ɲɛnama misɛnmanw** (bàkiteriw ni gùba jùlumanw) bɛ́ ù bálo ni **bín-datugu'** yé mìn bɛ́ sèntɛmɛsiraw lá.",
+      "illustration_description": "Illustration pédagogique pour Le rôle des micro-organismes sur le paillage",
       "image": "assets/images/maraichage/sols_vivants/page_20.jpg"
     },
     {
       "page_number": 21,
-      "title": "Dùgukolo' bàgannininw bálocogo'",
-      "text": "Fɛ́n-ɲɛnama mìsɛnmanw bɛ́ kɛ́ **kɔlɔpɔritiw**, **bàgannininw** (bàgabagaw, mɛ́nɛmɛnɛw…), **ntàlenw**, **sèn-camanw** àní **tùmuw** bálo yé.",
-      "illustration_description": "Kàlan jà' : Dùgukolo' bàgannininw bálocogo'",
+      "title": "Dùgukolo' kɔ́nɔ bágow ká bálo-ɲɔgɔnya'",
+      "text": "Fɛ́n-ɲɛnama misɛnmanw yé **kùrukutubaw**, **kɔ̀rɔbɔrɔw** (ntòw, mìniminiw...), **ntàlananw**, **ntògontogoniw** àní **ntùmutumaw** ká bálo dè yé.",
+      "illustration_description": "Illustration pédagogique pour La chaîne alimentaire de la faune du sol",
       "image": "assets/images/maraichage/sols_vivants/page_21.jpg"
     },
     {
       "page_number": 22,
-      "title": "Nɔ́gɔ dùgukolo sánfɛla lá dìlanni",
-      "text": "Nìn fɛ́n-ɲɛnamaw bɛ́ɛ bɛ́ bín-datugu' tɔ̀li kà à kɛ́ nɔ́gɔ yé. Ò lá, à bɛ́ wéele kò **nɔ́gɔ dùgukolo sánfɛla lá** sèntɛmɛsiraw kɔ́nɔ.\n\nFɛ́n-ɲɛnama mìsɛnmanw àní bàgannininw bɔ̀w ni ù sùw fána bɛ́ tɔ̀li kà nà nɔ́gɔ' fànga bònŋa.",
-      "illustration_description": "Kàlan jà' : Nɔ́gɔ dùgukolo sánfɛla lá dìlanni",
+      "title": "Sánfɛla nɔ́gɔ' dìlanni'",
+      "text": "Nìn fɛ́n-ɲɛnamaw bɛ́ɛ bɛ́ dɛ̀mɛ kɛ́ kà bín-datugu' tìɲɛ k'à kɛ́ nɔ́gɔ yé. Ò lá, mɔ̀gɔ bɛ́ sé kà kùma **sánfɛla nɔ́gɔ'** kàn sèntɛmɛsiraw lá.\n\nFɛ́n-ɲɛnama misɛnmanw ni dùgukolo' kɔ́nɔ bágow bɔ̀w àní ù sùw bɛ́ tìɲɛ kà nà nɔ́gɔ' bálo ù fána pànda lá.",
+      "illustration_description": "Illustration pédagogique pour La formation du compost de surface",
       "image": "assets/images/maraichage/sols_vivants/page_22.jpg"
     },
     {
       "page_number": 23,
-      "title": "Kà fìɲɛ dòn dùgukolo' kɔ́nɔ wòw fɛ̀",
-      "text": "Ní **tùmuw** àní **bàgabagaw** bɛ́ wòw sèn dùgukolo' kɔ́nɔ, ù bɛ́ fìɲɛ' ni jí' táamali nɔ̀gɔya, àní ù bɛ́ sùma díliw dɛ̀mɛ kà síra sɔ̀rɔ.",
-      "illustration_description": "Kàlan jà' : Kà fìɲɛ dòn dùgukolo' kɔ́nɔ wòw fɛ̀",
+      "title": "Dùgukolo' fìɲɛmali' kà bɔ́ dìnw lá",
+      "text": "Kà dìnw sèn, **ntùmutumaw** ni **ntòw** fána bɛ́ fìɲɛ' ni jí' tàama' nɔ̀gɔya, àní ù bɛ́ túrufɛnw jùluw dɛ̀mɛ kà ù ká sìra' sɔ̀rɔ.",
+      "illustration_description": "Illustration pédagogique pour L’aération du sol grâce aux galeries",
       "image": "assets/images/maraichage/sols_vivants/page_23.jpg"
     },
     {
       "page_number": 24,
-      "title": "Dùgukolo bálofɛnw bɔ́li",
-      "text": "**Bín ni fɛ́n-tɔlilenw** tɔ̀lili bɛ́ **bálofɛnw** bɔ́, mínnu bɛ́ fàra dùgukolo' kɔ́nɔ bálofɛnw kàn, ò yé wájibi yé sùmaw fálɛnni lá.",
-      "illustration_description": "Kàlan jà' : Dùgukolo bálofɛnw bɔ́li",
+      "title": "Dùgukolo nàfanw bɔ́li'",
+      "text": "**Fɛ́n-ɲɛnamaw tòw** tìɲɛni' bɛ́ **dùgukolo nàfanw** bɔ́, mìnw bɛ́ fàra mìnw bɛ́ dùgukolo' kɔ́nɔ kà kɔ̀rɔ, àní mìnw yé wájibi yé túrufɛnw mɔ̀li' lá.",
+      "illustration_description": "Illustration pédagogique pour La libération des éléments minéraux",
       "image": "assets/images/maraichage/sols_vivants/page_24.jpg"
     },
     {
       "page_number": 25,
-      "title": "Bálofɛn wájibiw dùgukolo' kɔ́nɔ",
-      "text": "Bálofɛn kélen-kélen bɛ́ɛ bɛ́ báara kɛ́rɛnkɛrɛnnen kɛ́ :\n\n- **Azɔti (N)** bɛ́ búluw fálɛnni dɛ̀mɛ.\n- **Fɔsifɔri (P)** bɛ́ díliw fálɛnni dɛ̀mɛ.\n- **Potasiyɔmu (K)** bɛ́ fɛ́ɛrɛw ni dɛ́nw fálɛnni dɛ̀mɛ.\n\nDùgukolo' bɛ́ **kalisiyɔmu**, **maɲeziyɔmu**, **nɛ̀gɛ** àní **bálofɛn mìsɛnman** wɛ́rɛw fána dí, mínnu yé wájibi yé sùma' fálɛnni ni à kɛ́nɛya' lá.",
-      "illustration_description": "Kàlan jà' : Bálofɛn wájibiw dùgukolo' kɔ́nɔ",
+      "title": "Dùgukolo nàfanw ni bálo-ɲuman misɛnman wájibimanw",
+      "text": "Bálo-ɲuman kélen-kelen bɛ́ɛ mìn bɛ́ bɔ́ dùgukolo' kɔ́nɔ, ò jɔ̀yɔrɔ' bɛ́ yèn:\n\n- **Azɔti (N)** bɛ́ fìraw mɔ̀li' dɛ̀mɛ.\n- **Fɔsifɔri (P)** bɛ́ jùluw mɔ̀li' dɛ̀mɛ.\n- **Potasiyɔmu (K)** bɛ́ fìrɛnw ni dénw mɔ̀li' dɛ̀mɛ.\n\nDùgukolo' bɛ́ **kalasiyɔmu**, **maɲeziyɔmu**, **nɛ̀gɛ** àní **bálo-ɲuman misɛnman** dɔ́w fána dí, mìnw yé wájibi yé túrufɛn' mɔ̀li ɲùman' ni à kɛ́nɛya' lá.",
+      "illustration_description": "Illustration pédagogique pour Les éléments minéraux et oligo-éléments essentiels",
       "image": "assets/images/maraichage/sols_vivants/page_25.jpg"
     },
     {
       "page_number": 26,
-      "title": "Sùmaw bɛ́ dùgukolo' kɔ́nɔ ɲɛ́namaya' dɛ̀mɛ cógo dí ?",
-      "text": "Sùmaw tɛ́ bálofɛnw bɔ́ dùgukolo' kɔ́nɔ dɔ́rɔn : ù yɛ̀rɛw fána bɛ́ **dùgukolo' kɔ́nɔ ɲɛ́namaya'** bálo kà dùgukolo' làkanda.",
-      "illustration_description": "Kàlan jà' : Sùmaw bɛ́ dùgukolo' kɔ́nɔ ɲɛ́namaya' dɛ̀mɛ cógo dí ?",
+      "title": "Túrufɛnw bɛ́ dɛ̀mɛ kɛ́ dùgukolo' kɔ́nɔ fɛ́n-ɲɛnamaw ká báara' lá cɔ́gɔ mìn nà?",
+      "text": "Túrufɛnw tɛ́ ù bálo dùgukolo' kɔ́nɔ dɔ́rɔn: ù fána bɛ́ **fɛ́n-ɲɛnamaw** bálo àní kà dùgukolo' lákànan.",
+      "illustration_description": "Illustration pédagogique pour Comment les plantes participent à l’activité biologique du sol ?",
       "image": "assets/images/maraichage/sols_vivants/page_26.jpg"
     },
     {
       "page_number": 27,
-      "title": "Búluw bɛ́ dùgukolo' làkanda",
-      "text": "Ní sùmaw fálɛnna kà bán, ù bɛ́ **dùgukolo' làkanda tìle' ni fìɲɛ' mà**, ò bɛ́ dùgukolo' bàli kà jà àní kà tìɲɛ.",
-      "illustration_description": "Kàlan jà' : Búluw bɛ́ dùgukolo' làkanda",
+      "title": "Dùgukolo' lákànanni' kà bɔ́ fìraw lá",
+      "text": "Ní túrufɛnw mɔ̀na kà bán, ù bɛ́ **dùgukolo' lákànan tìle' ni fìɲɛ' mà**, ò bɛ́ dùgukolo' jàli' ni à tìɲɛni' dɔ́gɔya.",
+      "illustration_description": "Illustration pédagogique pour La protection du sol par le feuillage",
       "image": "assets/images/maraichage/sols_vivants/page_27.jpg"
     },
     {
       "page_number": 28,
-      "title": "Tìle yéelen bɛ́ dùgukolo' kɔ́nɔ ɲɛ́namaya' bálo",
-      "text": "Sùmaw sánfɛla bɛ́ báara kɛ́ ni tìle yéelen yé. Nìn báara nìn (**fotosɛntɛzi**) bɛ́ súkaro dílan mín bɛ́ nà **kùnkunw** àní **bakiteriw** bálo dùgukolo' kɔ́nɔ.",
-      "illustration_description": "Kàlan jà' : Tìle yéelen bɛ́ dùgukolo' kɔ́nɔ ɲɛ́namaya' bálo",
+      "title": "Fòtosɛntɛzi' bɛ́ dùgukolo' kɔ́nɔ fɛ́n-ɲɛnamaw bálo",
+      "text": "Túrufɛnw sánfɛla' bɛ́ báara kɛ́ ni tìle' yé. **Fòtosɛntɛzi** (tìle mánkan báara) bɛ́ sùkaro dìlan, mìn bɛ́nà nà **gùbaw** ni **bàkiteriw** bálo dùgukolo' kɔ́nɔ.",
+      "illustration_description": "Illustration pédagogique pour La photosynthèse nourrit la vie du sol",
       "image": "assets/images/maraichage/sols_vivants/page_28.jpg"
     },
     {
       "page_number": 29,
-      "title": "Jɛ̀ɲɔgɔnya (sɛnbiyɔzi) ni mikorizi",
-      "text": "Kà sùma' súkaro' sàra, kùnkun dɔ́w bɛ́ kɛ́ ínafɔ dá yé sùma' yé : ù bɛ́ dùgukolo' bálofɛnw mìna kà ù dí sùma' mà.\n\nNìn jɛ̀ɲɔgɔnya nìn bɛ́ nàfa dí fìla bɛ́ɛ mà, à bɛ́ wéele kò **sɛnbiyɔzi**. Ní ò jɛ̀ɲɔgɔnya' kɛ́ra sùma ni kùnkun cɛ́ lá, à bɛ́ wéele kò **mikorizi**.",
-      "illustration_description": "Kàlan jà' : Jɛ̀ɲɔgɔnya (sɛnbiyɔzi) ni mikorizi",
+      "title": "Sɛnbiyozi ni mikorizi",
+      "text": "Kà bɔ́ sùkaro' lá mìn bɛ́ dí túrufɛn' fɛ̀, gùba dɔ́w bɛ́ kɛ́ ì n'à fɔ́ dá à yé: ù bɛ́ dùgukolo nàfanw mìnà à nɔ̀' lá.\n\nNìn ɲɔ́gɔn dɛ̀mɛ' bɛ́ wéle kó **sɛnbiyozi**. N'à kɛ́ra túrufɛn' ni gùba' cɛ́, ò bɛ́ wéle kó **mikorizi**.",
+      "illustration_description": "Illustration pédagogique pour Symbiose et mycorhize",
       "image": "assets/images/maraichage/sols_vivants/page_29.jpg"
     },
     {
       "page_number": 30,
-      "title": "Díliw bɛ́ dùgukolo' sìmɛ",
-      "text": "Sùmaw bɛ́ jí ni bálofɛnw sɔ̀rɔ mínnu màralen bɛ́ **sèntɛmɛsiraw** kɔ́nɔ. Wálasa kà sé ù mà, ù bɛ́ ù díliw jànya.\n\n**Díliw** bɛ́ dùgukolo' mìna kà à làkanda sánji bá kòli ni cɛ̀li mà.",
-      "illustration_description": "Kàlan jà' : Díliw bɛ́ dùgukolo' sìmɛ",
+      "title": "Jùluw ká sàbatili báara'",
+      "text": "Túrufɛnw bɛ́ nàfa sɔ̀rɔ jí' ni bálo-ɲumanw lá mìnw màràlen bɛ́ **sèntɛmɛsiraw** lá. Wálasa kà sé ò mà, ù bɛ́ ù jùluw yíriwa.\n\n**Jùluw** bɛ́ dùgukolo' sàbati àní k'à lákànan kòli ni cɛ̀li' mà sánji bàw fɛ̀.",
+      "illustration_description": "Illustration pédagogique pour Le rôle stabilisateur des racines",
       "image": "assets/images/maraichage/sols_vivants/page_30.jpg"
     },
     {
       "page_number": 31,
-      "title": "Díliw tɔ̀lili sùmantigɛ kɔ́fɛ̀",
-      "text": "Ní sùmantigɛ tɛ̀mɛna kà bán, díli mínnu bɛ́ tó dùgukolo' kɔ́nɔ, òlû bɛ́ tɔ̀li kà **bín ni fɛ́n-tɔlilenw** fàra dùgukolo' kàn wálasa kà fɛ́n-ɲɛnama mìsɛnmanw bálo.\n\nSɛ̀nɛfɛn dɔ́w lá, díliw jànya bɛ́ sé kilómetɛrɛ cáman mà : ò lá, bálofɛn mín bɛ́ bɔ́ ù tɔ̀lili lá, ò ká bòn kósɛbɛ!",
-      "illustration_description": "Kàlan jà' : Díliw tɔ̀lili sùmantigɛ kɔ́fɛ̀",
+      "title": "Jùluw tìɲɛni' sùmàn-tigɛ' kɔ́",
+      "text": "Ní sùmàn-tigɛ' tɛ̀mɛna, jùluw mìnw bɛ́ tò dùgukolo' kɔ́nɔ, ù bɛ́ tìɲɛ kà dɛ̀mɛ kɛ́ kà dùgukolo' láɲà ni **fɛ́n-ɲɛnamaw tòw** yé, mìnw bɛ́nà fɛ́n-ɲɛnama misɛnmanw bálo.\n\nSɛ̀nɛfɛn dɔ́w lá, jùluw bɛ́ sé kà kìlomɛtiri cáman jànya sɔ̀rɔ: fɛ́n-ɲɛnamaw tòw mìnw bɛ́ nà ù tìɲɛni' lá, ò tɛ́ fɛ́n misɛn yé !",
+      "illustration_description": "Illustration pédagogique pour La décomposition des racines après la récolte",
       "image": "assets/images/maraichage/sols_vivants/page_31.jpg"
     },
     {
       "page_number": 32,
-      "title": "Kà sùmantigɛ tɔ̀w kɛ́ nàfa yé",
-      "text": "**Sùmantigɛ tɔ̀w** bɛ́ nɔ́gɔ fɛ́nw dí. À càyali kà sɔ̀rɔ, áw bɛ́ sé kà ù kɛ́ :\n\n- **nɔ́gɔ mɔ̀lan'** kɔ́nɔ wálasa kà nɔ́gɔ sɔ̀rɔ ;\n- wàlímà **sèntɛmɛsiraw** bín-datugu' kɔ́rɔ wálasa kà **nɔ́gɔ dùgukolo sánfɛla lá** dílan.",
-      "illustration_description": "Kàlan jà' : Kà sùmantigɛ tɔ̀w kɛ́ nàfa yé",
+      "title": "Kà sùmàn-tigɛ tòw nàfa'",
+      "text": "**Sùmàn-tigɛ tòw** bɛ́ fɛ́n-ɲɛnamaw tòw dí. Kà kɛ́ɲɛ ni ù cáya' yé, mɔ̀gɔ bɛ́ sé kà ù fàra:\n\n- wálíma **nɔ́gɔ mɔ̀lan'** kɔ́nɔ wálasa kà nɔ́gɔ' sɔ̀rɔ ;\n- wálíma **sèntɛmɛsiraw** bín-datugu' jùkɔrɔ wálasa kà **sánfɛla nɔ́gɔ'** dìlan.",
+      "illustration_description": "Illustration pédagogique pour Valoriser les résidus de récolte",
       "image": "assets/images/maraichage/sols_vivants/page_32.jpg"
     },
     {
       "page_number": 33,
-      "title": "Kà nɔ́gɔ' kɛ́ dùgukolo kàn kà sɔ̀rɔ kà à kànâ mɛ́rɛnkɛ",
-      "text": "Áw kà nìn **nɔ́gɔ** nìn jɛ́nsɛn dùgukolo sánfɛla lá fɔ́lɔ, kà sɔ̀rɔ kà sɛ̀nɛ kúra dámìnɛ, ǹka áw kànâ à mɛ́rɛnkɛ, wálasa dùgukolo' jɔ̀cogo' kànâ tìɲɛ àní fɛ́n-ɲɛnamaw kà sé kà báara kɛ́.",
-      "illustration_description": "Kàlan jà' : Kà nɔ́gɔ' kɛ́ dùgukolo kàn kà sɔ̀rɔ kà à kànâ mɛ́rɛnkɛ",
+      "title": "Kà nɔ́gɔ' kɛ́ k'à sɔ̀rɔ kánà dùgukolo' dɛ̀gɛ",
+      "text": "Kà sɔ̀rɔ kà sɛ̀nɛ kùra dàminɛ, nìn **nɔ́gɔ'** bɛ́ sé kà kɛ́ sánfɛla' lá k'à sɔ̀rɔ kánà à dɛ̀gɛ, wálasa kánà dùgukolo' lábɛn-cɔgɔ' tìɲɛ àní kà bálo' tò à k'à yɛ̀rɛ lábɛ̀n.",
+      "illustration_description": "Illustration pédagogique pour Déposer le compost sans tasser le sol",
       "image": "assets/images/maraichage/sols_vivants/page_33.jpg"
     },
     {
       "page_number": 34,
-      "title": "Kà sùman' cáya sèɲɛ sàba dùgukolo bálolen fɛ̀",
-      "text": "**Súnkunma sɛ̀nɛ fànkama dùgukolo bálolen kàn** ni ntùgun kùdalenw àní bín-datugu' bɛ́ dùgukolo' nɔ́gɔya, kà **nákɔfɛnw sɔ̀rɔli cáya sèɲɛ sàba (× 3)** ní à sùmanna ni sɛ̀nɛ kɛ́cogo kɔ̀rɔlenw yé.",
-      "illustration_description": "Kàlan jà' : Kà sùman' cáya sèɲɛ sàba dùgukolo bálolen fɛ̀",
+      "title": "Kà sɔ̀rɔ' kɛ́ síɲɛ sàba kà bɔ́ dùgukolo bálolen' lá",
+      "text": "**Súnkunma sɛ̀nɛ fànkama dùgukolo bálolen kàn** fɛ̀ɛrɛ', ni ntùgun tòkàn-tòkanw àní bín-datugu' yé, ò bɛ́ dùgukolo' ɲàli' ɲɛ́gɛya, k'à sɔ̀rɔ kà nákɔfɛnw sɔ̀rɔ' **cáya síɲɛ sàba (× 3)** ní à sùmànna ni sɛ̀nɛkɛ-cɔgɔ kɔ̀rɔw yé.",
+      "illustration_description": "Illustration pédagogique pour Tripler la production grâce au sol vivant",
       "image": "assets/images/maraichage/sols_vivants/page_34.jpg"
     },
     {
       "page_number": 35,
-      "title": "Kùncɛli : ntùgunw nàfaw",
-      "text": "**Ntùgunw** kɛ́cogo' nàfaw ká cá : kà dùgukolo' làkanda, à bɛ́ nɔ́gɔ ni bálofɛn sàntaw dɔ́gɔya, ò bɛ́ **wári màra**, kà **sùman sɔ̀rɔli cáya**, àní kà **dúmuni kɛ́nɛman** sɔ̀rɔ.",
-      "illustration_description": "Kàlan jà' : Kùncɛli : ntùgunw nàfaw",
+      "title": "Kùntigɛ: ntùgunw nàfanw",
+      "text": "**Ntùgunw** fɛ̀ɛrɛ' nàfanw ká cá: kà dùgukolo' lákànan, à bɛ́ nɔ́gɔ' ni fɛ́n-ɲɛnamaw tòw dònni' dɔ́gɔya, ò lá kà **wári màrà**, k'à sɔ̀rɔ kà **sɔ̀rɔ'** cáya àní kà **bálo kɛ́nɛman** bɔ́.",
+      "illustration_description": "Illustration pédagogique pour Conclusion : les bénéfices des planches de culture",
       "image": "assets/images/maraichage/sols_vivants/page_35.jpg"
     }
   ],

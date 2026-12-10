@@ -1,253 +1,253 @@
 {
   "id": "realiser_un_compost",
-  "title": "Kà nɔ́gɔ dílan àní kà nɔ́gɔ mɔ̀lan jɔ̀",
-  "category": "Báarakɛ kàlan",
-  "summary": "Sàmiɲa tùma nɔ́gɔ dìlanni táamasira kélen-kélen (fɛ́n kɛ́nɛw, fɛ́n jàlenw, bɛ̀gɛnɔgɔ, súmaya, fùnteni yɛ̀lɛli) àní nɔ́gɔ mɔ̀lan jɔ̀li ni jíri wàlímà gìriyazi yé.",
+  "title": "Kà nɔ́gɔ' dìlan àní kà nɔ́gɔ dìlannan' lɔ́",
+  "category": "Wálakɛla kàlan",
+  "summary": "Sàmiɲa tùma nɔ́gɔ' dìlancogo ɲɛ́ fɛ̀ ɲɛ́ fɛ̀ (fɛ́n kɛ́nɛw/fɛ́n jàlenw/dáminalan, súmaya, fúguli) àní yɔ́rɔ' yɛ̀rɛ̂ nɔ́gɔ dìlannan' lɔ́cogo ni jìri' tìgɛlenw yé wàlima ni gíriyasi' yé.",
   "total_pages": 35,
   "cover_image": "assets/images/maraichage/realiser_un_compost/page_01.jpg",
   "pages": [
     {
       "page_number": 1,
-      "title": "Nɔ́gɔ dìlanni dámìnɛ",
-      "text": "Án bɛ́nà à jìra áw lá áw bɛ́ áw ká **nɔ́gɔ** dílan cógo mín ná **súnkunma sɛ̀nɛ fànkama** báara kɔ́nɔ **dùgukolo bálolen** kàn.",
+      "title": "Nɔ́gɔ' dìlanni ɲɛ́fɔli",
+      "text": "Án bɛ́nà à jìra áw lá áw bɛ́ sé kà **áw ká nɔ́gɔ'** lábɛ̀n cogo mîn **súnkunma sɛ̀nɛ fànkama** báara' lá **dùgukolo bálolen** kàn.",
       "illustration_description": "Illustration pédagogique pour Introduction à la fabrication du compost",
       "image": "assets/images/maraichage/realiser_un_compost/page_01.jpg"
     },
     {
       "page_number": 2,
-      "title": "Nɔ́gɔ, ò yé mùn dè yé ?",
-      "text": "Ò yé kà **nɔ́gɔfɛn ɲɛ́namaw** tɔ̀li **dùgukolo bálolen** fɛ̀ dè yé, wálasa kà ù yɛ̀lɛma kà kɛ́ **dùgukolo bálolan ɲùman** yé mín bɛ́ báara kɛ́ sɛ̀nɛfɛnw yé.",
+      "title": "Nɔ́gɔ', ò yé mùmun yé ?",
+      "text": "Ò yé kà ɲàmanw wàlima **súnkun fɛnw** tò à kà tòli **dùgukolo' kɔ́nɔ fɛ́n-ɲɛnamaw** sàbu' lá, wálasa ù kà yɛ̀lɛma kà kɛ́ **dùgukolo ɲùman** yé mîn bɛ́ sé kà kɛ́ sɛ̀nɛfɛnw ná.",
       "illustration_description": "Illustration pédagogique pour Le compost, qu’est-ce que c’est ?",
       "image": "assets/images/maraichage/realiser_un_compost/page_02.jpg"
     },
     {
       "page_number": 3,
-      "title": "Báarakɛminɛnw màko bɛ́ mínnu ná",
-      "text": "Wálasa kà áw ká nɔ́gɔ dílan àní kà báara kɛ́ ni à yé, áw màko bɛ́nà kɛ́ báarakɛminɛn nìnnú ná :\n\n- **Mɛ́tɛrɛ 1**\n- **Pɛ̀li 1 wàlímà dàba 1**\n- **Nákɔsɔnnan 1**\n- **Bàriki lákolo 1**\n- **Bɛ̀rɛ 1** kà fɛ́nw ɲágami",
+      "title": "Mìnan mînw màgo bɛ́ yèn",
+      "text": "Wálasa kà áw ká nɔ́gɔ' dìlan àní k'à kɛ́ báara' lá, áw màgo bɛ́ nìn mìnanw ná :\n\n- **Mɛ́tɛri 1**\n- **Pɛ́li 1 wàlima dàba 1**\n- **Nákɔsɔnnan 1**\n- **Bàrima lánkolo 1**\n- **Bèrè 1** kà ɲàgamin kɛ́",
       "illustration_description": "Illustration pédagogique pour Outils nécessaires",
       "image": "assets/images/maraichage/realiser_un_compost/page_03.jpg"
     },
     {
       "page_number": 4,
       "title": "Fɛ́n kɛ́nɛw",
-      "text": "Wálasa kà nɔ́gɔ dílan, áw màko bɛ́nà kɛ́ **fɛ́n kɛ́nɛ m³ 1,5** ná mínnu fálen dòn azɔti lá, íko :\n\n- **Gàba kɔ́nɔ nɔ́gɔw**\n- **Bín kɔ̀rɔlenw** kà bɔ́ sɛ̀nɛ yɔ́rɔ lá\n- **Sɛ̀nɛfɛn kɛ́nɛ tìgɛlenw**\n- **Jíridenw búluw**",
+      "text": "Wálasa kà nɔ́gɔ' dìlan, áw màgo bɛ́ **fɛ́n kɛ́nɛ m³ 1,5** lá mînw ná azɔti ká cá, ì n'à fɔ́ :\n\n- **Gwà kɔ́nɔ ɲamanw**\n- **Bín bɔlenw**\n- **Bín nɔ́gɔma tìgɛlenw**\n- **Jíri fìlaw**",
       "illustration_description": "Illustration pédagogique pour Les ingrédients verts",
       "image": "assets/images/maraichage/realiser_un_compost/page_04.jpg"
     },
     {
       "page_number": 5,
       "title": "Fɛ́n jàlenw",
-      "text": "Áw kà **fɛ́n jàlen m³ 1,5** fàna lábɛ̀n mínnu fálen dòn karibɔni lá, íko :\n\n- **Búlu jàlenw**\n- **Jíri bólokɔniw**\n- **Sùman tìgɛlen tɔ́ jàlenw**\n- **Tìga fáraw**",
+      "text": "Áw kà **fɛ́n jàlen m³ 1,5** fána lábɛ̀n mînw ná karibɔni ká cá, ì n'à fɔ́ :\n\n- **Jíri fìla jàlenw**\n- **Jíri bólokunw**\n- **Sɛ̀nɛfɛn kàla jàlenw**\n- **Tìga fáragaw**",
       "illustration_description": "Illustration pédagogique pour Les matériaux bruns",
       "image": "assets/images/maraichage/realiser_un_compost/page_05.jpg"
     },
     {
       "page_number": 6,
-      "title": "Dàminɛlan ni fìnfin",
-      "text": "Áw màko bɛ́nà kɛ́ fɛ́n fìla wɛ́rɛ kùnba ná :\n\n- **Dàminɛlan síyo 5** : mìsi bó, mìsi ɲɛ́gɛn, dùgukolo wàlímà nɔ́gɔ kɔ̀rɔlen.\n- **Fìnfin** : **bɔ̀rɛba kélen (kg 100 bɔ̀rɛ súgu)** fìnfin mùgu wàlímà fìnfin kùrun mìsɛnmanw.",
+      "title": "Dáminalan àní kàla",
+      "text": "Áw màgo bɛ́ fɛ́n nàfamaba fìla wɛ́rɛ fána lá :\n\n- **Dáminalan bàga 5** : mìsi bò, mìsi ɲɛ́gɛn, dùgukolo wàlima nɔ́gɔ kɔ̀rɔ.\n- **Kàla** : kàla mùgu wàlima kàlakisɛ misɛnman **sàki bá kélen (kìlo 100 sàki ɲɔ́gɔn)**.",
       "illustration_description": "Illustration pédagogique pour Démarreur et charbon",
       "image": "assets/images/maraichage/realiser_un_compost/page_06.jpg"
     },
     {
       "page_number": 7,
-      "title": "Báara wáati ni à bólodali",
-      "text": "Nɔ́gɔ dìlanni bɛ́ kɛ́ **táamasira 6** lá.\n\nNí báarakɛminɛnw bɛ́ɛ lájɛlen dòn, nìn báara nìn tɛ́ tɛ̀mɛ **mɔ̀gɔ fìla ká tìle kélen** kàn.",
+      "title": "Báara' wáti' àní à bólodalilan",
+      "text": "Nɔ́gɔ' lábɛnni bɛ́ kɛ́ **sìra 6** dè kàn.\n\nNí mìnanw bɛ́ɛ lábɛnnen dòn, mɔ̀gɔ fìla bɛ́ sé kà nìn báara' kɛ́ **tìle kélen** kɔ́nɔ.",
       "illustration_description": "Illustration pédagogique pour Durée et organisation du chantier",
       "image": "assets/images/maraichage/realiser_un_compost/page_07.jpg"
     },
     {
       "page_number": 8,
-      "title": "Táamasira 1nan : Kà nɔ́gɔ dìlanni dámìnɛ",
-      "text": "Áw kà áw ká tòn fɔ́lɔ dámìnɛ nɔ́gɔ mɔ̀lan **kùnu 1nan** kɔ́nɔ, kà nɔ́gɔfɛn ɲɛ́namaw dòn ɲɔ̀gɔn kàn tùgu-tùgu ni hákili yé.",
+      "title": "Sìra fɔ́lɔ : Kà nɔ́gɔ' dìlanni' dámina",
+      "text": "Áw kà áw ká nɔ́gɔtùn fɔ́lɔ' dámina nɔ́gɔ dìlannan' **yɔ́rɔ fɔ́lɔ'** kɔ́nɔ, kà súnkun fɛnw tàtaw sígi ɲɔ́gɔn kàn ɲɛ́ fɛ̀ ɲɛ́ fɛ̀.",
       "illustration_description": "Illustration pédagogique pour Étape 1 : Lancer la fabrication de compost",
       "image": "assets/images/maraichage/realiser_un_compost/page_08.jpg"
     },
     {
       "page_number": 9,
-      "title": "Kà fɛ́n jàlenw, fɛ́n kɛ́nɛw ni dàminɛlan fàlen-fàlen",
-      "text": "Áw kà **fɛ́n jàlenw** ni **fɛ́n kɛ́nɛw** bìla ɲɔ̀gɔn kàn kà tùgu ɲɔ̀gɔn ná, kà **dàminɛlan** dɔ́ fàra à kàn gɛ̀lɛn kélen-kélen bɛ́ɛ kɔ́fɛ̀ mín fálen dòn **fɛ́n-ɲɛnama mìsɛnmanw** lá : mìsi bó wàlímà mìsi ɲɛ́gɛn, wàlímà nɔ́gɔ kɔ̀rɔlen síyo kélen.",
+      "title": "Kà fɛ́n jàlenw, fɛ́n kɛ́nɛw àní dáminalan' sígi ɲɔ́gɔn kàn",
+      "text": "Áw kà **fɛ́n jàlenw** àní **fɛ́n kɛ́nɛw** sígi ɲɔ́gɔn kàn ɲɛ́ fɛ̀ ɲɛ́ fɛ̀. Tàta ó tàta kɔ́, áw kà **dáminalan mîn ná fɛ́n-ɲɛnama misɛnmanw ká cá** fáran à kàn : mìsi bò wàlima mìsi ɲɛ́gɛn, wàlima nɔ́gɔ kɔ̀rɔ bàga kélen.",
       "illustration_description": "Illustration pédagogique pour Alterner matériaux bruns, verts et démarreur",
       "image": "assets/images/maraichage/realiser_un_compost/page_09.jpg"
     },
     {
       "page_number": 10,
-      "title": "Gɛ̀lɛn fɔ́lɔ : fɛ́n jàlen",
-      "text": "Gɛ̀lɛn fɔ́lɔ mín dáyɛ̀lɛn yé **cm 30** yé, ò bɛ́ kɛ́ **fɛ́n jàlen** yé.\n\nÁw kà dàminɛlan **síyo kélen** jɛ́nsɛn à sánfɛla lá, áw bɛ́ mín sɔ̀rɔ.",
+      "title": "Tàta fɔ́lɔ : fɛ́n jàlen",
+      "text": "Tàta fɔ́lɔ' bɛ́ kɛ́ ni **fɛ́n jàlen'** yé, à kà kɛ́ **cm 30** yé.\n\nÁw kà dáminalan mîn bɛ́ áw bóló, ò **bàga kélen** nɔ̀gɔn à kàn.",
       "illustration_description": "Illustration pédagogique pour Première couche : matière brune",
       "image": "assets/images/maraichage/realiser_un_compost/page_10.jpg"
     },
     {
       "page_number": 11,
-      "title": "Gɛ̀lɛn fílanan : fɛ́n kɛ́nɛ",
-      "text": "Gɛ̀lɛn fílanan mín dáyɛ̀lɛn yé **cm 30** yé, ò bɛ́ kɛ́ **fɛ́n kɛ́nɛ** yé.\n\nÁw kà áw ká dàminɛlan **síyo kélen** jɛ́nsɛn à sánfɛla lá.",
+      "title": "Tàta fìlanan : fɛ́n kɛ́nɛ",
+      "text": "Tàta fìlanan' bɛ́ kɛ́ ni **fɛ́n kɛ́nɛ'** yé, à kà kɛ́ **cm 30** yé.\n\nÒ kɔ́, áw kà áw ká dáminalan' **bàga kélen** nɔ̀gɔn à kàn.",
       "illustration_description": "Illustration pédagogique pour Deuxième couche : matière verte",
       "image": "assets/images/maraichage/realiser_un_compost/page_11.jpg"
     },
     {
       "page_number": 12,
-      "title": "Kà tòn yɛ̀lɛ gɛ̀lɛn 5 fó 6 lá",
-      "text": "Áw kà ò báara kélen kɛ́ kà **cm 30 gɛ̀lɛn 5 fó 6** sɔ̀rɔ, kà à kùncɛ tùma bɛ́ɛ ni fɛ́n yé mín ká cá áw bólo.",
+      "title": "Kà nɔ́gɔtùn' lɔ́ kà sé tàta 5 fó 6 mà",
+      "text": "Áw kà nìn báara' kɛ́ tùgun wálasa kà **cm 30 tàta 5 fó 6** sɔ̀rɔ. Áw kà bán fɛ́n mîn ká cá áw bóló, k'ò kɛ́ tàta lábannan' yé.",
       "illustration_description": "Illustration pédagogique pour Monter le tas sur 5 à 6 couches",
       "image": "assets/images/maraichage/realiser_un_compost/page_12.jpg"
     },
     {
       "page_number": 13,
-      "title": "Táamasira 2nan : Kà nɔ́gɔ yɛ̀lɛma kùnu wɛ́rɛ kɔ́nɔ àní kà à ɲágami",
-      "text": "Ní tɔ̀lili fɔ́lɔ tɛ̀mɛna kà bán, kà tòn yɛ̀lɛma, ò dè bɛ́ fìɲɛ dòn nɔ́gɔ kɔ́nɔ àní kà à mɔ̀li kɛ́ kélen yé.",
+      "title": "Sìra fìlanan : Kà nɔ́gɔ' bɔ́ yɔ́rɔ' lá kà ládòn yɔ́rɔ wɛ́rɛ lá àní k'à ɲàgamin",
+      "text": "Tòlili fɔ́lɔ' kɔ́, kà nɔ́gɔtùn' ɲàgamin, ò dè bɛ́ fìɲɛ' ládòn nɔ́gɔ' kɔ́nɔ àní k'à yɛ̀lɛmali' kɛ́ kɛlencogo lá.",
       "illustration_description": "Illustration pédagogique pour Étape 2 : Transférer de compartiment et mélanger le compost",
       "image": "assets/images/maraichage/realiser_un_compost/page_13.jpg"
     },
     {
       "page_number": 14,
-      "title": "Kà tòn dɔ́gɔyali kɔ̀lɔsi",
-      "text": "**Dɔ́gɔkun 2 fó 3** kɔ́fɛ̀, nɔ́gɔfɛn ɲɛ́namaw bònɲa dɔ́gɔyara kà jɛ́ : ò yé tàamasiyɛn yé kó tɔ̀lili bɛ́ táa ɲɛ́.",
+      "title": "Kà nɔ́gɔ' dɔ́gɔyali' kɔ́lɔsi",
+      "text": "**Dɔ́gɔkun 2 fó 3** kɔ́, súnkun fɛnw tùn' dɔ́gɔyara kójugu : ò b'à jìra kò tòlili' bɛ́ táa ɲɛ́ kà ɲɛ̀.",
       "illustration_description": "Illustration pédagogique pour Observer la diminution de volume",
       "image": "assets/images/maraichage/realiser_un_compost/page_14.jpg"
     },
     {
       "page_number": 15,
-      "title": "Kà à yɛ̀lɛma kùnu 2nan kɔ́nɔ ni fìnfin yé",
-      "text": "Ni pɛ̀li yé, áw kà nɔ́gɔ yɛ̀lɛma kà táa **kùnu 2nan** kɔ́nɔ, kà **fìnfin bɔ̀rɛ tílancɛ** fàra à kàn.\n\nTòn kɛ́nɛma fɛ́nw ká kán kà dòn cɛ́mancɛ lá, cɛ́mancɛ fɛ́nw kà bɔ́ kɛ́nɛma.",
+      "title": "K'à ládòn yɔ́rɔ fìlanan' kɔ́nɔ ni kàla' yé",
+      "text": "Ni pɛ́li' yé, áw kà nɔ́gɔ' bɔ́ k'à ládòn **yɔ́rɔ fìlanan'** kɔ́nɔ, kà **kàla sàki' tìlancɛ (50 %)** fáran à kàn.\n\nNɔ́gɔtùn' kɛ́nɛmafɛnw ká kán kà kɛ́ cɛ́mancɛ' lá, à cɛ́mancɛfɛnw kà kɛ́ kɛ́nɛma.",
       "illustration_description": "Illustration pédagogique pour Transférer dans le 2e compartiment avec le charbon",
       "image": "assets/images/maraichage/realiser_un_compost/page_15.jpg"
     },
     {
       "page_number": 16,
-      "title": "Kà ɲàgamili kɛ́ kélen yé",
-      "text": "Áw kà nɔ́gɔfɛnw ni fìnfin bɛ́ɛ ɲágami kà ɲɛ̀ wálasa kà **tòn ɲàgamilen kélen** sɔ̀rɔ.",
+      "title": "Kà ɲàgaminni' kɛ́ kɛlencogo lá",
+      "text": "Áw kà fɛnw bɛ́ɛ àní kàla' ɲàgamin kòɲuman wálasa kà **nɔ́gɔtùn ɲàgaminen** sɔ̀rɔ.",
       "illustration_description": "Illustration pédagogique pour Homogénéiser le mélange",
       "image": "assets/images/maraichage/realiser_un_compost/page_16.jpg"
     },
     {
       "page_number": 17,
-      "title": "Kà kùnu 1nan dámìnɛ kókura",
-      "text": "Ní **kùnu 1nan** lákolo dòn dɔ́rɔn, áw kà nɔ́gɔ dìlanni kúra dámìnɛ kókura íko à fɔ́ra táamasira 1nan kɔ́nɔ.",
+      "title": "Kà yɔ́rɔ fɔ́lɔ' dámina tùgun",
+      "text": "Ní **yɔ́rɔ fɔ́lɔ'** lánkoyara tèn, áw kà nɔ́gɔ dìlanni kúra dámina tùgun ì n'à fɔ́ à jìrala sìra fɔ́lɔ' lá cogo mîn.",
       "illustration_description": "Illustration pédagogique pour Relancer le 1er compartiment",
       "image": "assets/images/maraichage/realiser_un_compost/page_17.jpg"
     },
     {
       "page_number": 18,
-      "title": "Táamasira 3nan : Kà nɔ́gɔ mɔ̀li kùncɛ",
-      "text": "Kà nɔ́gɔ tɛ̀mɛ **kùnu 3nan** kɔ́nɔ, ò dè bɛ́ à mɔ̀li kùncɛ àní kà nɔ́gɔ dìlanni tó kà táa ɲɛ́ kà tùgu ɲɔ̀gɔn ná.",
+      "title": "Sìra sàbanan : Kà nɔ́gɔ' lában",
+      "text": "Kà nɔ́gɔ' ládòn **yɔ́rɔ sàbanan'** kɔ́nɔ, ò dè bɛ́ nɔ́gɔ' mɔ̀li' dánbɔ, k'à sɔ̀rɔ nɔ́gɔ dìlanni' tɛ́ jɔ̀.",
       "illustration_description": "Illustration pédagogique pour Étape 3 : Finaliser le compost",
       "image": "assets/images/maraichage/realiser_un_compost/page_18.jpg"
     },
     {
       "page_number": 19,
-      "title": "Tòn dɔ́gɔyali wɛ́rɛ dɔ́gɔkun 2 fó 3 kɔ́fɛ̀",
-      "text": "**Dɔ́gɔkun 2 fó 3** kɔ́fɛ̀, **kùnu 2nan** nɔ́gɔ bònɲa dɔ́gɔyara kókura.",
+      "title": "Dɔ́gɔyali kúra dɔ́gɔkun 2 fó 3 kɔ́",
+      "text": "**Dɔ́gɔkun 2 fó 3** kɔ́, **yɔ́rɔ fìlanan'** nɔ́gɔ' dɔ́gɔyara tùgun.",
       "illustration_description": "Illustration pédagogique pour Nouvelle baisse de volume après 2 à 3 semaines",
       "image": "assets/images/maraichage/realiser_un_compost/page_19.jpg"
     },
     {
       "page_number": 20,
-      "title": "Kà à yɛ̀lɛma kùnu 3nan kɔ́nɔ",
-      "text": "Áw kà à yɛ̀lɛma kà táa **kùnu 3nan** kɔ́nɔ, kà **fìnfin bɔ̀rɛ tílancɛ fílanan** fàra à kàn.\n\nKɛ́nɛma fɛ́nw ká kán kà dòn cɛ́mancɛ lá, cɛ́mancɛ fɛ́nw kà bɔ́ kɛ́nɛma. Ɲàgamili ká kán kà kɛ́ **kélen yé kà ɲɛ̀** kùncɛli lá.",
+      "title": "K'à ládòn yɔ́rɔ sàbanan' kɔ́nɔ",
+      "text": "Áw k'à bɔ́ k'à ládòn **yɔ́rɔ sàbanan'** kɔ́nɔ, kà **kàla sàki' tìlancɛ tòlen'** fáran à kàn.\n\nKɛ́nɛmafɛnw ká kán kà kɛ́ cɛ́mancɛ' lá, à cɛ́mancɛfɛnw kà kɛ́ kɛ́nɛma. Ɲàgaminni' ká kán kà **kɛ́ kɛlencogo lá kójugu** à lában' ná.",
       "illustration_description": "Illustration pédagogique pour Transférer dans le 3e compartiment",
       "image": "assets/images/maraichage/realiser_un_compost/page_20.jpg"
     },
     {
       "page_number": 21,
-      "title": "Kà kùnu 1nan yɛ̀lɛma kùnu 2nan kɔ́nɔ",
-      "text": "Íko táamasira 2nan kɔ́nɔ, áw kà **kùnu 1nan** kɔ́nɔfɛn yɛ̀lɛma kà táa **kùnu 2nan** kɔ́nɔ, kà fìnfin bɔ̀rɛ tílancɛ fàra à kàn.",
+      "title": "Kà yɔ́rɔ fɔ́lɔ' fɛnw ládòn yɔ́rɔ fìlanan' kɔ́nɔ",
+      "text": "Ì n'à fɔ́ sìra fìlanan' ná, áw kà **yɔ́rɔ fɔ́lɔ'** kɔ́nɔnafɛnw bɔ́ k'ù ládòn **yɔ́rɔ fìlanan'** kɔ́nɔ, kà kàla sàki kélen tìlancɛ (50 %) fáran à kàn.",
       "illustration_description": "Illustration pédagogique pour Faire avancer le 1er compartiment vers le 2e",
       "image": "assets/images/maraichage/realiser_un_compost/page_21.jpg"
     },
     {
       "page_number": 22,
-      "title": "Kà kùnu 1nan fá kókura",
-      "text": "Ní **kùnu 1nan** lákolo dòn, áw kà nɔ́gɔfɛnw bìla ɲɔ̀gɔn kàn kókura (fɛ́n jàlenw, fɛ́n kɛ́nɛw ni dàminɛlan).",
+      "title": "Kà yɔ́rɔ fɔ́lɔ' fá tùgun",
+      "text": "Ní **yɔ́rɔ fɔ́lɔ'** lánkoyara, áw kà fɛnw sígi ɲɔ́gɔn kàn tùgun (fɛ́n jàlenw, fɛ́n kɛ́nɛw àní dáminalan).",
       "illustration_description": "Illustration pédagogique pour Recharger le 1er compartiment",
       "image": "assets/images/maraichage/realiser_un_compost/page_22.jpg"
     },
     {
       "page_number": 23,
-      "title": "Kà fàlen-fàlen tó kà táa ɲɛ́ kùnu 3 cɛ́ lá",
-      "text": "**Dɔ́gɔkun 2 fó 3** kɔ́fɛ̀, áw kà **kùnu 2nan** yɛ̀lɛma **kùnu 3nan** kɔ́nɔ, kà sɔ̀rɔ kà **1nan** yɛ̀lɛma **2nan** kɔ́nɔ.\n\nNí kùnu 1nan lákolo dòn, áw kà nɔ́gɔfɛnw bìla ɲɔ̀gɔn kàn kókura, kà táa à ɲɛ́ tèn.",
+      "title": "Kà yɔ́rɔ 3 fàlen-fàlenni' tò à mǎ",
+      "text": "**Dɔ́gɔkun 2 fó 3** kɔ́, áw kà **yɔ́rɔ fìlanan'** kɔ́nɔnafɛnw bɔ́ k'ù ládòn **yɔ́rɔ sàbanan'** kɔ́nɔ, ò kɔ́ kà **yɔ́rɔ fɔ́lɔ'** táw ládòn **yɔ́rɔ fìlanan'** kɔ́nɔ.\n\nNí yɔ́rɔ fɔ́lɔ' lánkoyara, áw kà fɛnw sígi ɲɔ́gɔn kàn tùgun, k'à tò tèn.",
       "illustration_description": "Illustration pédagogique pour Maintenir la rotation entre les 3 compartiments",
       "image": "assets/images/maraichage/realiser_un_compost/page_23.jpg"
     },
     {
       "page_number": 24,
-      "title": "Táamasira 4nan : Kà tó kà nɔ́gɔ mɔ̀lan bálo",
-      "text": "Áw kà sàmiɲa tùma bɛ́ɛ lájɛ kà nɔ́gɔ mɔ̀len cáman dílan wálasa à kà bɔ́ áw ká ntùgunw màko lá.",
+      "title": "Sìra náanin: Kà tò kà fɛnw ládòn nɔ́gɔ dìlannan' kɔ́nɔ",
+      "text": "Áw kà **sàmiɲa tùma'** bɛ́ɛ kɛ́ wálasa kà nɔ́gɔ ɲùman cáman lábɛ̀n áw ká ntùgunw yé.",
       "illustration_description": "Illustration pédagogique pour Étape 4 : Continuer à alimenter la compostière",
       "image": "assets/images/maraichage/realiser_un_compost/page_24.jpg"
     },
     {
       "page_number": 25,
-      "title": "Báara làɲini : nɔ́gɔ m³ 5",
-      "text": "Sísàn áw yé **sàmiɲa tùma nɔ́gɔ** dìlanni fɛ́ɛrɛ dɔ́n, áw kà nìn báara nìnnú kɛ́ kà tùgu ɲɔ̀gɔn ná sàmiɲa tùma bɛ́ɛ kɔ́nɔ fó kà **nɔ́gɔ m³ 5** sɔ̀rɔ.",
+      "title": "Láɲini : kà nɔ́gɔ m³ 5 sɔ̀rɔ",
+      "text": "Sísɛn áw bɛ́ **sàmiɲa tùma nɔ́gɔ'** dìlancogo' dɔ́n, áw kà nìn báaraw kɛ́ sàmiɲa' bɛ́ɛ kɔ́nɔ fó kà **nɔ́gɔ m³ 5** sɔ̀rɔ.",
       "illustration_description": "Illustration pédagogique pour Objectif de production : 5 m³ de compost",
       "image": "assets/images/maraichage/realiser_un_compost/page_25.jpg"
     },
     {
       "page_number": 26,
-      "title": "Táamasira 5nan : Kà nɔ́gɔ jí lábɛ̀n",
-      "text": "Kà fàra nɔ́gɔ gbɛ̀lɛn kàn, áw bɛ́ sé kà nɔ́gɔ jí ɲɛ́nama lábɛ̀n mín bɛ́ sɔ́n sɛ̀nɛfɛnw jù kɔ́rɔ nɔ̀gɔya lá.",
+      "title": "Sìra dúurunan : Kà nɔ́gɔji' lábɛ̀n",
+      "text": "Kà fáran nɔ́gɔ jàlen' kàn, áw bɛ́ sé kà nɔ́gɔji bálolen lábɛ̀n mîn kɛ́li sɛ̀nɛfɛnw jùkɔrɔ ká nɔ̀gɔn kójugu.",
       "illustration_description": "Illustration pédagogique pour Étape 5 : Préparer du jus de compost",
       "image": "assets/images/maraichage/realiser_un_compost/page_26.jpg"
     },
     {
       "page_number": 27,
-      "title": "Nɔ́gɔ jí hàkɛ",
-      "text": "Áw kà **nɔ́gɔ síyo 2** dòn bàriki kɔ́nɔ, kà sánji, **fɔ̀razi** wàlímà kɔ̀lɔn **jí síyo 20** fàra à kàn.\n\n⚠️ **Kɔ́lɔsili yɔ́rɔ** : Áw kà fànga tiyo jí bìla kɛ̀rɛ fɛ̀ bàri fúra bɛ́ sé kà kɛ́ à lá mín bɛ́ fɛ́n-ɲɛnama mìsɛnmanw fàga.",
+      "title": "Nɔ́gɔji' sùmacogo",
+      "text": "Áw kà **nɔ́gɔ bàga 2** kɛ́ bàrima' kɔ́nɔ, kà sánji, **fòrasi** jí wàlima kɔ̀lɔn jí **bàga 20** fáran à kàn.\n\n⚠️ **Kà jànto mîn ná** : Áw kánà pònpi jí kɛ́ báara' lá bàri fúra bɛ́ sé kà sɔ̀rɔ à kɔ́nɔ mîn bɛ́ fɛ́n-ɲɛnama misɛnmanw fàga.",
       "illustration_description": "Illustration pédagogique pour Dosage du jus de compost",
       "image": "assets/images/maraichage/realiser_un_compost/page_27.jpg"
     },
     {
       "page_number": 28,
-      "title": "Kà ɲàgamili màra àní kà à múnumunu",
-      "text": "Áw kà ɲàgamili múnumunu **sìɲɛ 3** (mìsali lá **sìɲɛ 1 tìle kɔ́nɔ tìle 3 kɔ́nɔ**).\n\n**Tìle 3** kɔ́fɛ̀, áw ká **nɔ́gɔ jí** bɛ́ lábɛ̀nna báara yé.",
+      "title": "Kà ɲàgaminni' tò jí' kɔ́nɔ àní k'à yɛ̀lɛma",
+      "text": "Áw kà ɲàgaminni' yɛ̀lɛma **sìɲɛ 3** (ì n'à fɔ́ **sìɲɛ 1 tìle ó tìle, tìle 3 kɔ́nɔ**).\n\n**Tìle 3** kɔ́, áw ká **nɔ́gɔji'** bɛ́ sé kà kɛ́ báara' lá.",
       "illustration_description": "Illustration pédagogique pour Macération et brassage du mélange",
       "image": "assets/images/maraichage/realiser_un_compost/page_28.jpg"
     },
     {
       "page_number": 29,
-      "title": "Táamasira 6nan : Kà báara kɛ́ ni nɔ́gɔ yé",
-      "text": "Áw kà à dɔ́n sɛ̀nɛ wáati jùmɛnnu lá áw ká kán kà áw ká nɔ́gɔ mɔ̀len ni áw ká nɔ́gɔ jí dòn dùgukolo lá.",
+      "title": "Sìra wɔ́ɔrɔnan : Kà nɔ́gɔ' kɛ́ báara' lá",
+      "text": "Áw kà sɛ̀nɛfɛnw mɔ̀li wáti nàfamaw dɔ́n, áw bɛ́ nɔ́gɔ jàlen' àní áw ká nɔ́gɔji' kɛ́ wáti mînw ná.",
       "illustration_description": "Illustration pédagogique pour Étape 6 : Utiliser le compost",
       "image": "assets/images/maraichage/realiser_un_compost/page_29.jpg"
     },
     {
       "page_number": 30,
-      "title": "Nɔ́gɔ dònni kà kɛ́ɲɛ ni sɛ̀nɛ tùma kélen-kélen bɛ́ɛ yé",
-      "text": "**Nɔ́gɔ** ni **nɔ́gɔ jí** bɛ́ sé kà kɛ́ sɛ̀nɛ wáati cáman ná wálasa kà dùgukolo bálo àní kà sùmaw dɛ̀mɛ kà bòn.",
+      "title": "Nɔ́gɔ kɛ́li sɛ̀nɛfɛnw mɔ̀li wátiw bɛ́ɛ lá",
+      "text": "**Nɔ́gɔ'** àní **nɔ́gɔji'** bɛ́ sé kà kɛ́ báara' lá sɛ̀nɛfɛnw mɔ̀li wáti wɛ́rɛw lá wálasa kà dùgukolo' bálo àní kà sɛ̀nɛfɛnw báloli' dɛ̀mɛ.",
       "illustration_description": "Illustration pédagogique pour Des apports adaptés à chaque phase de culture",
       "image": "assets/images/maraichage/realiser_un_compost/page_30.jpg"
     },
     {
       "page_number": 31,
-      "title": "Kà nɔ́gɔ dòn ntùgunw lá sɛ̀nɛ ɲɛ́",
-      "text": "Áw kà **nɔ́gɔ** jɛ́nsɛn ntùgunw kàn kà **sɛ̀nɛ yɔ́rɔw** lábɛ̀n fɔ́lɔ, kà sɔ̀rɔ kà sɛ̀nɛ kɛ́.",
+      "title": "Kà ntùgunw nɔ́gɔya sɛ̀nɛ' ɲɛ́",
+      "text": "Áw kà **nɔ́gɔ'** kɛ́ ntùgunw kàn ì n'à fɔ́ nɔ́gɔyalan wálasa kà **sɛ̀nɛkɛyɔrɔw** lábɛ̀n.",
       "illustration_description": "Illustration pédagogique pour Amender les planches avant culture",
       "image": "assets/images/maraichage/realiser_un_compost/page_31.jpg"
     },
     {
       "page_number": 32,
-      "title": "Kà nɔ́gɔ jí sɔ́n fɛ́ɛrɛn bɔ́ tùma lá",
-      "text": "Áw kà **nɔ́gɔ jí** fúnfun dùgukolo kàn ní **fɛ́ɛrɛn bɔ́li** dàminɛna.",
+      "title": "Kà nɔ́gɔji' kɛ́ fìyɛn bɔ́ wáti' lá",
+      "text": "Áw kà **nɔ́gɔji'** fùnfùn dùgukolo' kàn ní **fìyɛn bɔ́li'** dáminana.",
       "illustration_description": "Illustration pédagogique pour Appliquer le jus de compost à la floraison",
       "image": "assets/images/maraichage/realiser_un_compost/page_32.jpg"
     },
     {
       "page_number": 33,
-      "title": "Kà nɔ́gɔ jí sɔ́n dén bɔ́ tùma lá",
-      "text": "Áw kà **nɔ́gɔ jí** fúnfun dùgukolo kàn ní **jíridɛnw ni nákɔfɛnw** dàminɛna kà bɔ́.",
+      "title": "Kà nɔ́gɔji' kɛ́ dèn bɔ́ wáti' lá",
+      "text": "Áw kà **nɔ́gɔji'** fùnfùn dùgukolo' kàn ní **dènw àní nákɔfɛnw** dáminana kà bɔ́.",
       "illustration_description": "Illustration pédagogique pour Appliquer le jus de compost à la fructification",
       "image": "assets/images/maraichage/realiser_un_compost/page_33.jpg"
     },
     {
       "page_number": 34,
-      "title": "Nɔ́gɔfɛn mínnu mán kán kà dòn à lá hábada",
-      "text": "⚠️ **Áw kà áw jàntó** : Nɔ́gɔ mɔ̀lan tɛ́ nɔ́gɔbɔyɔrɔ yé ; nɔ́gɔ bɛ́ɛ tɛ́ tɔ̀li, dɔ́w bɛ́ sé kà nɔ́gɔ ni dùgukolo bálolen tìɲɛ.\n\n**Píliw, pàlasitiki bútɛ̀liw, sàsew** : fɛ́n ó fɛ́n tɛ́ fɛ́n ɲɛ́nama yé, ò mán kán kà dòn áw ká nɔ́gɔ mɔ̀lan kɔ́nɔ.",
+      "title": "Ɲàman mînw tɛ́ kɛ́ à lá hábada",
+      "text": "⚠️ **Kà jànto** : Nɔ́gɔ' tɛ́ ɲàmandun yé ; ɲàmanw bɛ́ɛ tɛ́ tòli, ù yɛ̀rɛ̂ bɛ́ sé kà kɛ́ jùguya yé nɔ́gɔ' àní dùgukolo kɔ́nɔ fɛ́n-ɲɛnamaw mà.\n\n**Píliw, pùlasitiki bítikiw, pùlasitiki lédaw** : fɛ́n ó fɛ́n tɛ́ súnkun fɛn yé, ò nɔ̀ tɛ́ áw ká nɔ́gɔ dìlannan' kɔ́nɔ.",
       "illustration_description": "Illustration pédagogique pour Les déchets à exclure absolument",
       "image": "assets/images/maraichage/realiser_un_compost/page_34.jpg"
     },
     {
       "page_number": 35,
-      "title": "Áw bɛ́ lábɛ̀nna kà áw ká sàmiɲa tùma nɔ́gɔ dílan",
-      "text": "**Áw ní cé !** Sísàn áw yé fɛ́ɛrɛ dɔ́n kà áw ká **sàmiɲa tùma nɔ́gɔ** dílan àní kà báara kɛ́ ni à yé áw ká **súnkunma sɛ̀nɛ fànkama** kɔ́nɔ **dùgukolo bálolen** kàn.",
+      "title": "Áw lábɛnnen dòn kà áw ká sàmiɲa tùma nɔ́gɔ' dìlan",
+      "text": "**Í ní cɛ́ !** Sísɛn áw bɛ́ **sàmiɲa tùma nɔ́gɔ'** dìlancogo' dɔ́n, àní k'à kɛ́ báara' lá áw ká **súnkunma sɛ̀nɛ fànkama** lá **dùgukolo bálolen** kàn.",
       "illustration_description": "Illustration pédagogique pour Prêt à produire votre compost d’hivernage",
       "image": "assets/images/maraichage/realiser_un_compost/page_35.jpg"
     }
