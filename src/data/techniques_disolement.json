@@ -167,12 +167,18 @@
       "title": "Les erreurs fréquentes à éviter absolument",
       "text": "Attention aux pièges courants sur le terrain :\n❌ Utiliser un filet avec des mailles trop larges où passent les petits insectes.\n❌ Laisser un trou ou un espace non enterré au bas de la moustiquaire.\n❌ Oublier de supprimer les fleurs déjà ouvertes avant de poser le sachet (elles ont peut-être déjà été visitées par une abeille !).",
       "illustration_description": "Trois pictogrammes d'erreurs barrés d'un rond rouge :\n1. Trous larges dans le filet traversés par des guêpes.\n2. Bas de bâche flottant au vent avec une ouverture au sol.\n3. Sac posé sur une fleur déjà largement épanouie.",
-      "image": "assets/images/techniques_disolement/page_14.jpg"
+      "image": "assets/images/techniques_disolement/page_14.jpg",
+      "editorial": {
+        "flags": [
+          "image_review"
+        ],
+        "comment": "la deuxieme image- il faut remplacher la tente par un tunnel d`isolalion de filet moustiqaire avec des bords mal enterre.\n\ntroisieme image- replacer le sachets en jute par un sachet en moustiqaire"
+      }
     },
     {
       "page_number": 15,
       "title": "Choisir la technique adaptée à sa situation",
-      "text": "<p>Comment choisir votre solution ?</p><ul><li><p><strong>Grand champ dégagé</strong> : misez sur la distance (isolement dans l'espace) ✅.</p></li><li><p><strong>Petite parcelle villageoise</strong> : combinez le décalage des dates de semis et les haies végétales ✅.</p></li><li><p><strong>Maraîchage intensif serré</strong> : utilisez les sachets pour des fleurs individuelles et des bouquets ou les mini-tunnels voilés ✅.</p></li></ul><p>À chaque jardin sa solution pratique !</p>",
+      "text": "<p>Comment choisir votre solution ?</p><ul><li><p><strong>Grand champ dégagé</strong> : misez sur la distance (isolement dans l'espace) ✅.</p></li><li><p><strong>Petite parcelle villageoise</strong> : combinez le décalage des dates de semis et les haies végétales ✅.</p></li><li><p><strong>Maraîchage intensif serré</strong> : utilisez les sachets pour des fleurs individuelles et des bouquets pour vos meilleurs plantes ou les mini-tunnels d'isolement ✅.</p></li></ul><p>À chaque jardin sa solution pratique !</p>",
       "illustration_description": "Schéma décisionnel clair montrant les trois types de maraîchers choisissant chacun leur méthode avec le sourire selon la taille de leur terrain.",
       "image": "assets/images/techniques_disolement/page_15.jpg"
     },
