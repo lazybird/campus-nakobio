@@ -56,7 +56,7 @@ if (totalSteps > 1) {
 const audioManifest = getCourseAudioManifest(courseId, currentLang);
 ---
 
-<Layout title={course.title} description={course.summary || "Module de formation pratique sur les constructions et infrastructures écologiques."} lang={currentLang} dir={isRtl ? 'rtl' : 'ltr'}>
+<Layout title={course.title} description={course.summary || "Document pratique sur les constructions et infrastructures écologiques."} lang={currentLang} dir={isRtl ? 'rtl' : 'ltr'}>
   <!-- En-tête fixe avec bouton retour et déclencheur d'impression PDF -->
   <nav class="lesson-topbar no-print" aria-label="Outils du cours">
     <div class="container lesson-topbar-inner">
@@ -246,7 +246,7 @@ const audioManifest = getCourseAudioManifest(courseId, currentLang);
         <details class="lesson-quick-toc no-print">
           <summary class="toc-summary-toggle">
             <span class="toc-summary-label">
-              📋 Sommaire des chapitres ({pagesList.length} parties)
+              📋 Sommaire ({pagesList.length} étapes)
             </span>
             <span class="toc-toggle-hint">Afficher / Masquer</span>
           </summary>
@@ -273,7 +273,7 @@ const audioManifest = getCourseAudioManifest(courseId, currentLang);
 
       {/* Hub Vidéos dans un accordéon placé sous le sommaire */}
       {allVideos.length > 0 && (
-        <details class="video-accordion-hub no-print" aria-label="Supports Vidéos de la formation">
+        <details class="video-accordion-hub no-print" aria-label="Vidéos">
           <summary class="video-accordion-summary">
             <div class="video-summary-left">
               <span class="video-hub-badge-icon" aria-hidden="true">🎥</span>
@@ -287,7 +287,7 @@ const audioManifest = getCourseAudioManifest(courseId, currentLang);
 
           <div class="video-hub-content">
             <p class="video-hub-intro-text">
-              Retrouvez l'ensemble des tutoriels, gestes techniques au champ et podcasts associés à ce module :
+              Retrouvez les vidéos, gestes techniques au champ et podcasts associés :
             </p>
             <div class={`video-hub-grid video-count-${Math.min(allVideos.length, 6)}`}>
               {allVideos.map((vid: any) => (
@@ -397,7 +397,7 @@ const audioManifest = getCourseAudioManifest(courseId, currentLang);
                 <div class="sketch-board-frame">
                   <div class="sketch-frame-top">
                     <span class="sketch-type-badge">
-                      🎨 Croquis Pédagogique en Préparation
+                      🎨 Illustration en préparation
                     </span>
                     <span class="sketch-format-tag">Format 16:9 • Planche Terrain</span>
                   </div>
@@ -441,7 +441,7 @@ const audioManifest = getCourseAudioManifest(courseId, currentLang);
       <h3 class="completion-title">Formation complétée avec succès !</h3>
       <p class="completion-desc">
         Vous avez parcouru l'ensemble des {course.total_pages || pagesList.length} parties de « {course.title} ». 
-        Vous pouvez télécharger ce support au format PDF pour vos interventions au champ ou explorer un autre module.
+        Vous pouvez télécharger ce document au format PDF pour le terrain ou consulter un autre sujet.
       </p>
       <div class="completion-actions">
         <a href="/constructions" class="btn btn-primary">Retour au catalogue</a>

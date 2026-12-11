@@ -8,8 +8,8 @@
   "pages": [
     {
       "page_number": 1,
-      "title": "Présentation du module : l’eau et les plantes",
-      "text": "Ce module vous aide à comprendre comment l’**eau** entre, circule et ressort de la plante.\n\nIl vous apprend aussi à optimiser l’**arrosage** de vos cultures, à repérer si une plante a trop ou pas assez d’eau, et à garder l’humidité dans le sol grâce à des techniques simples.",
+      "title": "L’eau et les plantes",
+      "text": "Comprenez comment l’**eau** entre, circule et ressort de la plante.\n\nIl vous apprend aussi à optimiser l’**arrosage** de vos cultures, à repérer si une plante a trop ou pas assez d’eau, et à garder l’humidité dans le sol grâce à des techniques simples.",
       "illustration_description": "Illustration pédagogique pour Présentation du module : l’eau et les plantes",
       "image": "assets/images/maraichage/leau_et_les_plantes/page_01.jpg"
     },
@@ -128,7 +128,7 @@
     {
       "page_number": 18,
       "title": "Comment utiliser le charbon de bois broyé ?",
-      "text": "Utilisez du **charbon de bois bien refroidi**, puis broyé finement, en poudre ou en petits morceaux de **1 à 10 mm**.\n\n- **Si vous fabriquez votre compost** : vous pouvez ajouter un peu de charbon à chaque couche, en l’alternant avec les matières brunes (feuilles, paille…) et vertes (déchets de cuisine, tontes…), ou l’incorporer lors des transferts de compartiments (voir le module M3.3.2). Humidifiez si besoin (le charbon est très absorbant) et laissez mûrir.\n- **Si vous avez déjà du compost prêt à l’emploi** : ajoutez-y du charbon broyé à raison de **10 à 20 % du volume total**. Par exemple, pour 1 brouette de compost (80 L), ajoutez **8 à 16 L** de charbon, soit environ **1 à 2 seaux**. Mélangez bien pour une bonne répartition.",
+      "text": "Utilisez du **charbon de bois bien refroidi**, puis broyé finement, en poudre ou en petits morceaux de **1 à 10 mm**.\n\n- **Si vous fabriquez votre compost** : vous pouvez ajouter un peu de charbon à chaque couche, en l’alternant avec les matières brunes (feuilles, paille…) et vertes (déchets de cuisine, tontes…), ou l’incorporer lors des transferts de compartiments. Humidifiez si besoin (le charbon est très absorbant) et laissez mûrir.\n- **Si vous avez déjà du compost prêt à l’emploi** : ajoutez-y du charbon broyé à raison de **10 à 20 % du volume total**. Par exemple, pour 1 brouette de compost (80 L), ajoutez **8 à 16 L** de charbon, soit environ **1 à 2 seaux**. Mélangez bien pour une bonne répartition.",
       "illustration_description": "Illustration pédagogique pour Comment utiliser le charbon de bois broyé ?",
       "image": "assets/images/maraichage/leau_et_les_plantes/page_18.jpg"
     },

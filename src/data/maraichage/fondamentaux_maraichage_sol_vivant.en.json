@@ -8,7 +8,7 @@
   "pages": [
     {
       "page_number": 1,
-      "title": "Module overview",
+      "title": "Overview",
       "text": "Here we present the foundations of the **“bio-intensive market gardening on living soil”** method: a simple, effective approach that respects the soil, human health and the environment.",
       "illustration_description": "Illustration pédagogique pour Présentation du module",
       "image": "assets/images/maraichage/fondamentaux_maraichage_sol_vivant/page_01.jpg"
@@ -16,7 +16,7 @@
     {
       "page_number": 2,
       "title": "The fundamentals of bio-intensive market gardening on living soil",
-      "text": "This module invites you to discover and understand the core principles of **bio-intensive market gardening on living soil**, a sustainable approach to producing better while regenerating your land.",
+      "text": "Discover the core principles of **bio-intensive market gardening on living soil**, a sustainable approach to producing better while regenerating your land.",
       "illustration_description": "Illustration pédagogique pour Les fondamentaux du maraîchage bio-intensif en sol vivant",
       "image": "assets/images/maraichage/fondamentaux_maraichage_sol_vivant/page_02.jpg"
     },
