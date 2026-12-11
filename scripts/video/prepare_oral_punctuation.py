@@ -20,6 +20,7 @@ Usage:
 
 import argparse
 import difflib
+import glob
 import json
 import os
 import re
@@ -107,6 +108,32 @@ def convert_short_numbered_lists(lines: list[str]) -> list[str]:
     return result
 
 
+def fix_ordinal_list_endings(lines: list[str]) -> list[str]:
+    """Remplace le dernier ordinal ('Troisièmement,' ou 'Quatrièmement,') par 'Enfin,' dans une liste déjà convertie."""
+    ordinal_seq = ["Premièrement", "Deuxièmement", "Troisièmement", "Quatrièmement"]
+    result = list(lines)
+    i = 0
+    while i < len(result):
+        if result[i].startswith("Premièrement, "):
+            j = i + 1
+            expected_idx = 1
+            while j < len(result) and expected_idx < len(ordinal_seq):
+                if result[j].startswith(f"{ordinal_seq[expected_idx]}, "):
+                    expected_idx += 1
+                    j += 1
+                else:
+                    break
+            block_len = j - i
+            if block_len >= 3:
+                last_idx = j - 1
+                last_ord = ordinal_seq[block_len - 1]
+                result[last_idx] = result[last_idx].replace(f"{last_ord}, ", "Enfin, ", 1)
+            i = j
+            continue
+        i += 1
+    return result
+
+
 def deterministic_oral_cleanup(text: str) -> str:
     """Nettoyage déterministe : HTML -> texte propre, pauses de listes, emojis, majuscules, lexique oral."""
     s = text
@@ -118,8 +145,10 @@ def deterministic_oral_cleanup(text: str) -> str:
     s = re.sub(r"<[^>]+>", "", s)
     s = unescape(s)
 
-    # 2. Supprimer les emojis (qui créent des artefacts ou silences imprévisibles en TTS)
+    # 2. Convertir les keycap emojis (1⃣, 2⃣...) en numérotation standard puis supprimer les emojis
+    s = re.sub(r"(\d)\uFE0F?\u20E3", r"\1.", s)
     s = EMOJI_RE.sub("", s)
+    s = s.replace("\u20E3", "")
 
     # 3. Corriger les mots tout en MAJUSCULES (>= 4 lettres, hors sigles connus)
     KNOWN_ACRONYMS = {"NPK", "FAO", "ONG", "ADN", "GPS", "PDF"}
@@ -141,12 +170,15 @@ def deterministic_oral_cleanup(text: str) -> str:
         if not line:
             continue
         line = re.sub(r"\s+([.,;!?])", r"\1", line)
+        # Remplacer les points d'exclamation par des points simples (évite l'excès d'enthousiasme en TTS)
+        line = re.sub(r"!+", ".", line)
         if not re.search(r"[.!?:;…»\"]$", line):
             line += "."
         cleaned_lines.append(line)
 
-    # 6. Convertir les listes numérotées courtes (< 5 éléments) en "Premièrement, Deuxièmement..."
+    # 6. Convertir les listes numérotées courtes (< 5 éléments) en "Premièrement, Deuxièmement..., Enfin,"
     cleaned_lines = convert_short_numbered_lists(cleaned_lines)
+    cleaned_lines = fix_ordinal_list_endings(cleaned_lines)
 
     return "\n".join(cleaned_lines)
 
@@ -245,12 +277,26 @@ def process_lesson(path: Path, use_llm: bool, apply: bool) -> None:
 def main():
     load_dotenv()
     parser = argparse.ArgumentParser(description="Préparation de la ponctuation orale Nakôbio")
-    parser.add_argument("lesson", help="Chemin vers le JSON du cours")
+    parser.add_argument("lesson", nargs="?", help="Chemin vers le JSON du cours")
+    parser.add_argument("--all", action="store_true", help="Traiter tous les cours FR de src/data/")
     parser.add_argument("--llm", action="store_true", help="Activer la passe chirurgicale LLM (OpenRouter)")
     parser.add_argument("--apply", action="store_true", help="Enregistrer les modifications dans le JSON")
     args = parser.parse_args()
 
-    process_lesson(Path(args.lesson), use_llm=args.llm, apply=args.apply)
+    if args.all:
+        paths = [
+            Path(p)
+            for p in sorted(glob.glob(str(REPO_ROOT / "src/data/*.json")))
+            if len(Path(p).suffixes) == 1
+            and Path(p).name not in ("catalog.json", "course_videos.json")
+        ]
+        for path in paths:
+            process_lesson(path, use_llm=args.llm, apply=args.apply)
+    elif args.lesson:
+        process_lesson(Path(args.lesson), use_llm=args.llm, apply=args.apply)
+    else:
+        parser.print_help()
+        sys.exit(1)
 
 
 if __name__ == "__main__":

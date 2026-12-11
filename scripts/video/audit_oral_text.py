@@ -116,7 +116,7 @@ def main():
         paths = [
             Path(p)
             for p in sorted(glob.glob("src/data/*.json"))
-            if not any(p.endswith(ext) for ext in (".en.json", ".bm.json", ".bm-nko.json"))
+            if len(Path(p).suffixes) == 1
             and Path(p).name not in ("catalog.json", "course_videos.json")
         ]
     elif args.files:
