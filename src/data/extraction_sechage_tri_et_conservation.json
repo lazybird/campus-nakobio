@@ -43,7 +43,13 @@
       "title": "Les 3 étapes de la fermentation",
       "text": "Voici comment faire facilement :\nPremièrement, coupez le fruit en deux, et pressez les graines avec leur jus dans un bocal en verre.\nDeuxièmement, n'ajoutez pas trop d'eau, juste une cuillère, si le jus est trop épais.\nEnfin, couvrez le bocal avec un morceau de tissu fin, et attachez-le pour empêcher les moucherons d'entrer.\nLaissez reposer à l'ombre, dans un endroit chaud, entre 25° et 30°C.",
       "illustration_description": "Schéma séquentiel en trois étapes :\n- Étape 1 : Pressage des demi-tomates au-dessus d'un bocal en verre.\n- Étape 2 : Le bocal contient le jus et les graines.\n- Étape 3 : Tissu fin noué sur le bocal avec un élastique, placé sur une étagère à l'ombre.",
-      "image": "assets/images/extraction_sechage_tri_et_conservation/page_04.jpg"
+      "image": "assets/images/extraction_sechage_tri_et_conservation/page_04.jpg",
+      "editorial": {
+        "flags": [
+          "image_review"
+        ],
+        "comment": "pour l' image - il faut retrirer la main qui tien le bocale"
+      }
     },
     {
       "page_number": 5,
