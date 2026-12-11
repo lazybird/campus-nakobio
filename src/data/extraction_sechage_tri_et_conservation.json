@@ -95,7 +95,11 @@
       "title": "Règle d'or du séchage : JAMAIS en plein soleil !",
       "text": "Attention. C'est ici que se joue la vie de votre graine :\nNe faites jamais sécher vos graines en plein soleil direct.\nLe soleil brûlant cuit l'embryon vivant, caché à l'intérieur de la graine, et détruit son pouvoir de germination.\nFaites toujours sécher vos semences **à l'ombre**, dans un endroit très aéré et ventilé.",
       "illustration_description": "Panneau comparatif choc :\n- À gauche (gros soleil brûlant avec croix rouge ❌) : graines noircies ou cuites sur une tôle au soleil.\n- À droite (coche verte ✅) : graines étalées sous un abri ombragé et bien balayé par une brise légère.",
-      "image": "assets/images/extraction_sechage_tri_et_conservation/page_08.jpg"
+      "image": "assets/images/extraction_sechage_tri_et_conservation/page_08.jpg",
+      "editorial": {
+        "flags": [],
+        "comment": "remplacer le graine par des graines de courges\nles semences sur l' image ne resemble pas a des graines de legumes - celle de gauche on dirait de patates"
+      }
     },
     {
       "page_number": 9,
