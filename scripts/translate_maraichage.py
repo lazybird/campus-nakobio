@@ -79,7 +79,7 @@ Avant de traduire chaque phrase, reformule-la mentalement selon la logique concr
    - planche de culture : `ntùgun` | passe-pied : `sèntɛmɛsira` | sol vivant : `dùgukolo bálolen` | humidité : `súmaya`
    - compost : `nɔ́gɔ` | compost mûr : `nɔ́gɔ mɔ̀len` | compostière : `nɔ́gɔ mɔ̀lan` ou `nɔ́gɔ dìlannan` | paillage : `bín-datugu`
    - pépinière : `fálɛn-yɔrɔ` | bactéries / micro-organismes : `fɛ́n-ɲɛnama misɛnmanw`
-   - semer (graines) : `kà kìsɛw dán` | jeunes plants : `sùma fínitiniw` | repiquer / transplanter : `kà túru` | rotation des cultures : `sɛ̀nɛfɛnw fàlen-fàlen`
+   - plante : `sùma` (pl. `sùmaw` — ne pas utiliser `túru` qui signifie repiquer/piquet) | semer / semis direct : `kà kìsɛw dán` | jeunes plants : `sùma fínitiniw` | repiquer / transplanter : `kà túru` | rotation des cultures : `sɛ̀nɛfɛnw fàlen-fàlen`
    - aspersion : `fùnfùnni sɔ̀nni` | goutte-à-goutte : `tònintòninni` | inondation : `sɔ̀nni ni wòyoli` | arrosoir : `nákɔsɔnnan`
    - matériel irrigation : `tiyo` (tuyau), `vani` (vanne), `rakɔri` (raccord), `asipɛrisɛri` (asperseur)
    - érosion et lessivage : `kòli ni cɛ̀li` | environnement : `sìgida` | planification : `bólodali`
