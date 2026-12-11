@@ -130,7 +130,13 @@
       "title": "Le tri des graines : la méthode du vent",
       "text": "<p>Pour les semences battues (haricots, maïs, gombo, oignons) :</p><p>Il reste souvent beaucoup de poussière, et de morceaux de gousses sèches.</p><p>Choisissez un jour avec une petite brise régulière.</p><p>Faites couler lentement vos graines, d'un récipient vers un autre, posée sur une natte propre, au sol.</p><p>Le vent emporte les pailles légères, et les graines lourdes tombent droit dans le panier.</p>",
       "illustration_description": "Le geste traditionnel du vannage :\nUne maraîchère debout verse une pluie de graines depuis une calebasse haute. La brise dévie les débris légers sur le côté, tandis que les belles graines denses retombent en ligne droite dans la bassine au sol.",
-      "image": "assets/images/extraction_sechage_tri_et_conservation/page_11.jpg"
+      "image": "assets/images/extraction_sechage_tri_et_conservation/page_11.jpg",
+      "editorial": {
+        "flags": [
+          "image_review"
+        ],
+        "comment": "changer le arrier plan en ferme nakobio: planches permanantes paille, dessign de microferme.\ndevant - rajouter une natte en dessou du recipien par terre.\nenlever les ognions et gombo (legumes ) qui tombe d`une recipient a l`autre et remplacer par des graines de haricots."
+      }
     },
     {
       "page_number": 12,
