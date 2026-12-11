@@ -56,7 +56,13 @@
       "title": "Attention à la durée sous forte chaleur !",
       "text": "Attention. Sous nos climats chauds, la fermentation va très vite :\n- En 24 à 48 heures, une fine pellicule blanche apparaît à la surface.\n- Mélangez une fois par jour, avec un bâtonnet propre.\nDès que les graines se détachent et tombent au fond du bocal, rincez sans attendre.\nSi vous attendez trop longtemps, les graines vont germer dans le bocal et seront perdues.",
       "illustration_description": "Vue à travers le bocal en verre :\n- En haut : fine pellicule blanche et débris flottants.\n- Au fond : les bonnes graines propres tombées au fond.\nUne horloge affiche : \"24 à 48h maximum sous climat chaud ⚠️\".",
-      "image": "assets/images/extraction_sechage_tri_et_conservation/page_05.jpg"
+      "image": "assets/images/extraction_sechage_tri_et_conservation/page_05.jpg",
+      "editorial": {
+        "flags": [
+          "image_review"
+        ],
+        "comment": "elle est bien - juste les semences ne resemble pas assez aux semences de tomates - ils sont arrondi d' un cote et de l' autre ils sont legerment pointu - donc plutot comme un larme"
+      }
     },
     {
       "page_number": 6,
