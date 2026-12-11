@@ -69,7 +69,13 @@
       "title": "L'extraction sans fermentation (courges, aubergines, pastèques)",
       "text": "Pour les courges, melons, pastèques, et aubergines, pas besoin de fermentation.\nPremièrement, ouvrez le fruit bien mûr, en deux.\nDeuxièmement, récupérez les graines, à la cuillère ou à la main.\nEnfin, déposez-les dans une passoire, et frottez-les doucement sous un jet d'eau propre, pour enlever la chair.\nPour l'aubergine, écrasez la chair dans un seau d'eau : les graines coulent au fond.",
       "illustration_description": "Une personne passe les graines de courge sous l'eau dans une passoire en frottant avec les doigts pour détacher les filaments oranges. Les graines ressortent toutes blanches et propres.",
-      "image": "assets/images/extraction_sechage_tri_et_conservation/page_06.jpg"
+      "image": "assets/images/extraction_sechage_tri_et_conservation/page_06.jpg",
+      "editorial": {
+        "flags": [
+          "image_review"
+        ],
+        "comment": "enlever le plants en pots en arriere plan\nla charre d`eau par un robinet"
+      }
     },
     {
       "page_number": 7,
