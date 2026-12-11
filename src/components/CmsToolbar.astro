@@ -275,6 +275,15 @@ const gitEnabled =
     if (isAuthorized) {
       document.body.classList.add('cms-auth-active');
       root.classList.remove('hidden');
+      const syncCmsBarHeight = () => {
+        document.documentElement.style.setProperty('--cms-bar-height', `${root.offsetHeight}px`);
+      };
+      syncCmsBarHeight();
+      if (typeof ResizeObserver !== 'undefined') {
+        new ResizeObserver(syncCmsBarHeight).observe(root);
+      } else {
+        window.addEventListener('resize', syncCmsBarHeight);
+      }
       initCmsToolbar();
     }
   }
