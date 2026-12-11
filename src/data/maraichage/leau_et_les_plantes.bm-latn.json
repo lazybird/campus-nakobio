@@ -2,14 +2,14 @@
   "id": "leau_et_les_plantes",
   "title": "Jí' ni sɛ̀nɛfɛnw",
   "category": "Jùkɔrɔ-lɔnniyaw ni dùgukolo'",
-  "summary": "Jí' bɛ́ tàgama cɔ́gɔ mìn sɛ̀nɛfɛn' kɔ́nɔ, kà jí-mìn-gɔya tàamasiyɛnw wàlima jí-caya tàamasiyɛnw dɔ́n, àni kà sɔ̀nni' ɲɛ́nabɔ wálasa kà súmaya' màra fùnteni tùma'.",
+  "summary": "Jí' bɛ́ wòyo cɔ́gɔ mìn sɛ̀nɛfɛn' kɔ́nɔ, kà jí-mìn-gɔya tàamasiyɛnw wàlima jí-caya tàamasiyɛnw dɔ́n, àni kà sɔ̀nni' ɲɛ́nabɔ wálasa kà súmaya' màra fùnteni tùma'.",
   "total_pages": 19,
   "cover_image": "assets/images/maraichage/leau_et_les_plantes/page_01.jpg",
   "pages": [
     {
       "page_number": 1,
       "title": "Jí' ni sɛ̀nɛfɛnw",
-      "text": "Yàn, áw bɛ́nà fàamuya sɔ̀rɔ **jí'** bɛ́ dòn, kà tàgama, àni kà bɔ́ sɛ̀nɛfɛn' kɔ́nɔ cɔ́gɔ mìn.\n\nÀ bɛ́ áw kàlan fána kà áw ká sɛ̀nɛfɛnw **sɔ̀nni'** ɲɛ́nabɔ, k'à dɔ́n ní jí' ká cá kójugu sɛ̀nɛfɛn' mà wàlima n'à má bɔ́likɛ, àni kà súmaya' màra dùgukolo' kɔ́nɔ ni fɛ́ɛrɛ nɔ̀gɔmanw yé.",
+      "text": "Yàn, áw bɛ́nà fàamuya sɔ̀rɔ **jí'** bɛ́ dòn, kà wòyo, àni kà bɔ́ sɛ̀nɛfɛn' kɔ́nɔ cɔ́gɔ mìn.\n\nÀ bɛ́ áw kàlan fána kà áw ká sɛ̀nɛfɛnw **sɔ̀nni'** ɲɛ́nabɔ, k'à dɔ́n ní jí' ká cá kójugu sɛ̀nɛfɛn' mà wàlima n'à má bɔ́likɛ, àni kà súmaya' màra dùgukolo' kɔ́nɔ ni fɛ́ɛrɛ nɔ̀gɔmanw yé.",
       "illustration_description": "Illustration pédagogique pour Présentation du module : l’eau et les plantes",
       "image": "assets/images/maraichage/leau_et_les_plantes/page_01.jpg"
     },
@@ -22,22 +22,22 @@
     },
     {
       "page_number": 3,
-      "title": "Jí' bɛ́ tàgama sɛ̀nɛfɛn' kɔ́nɔ cɔ́gɔ dì ?",
-      "text": "Án kà **jí'** ká tàgamasira' tògodi, kà bɔ́ díliw lá kà tàa sé fúraw mà, wálasa kà fàamuya sɔ̀rɔ sɛ̀nɛfɛn' bɛ́ bálo àni k'à yɛ̀rɛ̂ ká fùnteni' bálansi cɔ́gɔ mìn.",
+      "title": "Jí' bɛ́ wòyo sɛ̀nɛfɛn' kɔ́nɔ cɔ́gɔ dì ?",
+      "text": "Án kà **jí'** ká wòyosira' tògodi, kà bɔ́ díliw lá kà tàa sé fúraw mà, wálasa kà fàamuya sɔ̀rɔ sɛ̀nɛfɛn' bɛ́ bálo àni k'à yɛ̀rɛ̂ ká fùnteni' bálansi cɔ́gɔ mìn.",
       "illustration_description": "Illustration pédagogique pour Comment l’eau circule dans la plante ?",
       "image": "assets/images/maraichage/leau_et_les_plantes/page_03.jpg"
     },
     {
       "page_number": 4,
-      "title": "Dùgukolo' ɲàmanw ni báloko misɛnmanw tàgamali",
+      "title": "Dùgukolo' ɲàmanw ni báloko misɛnmanw wòyoli",
       "text": "Jí' bɛ́ dɛ́mɛ kà **dùgukolo' ɲàmanw** tà, mínnu bɛ́ dùgukolo' kɔ́nɔ, ì n'à fɔ́ **azɔti (N)**, **fɔsifɔri (P)**, **potasiyɔmu (K)**, **kalasiyɔmu (Ca)**, **maɲeziyɔmu (Mg)** àni **nɛ̀gɛ (Fe)**.\n\nÒ cɔ́gɔ kélen, jí' bɛ́ **báloko misɛnmanw** fána tà, ì n'à fɔ́ bɔri (bore), zɛnki (zinc), àni dɔ́w tùgun. Ɲàman nìnw ká ɲì kójugu **tíle-barika báara'** (photosynthèse) lá, àni sɛ̀nɛfɛn' ká ɲɛ̀namaya báara wɛ́rɛw lá.",
       "illustration_description": "Illustration pédagogique pour Le transport des éléments minéraux et oligo-éléments",
       "image": "assets/images/maraichage/leau_et_les_plantes/page_04.jpg"
     },
     {
       "page_number": 5,
-      "title": "Jí-bɔli fúraw ni dùgukolo' fɛ̀ àni jí' ká tàgamali",
-      "text": "Jí' bɛ́ dòn sɛ̀nɛfɛn' kɔ́nɔ **díliw** fɛ̀. À bɛ́ dùgukolo' ɲàmanw tà kà yɛ̀lɛn n'ì yé fɔ́ fúraw mà, kà tàgama tiyo misɛnnin dɔ́w kɔ́nɔ, mínnu bɛ́ wéle kò **zilɛmuw** (xylèmes).\n\nTàgamali nìn bɛ́ sé kà kɛ́ fɛ́n bá dɔ́ dè sáabu lá : **jí-bɔli fúraw ni dùgukolo' fɛ̀** (évapotranspiration). Ò yé jí' tìgɛli dè yé :\n\n- fúraw fɛ̀, wò misɛnnin dɔ́w fɛ̀ mínnu bɛ́ wéle kò **sitomatiw** (stomates) (ò bɛ́ wéle kò **wásili**) ;\n- àni dùgukolo' fɛ̀, kà kɛ́ **jí-wulili** yé.\n\nNí jí' bɔ́ra sitomatiw fɛ̀, ò bɛ́ sàmanikɛlan' nɔ̀ bín, ì n'à fɔ́ pɔnpi'. Sɛ̀nɛfɛn' bɛ́ jí' sàman kà bɔ́ díliw lá wálasa kà jí bɔ́len' nɔ̀ fá : ò dè bɛ́ jí' látagama sɛ̀nɛfɛn' bɛ́ɛ kɔ́nɔ.",
+      "title": "Jí-bɔli fúraw ni dùgukolo' fɛ̀ àni jí' ká wòyoli",
+      "text": "Jí' bɛ́ dòn sɛ̀nɛfɛn' kɔ́nɔ **díliw** fɛ̀. À bɛ́ dùgukolo' ɲàmanw tà kà yɛ̀lɛn n'ì yé fɔ́ fúraw mà, kà wòyo tiyo misɛnnin dɔ́w kɔ́nɔ, mínnu bɛ́ wéle kò **zilɛmuw** (xylèmes).\n\nWòyoli nìn bɛ́ sé kà kɛ́ fɛ́n bá dɔ́ dè sáabu lá : **jí-bɔli fúraw ni dùgukolo' fɛ̀** (évapotranspiration). Ò yé jí' tìgɛli dè yé :\n\n- fúraw fɛ̀, wò misɛnnin dɔ́w fɛ̀ mínnu bɛ́ wéle kò **sitomatiw** (stomates) (ò bɛ́ wéle kò **wásili**) ;\n- àni dùgukolo' fɛ̀, kà kɛ́ **jí-wulili** yé.\n\nNí jí' bɔ́ra sitomatiw fɛ̀, ò bɛ́ sàmanikɛlan' nɔ̀ bín, ì n'à fɔ́ pɔnpi'. Sɛ̀nɛfɛn' bɛ́ jí' sàman kà bɔ́ díliw lá wálasa kà jí bɔ́len' nɔ̀ fá : ò dè bɛ́ jí' látagama sɛ̀nɛfɛn' bɛ́ɛ kɔ́nɔ.",
       "illustration_description": "Illustration pédagogique pour L’évapotranspiration et la circulation de l’eau",
       "image": "assets/images/maraichage/leau_et_les_plantes/page_05.jpg"
     },
@@ -135,7 +135,7 @@
     {
       "page_number": 19,
       "title": "Kùntigɛli : kà áw ká sɛ̀nɛfɛnw kɔ́lɔsi àni k'ì dɛ́mɛ",
-      "text": "**Jí'** ká ɲì kójugu sɛ̀nɛfɛn' ká ɲɛ̀namaya' mà : à bɛ́ dòn díliw fɛ̀, kà tàgama fɔ́ fúraw mà àni kà bɔ́ sitomatiw fɛ̀.\n\nKà tàgamasira nìn fàamuya, ò bɛ́ dɛ́mɛ kà sɔ̀nni' kɛ́ kà ɲà, à wáti ɲìman' nà àni à hákili ɲìman' nà. Kà báara nɔ̀gɔman dɔ́w kɛ́ — kà sɛ̀nɛfɛn' kɔ́lɔsi, kà sɔ̀nni' bɛ́n, kà bín-datugu' kɛ́ dùgukolo' kàn, kà nɔ́gɔ' láɲì — áw bɛ́ sé kà áw ká sɛ̀nɛfɛnw dɛ́mɛ kà mɔ̀ kà ɲà, hàli jà-tuma' nà.",
+      "text": "**Jí'** ká ɲì kójugu sɛ̀nɛfɛn' ká ɲɛ̀namaya' mà : à bɛ́ dòn díliw fɛ̀, kà wòyo fɔ́ fúraw mà àni kà bɔ́ sitomatiw fɛ̀.\n\nKà wòyosira nìn fàamuya, ò bɛ́ dɛ́mɛ kà sɔ̀nni' kɛ́ kà ɲà, à wáti ɲìman' nà àni à hákili ɲìman' nà. Kà báara nɔ̀gɔman dɔ́w kɛ́ — kà sɛ̀nɛfɛn' kɔ́lɔsi, kà sɔ̀nni' bɛ́n, kà bín-datugu' kɛ́ dùgukolo' kàn, kà nɔ́gɔ' láɲì — áw bɛ́ sé kà áw ká sɛ̀nɛfɛnw dɛ́mɛ kà mɔ̀ kà ɲà, hàli jà-tuma' nà.",
       "illustration_description": "Illustration pédagogique pour Conclusion : observer et accompagner vos cultures",
       "image": "assets/images/maraichage/leau_et_les_plantes/page_19.jpg"
     }
