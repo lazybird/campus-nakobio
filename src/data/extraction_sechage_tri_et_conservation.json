@@ -82,7 +82,13 @@
       "title": "Le rinçage final à l'eau claire",
       "text": "Que ce soit après une fermentation, ou un simple lavage :\nVersez vos graines dans un tamis, ou une passoire à mailles fines.\nFaites couler abondamment de l'eau claire, en remuant avec la main.\nÉliminez tous les débris de pulpe, et les peaux.\nVos semences doivent être parfaitement propres au toucher, sans trace gluante.",
       "illustration_description": "Gros plan sur les mains du maraîcher rinçant une passoire pleine de graines sous un robinet ou une gourde d'eau propre. L'eau qui s'écoule est limpide.",
-      "image": "assets/images/extraction_sechage_tri_et_conservation/page_07.jpg"
+      "image": "assets/images/extraction_sechage_tri_et_conservation/page_07.jpg",
+      "editorial": {
+        "flags": [
+          "image_review"
+        ],
+        "comment": "enlever les plants en arriere plan\nenlever aussi la boule autour du robinet\nechangez les graines de l' image( dans le panier de rincage) avec des graines de courges"
+      }
     },
     {
       "page_number": 8,
