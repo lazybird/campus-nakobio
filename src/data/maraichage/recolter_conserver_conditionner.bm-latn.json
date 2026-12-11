@@ -1,8 +1,8 @@
 {
   "id": "recolter_conserver_conditionner",
-  "title": "Kà nákɔfɛnw kári, kà ù màra àní kà ù lábɛ̀n",
-  "category": "Báarakɛ kàlansen",
-  "summary": "Mɔ̀li tàamasiyɛnw, kárili súmaya wáati lá ní kɛ́cogo ɲùmanw yé, kòli, jí bɔ́li, wólomali àní màrali ɲùman.",
+  "title": "Kà áw ká nákɔfɛnw kàda, k'ù màra, àní k'ù lábɛ̀n",
+  "category": "Kàlan nì waleya",
+  "summary": "Mɔ̀li tàamasiyɛnw, kàdali súmaya fɛ̀ ni kɛ́cogo ɲìmanw yé, kòli, jísunbɔ, sùgandili, àní màrali ɲìman.",
   "total_pages": 21,
   "cover_image": "assets/images/maraichage/recolter_conserver_conditionner/page_01.jpg",
   "media": [
@@ -42,148 +42,148 @@
   "pages": [
     {
       "page_number": 1,
-      "title": "Kàlansen láɲini",
-      "text": "Nìn kàlansen nìn bɛ́ kɛ́cogo ɲùmanw jìra áw lá wálasa kà sɛ̀nɛfɛnw **kári**, kà ù **màra** àní kà ù **lábɛ̀n**.\n\nNìn kɛ́cogow bɛ́ sɛ̀nɛfɛnw dɛ̀mɛ kà ù ɲɛ́nama tó.",
+      "title": "Kàlan in kùn'",
+      "text": "Kàlan in bɛ́nà fɛ̀ɛrɛ ɲìmanw jìra áw lá, áw bɛ́ sé kà báara kɛ́ n'ù yé wálasa kà **kàdali** kɛ́, kà nákɔfɛnw **màra**, àní k'ù **lábɛ̀n**.\n\nKà báara kɛ́ ni fɛ̀ɛrɛ nìnnú yé, ò dè bɛ́ nákɔfɛnw ɲùman-ya tò ù lá.",
       "illustration_description": "Illustration pédagogique pour Objectif du module",
       "image": "assets/images/maraichage/recolter_conserver_conditionner/page_01.jpg"
     },
     {
       "page_number": 2,
-      "title": "Kà kári, kà màra, kà lábɛ̀n",
-      "text": "Áw kà kɛ́cogo màkolenw dɔ́n, kàbini fòro kɔ́nɔ fó màrayɔrɔ àní tàali, wálasa kà áw ká sùmankɛ súmaya àní à nàfa màra.",
+      "title": "Kà kàdali kɛ́, kà màrali kɛ́, kà lábɛ̀nni kɛ́",
+      "text": "Kɛ́cogo ɲìmanw dɔ́n, kà bɔ́ fòro' kɔ́nɔ kà tàa sé màrali ni táali mà, wálasa áw ká nákɔfɛnw kánà tìɲɛ, ù sɔ̀ngɔ' kánà bìn.",
       "illustration_description": "Illustration pédagogique pour Récolter, conserver, conditionner",
       "image": "assets/images/maraichage/recolter_conserver_conditionner/page_02.jpg"
     },
     {
       "page_number": 3,
-      "title": "Kàlansen dáɲɛ fànkaman sàba",
-      "text": "Áw kà nìn kàlansen dáɲɛ fànkaman sàba nìnnú fàamu fɔ́lɔ, kà sɔ̀rɔ kà dámìnɛ :\n\n- **Kà kári** : kà jíridenw wáli nákɔfɛnw bɔ́ wáati bɛ̀nnen ná, kànâ ù tìɲɛ.\n- **Kà màra** : kà sɛ̀nɛfɛnw bìla yɔ́rɔ ɲùman ná wálasa ù kà kɛ́nɛ tó wáati jàn kɔ́nɔ.\n- **Kà lábɛ̀n** : kà sɛ̀nɛfɛnw kò, kà ù wóloma àní kà ù síri wálasa ù fèereli, ù tàali wáli ù màrali kà nɔ̀gɔya.",
+      "title": "Kàlan in kùmajugu sàba'w",
+      "text": "Fɔ́lɔ, kà sɔ̀rɔ kà kàlan' dáminɛ, à ká kán áw kà kùmajugu sàba nìnnú fáamuya ɲá mà:\n\n- **Kàdali** : Ò yé kà nákɔfɛnw kàda ù wáti ɲìman lá dè yé, k'à sɔ̀rɔ áw m'ù tìɲɛ.\n- **Màrali** : Ò yé kà nákɔfɛnw màra yɔ́rɔ ɲìman lá dè yé, wálasa ù súmaya' kà tò yèn fɔ́ kà mɛ́n.\n- **Lábɛ̀nni** : Ò yé kà nákɔfɛnw kò, k'ù sùgandi, àní k'ù dòn pányew kɔ́nɔ dè yé, wálasa k'ù fɛ̀ɛrɛ, kà tàa n'ù yé, wàlima k'ù màra nɔ̀gɔya lá.",
       "illustration_description": "Illustration pédagogique pour Les trois mots clés du module",
       "image": "assets/images/maraichage/recolter_conserver_conditionner/page_03.jpg"
     },
     {
       "page_number": 4,
-      "title": "Báarakɛminɛn màkolenw",
-      "text": "Áw màko bɛ́ nìn báarakɛminɛnw ná :\n\n- Tìgɛlanw wáli sìsow kà bɛ̀n ní sɛ̀nɛfɛn súguya yé.\n- Sìyow, kɛ́suw wáli sɛ̀giw (pɔ́lifini táw).\n- Tàbali kɔ́rɔtalenw màrali kàma.\n- Tása bàw.\n- Fíniw.\n- Tàamasiyɛn-sɛbɛnw.",
+      "title": "Báarakɛlan màgoma-w",
+      "text": "Áw màgo bɛ́ báarakɛlan nìnnú lá:\n\n- Sèkatɛriw wàlima sísow, kà káɲa ni sɛ̀nɛfɛn' yé.\n- Bólow, kɛ́siw wàlima pánye pìlasitiki-manw.\n- Tàgasiw wálasa kà màrali kɛ́ ù kàn.\n- Bágaw.\n- Fàniw.\n- Ètikɛtiw (tɔ́gɔ-sɛbɛnw).",
       "illustration_description": "Illustration pédagogique pour Matériel nécessaire",
       "image": "assets/images/maraichage/recolter_conserver_conditionner/page_04.jpg"
     },
     {
       "page_number": 5,
-      "title": "Sánkɔrɔta 1 : Kà kári wáati bɛ̀nnen ná àní ní kɛ́cogo ɲùmanw yé",
-      "text": "Sánkɔrɔta fɔ́lɔ : áw kà mɔ̀li tàamasiyɛnw dɔ́n, kà súmaya wáatiw súgandi àní kà áw ká nákɔfɛnw mìnɛ kà ɲɛ̀ kànâ ù tìɲɛ.",
+      "title": "Tàgama fɔ́lɔ : Kà kàdali kɛ́ wáti ɲìman lá, àní ni kɛ́cogo ɲìmanw yé",
+      "text": "Tàgama fɔ́lɔ : Áw kà mɔ̀li ɲìman tàamasiyɛnw dɔ́n, kà kàdali kɛ́ súmaya fɛ̀, àní kà áw jànto nákɔfɛnw lá wálasa ù kánà tìɲɛ.",
       "illustration_description": "Illustration pédagogique pour Étape 1 : Récolter au bon moment et avec les bons gestes",
       "image": "assets/images/maraichage/recolter_conserver_conditionner/page_05.jpg"
     },
     {
       "page_number": 6,
-      "title": "Kà sɛ̀nɛfɛnw mɔ̀li dɔ́n",
-      "text": "Áw ká kán kà kári tùma mín ná jíriden wáli nákɔfɛn mɔ̀ra. Ò kàma, áw kà tàamasiyɛn cáman lájɛ :\n\n- **Ɲɛ́** : à bɛ́ yɛ̀lɛma tùma mín ná sɛ̀nɛfɛn bɛ́ mɔ̀.\n- **Gɛ̀lɛya** : ní áw yé à màga, áw bɛ́ à dɔ́n ní à ká gɛ̀lɛn hálì bì wáli ní à bɛ́ dámìnɛ kà màga.\n- **Kása àní díya** : jíriden mɔ̀len kása ká dí tùma cáman, àní à ká dí ní áw bɛ́ sé kà à nɛ́nɛ.",
+      "title": "Kà nákɔfɛnw mɔ̀li tàamasiyɛnw dɔ́n",
+      "text": "À ká kán áw kà kàdali kɛ́ ní nákɔfɛn' mɔ̀na dè yé. Ò kámà, áw kà ɲɛ́sin tàamasiyɛn nìnnú mà:\n\n- **Nɔ́gɔ'** : Ní nákɔfɛn' mɔ̀na, à nɔ́gɔ' bɛ́ yɛ̀lɛma.\n- **Jàli'** : Ní áw y'à màgà, áw bɛ́n'à dɔ́n n'à mánagalen dòn fɔ́lɔ, wàlima n'à bɛ́ dáminɛ kà nɔ̀gɔya.\n- **Kása' àní dɔ́gɔmákɛ dǐya'** : Nákɔfɛn mɔ̀len kása bɛ́ dǐya, àní à dǐya' bɛ́ bɔ́ n'áw y'à nɛ́nɛ.",
       "illustration_description": "Illustration pédagogique pour Reconnaître la maturité des produits",
       "image": "assets/images/maraichage/recolter_conserver_conditionner/page_06.jpg"
     },
     {
       "page_number": 7,
-      "title": "Áw kànâ kári jóna kójugu wáli kà mɛ́n kójugu",
-      "text": "- Ní áw yé kári **jóna kójugu**, sɛ̀nɛfɛn ká gɛ̀lɛn hálì bì àní díya tɛ́ à lá.\n- Ní áw yé kári **kà mɛ́n kójugu**, à bɛ́ sé kà tìɲɛ àní à fèereli bɛ́ gɛ̀lɛya.",
+      "title": "Kà áw jànto kàdali jòona kójugu wàlima à kɔ́latà kójugu lá",
+      "text": "- Ní áw yé kàdali kɛ́ **jòona kójugu**, nákɔfɛn' bɛ́ tò jàlen, à tɛ́ dǐya.\n- Ní áw yé kàdali kɛ́ **kɔ́latà kójugu**, à bɛ́ sé kà tìɲɛ, à fɛ̀ɛrɛli bɛ́ gɛ̀lɛya.",
       "illustration_description": "Illustration pédagogique pour Éviter de récolter trop tôt ou trop tard",
       "image": "assets/images/maraichage/recolter_conserver_conditionner/page_07.jpg"
     },
     {
       "page_number": 8,
-      "title": "Kà tìle wáati ɲùman súgandi",
-      "text": "Áw kà kári tùma bɛ́ɛ **sɔ̀gɔma jóna** wáli **wùla fɛ̀** : súmaya bɛ́ yèn.\n\nSúmaya bɛ́ sùmankɛ dɛ̀mɛ kà màra kà ɲɛ̀.",
+      "title": "Kà wáti ɲìman sùgandi tìle' kɔ́nɔ",
+      "text": "Áw kà kàdali kɛ́ **sɔ̀gɔmada jòona** wàlima **wúla fɛ̀** túngun : súmaya bɛ́ yèn ò wátiw lá.\n\nKà kàdali kɛ́ súmaya fɛ̀, ò dè bɛ́ kɛ́ sàbu yé kà nákɔfɛnw màra ɲá mà.",
       "illustration_description": "Illustration pédagogique pour Choisir le bon moment de la journée",
       "image": "assets/images/maraichage/recolter_conserver_conditionner/page_08.jpg"
     },
     {
       "page_number": 9,
-      "title": "Kà kárili kɛ́cogo ɲùmanw tá",
-      "text": "- Áw kà báara kɛ́ ní áw bólokɔniw yé wáli báarakɛminɛn sàniyalenw àní dà-dàlenw yé : tìgɛlanw, sìsow...\n- Áw kà nákɔfɛnw tìgɛ wáli kà ù kári dɔ́ɔnin-dɔ́ɔnin.\n- Áw kà ù bìla sɛ̀giw wáli sìyow kɔ́nɔ dɔ́ɔnin-dɔ́ɔnin, áw kànâ ù fìli.\n- Áw kànâ ù gòsi wáli kà ù dígi.\n\nNí áw yé kári ní kɔ́lɔsili yé, áw ká sɛ̀nɛfɛnw bɛ́ màra wáati jàn kɔ́nɔ.",
+      "title": "Kà kàdali kɛ́cogo ɲìmanw tà",
+      "text": "- Áw kà báara kɛ́ áw bólow yé, wàlima báarakɛlan sàniyalenw àní dǐmanw : sèkatɛriw, sísow...\n- Áw kà nákɔfɛnw tìgɛ wàlima k'ù kàda ni hákilijagabɔ yé.\n- Áw k'ù bíla dɔ́ɔni-dɔ́ɔni pányew wàlima bólow kɔ́nɔ, áw kánà ù fìli.\n- Áw kà áw jànto wálasa ù kánà gòsi ɲɔ́gɔn nà, wàlima kà dɛ́bɛ.\n\nNí áw yé áw jànto kàdali lá cogo mìn, áw ká nákɔfɛnw bɛ́ mɛ́n màrali lá ò cogo' pɛ́.",
       "illustration_description": "Illustration pédagogique pour Adopter les bons gestes de récolte",
       "image": "assets/images/maraichage/recolter_conserver_conditionner/page_09.jpg"
     },
     {
       "page_number": 10,
-      "title": "Kà wóloma kárili kɔ́fɛ̀ sísàn-sísàn",
-      "text": "Ní kárili bánna, áw kà áw ká sɛ̀nɛfɛnw wóloma sísàn-sísàn : jíriden tɔ̀lilen kélen bɛ́ sé kà tɔ̀w tìɲɛ.\n\nÁw kà jíriden wáli nákɔfɛn tìɲɛnenw, nɔ́gɔlenw wáli mɔ̀lenw kójugu bìla dànfara lá, wálasa ù kànâ sùmankɛ tɔ̀w tìɲɛ.",
+      "title": "Kà sùgandili kɛ́ kàdali kɔ́ jòona",
+      "text": "Ní kàdali bánna, áw kà áw ká nákɔfɛnw sùgandi ò yɔ́rɔ' kèlenná : nákɔfɛn tòlen kélen bɛ́ sé kà tɔ́w tìɲɛ.\n\nÁw kà nákɔfɛn tìɲɛnenw, nɔ̀maw, wàlima mɔ̀len kójuguw bɔ́ tɔ́w cɛ́, wálasa ù kánà kàdafɛn tɔ́w tìɲɛ.",
       "illustration_description": "Illustration pédagogique pour Trier immédiatement après la récolte",
       "image": "assets/images/maraichage/recolter_conserver_conditionner/page_10.jpg"
     },
     {
       "page_number": 11,
-      "title": "Sánkɔrɔta 2 : Kà kò àní kà sániya ní màko bɛ́ à lá",
-      "text": "Sánkɔrɔta fílanan : áw kà áw ká sùmankɛ sániya kà ɲɛ̀ wálasa sɛ̀nɛfɛnw kà kɛ́ kɛ́nɛw àní sàniyalenw yé.",
+      "title": "Tàgama fìlanan : Kà kòli kɛ́, àní kà bána-kisɛw fàga n'à màgo bɛ́ yèn",
+      "text": "Tàgama fìlanan : Áw kà áw ká nákɔfɛnw kò sàniya ɲìman lá, wálasa kà nákɔfɛn kɛnɛmanw àní sàniyalenw sɔ̀rɔ.",
       "illustration_description": "Illustration pédagogique pour Étape 2 : Laver et désinfecter si besoin",
       "image": "assets/images/maraichage/recolter_conserver_conditionner/page_11.jpg"
     },
     {
       "page_number": 12,
-      "title": "Kà kò ní jí sàniyalen àní mìnta yé",
-      "text": "Áw kà áw ká nákɔfɛnw kò ní **jí sàniyalen àní mìnta** yé. Áw kà ù jɔ̀si dɔ́ɔnin-dɔ́ɔnin wálasa kà ù sániya kà ɲɛ̀ kànâ ù tìɲɛ.\n\n⚠️ **Áw kà áw jànto** : áw kànâ kánali wáli kɔ̀ jí tá, bàri à bɛ́ sé kà kɛ́ nɔ́gɔlen yé àní kà bànaw láse mɔ̀gɔw mà.",
+      "title": "Kà kòli kɛ́ ni jí sàniyalen àní mìn-ta yé",
+      "text": "Áw kà áw ká nákɔfɛnw kò ni **jí sàniyalen àní mìn-ta** yé. Áw k'ù nɔ̀gɔsi dɔ́ɔni-dɔ́ɔni wálasa k'ù sàniya ɲá mà, k'à sɔ̀rɔ áw m'ù tìɲɛ.\n\n⚠️ **Kà áw jànto** : Áw kánà báara kɛ́ ni kànan' wàlima kɔ́w jí yé, bàri nɔ̀gɔ bɛ́ sé kà kɛ́ ù lá, kà bánaw ládòn nákɔfɛnw ná.",
       "illustration_description": "Illustration pédagogique pour Laver à l’eau propre et potable",
       "image": "assets/images/maraichage/recolter_conserver_conditionner/page_12.jpg"
     },
     {
       "page_number": 13,
-      "title": "Kà bànakisɛw fàga ní màko bɛ́ à lá",
-      "text": "Ní áw bɛ́ sɛ̀nɛfɛnw fèere wáli kà ù màra, áw kà ù sániya kà bànakisɛw fàga :\n\n1. Áw kà **jàwɛli mìnta** tònintònin dɔ́ɔnin kɛ́ jí sàniyalen sìyo kélen kɔ́nɔ.\n2. Ò kɔ́fɛ̀, áw kà ù kò kà ɲɛ̀ ní **jí sàniyalen àní mìnta** yé.",
+      "title": "Kà bána-kisɛw fàga n'à màgo bɛ́ yèn",
+      "text": "Ní áw bɛ́ nákɔfɛnw fɛ̀ɛrɛ wàlima k'ù màra, áw kà hákili tò bána-kisɛw fàgali lá ù kàn:\n\n1. Áw kà **javɛli** tònin dàmádɔw kɛ́ bólo fálen kélen jí sàniyalen kɔ́nɔ.\n2. Ò kɔ́, áw k'ù kò ɲá mà ni **jí sàniyalen àní mìn-ta** yé.",
       "illustration_description": "Illustration pédagogique pour Désinfecter si nécessaire",
       "image": "assets/images/maraichage/recolter_conserver_conditionner/page_13.jpg"
     },
     {
       "page_number": 14,
-      "title": "Kà sàniyali yɔ́rɔ lábɛ̀n",
-      "text": "Wálasa nákɔfɛnw kànâ sègin kà bìla yɔ́rɔ nɔ́gɔlen kàn, áw kà **sàniyali yɔ́rɔ** lábɛ̀n :\n\n- Áw kà tása bàw wáli sìyow tá wálasa kà **jí nɔ́gɔlen** àní **jí sàniyalen** fàran ɲɔ̀gɔn ná.\n- Áw kà **tàbali sàniyalen** lábɛ̀n wálasa kà nákɔfɛn kòlenw bìla à kàn.",
+      "title": "Kà kòli-yɔrɔ lábɛ̀n",
+      "text": "Wálasa kà nákɔfɛnw bàli kà nɔ̀gɔya tùgun, áw kà **kòli-yɔrɔ** lábɛ̀n:\n\n- Áw kà báara kɛ́ ni bágaw wàlima bólow yé wálasa kà **jí nɔ̀gɔlen** àní **jí sàniyalen** fàra ɲɔ́gɔn kàn.\n- Áw kà **tábàli sàniyalen** dɔ́ lábɛ̀n wálasa kà nákɔfɛn kòlenw bíla à kàn.",
       "illustration_description": "Illustration pédagogique pour Organiser une station de nettoyage",
       "image": "assets/images/maraichage/recolter_conserver_conditionner/page_14.jpg"
     },
     {
       "page_number": 15,
-      "title": "Sánkɔrɔta 3 : Kà màra kà ɲɛ̀",
-      "text": "Sánkɔrɔta sábanan : áw kà màrayɔrɔ sàniyalen, súmaman àní làkànalen lábɛ̀n, àní kà áw ká sɛ̀nɛfɛnw lájɛ dòn-o-dòn.",
+      "title": "Tàgama sàbanan : Kà màrali kɛ́ ɲá mà",
+      "text": "Tàgama sàbanan : Áw kà màrali-yɔrɔ sàniyalen, súmayalen àní lálakalen lábɛ̀n, àní kà áw jànto áw ká nákɔfɛnw lá dòn ó dòn.",
       "illustration_description": "Illustration pédagogique pour Étape 3 : Stocker efficacement",
       "image": "assets/images/maraichage/recolter_conserver_conditionner/page_15.jpg"
     },
     {
       "page_number": 16,
-      "title": "Kà màrayɔrɔ ɲùman lábɛ̀n",
-      "text": "Áw kà màrayɔrɔ ɲùman lábɛ̀n kà bɛ̀n ní sàriya fànkaman sàba nìnnú yé :\n\n- **Súma lá àní súmaman** : áw kà yɔ́rɔ súgandi mín làkànalen bɛ́ tìle àní fùnteni mà.\n- **Sàniyalen** : áw kà yɔ́rɔ fúran àní kà à kò fɔ́lɔ, kà sɔ̀rɔ kà báara kɛ́ à lá.\n- **Fɛ́n tìɲɛbaga tɛ́ yèn** : áw kà yɔ́rɔ lákana fɛ́n-fɛ́n mìsɛnmanw, bɛ̀gɛnw àní ɲìnɛw mà.",
+      "title": "Kà màrali-yɔrɔ ɲìman lábɛ̀n",
+      "text": "Áw kà màrali-yɔrɔ ɲìman lábɛ̀n, kà sàriya kùnba sàba nìnnú síra tà:\n\n- **Dúma àní súmaya** : Áw kà yɔ́rɔ' dɔ́ sùgandi, mìn lálakalen bɛ́ tìle' àní fúnteni' mà.\n- **Sàniyalen** : Áw kà yɔ́rɔ' fìran, k'à kò fɔ́lɔ, kà sɔ̀rɔ kà báara kɛ́ n'à yé.\n- **Bàgaba-fɛn tɛ́ mìn kɔ́nɔ** : Áw kà yɔ́rɔ' lálaka kà ɲɛ́sin kɔ̀rɔkɔtɔw, bágamaw àní ɲínaw mà.",
       "illustration_description": "Illustration pédagogique pour Préparer un bon lieu de stockage",
       "image": "assets/images/maraichage/recolter_conserver_conditionner/page_16.jpg"
     },
     {
       "page_number": 17,
-      "title": "Kà sɛ̀nɛfɛnw bìla kà ɲɛ̀ àní kà tàamasiyɛn-sɛbɛn dà ù lá",
-      "text": "Áw kà áw ká sɛ̀nɛfɛnw bìla kà ɲɛ̀ :\n\n- Áw kà **nákɔfɛn kɛ́nɛw** dɔ́rɔn màra : fɛ́n tìɲɛnen, nɔ́gɔlen wáli tɔ̀lilen kànâ bìla à lá.\n- Áw kànâ ù bìla dùgukolo kàn tìlennen : áw kà **sɛ̀giw** wáli **tàbali kɔ́rɔtalenw** tá.\n- Áw kà **fíni súmaman** dà ù kàn wálasa kà súmaya màra.\n- Áw kànâ ù dála ɲɔ̀gɔn kàn kójugu wálasa kà fùnteni àní dígili bàli.\n- Áw kà kárili dòn, sɛ̀nɛfɛn tɔ́gɔ àní à bɔ́yɔrɔ wáli fòro sɛ́bɛn **tàamasiyɛn-sɛbɛn** kàn. Ò bɛ́ áw dɛ̀mɛ kà áw ká màrafɛnw kɔ̀lɔsi kà ɲɛ̀ àní kà sànnikɛlaw jà gɛ̀lɛya.",
+      "title": "Kà nákɔfɛnw bíla ɲá mà, àní kà tɔ́gɔ-sɛbɛnw nɔ̀rɔ ù lá",
+      "text": "Áw kà áw ká nákɔfɛnw bíla ɲá mà:\n\n- Áw kà **nákɔfɛn kɛnɛmanw** dɔ́rɔn màra : nákɔfɛn tìɲɛnen, nɔ̀gɔlen wàlima tòlen tɛ́.\n- Áw kánà ù bíla dùgukolo' kàn tèn : áw kà báara kɛ́ ni **pányew** wàlima **tàgasiw** yé.\n- Áw k'ù dátugu ni **fàni súmayalen** yé wálasa súmaya' kà tò ù lá.\n- Áw kánà ù kùn-bìla ɲɔ́gɔn kàn kójugu, wálasa kà fúnteni' àní dɛ́bɛli' bàli.\n- Áw kà kàdali dòn', nákɔfɛn' tɔ́gɔ', àní à bɔ́yɔrɔ' wàlima fòro' tɔ́gɔ' sɛ́bɛn **ètikɛti** (tɔ́gɔ-sɛbɛn) dɔ́ kàn. Ò bɛ́ kɛ́ sàbu yé áw kà áw ká màrali ɲɛ́nabɔ ɲá mà, àní kà sánnikɛlaw hákili' lájigi.",
       "illustration_description": "Illustration pédagogique pour Installer et étiqueter correctement les produits",
       "image": "assets/images/maraichage/recolter_conserver_conditionner/page_17.jpg"
     },
     {
       "page_number": 18,
-      "title": "Kà màrayɔrɔ lájɛ àní kà fɲɛ́n dòn à kɔ́nɔ dòn-o-dòn",
-      "text": "Dòn-o-dòn, áw kà lájɛli nɔ̀gɔnman fìla kɛ́ :\n\n- **Áw kà áw ká sɛ̀nɛfɛnw lájɛ** : mínnu bɛ́ dámìnɛ kà tìɲɛ, áw kà ù bɔ́ à lá sísàn-sísàn wálasa ù kànâ tɔ̀w tìɲɛ.\n- **Áw kà fɲɛ́n dòn à kɔ́nɔ tùma bɛ́ɛ** : áw kà dáw wáli fìnɛtiriw dáyele lɛ́ri dɔ́w kɔ́nɔ dòn-o-dòn wálasa kà tɔ̀lili bàli.",
+      "title": "Kà màrali-yɔrɔ kɔ́lɔsi àní k'à fìyɛ dòn ó dòn",
+      "text": "Dòn ó dòn, áw kà kɔ́lɔsili nɔ̀gɔman fìla nìnnú kɛ́:\n\n- **Áw kà áw ká nákɔfɛnw kɔ́lɔsi** : mìnnu bɛ́ dáminɛ kà tìɲɛ, áw k'òlú bɔ́ yèn ò yɔ́rɔ' kèlenná wálasa ù kánà tɔ́w tìɲɛ.\n- **Áw kà fìyɛ' ládòn yèn túngun-túngun** : áw kà dáw wàlima fìnɛtɛriw láyɛlɛ lɛ́rɛ dàmádɔw kɔ́nɔ dòn ó dòn, wálasa kà pɔ́pɔgɔ' bàli.",
       "illustration_description": "Illustration pédagogique pour Contrôler et aérer le stockage chaque jour",
       "image": "assets/images/maraichage/recolter_conserver_conditionner/page_18.jpg"
     },
     {
       "page_number": 19,
-      "title": "Sánkɔrɔta 4 : Kà tàa ní tíɲɛli tɛ́",
-      "text": "Sánkɔrɔta náaninan : áw kà kɛ́cogo ɲùmanw tá wálasa kà áw ká sùmankɛ táa fòro kɔ́nɔ fó màrayɔrɔ wáli fèereyɔrɔ kànâ ù tìɲɛ.",
+      "title": "Tàgama náaninan : Kà táali kɛ́ k'à sɔ̀rɔ tìɲɛni má kɛ́",
+      "text": "Tàgama náaninan : Áw kà kɛ́cogo ɲìmanw tà wálasa kà áw ká kàdafɛnw tà fòro' kɔ́nɔ kà tàa n'ù yé màrali-yɔrɔ' wàlima fɛ̀ɛrɛli-yɔrɔ' lá, k'à sɔ̀rɔ áw m'ù tìɲɛ.",
       "illustration_description": "Illustration pédagogique pour Étape 4 : Transporter sans dégâts",
       "image": "assets/images/maraichage/recolter_conserver_conditionner/page_19.jpg"
     },
     {
       "page_number": 20,
-      "title": "Tàali sàriyaw ní tíɲɛli tɛ́",
-      "text": "Tùma mín ná áw ká nákɔfɛnw bɛ́ bɔ́ fòro kɔ́nɔ, à ká kán kà ù táa ní kɔ́lɔsili yé. Tàali júgu bɛ́ sé kà áw ká sùmankɛ bɛ́ɛ tìɲɛ :\n\n- Áw kànâ pɔ́lifiniw tá ; áw kà **sɛ̀giw**, **tása bàw** wáli **kɛ́su wòlenw** tá wálasa kà fùnteni àní fɲɛ́n-ntanya bàli.\n- Áw kànâ nákɔfɛnw dígi ɲɔ̀gɔn ná wálasa fɲɛ́n kà tɛ̀mɛ àní kànâ ù dígi. Áw kà fɛ̀gɛnmanw bìla sánfɛ̀.\n- Áw kà ù táa **sɔ̀gɔma jóna** wáli **wùla fɛ̀** wálasa kà fùnteni bàli.\n- Áw kà ù táa **tɛ́liya lá** : ní tàali kɛ́ra jóna, ò ká fìsa.",
+      "title": "Táali sàriyaw k'à sɔ̀rɔ tìɲɛni má kɛ́",
+      "text": "Ní áw ká nákɔfɛnw bɔ́ra fòro' kɔ́nɔ, à ká kán áw kà tàa n'ù yé ni hákilijagabɔ yé. Táali jùgu bɛ́ sé kà áw ká kàdafɛnw bɛ́ɛ tìɲɛ:\n\n- Áw kánà báara kɛ́ ni bɔ́rɔ pìlasitiki-manw yé ; áw kà báara kɛ́ ni **pányew**, **bágaw** wàlima **kɛ́si wòloma-wolomaw** yé, wálasa kà fúnteni' àní nínakili-tɛgɛ' bàli.\n- Áw kánà nákɔfɛnw dɛ́bɛ ɲɔ́gɔn kàn, wálasa ù kà sé kà nínakili, àní ù kánà dɛ́bɛ. Áw kà mìnnu bɛ́ tìɲɛ jòona, k'òlú bíla sánfɛ.\n- Áw kà tàa n'ù yé **sɔ̀gɔmada jòona** wàlima **wúla fɛ̀** wálasa kà fúnteni' bàli.\n- Áw kà tàa n'ù yé **tèliya lá** : táali' ká sùrun cogo mìn, ò dè ká fìsa.",
       "illustration_description": "Illustration pédagogique pour Les règles d’un transport sans dégâts",
       "image": "assets/images/maraichage/recolter_conserver_conditionner/page_20.jpg"
     },
     {
       "page_number": 21,
-      "title": "Kùncɛli : kà áw ká sùmankɛ ɲùman màra",
-      "text": "Kà kári wáati bɛ̀nnen ná, kà wóloma, kà kò àní kà síri sániya lá, ò kɔ́fɛ̀ kà màra súma lá àní kà táa tɛ́liya lá : nìn kɛ́cogo nɔ̀gɔnmanw màko ká bòn kósɛbɛ wálasa kà **áw ká nákɔfɛnw ɲùman màra** àní kà **áw ká báara bɛ́ɛ nàfa bònnya**.",
+      "title": "Kùntigɛ : Kà áw ká kàdafɛnw ɲùman-ya tò ù lá",
+      "text": "Kà kàdali kɛ́ wáti ɲìman lá, kà sùgandili kɛ́, kà kòli kɛ́ àní k'ù dòn pányew kɔ́nɔ sàniya lá, ò kɔ́ k'ù màra dúma' lá àní kà tàa n'ù yé tèliya lá : nìnnú yé kɛ́cogo nɔ̀gɔmanw dè yé, ńka ù nàfa' ká bòn wálasa **kà áw ká nákɔfɛnw ɲùman-ya tò ù lá** àní **kà áw ká báara' bɛ́ɛ sɔ̀ngɔ' yàmaruya**.",
       "illustration_description": "Illustration pédagogique pour Conclusion : préserver la qualité de vos récoltes",
       "image": "assets/images/maraichage/recolter_conserver_conditionner/page_21.jpg"
     }

@@ -1,288 +1,288 @@
 {
   "id": "mettre_en_place_lirrigation",
-  "title": "Kà fùnfùnni sɔ̀nni báarakɛlanw sìgi",
-  "category": "Báarakɛ kàlan",
-  "summary": "Bólodali, tiyow ni rakɔriw sùgandili, fùnfùnni kànɛw tùguli àní ù làdɔnni wálasa jí kà fúnfun yɔ́rɔ bɛ́ɛ lá dɔ́ɔni-dɔ́ɔni.",
+  "title": "Kà fùnfùnni sɔ̀nni minɛnw lábɛ̀n",
+  "category": "Báara kɛ́cogo kàlansen",
+  "summary": "Bólodali, jí minɛnw sùgandi, asipɛrisɛri kàlaw kùnntigɛli àni ù ládònni wálasa jí ká fùnfùn ɲɔ́gɔn mà cogo ɲìman lá.",
   "total_pages": 40,
   "cover_image": "assets/images/maraichage/mettre_en_place_lirrigation/page_01.jpg",
   "pages": [
     {
       "page_number": 1,
-      "title": "Fùnfùnni sɔ̀nni dámìnɛ",
-      "text": "Án bɛ́nà à jìra áw lá áw bɛ́ **fùnfùnni sɔ̀nni báarakɛlanw** sìgi cógo mín ná **súnkunma sɛ̀nɛ fànkama** báara kɔ́nɔ **dùgukolo bálolen** kàn.",
+      "title": "Fùnfùnni sɔ̀nni dáminɛ",
+      "text": "Án bɛ́nà à jìra áw lá cogo mîn ná áw bɛ́ sé kà **fùnfùnni sɔ̀nni minɛnw** lábɛ̀n **súnkunma sɛ̀nɛ fànkama** kɛ́yɔrɔ lá, **dùgukolo bálolen** kàn.",
       "illustration_description": "Illustration pédagogique pour Introduction à l’irrigation par aspersion",
       "image": "assets/images/maraichage/mettre_en_place_lirrigation/page_01.jpg"
     },
     {
       "page_number": 2,
       "title": "Fùnfùnni sɔ̀nni, ò yé mùn dè yé ?",
-      "text": "Jí bɛ́ gɛ̀rɛ ni fànga yé, kà sɔ̀rɔ kà fúnfun kà kɛ́ **tóni mìsɛnmanw** yé íko sánji. Ò dè bɛ́ **jí jɛ́nsɛn kà à kɛ́ kélen yé** kà súmaya ɲùman dílan.\n\nNìn fɛ́ɛrɛ nìn bɛ́ bólokɔnɔ báara dɔ́gɔya àní kà wáati látànga.",
+      "text": "Jí' bɛ́ bɔ́ ni fànka yé, kà fùnfùn **jí tònin misɛnmanw** díya lá ì n'à fɔ́ sánji. Ò bɛ́ à kɛ́ **jí' bɛ́ jɛ̀n ɲɔ́gɔn mà yɔ́rɔ' bɛ́ɛ lá** kà sìgida súmaya ládàn.\n\nNí minɛn nìn bɛ́ yèn, bólobara bɛ́ dɔ́gɔya àni áw bɛ́ wáati sɔ̀rɔ.",
       "illustration_description": "Illustration pédagogique pour L’irrigation par aspersion, qu’est-ce que c’est ?",
       "image": "assets/images/maraichage/mettre_en_place_lirrigation/page_02.jpg"
     },
     {
       "page_number": 3,
-      "title": "Báara wáati ni à bólodali",
-      "text": "Nìn sìgili nìn bɛ́ kɛ́ **táamasira 5** lá.\n\nNí báarakɛminɛnw bɛ́ɛ lájɛlen dòn, nìn báara nìn tɛ́ tɛ̀mɛ **mɔ̀gɔ fìla ká tìle tílancɛ** kàn **ntùgun 10** fóro kàn (**m² 100 fó 120** ɲɔ̀gɔn ná).",
+      "title": "Lábɛnni wáati àni à kɛ́-cogo",
+      "text": "Lábɛnni bɛ́ kɛ́ **tàgabolo dúuru (5)** dè kɔ́nɔ.\n\nNí minɛnw bɛ́ɛ bɛ́ yèn, mɔ̀gɔ fìla bɛ́ sé kà báara' nìn kɛ́ **tìle tìlancɛ kɔ́nɔ** **ntùgun tàn (10)** yɔ́rɔ lá (ò bɛ́ bɛ̀n **m 100 fó 120** mǎ).",
       "illustration_description": "Illustration pédagogique pour Durée et organisation de la mise en place",
       "image": "assets/images/maraichage/mettre_en_place_lirrigation/page_03.jpg"
     },
     {
       "page_number": 4,
-      "title": "Fùnfùnni sɔ̀nni fóro bɛ́ kɛ́ ni mùn yé",
-      "text": "Áw kà fɛ́n sàba kùnba nìnnú dɔ́n mínnu bɛ́ fùnfùnni sɔ̀nni báarakɛlanw dáfara.",
+      "title": "Fùnfùnni sɔ̀nni minɛnw bɛ́ kɛ́ yɔ́rɔ mîn ná, ò kɛ́-cogo",
+      "text": "Áw yé fɛ́n nàfamaw sàba (3) lájɛ mînw bɛ́ fùnfùnni sɔ̀nni minɛnw lábɛnni dafalen kɔ́nɔ.",
       "illustration_description": "Illustration pédagogique pour Constitution d’une parcelle équipée en aspersion",
       "image": "assets/images/maraichage/mettre_en_place_lirrigation/page_04.jpg"
     },
     {
       "page_number": 5,
-      "title": "Jí bɔ́yɔrɔ",
-      "text": "Áw màko bɛ́ **jí bɔ́yɔrɔ** lá, mìsali lá kɔ̀lɔn, fɔ̀razi, jí-sàto, bá wàlímà kɔ̀.",
+      "title": "Jí bɔ́-yɔrɔ",
+      "text": "Áw màgo bɛ́ **jí bɔ́-yɔrɔ** lá, ì n'à fɔ́ kɔ̀lɔn, fòrasi, jí-kɔlɔn jɔ̀len, bâ wàlima kɔ́.",
       "illustration_description": "Illustration pédagogique pour La source d’eau",
       "image": "assets/images/maraichage/mettre_en_place_lirrigation/page_05.jpg"
     },
     {
       "page_number": 6,
-      "title": "Pɔ̀npu yɔ́rɔ",
-      "text": "Áw màko bɛ́ **pɔ̀npu yɔ́rɔ** fàna ná : **ésansi pɔ̀npu wàlímà tìle pɔ̀npu** wálasa kà jí sàma àní kà fànga dòn à lá.",
+      "title": "Pɔnpi kɛ́-yɔrɔ",
+      "text": "Áw màgo bɛ́ **pɔnpi kɛ́-yɔrɔ** fána lá : **tàsi-pɔnpi wàlima tìle-pɔnpi** wálasa kà jí' sàman k'à bɔ́ ni fànka yé.",
       "illustration_description": "Illustration pédagogique pour La station de pompage",
       "image": "assets/images/maraichage/mettre_en_place_lirrigation/page_06.jpg"
     },
     {
       "page_number": 7,
-      "title": "Jí tìlanni báarakɛlanw",
-      "text": "Jí bɛ́ láse fóro kàn **jí tìlanni báarakɛlanw** sábabu lá, mínnu yé :\n\n- **Tiyo bònba kélen**\n- **Tiyo dɔ́gɔman 2**, mínnu bɛ́ wéele fàna kó « fùnfùnni síraw »\n- **Fùnfùnni kànɛ 4**",
+      "title": "Jí tìlanni minɛnw",
+      "text": "Jí' bɛ́ nà sɛ̀nɛ-yɔrɔ lá **jí tìlanni minɛnw** dè sàbu lá, mînw yé :\n\n- **Tiyo kùnba kélen**\n- **Tiyo fìlanan fìla (2)**, mînw bɛ́ wéle fána kó « asipɛrisɛri tiyow »\n- **Asipɛrisɛri kàla náani (4)**",
       "illustration_description": "Illustration pédagogique pour Le système de distribution d’eau",
       "image": "assets/images/maraichage/mettre_en_place_lirrigation/page_07.jpg"
     },
     {
       "page_number": 8,
-      "title": "Tiyow ni báarakɛminɛnw màko bɛ́ mínnu ná",
-      "text": "Áw kà tiyow, rakɔriw, vaniw ni báarakɛminɛnw bɛ́ɛ lájɛ fɔ́lɔ, kà sɔ̀rɔ kà báara dámìnɛ.",
+      "title": "Jí minɛnw àni báarakɛlan mînw màgo bɛ́ yèn",
+      "text": "Kà sɔ̀rɔ kà báara' dáminɛ, áw yé tiyow, rakɔriw, vaniw àni báarakɛlanw bɛ́ɛ lájɛ̀n mînw màgo bɛ́ yèn kùnntigɛli báara lá.",
       "illustration_description": "Illustration pédagogique pour Le matériel de plomberie et les outils nécessaires",
       "image": "assets/images/maraichage/mettre_en_place_lirrigation/page_08.jpg"
     },
     {
       "page_number": 9,
-      "title": "Báarakɛminɛnw tiyo bònba ni tiyo dɔ́gɔmanw yé",
-      "text": "Wálasa kà tiyo bònba ni tiyo dɔ́gɔmanw tùgu, áw màko bɛ́ fɛ́n nìnnú ná :\n\n- **Tiyo 40 mm kélen** : à jànya bɛ́ kɛ́ɲɛ ni jí bɔ́yɔrɔ jànya yé\n- **Tiyo 32 mm kélen** mín jànya yé **m 20** yé\n- **Rakɔri T 40/32 mm 2**\n- **Vani 32 mm 4**\n- **Vani 40 mm 1**",
+      "title": "Tiyo kùnbaw àni tiyo fìlananw minɛnw",
+      "text": "Wálasa kà tiyo kùnbaw àni tiyo fìlananw kùnntigɛ, áw màgo bɛ́ minɛn nìnu lá :\n\n- **Tiyo 40 mm kélen** : à jànya bɛ́ bɛ̀n jí bɔ́-yɔrɔ fòyɔrɔ dè mà\n- **Tiyo 32 mm kélen**, mîn jànya yé **m 20** yé\n- **Rakɔri T-cogo 40/32 mm fìla (2)**\n- **Vani 32 mm náani (4)**\n- **Vani 40 mm kélen (1)**",
       "illustration_description": "Illustration pédagogique pour Matériel pour les lignes principales et secondaires",
       "image": "assets/images/maraichage/mettre_en_place_lirrigation/page_09.jpg"
     },
     {
       "page_number": 10,
-      "title": "Báarakɛminɛnw fùnfùnni kànɛw yé",
-      "text": "Wálasa kà fùnfùnni kànɛw tùgu, áw màko bɛ́ fɛ́n nìnnú ná :\n\n- **Rakɔri T 32/25 mm 4**\n- **Tiyo PER 4** mínnu kélen-kélen bɛ́ɛ jànya yé **m 1** yé\n- **Rakɔri cɛ̀ma 25/15 mm 4**\n- **Vani mùsoma 15 mm 4**\n- **Tùgu 4** mínnu kélen-kélen bɛ́ɛ jànya yé **m 1** yé\n- **Tɛ̀fulɔn** kà jí bàli kà bɔ́n",
+      "title": "Asipɛrisɛri kàlaw minɛnw",
+      "text": "Wálasa kà asipɛrisɛri kàlaw kùnntigɛ, áw màgo bɛ́ minɛn nìnu lá :\n\n- **Rakɔri T-cogo 32/25 mm náani (4)**\n- **Tiyo PER náani (4)**, ù kélen-kélen bɛ́ɛ jànya yé **m 1** yé\n- **Rakɔri cɛ̀man 25/15 mm náani (4)**\n- **Vani mùsoman 15 mm náani (4)**\n- **Tùturu náani (4)**, ù kélen-kélen bɛ́ɛ jànya yé **m 1** yé\n- **Tɛfilɔn** wálasa jí kánà bɔ́",
       "illustration_description": "Illustration pédagogique pour Matériel pour les cannes d’aspersion",
       "image": "assets/images/maraichage/mettre_en_place_lirrigation/page_10.jpg"
     },
     {
       "page_number": 11,
-      "title": "Báarakɛminɛnw tùguli yé",
-      "text": "Áw màko bɛ́nà kɛ́ báarakɛminɛn nìnnú ná :\n\n- **Nɛ̀gɛtìgɛlan**\n- **Mùru**\n- **Sàfunɛ jí** kà tiyow dònni nɔ̀gɔya\n- **Mɛ́tɛrɛ**\n- **Jùru**",
+      "title": "Báarakɛlan mînw màgo bɛ́ yèn kùnntigɛli lá",
+      "text": "Áw màgo bɛ́ báarakɛlan nìnu lá :\n\n- **Nɛ̀gɛtigɛlan**\n- **Mùru**\n- **Sáfunɛji** wálasa kà minɛnw dòn ɲɔ́gɔn ná nɔ̀gɔya lá\n- **Mɛ́tɛri**\n- **Jùru**",
       "illustration_description": "Illustration pédagogique pour Outils nécessaires au montage",
       "image": "assets/images/maraichage/mettre_en_place_lirrigation/page_11.jpg"
     },
     {
       "page_number": 12,
-      "title": "Táamasira 1nan : Kà sìgili bóloda",
-      "text": "Wálasa kà fùnfùnni sɔ̀nni sìgi **ntùgun 10** fóro kàn (**m² 100 fó 120** ɲɔ̀gɔn ná), áw kà asipɛrisɛriw yɔ́rɔ bóloda fɔ́lɔ.",
+      "title": "Tàgabolo fɔ́lɔ : Kà minɛnw lábɛnni bóloda",
+      "text": "Wálasa kà fùnfùnni sɔ̀nni minɛnw lábɛ̀n **ntùgun tàn (10)** yɔ́rɔ lá (ò bɛ́ bɛ̀n **m 100 fó 120** mǎ), áw yé asipɛrisɛriw sìgi-yɔrɔw bóloda fɔ́lɔ.",
       "illustration_description": "Illustration pédagogique pour Étape 1 : Planifier l’installation",
       "image": "assets/images/maraichage/mettre_en_place_lirrigation/page_12.jpg"
     },
     {
       "page_number": 13,
-      "title": "Asipɛrisɛriw fùnfùnni jànya",
-      "text": "Wálasa jí kà fúnfun yɔ́rɔ bɛ́ɛ lá kélen yé, áw kà asipɛrisɛriw sìgiyɔrɔ bóloda kà kɛ́ɲɛ ni ù fùnfùnni jànya yé.\n\nAsipɛrisɛriw fùnfùnni kɔ̀ri bɛ́ sé **m 3 fó 6** mà kà kɛ́ɲɛ ni jí fànga yé.",
+      "title": "Asipɛrisɛriw jí fùnfùn-yɔrɔ",
+      "text": "Wálasa jí ká fùnfùn ɲɔ́gɔn mà cogo ɲìman lá, áw yé asipɛrisɛriw sìgi-yɔrɔw bóloda k'à bɛ̀n ù ká jí fùnfùn-yɔrɔ mà.\n\nAsipɛrisɛriw ká jí fùnfùn-yɔrɔ yé **m 3 fó 6** yé k'à bɛ̀n jí fànka mà.",
       "illustration_description": "Illustration pédagogique pour Portée des asperseurs",
       "image": "assets/images/maraichage/mettre_en_place_lirrigation/page_13.jpg"
     },
     {
       "page_number": 14,
-      "title": "Asipɛrisɛri hàkɛ ntùgun 10 yé",
-      "text": "**Ntùgun 10** fóro yé (**m² 100 fó 120** ɲɔ̀gɔn ná), áw bɛ́nà **asipɛrisɛri 4** sìgi wálasa kà fóro bɛ́ɛ sɔ́n kélen yé.",
+      "title": "Asipɛrisɛri hákɛ ntùgun tàn (10) kàn",
+      "text": "**Ntùgun tàn (10)** yɔ́rɔ lá (ò bɛ́ bɛ̀n **m 100 fó 120** mǎ), áw bɛ́nà **asipɛrisɛri náani (4)** lábɛ̀n wálasa jí ká sé yɔ́rɔ' bɛ́ɛ lá cogo kélen mà.",
       "illustration_description": "Illustration pédagogique pour Nombre d’asperseurs pour 10 planches",
       "image": "assets/images/maraichage/mettre_en_place_lirrigation/page_14.jpg"
     },
     {
       "page_number": 15,
-      "title": "Táamasira 2nan : Kà tiyo bònba ni tiyo dɔ́gɔmanw sìgi",
-      "text": "Ní bólodali bɛ̀nna kà bán, áw kà jí tìlanni tiyow bìla dùgukolo kàn áw ká **ntùgun 10** fóro kàn.",
+      "title": "Tàgabolo fìlanan : Kà tiyo kùnba' àni tiyo fìlananw lábɛ̀n",
+      "text": "Ní bólodali' bɛ̀nna, áw yé jí tìlanni minɛnw lábɛ̀n dùgukolo' kàn áw ká **ntùgun tàn (10)** yɔ́rɔ lá.",
       "illustration_description": "Illustration pédagogique pour Étape 2 : Installer le tuyau principal et les tuyaux secondaires",
       "image": "assets/images/maraichage/mettre_en_place_lirrigation/page_15.jpg"
     },
     {
       "page_number": 16,
-      "title": "Kà tiyo bònba bìla dùgukolo kàn",
-      "text": "Áw kà **tiyo 40 mm** bònba bìla fóro dá lá.",
+      "title": "Kà tiyo kùnba' lábɛ̀n",
+      "text": "Áw yé **tiyo 40 mm** kùnba' lábɛ̀n sɛ̀nɛ-yɔrɔ' dán ná.",
       "illustration_description": "Illustration pédagogique pour Poser la ligne principale",
       "image": "assets/images/maraichage/mettre_en_place_lirrigation/page_16.jpg"
     },
     {
       "page_number": 17,
-      "title": "Kà dákun vani sìgi",
-      "text": "Áw kà **vani 40 mm** sìgi tiyo bònba dákun lá wálasa kà làdɔnni nɔ̀gɔya àní kà sé kà fóro bònya kɔ́fɛ̀ ní màko kɛ́ra.\n\n⚠️ **Kɔ́lɔsili yɔ́rɔ** : Wálasa kà tiyow dònni nɔ̀gɔya vaniw ni rakɔri T w lá, áw kà **sàfunɛ jí tóni kélen wàlímà fìla** kɛ́ jùwɛnw lá tùma bɛ́ɛ.",
+      "title": "Kà vani' lábɛ̀n tiyo' lábàn ná",
+      "text": "Áw yé **vani 40 mm** lábɛ̀n tiyo kùnba' lábàn ná wálasa kà ládònni kɛ́ àni kà sɔ̀nni minɛnw yíriwa ní màgo bɛ́ à lá.\n\n⚠️ **Kà jànto mîn ná** : Wálasa kà tiyow dòn vaniw àni rakɔri T-cogow lá nɔ̀gɔya lá, áw yé **sáfunɛji tònin kélen wàlima fìla** kɛ́ jùwɛnw kàn túngun.",
       "illustration_description": "Illustration pédagogique pour Installer la vanne de fin de ligne",
       "image": "assets/images/maraichage/mettre_en_place_lirrigation/page_17.jpg"
     },
     {
       "page_number": 18,
-      "title": "Kà tiyo dɔ́gɔmanw bìla ù yɔ́rɔ lá",
-      "text": "Tiyo dɔ́gɔmanw (fùnfùnni síraw) yé :\n\n1. Áw kà **tiyo 32 mm** fɔ́lɔ bìla **sèntɛmɛsira 4nan** kɔ́nɔ.\n2. Áw kà **tiyo 32 mm** fílanan bìla **sèntɛmɛsira 8nan** kɔ́nɔ.",
+      "title": "Kà tiyo fìlananw sìgi",
+      "text": "Tiyo fìlananw (asipɛrisɛri tiyow) tà-fan fɛ̀ :\n\n1. Áw yé **tiyo 32 mm** fɔ́lɔ' sìgi **sèntɛmɛsira náaninan** kɔ́nɔ.\n2. Áw yé **tiyo 32 mm** fìlanan' sìgi **sèntɛmɛsira sèginan** kɔ́nɔ.",
       "illustration_description": "Illustration pédagogique pour Positionner les lignes secondaires",
       "image": "assets/images/maraichage/mettre_en_place_lirrigation/page_18.jpg"
     },
     {
       "page_number": 19,
-      "title": "Kà tiyo bònba tìgɛ",
-      "text": "Áw kà **tiyo 40 mm** bònba tìgɛ ni mùru wàlímà nɛ̀gɛtìgɛlan yé **sèntɛmɛsira 4nan ni 8nan** yɔ́rɔ lá, tiyo dɔ́gɔmanw bìlalen dòn yɔ́rɔ mín ná.",
+      "title": "Kà tiyo kùnba' tìgɛ",
+      "text": "Áw yé tiyo kùnba' **40 mm** tìgɛ ni mùru' wàlima nɛ̀gɛtigɛlan' yé **sèntɛmɛsira náaninan àni sèginan** yɔ́rɔ lá, tiyo fìlananw sìgilen bɛ́ yɔ́rɔ mîn ná.",
       "illustration_description": "Illustration pédagogique pour Sectionner le tuyau principal",
       "image": "assets/images/maraichage/mettre_en_place_lirrigation/page_19.jpg"
     },
     {
       "page_number": 20,
-      "title": "Kà rakɔri T 40/32 mm tùgu",
-      "text": "Áw kà **rakɔri T 40/32 mm 2** sìgi tiyo 40 mm bònba lá, kà sɔ̀rɔ kà **tiyo 32 mm** dɔ́gɔmanw tùgu ù lá.",
+      "title": "Kà rakɔri T-cogo 40/32 mmw dòn",
+      "text": "Áw yé **rakɔri T-cogo 40/32 mm fìla (2)** lábɛ̀n tiyo kùnba 40 mm kàn, ò kɔ́ kà tiyo fìlanan **32 mmw** dòn ù lá.",
       "illustration_description": "Illustration pédagogique pour Raccorder les tés 40/32 mm",
       "image": "assets/images/maraichage/mettre_en_place_lirrigation/page_20.jpg"
     },
     {
       "page_number": 21,
-      "title": "Kà tiyo dɔ́gɔmanw vaniw sìgi",
-      "text": "Áw kà **vani 32 mm 4** sìgi tiyo dɔ́gɔman kélen-kélen bɛ́ɛ dámìnɛ ni à dákun lá.\n\nÒ bɛ́nà làdɔnni nɔ̀gɔya àní kà sé kà sɔ̀nni báarakɛlanw bònya kɔ́fɛ̀.",
+      "title": "Kà tiyo fìlananw ká vaniw lábɛ̀n",
+      "text": "Áw yé **vani 32 mm náani (4)** lábɛ̀n tiyo fìlanan kélen-kélen bɛ́ɛ dáminɛ' àni à lábàn ná.\n\nÒ bɛ́ à kɛ́ ládònni bɛ́ nɔ̀gɔya àni kà sɔ̀nni minɛnw yíriwa ní màgo bɛ́ à lá.",
       "illustration_description": "Illustration pédagogique pour Installer les vannes des lignes secondaires",
       "image": "assets/images/maraichage/mettre_en_place_lirrigation/page_21.jpg"
     },
     {
       "page_number": 22,
-      "title": "Táamasira 3nan : Kà fùnfùnni kànɛw tùgu",
-      "text": "Sísàn tiyo bònba ni tiyo dɔ́gɔmanw sìgilen dòn, áw bɛ́nà **fùnfùnni kànɛ 4** tùgu àní kà ù sìri.",
+      "title": "Tàgabolo sàbanan : Kà asipɛrisɛri kàlaw kùnntigɛ",
+      "text": "K'à sɔ̀rɔ tiyo kùnba' àni tiyo fìlananw sìgilen bɛ́, áw bɛ́nà **asipɛrisɛri kàla náani (4)** kùnntigɛ k'ù lábɛ̀n sísɛn.",
       "illustration_description": "Illustration pédagogique pour Étape 3 : Monter les cannes d’aspersion",
       "image": "assets/images/maraichage/mettre_en_place_lirrigation/page_22.jpg"
     },
     {
       "page_number": 23,
-      "title": "Kà tùguw túru",
-      "text": "1. Áw kà **m 3** sùmani kà dámìnɛ ntùgun dámìnɛ lá wálasa kà tùgu fɔ́lɔ túru.\n2. Áw kà **m 4** sùmani kà bɔ́ tùgu fɔ́lɔ lá wálasa kà tùgu fílanan túru (**m 3** bɛ́ tó fó ntùgun dákun lá).\n3. Áw kà ò báara kélen kɛ́ tiyo dɔ́gɔman fílanan kàn.",
+      "title": "Kà tùturuw tòro wálasa k'ù jɔ̀",
+      "text": "1. Áw yé **m 3** sùman kà dáminɛ ntùgun' dáminɛ' lá wálasa kà tùturu fɔ́lɔ' tòro.\n2. Ò kɔ́, áw yé **m 4** sùman kà bɔ́ tùturu fɔ́lɔ' lá wálasa kà tùturu fìlanan' tòro (**m 3** bɛ́ tò kà sé ntùgun' lábàn mà).\n3. Áw yé báara' nìnu kɛ́ túgun tiyo fìlanan fìlanan' kàn.",
       "illustration_description": "Illustration pédagogique pour Planter les piquets de stabilisation",
       "image": "assets/images/maraichage/mettre_en_place_lirrigation/page_23.jpg"
     },
     {
       "page_number": 24,
-      "title": "Kà tiyo dɔ́gɔmanw tìgɛ tùguw yɔ́rɔ lá",
-      "text": "Áw kà **tiyo 32 mm** dɔ́gɔmanw tìgɛ tùguw yɔ́rɔ lá wálasa kà **rakɔri T 32/25 mm 4** sìgi.",
+      "title": "Kà tiyo fìlananw tìgɛ tùturuw yɔ́rɔ lá",
+      "text": "Áw yé tiyo fìlanan **32 mmw** tìgɛ tùturuw yɔ́rɔ lá wálasa kà **rakɔri T-cogo 32/25 mm náani (4)** lábɛ̀n.",
       "illustration_description": "Illustration pédagogique pour Couper les rampes au niveau des piquets",
       "image": "assets/images/maraichage/mettre_en_place_lirrigation/page_24.jpg"
     },
     {
       "page_number": 25,
-      "title": "Kà rakɔri T 32/25 mm sìgi",
-      "text": "Áw kà **rakɔri T 32/25 mm** tùgu tiyo dɔ́gɔman lá.",
+      "title": "Kà rakɔri T-cogo 32/25 mm lábɛ̀n",
+      "text": "Áw yé **rakɔri T-cogo 32/25 mm** dòn tiyo fìlanan' ná.",
       "illustration_description": "Illustration pédagogique pour Installer le té de raccordement 32/25 mm",
       "image": "assets/images/maraichage/mettre_en_place_lirrigation/page_25.jpg"
     },
     {
       "page_number": 26,
-      "title": "Kà m 1 tiyo PER tùgu",
-      "text": "Áw kà **m 1 tiyo PER** tùgu kà à jɔ̀ tìlennen rakɔri T sánfɛla lá.",
+      "title": "Kà tiyo PER m 1 dòn",
+      "text": "Áw yé **tiyo PER m 1** dòn rakɔri T-cogo' lá k'à jɔ̀ kà tàa sán fɛ̀.",
       "illustration_description": "Illustration pédagogique pour Connecter le tuyau PER de 1 m",
       "image": "assets/images/maraichage/mettre_en_place_lirrigation/page_26.jpg"
     },
     {
       "page_number": 27,
-      "title": "Kà rakɔri cɛ̀ma 25/15 mm tùgu",
-      "text": "Áw kà **rakɔri cɛ̀ma 25/15 mm** tùgu tiyo PER lá : rakɔri cɛ̀ma bɛ́ dòn tiyo sánfɛla lá.",
+      "title": "Kà rakɔri cɛ̀man 25/15 mm dòn",
+      "text": "Ò kɔ́, áw yé **rakɔri cɛ̀man 25/15 mm** dòn tiyo PER lá : rakɔri cɛ̀man' bɛ́ dòn tiyo' sánfɛ-fan fɛ̀.",
       "illustration_description": "Illustration pédagogique pour Relier le raccord mâle 25/15 mm",
       "image": "assets/images/maraichage/mettre_en_place_lirrigation/page_27.jpg"
     },
     {
       "page_number": 28,
-      "title": "Rakɔri cɛ̀ma kɔ́nɔfɛnw",
-      "text": "Rakɔri cɛ̀ma **25/15 mm** kɔ́nɔfɛnw fílɛ mínnu bɛ́ tùgu ɲɔ̀gɔn ná cógo tìlennen ná :\n\n- **Fàri**\n- **Kɔ́kɔrɔdòn bólo**\n- **Jùwɛn kòrilen**\n- **Dìgilan bólo**\n- **Sìrilan fìsi**",
+      "title": "Rakɔri cɛ̀man' fɛ́nw",
+      "text": "Rakɔri cɛ̀man **25/15 mm** fɛ́nw fìlɛ nìn yé mînw ká kán kà dòn ɲɔ́gɔn ná cogo nìn ná :\n\n- **Fàri**\n- **Sìgilan-nɛgɛ**\n- **Jùwɛn**\n- **Dìgilan-nɛgɛ**\n- **Sìrilan-nɛgɛ**",
       "illustration_description": "Illustration pédagogique pour Composition du raccord mâle",
       "image": "assets/images/maraichage/mettre_en_place_lirrigation/page_28.jpg"
     },
     {
       "page_number": 29,
-      "title": "Kà rakɔri cɛ̀ma tùgu tiyo PER lá",
-      "text": "Áw kà sìrilan fìsi, dìgilan bólo, jùwɛn kòrilen ni kɔ́kɔrɔdòn bólo dòn **tiyo PER** lá, kà sɔ̀rɔ kà ù sìri kà ù gbɛ̀lɛya rakɔri fàri lá wálasa jí kána bɔ́n.",
+      "title": "Kà rakɔri cɛ̀man' kùnntigɛ tiyo PER kàn",
+      "text": "Áw yé sìrilan-nɛgɛ', dìgilan-nɛgɛ', jùwɛn' àni sìgilan-nɛgɛ' dòn **tiyo PER** lá, ò kɔ́ k'ù màsiri fàri' kàn fànka lá wálasa jí kánà bɔ́.",
       "illustration_description": "Illustration pédagogique pour Assemblage du raccord mâle sur le tuyau PER",
       "image": "assets/images/maraichage/mettre_en_place_lirrigation/page_29.jpg"
     },
     {
       "page_number": 30,
-      "title": "Kà tɛ̀fulɔn múnu rakɔri cɛ̀ma lá",
-      "text": "Wálasa kà jí bàli kà bɔ́n kà sɔ̀rɔ rakɔri cɛ̀ma fìsi má tìɲɛ, áw kà **tɛ̀fulɔn múnu sìɲɛ fìla** fìsi mùnucogo lá.",
+      "title": "Kà tɛfilɔn' kɛ́ rakɔri cɛ̀man' kàn",
+      "text": "Wálasa jí kánà bɔ́ k'à sɔ̀rɔ rakɔri cɛ̀man' dá má tìɲɛ, áw yé **tɛfilɔn' mìnɛn ɲɔ́gɔn mà sìɲɛ fìla** à màsiri-cogo' fɛ̀.",
       "illustration_description": "Illustration pédagogique pour Poser le téflon sur le raccord mâle",
       "image": "assets/images/maraichage/mettre_en_place_lirrigation/page_30.jpg"
     },
     {
       "page_number": 31,
-      "title": "Kà rakɔri cɛ̀ma tùgu vani mùsoma lá",
-      "text": "Áw kà **vani mùsoma 15 mm** sìri rakɔri cɛ̀ma lá mín lá tɛ̀fulɔn bɛ́.",
+      "title": "Kà rakɔri cɛ̀man' dòn vani mùsoman' ná",
+      "text": "Áw yé **vani mùsoman 15 mm** màsiri rakɔri cɛ̀man' kàn tɛfilɔn' bɛ́ mîn kàn.",
       "illustration_description": "Illustration pédagogique pour Relier le raccord mâle à la vanne femelle",
       "image": "assets/images/maraichage/mettre_en_place_lirrigation/page_31.jpg"
     },
     {
       "page_number": 32,
-      "title": "Vani mùsoma 15 mm nàfa",
-      "text": "**Vani mùsoma 15 mm** mínnu sìgilen dòn fùnfùnni kùnw kɔ́rɔ, òlû bɛ́ áw dɛ̀mɛ kà **asipɛrisɛri kélen-kélen bɛ́ɛ** dáyɛ̀lɛ wàlímà kà à dátugu làdɔnni tùma lá.\n\nÒ lá, áw màko tɛ́ kà sɔ̀nni báarakɛlan bɛ́ɛ làlɔ ní gɛ̀lɛya wàlímà jí bɔ́nni bɛ́ asipɛrisɛri kélen ná.",
+      "title": "Vani mùsoman 15 mm nàfa",
+      "text": "**Vani mùsoman 15 mmw** mînw lábɛ̀nnen bɛ́ asipɛrisɛri kùnw jùkɔrɔ, òyù bɛ́ à kɛ́ áw bɛ́ sé kà **asipɛrisɛri kélen-kélen bɛ́ɛ** dá yɛ̀lɛ wàlima k'à tugu ládònni tùma ná.\n\nÒ lá, áw màgo tɛ́ minɛnw bɛ́ɛ dá tugu lá ní asipɛrisɛri kélen tìɲɛna wàlima ní jí bɛ́ bɔ́ à lá.",
       "illustration_description": "Illustration pédagogique pour Utilité de la vanne femelle 15 mm",
       "image": "assets/images/maraichage/mettre_en_place_lirrigation/page_32.jpg"
     },
     {
       "page_number": 33,
-      "title": "Kà fùnfùnni kùn sìgi",
-      "text": "1. Áw kà **tɛ̀fulɔn múnu sìɲɛ fìla** fùnfùnni kùn fìsi lá, fìsi mùnucogo lá.\n2. Áw kà **fùnfùnni kùn** tùgu vani mùsoma lá.",
+      "title": "Kà asipɛrisɛri kùn' lábɛ̀n",
+      "text": "1. Áw yé **tɛfilɔn' mìnɛn ɲɔ́gɔn mà sìɲɛ fìla** asipɛrisɛri kùn' dá lá à màsiri-cogo' fɛ̀.\n2. Ò kɔ́, áw yé **asipɛrisɛri kùn'** dòn vani mùsoman' ná.",
       "illustration_description": "Illustration pédagogique pour Installer la tête d’arrosage",
       "image": "assets/images/maraichage/mettre_en_place_lirrigation/page_33.jpg"
     },
     {
       "page_number": 34,
-      "title": "Kà kànɛ sàba tɔ̀w tùgu",
-      "text": "Áw kà ò báara kélennu kɛ́ kà **fùnfùnni kànɛ sàba tɔ̀w** tùgu.",
+      "title": "Kà asipɛrisɛri kàla sàba tɔ́w kùnntigɛ",
+      "text": "Áw yé báara' nìnu kɛ́ túgun cogo kélen nìn ná wálasa kà **asipɛrisɛri kàla sàba tɔ́w** kùnntigɛ.",
       "illustration_description": "Illustration pédagogique pour Monter les trois autres cannes",
       "image": "assets/images/maraichage/mettre_en_place_lirrigation/page_34.jpg"
     },
     {
       "page_number": 35,
-      "title": "Kà kànɛw sìri tùguw lá",
-      "text": "Áw kà **fùnfùnni kànɛ 4** sìri kà ù gbɛ̀lɛya tùguw lá ni **jùru** yé wálasa ù kà tó jɔ̀len tìlennen ní jí fànga dònna ù kɔ́nɔ.",
+      "title": "Kà asipɛrisɛri kàlaw sìri tùturuw lá",
+      "text": "Áw yé **asipɛrisɛri kàla náani (4)** sìri tùturuw lá fànka lá ni **jùru'** yé wálasa ù kánà kùrun jí fànka' kɔ́rɔ.",
       "illustration_description": "Illustration pédagogique pour Fixer les cannes aux piquets",
       "image": "assets/images/maraichage/mettre_en_place_lirrigation/page_35.jpg"
     },
     {
       "page_number": 36,
-      "title": "Táamasira 4nan : Kà jí bìla báarakɛlanw kɔ́nɔ",
-      "text": "Áw ká báarakɛlanw tùgulen dòn : sísàn áw bɛ́nà tiyow bɛ́ɛ kɔ́rɔbɔ báara ɲɛ́.",
+      "title": "Tàgabolo náaninan : Kà jí fànka' bǐla minɛnw kɔ́nɔ",
+      "text": "Áw ká minɛnw kùnntigɛlen bɛ́ : sísɛn, wáati' sèra kà minɛnw bɛ́ɛ kɔ́rɔbɔ k'à lájɛ.",
       "illustration_description": "Illustration pédagogique pour Étape 4 : Mise sous pression du système",
       "image": "assets/images/maraichage/mettre_en_place_lirrigation/page_36.jpg"
     },
     {
       "page_number": 37,
-      "title": "Kà báarakɛcogo ni jí bɔ́nni kɔ́rɔbɔ",
-      "text": "Áw kà báarakɛlanw kɔ́rɔbɔ wálasa kà à lájɛ kó ù bɛ́ **báara kɛ́ kà ɲɛ̀** àní **jí tɛ́ bɔ́n** yɔ́rɔ sí.\n\nÒ bɛ́ à jìra áw lá asipɛrisɛriw fùnfùnni jànya ni ù báarakɛcogo kà kɛ́ɲɛ ni **jí hàkɛ** ni **jí fànga** yé.",
+      "title": "Kà báarakɛ-cogo' àni jí bɔ́bali-ya' kɔ́rɔbɔ",
+      "text": "Áw yé minɛnw kɔ́rɔbɔ wálasa k'à dɔ́n n'ù bɛ́ **báara kɛ́ cogo ɲìman lá** àni ní **jí tɛ́ bɔ́** yɔ́rɔ sí lá.\n\nÒ bɛ́ à kɛ́ áw bɛ́ asipɛrisɛriw ká jí fùnfùn-yɔrɔ àni ù ká báara kɛ́-cogo dɔ́n k'à bɛ̀n **jí hákɛ'** àni **jí fànka'** mà mînw bɛ́ yèn.",
       "illustration_description": "Illustration pédagogique pour Tester le fonctionnement et l’étanchéité",
       "image": "assets/images/maraichage/mettre_en_place_lirrigation/page_37.jpg"
     },
     {
       "page_number": 38,
-      "title": "Táamasira 5nan : Kà áw ká sɔ̀nni báarakɛlanw ládɔn",
-      "text": "Kà báarakɛlanw ládɔn tùma bɛ́ɛ, ò dè bɛ́ ù mɛ́n báara lá àní kà jí sɔ̀nni ɲùman tó sɛ̀nɛ tùma bɛ́ɛ kɔ́nɔ.",
+      "title": "Tàgabolo dúurunan : Kà sɔ̀nni minɛnw ládòn",
+      "text": "Ládònni ɲìman bɛ́ áw ká minɛnw sì jànya àni kà sɔ̀nni ɲìman tò yèn sɛ̀nɛ wáatiw bɛ́ɛ kɔ́nɔ.",
       "illustration_description": "Illustration pédagogique pour Étape 5 : Entretenir son système d’irrigation",
       "image": "assets/images/maraichage/mettre_en_place_lirrigation/page_38.jpg"
     },
     {
       "page_number": 39,
-      "title": "Làdɔnni báara kɛ́taw tùma bɛ́ɛ",
-      "text": "Wálasa áw ká báarakɛlanw kà tó kɛ́nɛya lá tùma bɛ́ɛ :\n\n- **Ɲɛ́na lájɛli** : sɔ̀nni dámìnɛ tùma bɛ́ɛ, áw kà à lájɛ kó báarakɛlanw bɛ́ báara kɛ́ kà ɲɛ̀ àní jí tɛ́ bɔ́n.\n- **Tùlu dònni** : áw kà tùlu dòn yɔ́rɔ mùnumunutaw lá tùma bɛ́ɛ.\n- **Fùnfùnni dáw sàniyali** : áw kà à lájɛ kó **bɛ̀rɛ-mùgu** wàlímà **nɔ́gɔfɛn mìsɛnmanw** má fùnfùnni dáw dátugu.",
+      "title": "Ládònni báara tògomataw",
+      "text": "Wálasa kà áw ká minɛnw tò cogo ɲìman lá :\n\n- **K'à lájɛ ni ɲɛ́' yé** : minɛnw dáminɛ tùma bɛ́ɛ, áw yé áw jànto k'à dɔ́n ní minɛnw bɛ́ báara kɛ́ cogo ɲìman lá àni ní jí tɛ́ bɔ́ yɔ́rɔ sí lá.\n- **Tùludali** : áw yé tùlu kɛ́ yɔ́rɔ mînw bɛ́ yàlaman tùma bɛ́ɛ.\n- **Asipɛrisɛri dáw sàniyali** : áw yé áw jànto k'à dɔ́n ní asipɛrisɛri dáw má tugu ni **kàlikɛri'** wàlima **nɔ́gɔ fɛ́nw** yé.",
       "illustration_description": "Illustration pédagogique pour Les gestes d’entretien réguliers",
       "image": "assets/images/maraichage/mettre_en_place_lirrigation/page_39.jpg"
     },
     {
       "page_number": 40,
-      "title": "Jí sɔ̀nni báarakɛlanw bɛ́ lábɛ̀nna",
-      "text": "**Áw ní cé !** Áw yé áw yɛ̀rɛ ká **fùnfùnni sɔ̀nni báarakɛlanw** sìgicogo kàlan kà bán.",
+      "title": "Sɔ̀nni minɛnw bɛ́ sé kà báara kɛ́ sísɛn",
+      "text": "**Í ní cɛ́ !** Áw dɛ̀gɛra sísɛn cogo mîn ná áw bɛ́ sé kà áw yɛ̀rɛ ká **fùnfùnni sɔ̀nni minɛnw** lábɛ̀n.",
       "illustration_description": "Illustration pédagogique pour Système d’irrigation prêt à l’emploi",
       "image": "assets/images/maraichage/mettre_en_place_lirrigation/page_40.jpg"
     }

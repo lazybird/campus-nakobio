@@ -42,8 +42,8 @@
   "pages": [
     {
       "page_number": 1,
-      "title": "Objectif du module",
-      "text": "Ce module vise à donner des orientations pour l’utilisation des meilleures techniques à adopter pour la **récolte**, la **conservation** et le **conditionnement** des produits.\n\nCes techniques permettent aux produits de garder toute leur qualité.",
+      "title": "Présentation",
+      "text": "Voici les meilleures techniques à adopter pour la **récolte**, la **conservation** et le **conditionnement** de vos produits.\n\nCes techniques permettent aux produits de garder toute leur qualité.",
       "illustration_description": "Illustration pédagogique pour Objectif du module",
       "image": "assets/images/maraichage/recolter_conserver_conditionner/page_01.jpg"
     },
@@ -56,8 +56,8 @@
     },
     {
       "page_number": 3,
-      "title": "Les trois mots clés du module",
-      "text": "Avant de commencer, il est important de bien comprendre les trois mots clés de ce module :\n\n- **Récolter** : cueillir les fruits ou légumes au bon moment, sans les abîmer.\n- **Conserver** : garder les produits dans de bonnes conditions, pour qu’ils restent frais plus longtemps.\n- **Conditionner** : laver, trier et emballer les produits, pour pouvoir les vendre, les transporter ou les stocker facilement.",
+      "title": "Les trois mots clés",
+      "text": "Avant de commencer, voici trois mots clés essentiels :\n\n- **Récolter** : cueillir les fruits ou légumes au bon moment, sans les abîmer.\n- **Conserver** : garder les produits dans de bonnes conditions, pour qu’ils restent frais plus longtemps.\n- **Conditionner** : laver, trier et emballer les produits, pour pouvoir les vendre, les transporter ou les stocker facilement.",
       "illustration_description": "Illustration pédagogique pour Les trois mots clés du module",
       "image": "assets/images/maraichage/recolter_conserver_conditionner/page_03.jpg"
     },

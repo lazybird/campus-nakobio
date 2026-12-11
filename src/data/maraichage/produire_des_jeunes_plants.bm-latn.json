@@ -1,8 +1,8 @@
 {
   "id": "produire_des_jeunes_plants",
-  "title": "Kà sùma fínitiniw lábaara fálɛn-yɔrɔ kɔ́nɔ",
-  "category": "Báarakɛ kàlansen",
-  "summary": "Áw bɛ́ fálɛn-yɔrɔ kɛ́cogo ɲùman súgandi (kɔ̀ntɛnɛriw, dùgukolo kàn), kà dùgukolo nɔ́gɔman dílan, kà súma kɔ̀lɔsi àní kà sɔ̀nni nɛ̀mɛnɛmɛ kɛ́.",
+  "title": "Kà áw ká sùma fínitiniw lábɛ̀n fálɛn-yɔrɔ' lá",
+  "category": "Wálakɛla kàlan",
+  "summary": "Kà fálɛn-yɔrɔ kɛ́cogo ɲùman súgandi (pàlakitiw, pów, dùgukolo kàn fálɛn-yɔrɔ), kà dùgukolo nɔ́gɔma dìlan, kà díbi' ɲɛ́nabɔ, àni kà sɔ̀nni misɛnman kɛ́.",
   "total_pages": 13,
   "cover_image": "assets/images/maraichage/produire_des_jeunes_plants/page_01.jpg",
   "media": [
@@ -34,92 +34,92 @@
   "pages": [
     {
       "page_number": 1,
-      "title": "Fálɛn-yɔrɔ kɛ́cogo sàba",
-      "text": "Wálasa kà áw ká sùma fínitiniw lábaara, kɛ́cogo sàba dè bɛ́ bára lá tùma bɛ́ɛ :\n\n1. Kà sùma fínitiniw lábaara **fálɛn-yɔrɔ lá dùgukolo kàn**.\n2. Kà sùma fínitiniw lábaara **fálɛn-yɔrɔ lá mín tɛ́ dùgukolo kàn**.\n3. **Kà sùma fínitiniw túru mìnɛnw kɔ́nɔ** fɔ́lɔ, kà sɔ̀rɔ kà ù túru ntùgunw kàn.\n\nKɛ́cogo bɛ́ɛ ní à ká nàfaw àní à ká gɛ̀lɛyaw bɛ́ yèn. Án bɛ́nà à jìra áw lá cógo mín ná áw bɛ́ súgandi kɛ́ kà bɛ̀n ní áw ká màko yé.",
+      "title": "Fálɛn-yɔrɔ kɛ́cogo sàba'",
+      "text": "Wálasa kà áw ká sùma fínitiniw lábɛ̀n, kɛ́cogo sàba dè bɛ́ kɛ́ kà cá :\n\n1. Kà sùmaw lábɛ̀n **fálɛn-yɔrɔ' lá min bɛ́ dùgukolo yɛ̀rɛ̂ kàn**.\n2. Kà sùmaw lábɛ̀n **fálɛn-yɔrɔ' lá min tɛ́ dùgukolo kàn**.\n3. **Kà sùmaw túru pów kɔ́nɔ fɔ́lɔ**, kà sɔ̀rɔ k'ù túru ntùgunw kàn.\n\nKɛ́cogo kélen-kélen bɛ́ɛ ni à nàfaw àni à gɛ̀lɛyaw bɛ́ yèn. Án bɛ́nà à jìra áw lá áw bɛ́ sé kà súgandili kɛ́ cogo min ná k'à bɛ̀ngɛn áw màgow mà.",
       "illustration_description": "Illustration pédagogique pour Les trois techniques de pépinière",
       "image": "assets/images/maraichage/produire_des_jeunes_plants/page_01.jpg"
     },
     {
       "page_number": 2,
-      "title": "1. Fálɛn-yɔrɔ dùgukolo kàn",
-      "text": "Áw kà fálɛn-yɔrɔ dùgukolo kàn báarakɛcogo, à nàfaw àní à gɛ̀lɛyaw dɔ́n.",
+      "title": "Fɔ́lɔ. Dùgukolo kàn fálɛn-yɔrɔ",
+      "text": "Áw yé dùgukolo kàn fálɛn-yɔrɔ kɛ́cogo, à nàfaw àni à gɛ̀lɛyaw lɔ́n.",
       "illustration_description": "Illustration pédagogique pour 1. La pépinière de démarrage pleine terre",
       "image": "assets/images/maraichage/produire_des_jeunes_plants/page_02.jpg"
     },
     {
       "page_number": 3,
-      "title": "Fálɛn-yɔrɔ dùgukolo kàn yé mùn yé ?",
-      "text": "Áw bɛ́ kìsɛw dán **tìlennen dùgukolo lábɛ̀nnen kàn**. Sùma fínitiniw bɛ́ bɔ̀nya yèn fɔ́lɔ, kà sɔ̀rɔ kà ù túru ntùgunw kàn.",
+      "title": "Dùgukolo kàn fálɛn-yɔrɔ yé mùn yé ?",
+      "text": "Kìsɛw bɛ́ dán **dùgukolo lábɛnnen' kɔ́nɔ tìgɛ**. Sùma fínitiniw bɛ́ mɔ̀ yèn fɔ́lɔ, kà sɔ̀rɔ kà túru ntùgunw kàn.",
       "illustration_description": "Illustration pédagogique pour Qu’est-ce qu’une pépinière de démarrage pleine terre ?",
       "image": "assets/images/maraichage/produire_des_jeunes_plants/page_03.jpg"
     },
     {
       "page_number": 4,
-      "title": "Fálɛn-yɔrɔ dùgukolo kàn nàfaw àní à gɛ̀lɛyaw",
-      "text": "**Nàfaw :**\n\n- À sìgili ká nɔ̀gɔn àní à bɛ́ kɛ́ jóna.\n- À tɛ́ báarakɛminɛn cáman ɲíni.\n\n**Gɛ̀lɛyaw :**\n\n- Líliw ká fɛ́gɛn tùma mín ná ù bɛ́ bɔ́ kà túru.\n- Dùgukolo bɛ́ jà jóna.\n- Dùgukolo bànaw bɛ́ sé kà sùma fínitiniw mìnɛ.",
+      "title": "Dùgukolo kàn fálɛn-yɔrɔ nàfaw ni à gɛ̀lɛyaw",
+      "text": "**Nàfaw :**\n\n- À lábɛnni ká nɔ̀gɔn àni à bɛ́ tɛliya.\n- À màgo tɛ́ minɛn cáman ná.\n\n**Gɛ̀lɛyaw :**\n\n- Lìliw bɛ́ nɔ̀gɔya túruli tùma' lá.\n- Jàli fàrati bɛ́ dòn à lá jòona.\n- Dùgukolo bánaw bɛ́ sé k'à mìn nɔ̀gɔya lá.",
       "illustration_description": "Illustration pédagogique pour Avantages et inconvénients de la pépinière pleine terre",
       "image": "assets/images/maraichage/produire_des_jeunes_plants/page_04.jpg"
     },
     {
       "page_number": 5,
-      "title": "2. Fálɛn-yɔrɔ mín tɛ́ dùgukolo kàn",
-      "text": "Áw kà fálɛn-yɔrɔ mín tɛ́ dùgukolo kàn báarakɛcogo, báarakɛminɛn màkolenw, à nàfaw àní à gɛ̀lɛyaw dɔ́n.",
+      "title": "Fìlanan. Fálɛn-yɔrɔ min tɛ́ dùgukolo kàn",
+      "text": "Áw yé fálɛn-yɔrɔ min tɛ́ dùgukolo kàn, ò kɛ́cogo, à minɛnw, à nàfaw àni à gɛ̀lɛyaw lɔ́n.",
       "illustration_description": "Illustration pédagogique pour 2. La pépinière de démarrage hors-sol",
       "image": "assets/images/maraichage/produire_des_jeunes_plants/page_05.jpg"
     },
     {
       "page_number": 6,
-      "title": "Fálɛn-yɔrɔ mín tɛ́ dùgukolo kàn yé mùn yé ?",
-      "text": "Áw bɛ́ kìsɛw dán **mìnɛnw kɔ́nɔ** fɔ́lɔ, kà sɔ̀rɔ kà sùma fínitiniw túru : kɛ́suw, bìdɔnw, pàlatow. **Dùgukolo nɔ́gɔman** dè bɛ́ fá ò mìnɛnw kɔ́nɔ.",
+      "title": "Fálɛn-yɔrɔ min tɛ́ dùgukolo kàn, ò yé mùn yé ?",
+      "text": "Kìsɛw bɛ́ dán **fɛ́nw kɔ́nɔ** fɔ́lɔ, kà sɔ̀rɔ kà sùmaw túru : bàkiw, bìdonw, pàlakitiw. Ò fɛ́n nìnw bɛ́ fà **dùgukolo nɔ́gɔma** lá.",
       "illustration_description": "Illustration pédagogique pour Qu’est-ce qu’une pépinière de démarrage hors-sol ?",
       "image": "assets/images/maraichage/produire_des_jeunes_plants/page_06.jpg"
     },
     {
       "page_number": 7,
-      "title": "Báarakɛminɛn màkolenw fálɛn-yɔrɔ mín tɛ́ dùgukolo kàn kàma",
-      "text": "Wálasa kà fálɛn-yɔrɔ mín tɛ́ dùgukolo kàn sìgi, áw màko bɛ́ nìn fɛ́nw ná :\n\n- **Dùgukolo nɔ́gɔman ɲùman**.\n- **Sánku** wálasa kà sùmaw lákana.\n- **Cɛ́ncɛn wáli bɛ̀lɛkisɛw** wálasa jí kà sé kà tɛ̀mɛ kà bɔ́.",
+      "title": "Minɛn minw màgo bɛ́ fálɛn-yɔrɔ min tɛ́ dùgukolo kàn, ò lá",
+      "text": "Wálasa kà fálɛn-yɔrɔ min tɛ́ dùgukolo kàn lábɛ̀n, áw màgo bɛ́nà kɛ́ minɛn nìnw ná :\n\n- **Dùgukolo nɔ́gɔma ɲùman**.\n- **Sàngan min bɛ́ kɛ́ kà fɛ́nw tànga**.\n- **Cɛ̀ncɛn wàlima kùrukuruw** wálasa jí' kà sé kà bɔ́ kà ɲà.",
       "illustration_description": "Illustration pédagogique pour Matériel nécessaire pour la pépinière hors-sol",
       "image": "assets/images/maraichage/produire_des_jeunes_plants/page_07.jpg"
     },
     {
       "page_number": 8,
-      "title": "Fálɛn-yɔrɔ mín tɛ́ dùgukolo kàn nàfaw àní à gɛ̀lɛyaw",
-      "text": "**Nàfaw :**\n\n- Áw bɛ́ sé kà líliw kɔ̀lɔsi kà ɲɛ̀.\n- Fálɛn-yɔrɔ bɛ́ sé kà táa yɔ́rɔ wɛ́rɛ lá nɔ̀gɔya lá.\n\n**Gɛ̀lɛyaw :**\n\n- À ká kán kà sɔ́n sìɲɛ cáman.\n- À bɛ́ báarakɛminɛn wɛ́rɛw ɲíni.",
+      "title": "Fálɛn-yɔrɔ min tɛ́ dùgukolo kàn, ò nàfaw ni à gɛ̀lɛyaw",
+      "text": "**Nàfaw :**\n\n- Lìliw bɛ́ sé kà kɔ́lɔsi kà ɲà.\n- Fálɛn-yɔrɔ' bɛ́ sé kà tà kà yɛ̀lɛma nɔ̀gɔya lá.\n\n**Gɛ̀lɛyaw :**\n\n- À bɛ́ sɔ̀n kà cá.\n- À màgo bɛ́ minɛn wɛ́rɛw lá.",
       "illustration_description": "Illustration pédagogique pour Avantages et inconvénients de la pépinière hors-sol",
       "image": "assets/images/maraichage/produire_des_jeunes_plants/page_08.jpg"
     },
     {
       "page_number": 9,
-      "title": "3. Fálɛn-yɔrɔ mín bɛ́ tùgu ní túruli yé mìnɛnw kɔ́nɔ",
-      "text": "Áw kà à dɔ́n cógo mín ná sùma fínitiniw túruli mìnɛnw kɔ́nɔ bɛ́ ù fànka bònnya fɔ́lɔ, kà sɔ̀rɔ kà ù túru fòro kɔ́nɔ.",
+      "title": "Sàbanan. Fálɛn-yɔrɔ min bɛ́ túru pów kɔ́nɔ",
+      "text": "Áw yé à lɔ́n túruli min bɛ́ kɛ́ pów kɔ́nɔ, ò bɛ́ áw ká sùma fínitiniw bàrìka dòn cogo min ná fɔ́lɔ, kà sɔ̀rɔ k'ù túru fòro' kɔ́nɔ.",
       "illustration_description": "Illustration pédagogique pour 3. La pépinière suivie d’un repiquage",
       "image": "assets/images/maraichage/produire_des_jeunes_plants/page_09.jpg"
     },
     {
       "page_number": 10,
-      "title": "Túruli mìnɛnw kɔ́nɔ yé mùn yé ?",
-      "text": "Sùma fínitiniw bɛ́ lábaara fɔ́lɔ dùgukolo kàn wáli mìnɛn kɔ́nɔ, kà sɔ̀rɔ kà **ù túru mìnɛn fìtiniw kɔ́nɔ** fɔ́lɔ, kà sɔ̀rɔ kà ù túru ntùgunw kàn.\n\nNìn kɛ́cogo nìn dè bɛ́ bára lá tùma cáman **jíriden-sunw** àní **nákɔfɛn dénmɛntaw** fálɛn-yɔrɔw lá.",
+      "title": "Túruli min bɛ́ kɛ́ pów kɔ́nɔ, ò yé mùn yé ?",
+      "text": "Sùma fínitiniw bɛ́ mɔ̀ dùgukolo yɛ̀rɛ̂ kàn wàlima fɛ́nw kɔ́nɔ fɔ́lɔ, ò kɔ́ ù bɛ́ **túru pów kɔ́nɔ** kà sɔ̀rɔ k'ù túru ntùgunw kàn lábɛnni lá.\n\nKɛ́cogo nìn dè bɛ́ kɛ́ kà cá **jíri díliw** àni **nákɔfɛn dènmaw** fálɛn-yɔrɔw lá.",
       "illustration_description": "Illustration pédagogique pour Qu’est-ce que le repiquage ?",
       "image": "assets/images/maraichage/produire_des_jeunes_plants/page_10.jpg"
     },
     {
       "page_number": 11,
-      "title": "Báarakɛminɛn màkolenw túruli kàma",
-      "text": "Wálasa kà áw ká sùma fínitiniw túru mìnɛnw kɔ́nɔ, áw màko bɛ́ nìn fɛ́nw ná :\n\n- **Mìnɛn fìtiniw** wáli **pɔ́lifiniw**.\n- **Dùgukolo nɔ́gɔman** mín fára bálofɛnw lá.",
+      "title": "Minɛn minw màgo bɛ́ túruli nìn ná",
+      "text": "Wálasa kà áw ká sùma fínitiniw túru pów kɔ́nɔ, áw màgo bɛ́nà kɛ́ minɛn nìnw ná :\n\n- **Pów** wàlima **pàlasitiki sàkɛtiw**.\n- **Dùgukolo nɔ́gɔma min ná fɛ́n ɲùmanw ká cá**.",
       "illustration_description": "Illustration pédagogique pour Matériel nécessaire pour le repiquage",
       "image": "assets/images/maraichage/produire_des_jeunes_plants/page_11.jpg"
     },
     {
       "page_number": 12,
-      "title": "Túruli mìnɛnw kɔ́nɔ nàfaw àní à gɛ̀lɛyaw",
-      "text": "**Nàfaw :**\n\n- Líliw bɛ́ kɛ́ fànkamanw yé.\n- Sùma fínitiniw bɛ́ mìnɛ jóna ní ù túrura fòro kɔ́nɔ.\n- Ù bɛ́ wáati dɔ́gɔman kɛ́ fòro kɔ́nɔ.\n- Ù tɛ́ jí cáman ɲíni.\n\n**Gɛ̀lɛyaw :**\n\n- À bɛ́ báara fàra à kàn.\n- Ní sùma fínitini má túru kà ɲɛ̀, à bɛ́ sé kà tɔ́ɔrɔ.",
+      "title": "Túruli nìn nàfaw ni à gɛ̀lɛyaw",
+      "text": "**Nàfaw :**\n\n- Lìliw bɛ́ jà kà ɲà.\n- Ù bɛ́ sɔ́n nɔ̀gɔya lá túruli kɔ́ ntùgunw kàn.\n- Ù tɛ́ mɛ́n fòro' kɔ́nɔ kójugu.\n- Jí màgo bɛ́ dɔ́gɔya.\n\n**Gɛ̀lɛyaw :**\n\n- Báara wɛ́rɛ bɛ́ fàra à kàn.\n- Ní sùma' má túru kà ɲà, à bɛ́ sé kà tɔ̀ɔrɔ.",
       "illustration_description": "Illustration pédagogique pour Avantages et inconvénients du repiquage",
       "image": "assets/images/maraichage/produire_des_jeunes_plants/page_12.jpg"
     },
     {
       "page_number": 13,
-      "title": "Kùncɛli : kà kɛ́cogo bɛ̀nnen súgandi",
-      "text": "Áw kà áw ká fálɛn-yɔrɔ kɛ́cogo súgandi (**dùgukolo kàn**, **mín tɛ́ dùgukolo kàn** wáli **mín bɛ́ tùgu ní túruli yé mìnɛnw kɔ́nɔ**) kà bɛ̀n ní áw ká sɛ̀bɛw, áw ká sɛ̀nɛfɛnw àní áw ká láɲiniw yé.",
+      "title": "Kùntigɛ : kà kɛ́cogo bɛ̀ngɛnnen' súgandi",
+      "text": "Áw yé áw ká fálɛn-yɔrɔ kɛ́cogo súgandi (**dùgukolo kàn**, **min tɛ́ dùgukolo kàn** wàlima **kà túru pów kɔ́nɔ**) k'à bɛ̀ngɛn áw ká sɔ̀rɔfɛnw, áw ká sɛ̀nɛfɛnw àni áw ká láɲinaw mà.",
       "illustration_description": "Illustration pédagogique pour Conclusion : choisir la technique adaptée",
       "image": "assets/images/maraichage/produire_des_jeunes_plants/page_13.jpg"
     }

@@ -1,219 +1,219 @@
 {
   "id": "fondamentaux_maraichage_sol_vivant",
-  "title": "Súnkunma sɛ̀nɛ fànkama jùbajuw dùgukolo bálolen kàn",
-  "category": "Jùbaju ni dùgukolo",
-  "summary": "Áw kà súnkunma sɛ̀nɛ fànkama jùbajuw dɔ́n dùgukolo bálolen kàn : ntùgun kùdalenw, jí sɔ̀nni nɔ̀gɔman fòro bɛ́ɛ kàn, nɔ́gɔ dìlanni áw yɛ̀rɛ fɛ̀, àní sɛ̀nɛfɛnw càyali kà sìgida' làkanda.",
+  "title": "Súnkunma sɛ̀nɛ fànkama dùgukolo bálolen kàn jùkɔrɔbaw",
+  "category": "Jùkɔrɔbaw ni dùgukolo",
+  "summary": "Áw yé súnkunma sɛ̀nɛ fànkama dùgukolo bálolen kàn jùsugubaw dɔ́n: ntùgun tògomatɔw, sɔ̀nni nɛ́mɛnɛmɛ yɔ́rɔ' bɛ́ɛ lá, nɔ́gɔ yɛ̀rɛmahɔrɔnya, àni súnkunma fànkaya.",
   "total_pages": 30,
   "cover_image": "assets/images/maraichage/fondamentaux_maraichage_sol_vivant/page_01.jpg",
   "pages": [
     {
       "page_number": 1,
-      "title": "Kàlansɛbɛn' kùnɲɛfɔli",
-      "text": "Án bɛ́ **« súnkunma sɛ̀nɛ fànkama dùgukolo bálolen kàn »** kɛ́cogo jùbajuw jìra áw lá yàn : ò yé sɛ̀nɛ kɛ́cogo nɔ̀gɔman dè yé, mín bɛ́ nàfa bá sɔ̀rɔ, kà dùgukolo', kɛ́nɛya' àní sìgida' bɛ́ɛ làkanda.",
-      "illustration_description": "Kàlan jà' : Kàlansɛbɛn' kùnɲɛfɔli",
+      "title": "Kàlan' in jìrali",
+      "text": "Án bɛ́ **« súnkunma sɛ̀nɛ fànkama dùgukolo bálolen kàn »** fɛ̀ɛrɛ' jùkɔrɔbaw jìra áw lá yàn: fɛ̀ɛrɛ nɔ̀gɔman dòn, à ɲɛ́na, àni à bɛ́ dùgukolo', kɛ̀nɛya' àni sìgida' bònya.",
+      "illustration_description": "Illustration pédagogique pour Présentation du module",
       "image": "assets/images/maraichage/fondamentaux_maraichage_sol_vivant/page_01.jpg"
     },
     {
       "page_number": 2,
-      "title": "Súnkunma sɛ̀nɛ fànkama jùbajuw dùgukolo bálolen kàn",
-      "text": "Nìn kàlansɛbɛn nìn bɛ́ áw dɛ̀mɛ kà **súnkunma sɛ̀nɛ fànkama dùgukolo bálolen kàn** kùnɲɛfɔliw dɔ́n kà ù fàamu : ò yé sɛ̀nɛ kɛ́cogo kùdalen dè yé, mín bɛ́ áw dɛ̀mɛ kà sùman càyalen sɔ̀rɔ kà sɔ̀rɔ kà áw ká dùgukolo' làkura.",
-      "illustration_description": "Kàlan jà' : Súnkunma sɛ̀nɛ fànkama jùbajuw dùgukolo bálolen kàn",
+      "title": "Súnkunma sɛ̀nɛ fànkama dùgukolo bálolen kàn jùkɔrɔbaw",
+      "text": "Kàlan' in bɛ́ áw wéle kà **súnkunma sɛ̀nɛ fànkama dùgukolo bálolen kàn** sàriyabaw dɔ́n àni k'ù fámu. Fɛ̀ɛrɛ tògomatɔ dòn wálasa kà sɔ̀rɔ' ɲɛ́, k'à sɔ̀rɔ kà áw ká dùgukolo' lákura.",
+      "illustration_description": "Illustration pédagogique pour Les fondamentaux du maraîchage bio-intensif en sol vivant",
       "image": "assets/images/maraichage/fondamentaux_maraichage_sol_vivant/page_02.jpg"
     },
     {
       "page_number": 3,
-      "title": "Nìn kɛ́cogo nìn yé mùn yé ?",
-      "text": "Án kà **súnkunma sɛ̀nɛ fànkama dùgukolo bálolen kàn** kɛ́cogo' àní à nàfaw jɛ́ kà dɔ́n áw ká sɛ̀nɛfɛnw yé.",
-      "illustration_description": "Kàlan jà' : Nìn kɛ́cogo nìn yé mùn yé ?",
+      "title": "Fɛ̀ɛrɛ' in yé mùmun yé?",
+      "text": "Án kà **súnkunma sɛ̀nɛ fànkama dùgukolo bálolen kàn** fɛ̀ɛrɛ' ɲɛ́fɔli dɔ́n ɲɔ́gɔn fɛ̀, àni à bɛ́ tɔ̀nɔ mínnu ná áw ká sɛ̀nɛfɛnw mà.",
+      "illustration_description": "Illustration pédagogique pour Qu’est-ce que cette méthode ?",
       "image": "assets/images/maraichage/fondamentaux_maraichage_sol_vivant/page_03.jpg"
     },
     {
       "page_number": 4,
-      "title": "Kà sùman càyalen sɔ̀rɔ kà dùgukolo' ni kɛ́nɛya' làkanda",
-      "text": "**Súnkunma sɛ̀nɛ fànkama dùgukolo bálolen kàn** bɛ́ síra dí kà sɛ̀nɛfɛnw cáya, kà dùgukolo' kɛ́ nɔ́gɔma, bálolen àní jɔ̀len yé sán ô sán.\n\nNìn kɛ́cogo nìn sìgilen dòn sɛ̀nɛ fɛ̀ɛrɛ nɔ̀gɔmanw kàn, mɔ̀gɔ bɛ́ɛ bɛ́ sé kà mínnu kɛ́, kà kɛ́nɛya' àní sìgida' bɛ́ɛ làkanda.",
-      "illustration_description": "Kàlan jà' : Kà sùman càyalen sɔ̀rɔ kà dùgukolo' ni kɛ́nɛya' làkanda",
+      "title": "Kà sɔ̀rɔ' càyà k'à sɔ̀rɔ kà dùgukolo' ni kɛ̀nɛya' bònya",
+      "text": "**Súnkunma sɛ̀nɛ fànkama dùgukolo bálolen kàn** bɛ́ sɔ̀rɔ' càyà, k'à sɔ̀rɔ kà dùgukolo' lábɛ̀n sán o sán, k'à kɛ́ dùgukolo ɲùman yé, mìn bálolen dòn àni mìn jɔ̀len dòn ɲá ɲùman mà.\n\nFɛ̀ɛrɛ' in jùgùyalen bɛ́ sɛ̀nɛkɛcogo nɔ̀gɔmanw kàn, mínnu bɛ́ sé kà kɛ́ yɔ́rɔ' bɛ́ɛ, àni mínnu bɛ́ kɛ̀nɛya' ni sìgida' bònya.",
+      "illustration_description": "Illustration pédagogique pour Produire plus en respectant le sol et la santé",
       "image": "assets/images/maraichage/fondamentaux_maraichage_sol_vivant/page_04.jpg"
     },
     {
       "page_number": 5,
-      "title": "Súnkunma sɛ̀nɛ fànkama ni dùgukolo bálolen : kɛ́cogo' jùbaju fìla'",
-      "text": "Nìn kɛ́cogo nìn sìgilen dòn fɛ̀ɛrɛ fìla kàn mínnu bɛ́ ɲɔ̀gɔn dáfa — **dùgukolo bálolen** àní **súnkunma sɛ̀nɛ fànkama** — án bɛ́nà ù ɲɛ́fɔ áw yé nìn yɔ́rɔ nìn kɔ́nɔ.",
-      "illustration_description": "Kàlan jà' : Súnkunma sɛ̀nɛ fànkama ni dùgukolo bálolen : kɛ́cogo' jùbaju fìla'",
+      "title": "Súnkunma fànkama ni dùgukolo bálolen: fɛ̀ɛrɛ' jùsuguba fìlaw",
+      "text": "Fɛ̀ɛrɛ' in jùgùyalen bɛ́ fɛ̀ɛrɛ fìla kàn mínnu bɛ́ ɲɔ́gɔn dáfà — **dùgukolo bálolen** àni **súnkunma fànkama** — án bɛ́nà mínnu ɲɛ́fɔ yɔ́rɔ' in ná.",
+      "illustration_description": "Illustration pédagogique pour Bio-intensif et sol vivant : les deux piliers de la méthode",
       "image": "assets/images/maraichage/fondamentaux_maraichage_sol_vivant/page_05.jpg"
     },
     {
       "page_number": 6,
-      "title": "Jùbaju bèlebele fìla'",
-      "text": "Nìn kɛ́cogo nìn sìgilen dòn jùbaju bèlebele fìla kàn :\n\n- **Dùgukolo bálolen** : kà dùgukolo' kɔ́nɔ ɲɛ́namaya' làkura wálasa kà sùmaw bálo súnkunma kɛ́cogo lá.\n- **Súnkunma sɛ̀nɛ fànkama** : kà sùman càyalen sɔ̀rɔ yɔ́rɔ fítini kàn, kà yɔ́rɔ' àní báarakɛminɛnw bɛ́ɛ kɛ́ kà ɲɛ̀.",
-      "illustration_description": "Kàlan jà' : Jùbaju bèlebele fìla'",
+      "title": "Jùsuguba fìlaw",
+      "text": "Fɛ̀ɛrɛ' in jùgùyalen bɛ́ jùsuguba fìla kàn:\n\n- **Dùgukolo bálolen**: kà dùgukolo' kɔ́nɔna ɲɛ́namayaw lákura wálasa kà sɛ̀nɛfɛnw bálo súnkun ɲá mà.\n- **Súnkunma fànkama**: kà sɔ̀rɔ' càyà ni fɛ́n dɔ́gɔman yé, kà yɔ́rɔ' ni nàfolow lábàara ɲá ɲùman mà.",
+      "illustration_description": "Illustration pédagogique pour Les deux grands piliers",
       "image": "assets/images/maraichage/fondamentaux_maraichage_sol_vivant/page_06.jpg"
     },
     {
       "page_number": 7,
-      "title": "Dùgukolo bálolen yé mùn yé ?",
-      "text": "**Dùgukolo bálolen**, ò yé dùgukolo dè yé fɛ́n-ɲɛnamaw bɛ́ mín kɔ́nɔ : tùmuw, fɛ́n-ɲɛnama mìsɛnmanw, bàgannininw, kùnkunw…\n\nÙ bɛ́ɛ bɛ́ jɛ́ kà dùgukolo' yɛ̀lɛma kà à ɲɛ̀, wálasa à kà sé kà sùmaw bálo kà ù fànga bònŋa súnkunma kɛ́cogo lá.",
-      "illustration_description": "Kàlan jà' : Dùgukolo bálolen yé mùn yé ?",
+      "title": "Dùgukolo bálolen yé mùmun yé?",
+      "text": "**Dùgukolo bálolen**, ò yé dùgukolo' dè yé ɲɛ́namaya bɛ́ mìn kɔ́nɔ: dùgukolotugunw, kɔ̀rɔkɔrɔw, fɛ́n-ɲɛnama misɛnmanw, dágaw...\n\nÙ bɛ́ɛ ɲɔ́gɔn fɛ̀, ù bɛ́ dùgukolo' yɛ̀lɛma k'à ɲɛ́, k'à tò à bɛ́ sé kà sɛ̀nɛfɛnw bálo àni k'ù fárigolo' bára súnkun ɲá mà.",
+      "illustration_description": "Illustration pédagogique pour Qu’est-ce qu’un sol vivant ?",
       "image": "assets/images/maraichage/fondamentaux_maraichage_sol_vivant/page_07.jpg"
     },
     {
       "page_number": 8,
-      "title": "Dùgukolo bálolen bɛ́ dílan cógo dí ?",
-      "text": "Dùgukolo bálolen bɛ́ dílan fɛ̀ɛrɛ nɔ̀gɔmanw lá mínnu bɛ́ nàfa bá sɔ̀rɔ :\n\n1. Kà **ntùgun** kùdalenw dílan, sèn tɛ́ tɛ̀mɛ mínnu kàn.\n2. Kà **jí sɔ̀nni nɔ̀gɔman** kɛ́ fòro' bɛ́ɛ kàn.\n3. Kà **nɔ́gɔ mɔ̀len** kɛ́ sèntɛmɛsiraw kɔ́nɔ.",
-      "illustration_description": "Kàlan jà' : Dùgukolo bálolen bɛ́ dílan cógo dí ?",
+      "title": "Dùgukolo bálolen bɛ́ jɔ̀ cogo dǐ?",
+      "text": "Mɔ̀gɔ bɛ́ **dùgukolo bálolen** jɔ̀ ni fɛ̀ɛrɛ nɔ̀gɔmanw yé mínnu ɲɛ́na:\n\n1. Kà **ntùgunw** lábɛ̀n mínnu tɛ́ nɔ̀rɔ àni mínnu yé tògomatɔw yé.\n2. Kà **sɔ̀nni nɛ́mɛnɛmɛ** kɛ́ sɛ̀nɛkɛyɔrɔ' bɛ́ɛ lá.\n3. Kà **nɔ́gɔ ɲɛ́nama** kɛ́ sèntɛmɛsiraw kɔ́nɔ.",
+      "illustration_description": "Illustration pédagogique pour Comment construire un sol vivant ?",
       "image": "assets/images/maraichage/fondamentaux_maraichage_sol_vivant/page_08.jpg"
     },
     {
       "page_number": 9,
-      "title": "Súnkunma sɛ̀nɛ fànkama kùnɲɛfɔli",
-      "text": "**Súnkunma sɛ̀nɛ fànkama** bɛ́ síra dí kà jíridɛnw ni nákɔfɛn càyalen sɔ̀rɔ (**fànkama**), kà sɔ̀rɔ kà fɛ̀ɛrɛw kɛ́ mínnu bɛ́ sìgida' làkanda (**súnkunma**).",
-      "illustration_description": "Kàlan jà' : Súnkunma sɛ̀nɛ fànkama kùnɲɛfɔli",
+      "title": "Súnkunma fànkama sàriya",
+      "text": "**Súnkunma fànkama** bɛ́ à tò mɔ̀gɔ bɛ́ sé kà yíridenw ni nákɔfɛnw càyà (**fànkama**), k'à sɔ̀rɔ kà fɛ̀ɛrɛw lábàara mínnu bɛ́ sìgida' bònya (**súnkunma**).",
+      "illustration_description": "Illustration pédagogique pour Le principe du bio-intensif",
       "image": "assets/images/maraichage/fondamentaux_maraichage_sol_vivant/page_09.jpg"
     },
     {
       "page_number": 10,
-      "title": "Kɛ́cogo mín sìgilen dòn fɛ́n bɛ́ɛ bólodali ɲùman kàn",
-      "text": "Súnkunma sɛ̀nɛ fànkama sìgilen dòn fɛ́n bɛ́ɛ **bólodali ɲùman** kàn :\n\n- Kà **sùmaw cɛ́lajɛli** sùman kà ɲɛ̀.\n- Kà **fálɛn-yɔrɔw ni sùma fínitiniw túruli** kɛ́ wálasa kà tɛ̀mɛ ɲɛ́ fɛ̀.\n- Kà sɛ̀nɛfɛnw **bólodali** kɛ́ kà ɲɛ̀.\n- Kà báarakɛminɛnw **màra kà ù lásègin kà báara kɛ́ ù lá**.",
-      "illustration_description": "Kàlan jà' : Kɛ́cogo mín sìgilen dòn fɛ́n bɛ́ɛ bólodali ɲùman kàn",
+      "title": "Fɛ̀ɛrɛ mìn jùgùyalen bɛ́ fɛ́nw lábàara ɲùman kàn",
+      "text": "Súnkunma fànkama yé fɛ̀ɛrɛ' dè yé mìn jùgùyalen bɛ́ nàfolo kélen-kélen bɛ́ɛ **lábàara ɲùman** kàn:\n\n- **Túruyɔrɔw cɛ́bɔw** jàtelen ɲá ɲùman mà.\n- **Fálɛn-yɔrɔw àni túruli** wálasa kà ɲɛ́taa sɔ̀rɔ.\n- Sɛ̀nɛfɛnw **bólodali sɛ̀bɛnman**.\n- Mìnɛnw **máracogo àni ù lábàara kùra** mínnu bɛ́ yèn.",
+      "illustration_description": "Illustration pédagogique pour Une approche basée sur l’optimisation",
       "image": "assets/images/maraichage/fondamentaux_maraichage_sol_vivant/page_10.jpg"
     },
     {
       "page_number": 11,
-      "title": "Báara bɛ́ɛ bɛ́ ɲɔ̀gɔn dáfa",
-      "text": "Fɛ̀ɛrɛ bɛ́ɛ mínnu bɛ́ kɛ́ súnkunma sɛ̀nɛ fànkama dùgukolo bálolen kàn kɔ́nɔ, ù bɛ́ɛ bɛ́ ɲɔ̀gɔn dáfa.\n\nÙ bɛ́ kɛ́ **kɛ́cogo nɔ̀gɔman àní nàfama** kélen yé, báara bɛ́ɛ bɛ́ tɔ̀w fànga bònŋa.",
-      "illustration_description": "Kàlan jà' : Báara bɛ́ɛ bɛ́ ɲɔ̀gɔn dáfa",
+      "title": "Kélenya bɛ̀nnen",
+      "text": "Fɛ̀ɛrɛ bɛ́ɛ mínnu bɛ́ lábàara súnkunma sɛ̀nɛ fànkama dùgukolo bálolen kàn, ù bɛ́ ɲɔ́gɔn dáfà.\n\nÙ bɛ́ **sìgicogo nɔ̀gɔman àni ɲɛ́nama** lábɛ̀n, yɔ́rɔ mìn ná kɛ́walew kélen-kélen bɛ́ɛ bɛ́ tɔ́w fárigolo' bára.",
+      "illustration_description": "Illustration pédagogique pour Un tout cohérent",
       "image": "assets/images/maraichage/fondamentaux_maraichage_sol_vivant/page_11.jpg"
     },
     {
       "page_number": 12,
-      "title": "Kɛ́cogo' jùbajuw",
-      "text": "Án kà tɛ̀mɛ sísàn **báara jùbaju náani'** mà mínnu bɛ́ síra dí kà nìn kɛ́cogo nìn sìgi fòro' kàn àní kà à kùda.",
-      "illustration_description": "Kàlan jà' : Kɛ́cogo' jùbajuw",
+      "title": "Fɛ̀ɛrɛ' jùkɔrɔbaw",
+      "text": "Án kà tàa sísa **kɛ́wale jùkɔrɔba náani** mà mínnu bɛ́ à tò mɔ̀gɔ bɛ́ sé kà fɛ̀ɛrɛ' in sígi kɛ́nɛ' kàn àni k'à tò à bɛ́ mɛ́n.",
+      "illustration_description": "Illustration pédagogique pour Les fondamentaux de la méthode",
       "image": "assets/images/maraichage/fondamentaux_maraichage_sol_vivant/page_12.jpg"
     },
     {
       "page_number": 13,
-      "title": "Báara wájibi náani'",
-      "text": "Wálasa nìn kɛ́cogo nìn kà kùda kà ɲɛ̀, báara náani nìnnú yé wájibi yé :\n\n1. Kà **ntùgun kùdalenw** dílan.\n2. Kà **sèntɛmɛsiraw** jìra kà ɲɛ̀ kà bín-datugu kɛ́ ù kɔ́nɔ.\n3. Kà **nɔ́gɔ** màra kà à sɔ̀rɔ tùma bɛ́ɛ.\n4. Kà **jí sɔ̀nni** kɛ́ ntùgunw kàn àní sèntɛmɛsiraw fána kɔ́nɔ.",
-      "illustration_description": "Kàlan jà' : Báara wájibi náani'",
+      "title": "Kɛ́wale jùkɔrɔba náaniw",
+      "text": "Wálasa fɛ̀ɛrɛ' in kà báara kɛ́ wáati jàn kɔ́nɔ, kɛ́wale dɔ́w yé wájibi yé:\n\n1. **Ntùgun tògomatɔw**.\n2. **Sèntɛmɛsiraw** mínnu dán bɔ́len dòn ɲá ɲùman mà àni mínnu bɛ́ ni bín-datugu yé.\n3. **Nɔ́gɔ** mìn bɛ́ sɔ̀rɔ tùma bɛ́ɛ.\n4. Ntùgunw **sɔ̀nni** àni sèntɛmɛsiraw fána.",
+      "illustration_description": "Illustration pédagogique pour Les quatre pratiques essentielles",
       "image": "assets/images/maraichage/fondamentaux_maraichage_sol_vivant/page_13.jpg"
     },
     {
       "page_number": 14,
-      "title": "1. Ntùgun kùdalenw",
-      "text": "Jùbaju fɔ́lɔ : án kà **ntùgun kùdalenw** báarakɛcogo dɔ́n àní kà à fàamu fɛ́n mín ná ù bɛ́ fòro' yɛ̀lɛma kà à ɲɛ̀.",
-      "illustration_description": "Kàlan jà' : 1. Ntùgun kùdalenw",
+      "title": "Fɔ́lɔ. Ntùgun tògomatɔw",
+      "text": "Fɛ̀ɛrɛ' kɛ́wale jùsuguba fɔ́lɔ: án kà **ntùgun tògomatɔw** báarakɛcogo dɔ́n àni kùn mìn ná ù bɛ́ sɛ̀nɛkɛyɔrɔ' yɛ̀lɛma.",
+      "illustration_description": "Illustration pédagogique pour 1. Les planches de culture permanentes",
       "image": "assets/images/maraichage/fondamentaux_maraichage_sol_vivant/page_14.jpg"
     },
     {
       "page_number": 15,
       "title": "Ntùgunw ni sèntɛmɛsiraw",
-      "text": "Nìn kɛ́cogo nìn yé kà báara kɛ́ **ntùgun kùdalenw** kàn mínnu jɔ̀len dòn kà ù dàncɛw jìra kà ɲɛ̀.\n\nNtùgunw cɛ́ lá, **sèntɛmɛsiraw** bɛ́ yèn wálasa mɔ̀gɔw kà táama ù kɔ́nɔ kà sɔ̀rɔ kà dùgukolo sɛ̀nɛlen' kànâ mɛ́rɛnkɛ hábada.",
-      "illustration_description": "Kàlan jà' : Ntùgunw ni sèntɛmɛsiraw",
+      "text": "Fɛ̀ɛrɛ' yé kà báara kɛ́ **ntùgun tògomatɔw** kàn mínnu sígilen dòn àni mínnu dán bɔ́len dòn ɲá ɲùman mà.\n\nNtùgunw cɛ́, **sèntɛmɛsiraw** bɛ́ yèn wálasa kà tàama k'à sɔ̀rɔ mɔ̀gɔ tɛ́ dùgukolo sɛ̀nɛta' nɔ̀rɔ hábada.",
+      "illustration_description": "Illustration pédagogique pour Planches de culture et passe-pieds",
       "image": "assets/images/maraichage/fondamentaux_maraichage_sol_vivant/page_15.jpg"
     },
     {
       "page_number": 16,
-      "title": "Ntùgun kùdalenw nàfaw",
-      "text": "**Ntùgun kùdalenw** nàfaw ká cá :\n\n- **Dùgukolo nɔ́gɔma'** bɛ́ làjɛn sùmaw bɛ́ fálɛn yɔ́rɔ mín ná.\n- Dùgukolo' **tɛ́ mɛ́rɛnkɛ** kójugu.\n- Dùgukolo' bɛ́ **làkanda kòli ni cɛ̀li mà**.\n- À bɛ́ **wáati ni fànga màra**.\n- Nìn kɛ́cogo nìn **bɛ́nnen dòn yɔ́rɔ fítiniw mà**.",
-      "illustration_description": "Kàlan jà' : Ntùgun kùdalenw nàfaw",
+      "title": "Ntùgun tògomatɔw nàfa",
+      "text": "**Ntùgun tògomatɔw** nàfa ká cá:\n\n- **Dùgukolo ɲùman'** lájɛ̀nnen bɛ́ sɛ̀nɛfɛnw bálokɛyɔrɔ' lá.\n- Dùgukolo' **tɛ́ nɔ̀rɔ kójugu**.\n- Dùgukolo' **lákànalen bɛ́ kòli ni cɛ̀li mà**.\n- À bɛ́ **wáati ni fànga dán**.\n- Fɛ̀ɛrɛ' **bɛ̀nnen bɛ́ yɔ́rɔ dɔ́gɔmanw mà**.",
+      "illustration_description": "Illustration pédagogique pour Les avantages des planches de culture permanentes",
       "image": "assets/images/maraichage/fondamentaux_maraichage_sol_vivant/page_16.jpg"
     },
     {
       "page_number": 17,
-      "title": "Sɛ̀nɛ kɛ́cogo wɛ́rɛw",
-      "text": "Án yé **ntùgun kùdalenw** kɛ́cogo' súgandi, ǹka sɛ̀nɛ kɛ́cogo wɛ́rɛw fána bɛ́ yèn :\n\n- **Ntùgun sènnenw dùgukolo kɔ́nɔ**.\n- **Sɛ̀nɛ dùgukolo kɛ́nɛman kàn**.",
-      "illustration_description": "Kàlan jà' : Sɛ̀nɛ kɛ́cogo wɛ́rɛw",
+      "title": "Sɛ̀nɛkɛcogo wɛ́rɛw",
+      "text": "Án yé **ntùgun tògomatɔw** fɛ̀ɛrɛ' sùgandi, ǹka kɛ́cogo wɛ́rɛw bɛ́ yèn:\n\n- **Ntùgun sénnenw dùgukolo' kɔ́nɔ**.\n- **Sɛ̀nɛkɛli kɛ́nɛ gànzan kàn**.",
+      "illustration_description": "Illustration pédagogique pour D’autres façons de cultiver",
       "image": "assets/images/maraichage/fondamentaux_maraichage_sol_vivant/page_17.jpg"
     },
     {
       "page_number": 18,
-      "title": "2. Sèntɛmɛsiraw nàfa'",
-      "text": "Báara wájibi fílanan : **sèntɛmɛsiraw** tɛ́ táamasira gánsan dɔ́rɔn yé, ù yé fɛ́n bèlebele dè yé mín bɛ́ nákɔ' dùgukolo' nɔ́gɔya.",
-      "illustration_description": "Kàlan jà' : 2. Sèntɛmɛsiraw nàfa'",
+      "title": "Fìlanan. Sèntɛmɛsiraw nàfa",
+      "text": "Kɛ́wale jùkɔrɔba fìlanan: **sèntɛmɛsiraw** tɛ́ tàamasira gànzanw yé, ǹka ù yé nákɔ' ká dùgukolo ɲùman jùkɔrɔba dɔ́ yé.",
+      "illustration_description": "Illustration pédagogique pour 2. L’intérêt des passe-pieds",
       "image": "assets/images/maraichage/fondamentaux_maraichage_sol_vivant/page_18.jpg"
     },
     {
       "page_number": 19,
-      "title": "Yɔ́rɔ báarakɛlaw dùgukolo' nɔ́gɔyali lá",
-      "text": "Nìn sɛ̀nɛ kɛ́cogo nìn kɔ́nɔ, **sèntɛmɛsiraw** tɛ́ táamali dɔ́rɔn yé. Ù yé **yɔ́rɔ báarakɛlaw** dè yé :\n\n- **Nɔ́gɔ** bɛ́ dílan ù kɔ́nɔ dɔ́ɔni-dɔ́ɔni, kà bín-datugu' tɔ̀li.\n- Ù bɛ́ **súmaya màra** fòro' kɔ́nɔ fána.",
-      "illustration_description": "Kàlan jà' : Yɔ́rɔ báarakɛlaw dùgukolo' nɔ́gɔyali lá",
+      "title": "Yɔ́rɔ ɲɛ́namaw dùgukolo ɲùman nàfa lá",
+      "text": "Nákɔkɛcogo fɛ̀ɛrɛ' in ná, **sèntɛmɛsiraw** tɛ́ tàama dɔ́rɔn nàfa lá. Ù yé **yɔ́rɔ ɲɛ́namaw** yé:\n\n- **Nɔ́gɔ'** bɛ́ dìlan yèn à yɛ̀rɛ mà kà bɔ́ bín-datugu' tòli' lá.\n- Ù bɛ́ à tò fána **súmaya'** bɛ́ tò sɛ̀nɛkɛyɔrɔ' lá.",
+      "illustration_description": "Illustration pédagogique pour Des zones actives au service de la fertilité",
       "image": "assets/images/maraichage/fondamentaux_maraichage_sol_vivant/page_19.jpg"
     },
     {
       "page_number": 20,
-      "title": "3. Kà nɔ́gɔ sɔ̀rɔ tùma bɛ́ɛ",
-      "text": "Báara wájibi sábanan : **nɔ́gɔ** bɛ́ dílan cógo dí àní à bɛ́ màra cógo dí wálasa à kà sɔ̀rɔ sán bɛ́ɛ kɔ́nɔ.",
-      "illustration_description": "Kàlan jà' : 3. Kà nɔ́gɔ sɔ̀rɔ tùma bɛ́ɛ",
+      "title": "Sàbanan. Kà jànto nɔ́gɔ' sɔ̀rɔli lá",
+      "text": "Kɛ́wale jùkɔrɔba sàbanan: **nɔ́gɔ** wásalen bɛ́ dìlan àni kà mára cogo dǐ sán' bɛ́ɛ kɔ́nɔ.",
+      "illustration_description": "Illustration pédagogique pour 3. Assurer la disponibilité du compost",
       "image": "assets/images/maraichage/fondamentaux_maraichage_sol_vivant/page_20.jpg"
     },
     {
       "page_number": 21,
-      "title": "Kà sèntɛmɛsiraw nɔ́gɔ' dáfa",
-      "text": "**Nɔ́gɔ** mín bɛ́ dílan sèntɛmɛsiraw kɔ́nɔ, ò bɛ́ tà kà à kɛ́ ntùgunw kàn wálasa dùgukolo' kɔ́nɔ ɲɛ́namaya' kà sìgi jóona.\n\nNkà ò nɔ́gɔ' tɛ́ wàsa tùma bɛ́ɛ. Ò lá, à ká kán kà à dáfa ni **bín ni fɛ́n-tɔlilen** wɛ́rɛw yé.",
-      "illustration_description": "Kàlan jà' : Kà sèntɛmɛsiraw nɔ́gɔ' dáfa",
+      "title": "Kà sèntɛmɛsiraw ká nɔ́gɔ' dáfà",
+      "text": "**Nɔ́gɔ'** mìn bɛ́ dìlan sèntɛmɛsiraw kɔ́nɔ, ò bɛ́ tà kà kɛ́ ntùgunw kàn wálasa kà dùgukolo' kɔ́nɔna ɲɛ́namaya' dɛ́mɛ kà sígi tɛ́liya lá.\n\nǸka ò dìlanni' tɛ́ wása tùma bɛ́ɛ. Ò kámà, à nàfa ká bòn k'à dáfà ni **fɛ́n-ɲɛnamaw tòliw** wɛ́rɛw yé.",
+      "illustration_description": "Illustration pédagogique pour Compléter le compost des passe-pieds",
       "image": "assets/images/maraichage/fondamentaux_maraichage_sol_vivant/page_21.jpg"
     },
     {
       "page_number": 22,
-      "title": "Kà áw yɛ̀rɛ ká nɔ́gɔ' dílan : sàmiɲa tùma nɔ́gɔ mɔ̀lan'",
-      "text": "Wálasa áw kà kɛ́ yɛ̀rɛmahɔrɔn yé, fɛ̀ɛrɛ kélen yé kà áw yɛ̀rɛ ká nɔ́gɔ' dílan.\n\n**Sàmiɲa tùma nɔ́gɔ mɔ̀lan'** bɛ́ síra dí kà fɛ́n mínnu bɛ́ sɔ̀rɔ sàmiɲa tùma lá, kà ù kɛ́ nɔ́gɔ ɲùman yé mùsaka fítini ná.",
-      "illustration_description": "Kàlan jà' : Kà áw yɛ̀rɛ ká nɔ́gɔ' dílan : sàmiɲa tùma nɔ́gɔ mɔ̀lan'",
+      "title": "Kà í yɛ̀rɛ ká nɔ́gɔ' dìlan: sàmiɲa tùma nɔ́gɔ dìlannan",
+      "text": "Wálasa kà tò yɛ̀rɛmahɔrɔnya lá, fɛ̀ɛrɛ dɔ́ yé kà í yɛ̀rɛ ká nɔ́gɔ' dìlan.\n\n**Sàmiɲa tùma nɔ́gɔ dìlannan'** bɛ́ à tò mɔ̀gɔ bɛ́ sé kà fɛ́nw lábàara mínnu bɛ́ sɔ̀rɔ sàmiɲa tùma wálasa kà nɔ́gɔ ɲùman dìlan sɔ̀ngɔ dɔ́gɔman ná.",
+      "illustration_description": "Illustration pédagogique pour Fabriquer son propre compost : la compostière d’hivernage",
       "image": "assets/images/maraichage/fondamentaux_maraichage_sol_vivant/page_22.jpg"
     },
     {
       "page_number": 23,
-      "title": "Nɔ́gɔ dìlanni fɛ̀ɛrɛ wɛ́rɛw",
-      "text": "Sàmiɲa tùma nɔ́gɔ' dìlanni nɔ́gɔ mɔ̀lan kɔ́nɔ yé fɛ̀ɛrɛ ɲùman yé. Fɛ̀ɛrɛ wɛ́rɛw fána bɛ́ yèn, ínafɔ :\n\n- **Nɔ́gɔ dìngɛ** : fɛ̀ɛrɛ nɔ̀gɔman dòn ní jɔ̀likɛminɛnw tɛ́ yèn.\n- **Nɔ́gɔ tɔ̀nni dùgukolo kàn** : kà à tɔ̀n dùgukolo kàn kà à dátugu wálasa kà súmaya' màra.\n- **Bokashi fɛ̀ɛrɛ** : kà gábu nɔ́gɔw mɔ̀ kà tɛ́liya, hálì ní ù má cá.\n- **Nɔ́gɔ dùgukolo sánfɛla lá** : kà bín ni fɛ́n-tɔlilenw bìla ntùgunw kàn tílennen wálasa kà dùgukolo' bálo dɔ́ɔni-dɔ́ɔni.",
-      "illustration_description": "Kàlan jà' : Nɔ́gɔ dìlanni fɛ̀ɛrɛ wɛ́rɛw",
+      "title": "Nɔ́gɔ dìlancogo wɛ́rɛw",
+      "text": "Sàmiɲa tùma nɔ́gɔ' dìlanni nɔ́gɔ dìlannan kɔ́nɔ yé fɛ̀ɛrɛ ɲɛ́nama yé. Fɛ̀ɛrɛ wɛ́rɛw bɛ́ yèn, ì n'à fɔ́:\n\n- **Nɔ́gɔ dín**: fɛ̀ɛrɛ nɔ̀gɔman dòn ní jɔ̀li mìnɛnw tɛ́ mɔ̀gɔ bóló.\n- **Nɔ́gɔ túntunnen**: dùgukolo' kàn, k'à dátugu wálasa kà súmaya' mára.\n- **Bokasi fɛ̀ɛrɛ**: gwa kɔ́nɔ ɲàmaw tòli tɛ́liya lá, hàli ní ù dɔ́gɔman dòn.\n- **Sànfɛla nɔ́gɔ**: kà fɛ́nw kɛ́ ntùgunw kàn tìgɛ wálasa kà dùgukolo' bálo nɛ́mɛnɛmɛ.",
+      "illustration_description": "Illustration pédagogique pour Autres techniques de compostage",
       "image": "assets/images/maraichage/fondamentaux_maraichage_sol_vivant/page_23.jpg"
     },
     {
       "page_number": 24,
-      "title": "4. Jí sɔ̀nni nɔ̀gɔman fòro' bɛ́ɛ kàn",
-      "text": "Báara wájibi náaninan : kà à fàamu fɛ́n mín ná àní cógo mín ná **jí sɔ̀nni nɔ̀gɔman** bɛ́ kɛ́ nákɔ' bɛ́ɛ kàn.",
-      "illustration_description": "Kàlan jà' : 4. Jí sɔ̀nni nɔ̀gɔman fòro' bɛ́ɛ kàn",
+      "title": "Náaninan. Sɔ̀nni nɛ́mɛnɛmɛ yɔ́rɔ' bɛ́ɛ lá sàriya",
+      "text": "Kɛ́wale jùkɔrɔba náaninan: kà fámu kùn mìn ná àni cogo mìn ná mɔ̀gɔ bɛ́ **sɔ̀nni nɛ́mɛnɛmɛ yɔ́rɔ' bɛ́ɛ lá** kɛ́ nákɔ' bɛ́ɛ kɔ́nɔ.",
+      "illustration_description": "Illustration pédagogique pour 4. Principe d’une irrigation douce et globale",
       "image": "assets/images/maraichage/fondamentaux_maraichage_sol_vivant/page_24.jpg"
     },
     {
       "page_number": 25,
-      "title": "Kà sánji nɔ̀gɔman bɛ́ɛ kàn làdege",
-      "text": "Nìn kɛ́cogo nìn kɔ́nɔ, jí bɛ́ sɔ̀n fòro' bɛ́ɛ kàn, kà **sèntɛmɛsiraw** fána sɔ̀n. Fùnfùnni sɔ̀nni bɛ́ sé kà kɛ́ ni asipɛrisɛriw yé, wàlímà bólola ni nákɔsɔnnan gánsan yé.\n\nKùn' tɛ́ sùmaw dɔ́rɔn sɔ̀nni yé, ǹka **kà dùgukolo' súmaya' màra** dè yé. Án bɛ́ ɲíni kà sánji nɔ̀gɔman làdege, mín bɛ́ dùgukolo' kɔ́nɔ ɲɛ́namaya' bálo kà sɔ̀rɔ kà à kànâ tìɲɛ.",
-      "illustration_description": "Kàlan jà' : Kà sánji nɔ̀gɔman bɛ́ɛ kàn làdege",
+      "title": "Kà sánji nɛ́mɛnɛmɛ tùmamatɔ' lálàda",
+      "text": "Fɛ̀ɛrɛ' in ná, mɔ̀gɔ bɛ́ sɛ̀nɛkɛyɔrɔ' bɛ́ɛ sɔ̀n, hàli **sèntɛmɛsiraw**. Yɔ́rɔ' bɛ́ɛ sɔ̀nni fùnfùnni sɔ̀nni fɛ̀ bɛ́ sé kà kɛ́ ni mìnɛnw yé, ì n'à fɔ́ asipɛrisɛriw, wàlima ni bólo yé ni nákɔsɔnnan gànzan yé.\n\nLáɲini' tɛ́ kà sɛ̀nɛfɛnw sɔ̀n dɔ́rɔn, ǹka kà **súmaya' tò dùgukolo' lá**. Mɔ̀gɔ bɛ́ ɲíni kà sánji nɛ́mɛnɛmɛ tùmamatɔ' lálàda, mìn bɛ́ dùgukolo' kɔ́nɔna ɲɛ́namaya' bálo k'à sɔ̀rɔ à tɛ́ à tìgɛ.",
+      "illustration_description": "Illustration pédagogique pour Imiter une pluie régulière et douce",
       "image": "assets/images/maraichage/fondamentaux_maraichage_sol_vivant/page_25.jpg"
     },
     {
       "page_number": 26,
-      "title": "Jí sɔ̀nni fɛ̀ɛrɛ wɛ́rɛw",
-      "text": "Jí sɔ̀nni fɛ̀ɛrɛ wɛ́rɛw bɛ́ yèn :\n\n- **Tònintòninni**.\n- **Sɔ̀nni ni wòyoli**.",
-      "illustration_description": "Kàlan jà' : Jí sɔ̀nni fɛ̀ɛrɛ wɛ́rɛw",
+      "title": "Sɔ̀nnicogo wɛ́rɛw",
+      "text": "Sɔ̀nnicogo wɛ́rɛw bɛ́ yèn:\n\n- **Tònintòninni sɔ̀nni**.\n- **Sɔ̀nni ni wòyoli yé**.",
+      "illustration_description": "Illustration pédagogique pour D’autres techniques d’irrigation",
       "image": "assets/images/maraichage/fondamentaux_maraichage_sol_vivant/page_26.jpg"
     },
     {
       "page_number": 27,
-      "title": "Jùbajuw kɔ́fɛ̀",
-      "text": "Ní áw yé nìn jùbajuw dɔ́n kà bán, nìn kɛ́cogo nìn bɛ́ táa sɛ̀nɛ bɛ́ɛ kɔ́nɔ, kà bɔ́ kìsɛw dánni ná fó kà táa sé sùmantigɛ mà.",
-      "illustration_description": "Kàlan jà' : Jùbajuw kɔ́fɛ̀",
+      "title": "Kà tàmen jùkɔrɔbaw kàn",
+      "text": "Ní jùkɔrɔba nìnu dɔ́nna kà bán, fɛ̀ɛrɛ' bɛ́ tàa sɛ̀nɛkɛli wáati' bɛ́ɛ kàn, kà bɔ́ dánni' lá fɔ́ kà sé sùmali' mà.",
+      "illustration_description": "Illustration pédagogique pour Au-delà des fondamentaux",
       "image": "assets/images/maraichage/fondamentaux_maraichage_sol_vivant/page_27.jpg"
     },
     {
       "page_number": 28,
-      "title": "Kɛ́cogo' jùbajuw làsɛgɛsɛgɛli",
-      "text": "Án kúmana kɛ́cogo' jùbajuw kàn :\n\n- **Ntùgun kùdalenw** ni sèntɛmɛsiraw.\n- **Nɔ́gɔ sɔ̀rɔli** tùma bɛ́ɛ.\n- **Jí sɔ̀nni nɔ̀gɔman** fòro' bɛ́ɛ kàn.",
-      "illustration_description": "Kàlan jà' : Kɛ́cogo' jùbajuw làsɛgɛsɛgɛli",
+      "title": "Fɛ̀ɛrɛ' jùkɔrɔbaw kùnnafoni",
+      "text": "Án yé fɛ̀ɛrɛ' jùkɔrɔbaw kùma kɛ́:\n\n- **Ntùgun tògomatɔw** ni sèntɛmɛsiraw yé.\n- **Nɔ́gɔ' sɔ̀rɔli**.\n- **Sɔ̀nni nɛ́mɛnɛmɛ yɔ́rɔ' bɛ́ɛ lá**.",
+      "illustration_description": "Illustration pédagogique pour Récapitulatif des fondements de la méthode",
       "image": "assets/images/maraichage/fondamentaux_maraichage_sol_vivant/page_28.jpg"
     },
     {
       "page_number": 29,
-      "title": "Báara wɛ́rɛw mínnu bɛ́ nìn kɛ́cogo nìn kɔ́nɔ",
-      "text": "Ǹka **súnkunma sɛ̀nɛ fànkama dùgukolo bálolen kàn** bɛ́ nìn báara wɛ́rɛw fána kɛ́ :\n\n- **Kà kìsɛw dán** tílennen àní **kà túru**.\n- **Fálɛn-yɔrɔ** àní **sùma fínitiniw** lábɛ̀nni.\n- **Sɛ̀nɛfɛnw bólodali** àní **sɛ̀nɛfɛnw fàlen-fàlen**.\n- **Sùmantigɛ, sùman màrali** àní à nàfa bònŋali.\n- **Síkisɛ ɲùmanw** kɛ́li mínnu bɛ́nnen dòn yɔ́rɔ' mà.\n- **Sɛ̀nɛfɛnw làkandali** súnkunma kɛ́cogo lá.",
-      "illustration_description": "Kàlan jà' : Báara wɛ́rɛw mínnu bɛ́ nìn kɛ́cogo nìn kɔ́nɔ",
+      "title": "Kó wɛ́rɛw mínnu bɛ́ fɛ̀ɛrɛ' kɔ́nɔ",
+      "text": "Ǹka **súnkunma sɛ̀nɛ fànkama dùgukolo bálolen kàn** bɛ́ kó nìnu fána kɛ́:\n\n- **Dánni tìgɛ àni túruli**.\n- **Fálɛn-yɔrɔ** àni sùma fínitiniw dìlanni.\n- Sɛ̀nɛfɛnw **bólodali** àni sɛ̀nɛfɛnw fàlen-fàlen.\n- **Sùmali, márali** àni sɔ̀rɔfɛnw nàfali.\n- **Kìsɛ bɛ̀nnenw** lábàara.\n- Sɛ̀nɛfɛnw **lákànali súnkun ɲá mà**.",
+      "illustration_description": "Illustration pédagogique pour Les autres sujets couverts par la méthode",
       "image": "assets/images/maraichage/fondamentaux_maraichage_sol_vivant/page_29.jpg"
     },
     {
       "page_number": 30,
-      "title": "Kùncɛli : kà sɛ̀nɛ kɛ́ jɛ̀ɲɔgɔnya lá ni dùgukolo' yé",
-      "text": "**Súnkunma sɛ̀nɛ fànkama dùgukolo bálolen kàn**, ò yé sɛ̀nɛ kɛ́cogo dè yé jɛ̀ɲɔgɔnya lá ni dùgukolo' yé : dùgukolo mín bɛ́ bálo, mín bɛ́ ɲɛ̀, àní mín bɛ́ nàfa bá lásègin án mà.\n\nNìn kɛ́cogo nìn bɛ́ síra dí :\n\n- **Kà sùman càyalen sɔ̀rɔ** kà sɛ̀nɛ kɛ́ kà ɲɛ̀.\n- **Kà kɛ́ yɛ̀rɛmahɔrɔn yé** nɔ́gɔ ni báarafɛnw dìlanni lá.\n- **Kà báara kɛ́ ni báarakɛminɛn nɔ̀gɔmanw yé** mínnu bɛ́ sɔ̀rɔ jóona.\n- **Kà fɛ̀ɛrɛ kùdalenw làdege, kà ù ɲɛ̀ àní kà ù yìra mɔ̀gɔ wɛ́rɛw lá**.",
-      "illustration_description": "Kàlan jà' : Kùncɛli : kà sɛ̀nɛ kɛ́ jɛ̀ɲɔgɔnya lá ni dùgukolo' yé",
+      "title": "Kùntigɛli: kà sɛ̀nɛ kɛ́ ni dùgukolo' yé",
+      "text": "**Súnkunma sɛ̀nɛ fànkama dùgukolo bálolen kàn**, ò yé sɛ̀nɛkɛcogo dè yé mìn bɛ́ kɛ́ ni dùgukolo' yé: dùgukolo mìn bɛ́ bálo, mìn bɛ́ ɲɛ́ àni mìn bɛ́ sàra' kɛ́ án yé.\n\nFɛ̀ɛrɛ' in bɛ́ à tò mɔ̀gɔ bɛ́ sé kà:\n\n- **Sɔ̀rɔ' càyà** kà sɛ̀nɛ kɛ́ ɲá ɲùman mà.\n- **Tò yɛ̀rɛmahɔrɔnya lá** í ká sɛ̀nɛkɛfɛnw dìlanni lá.\n- **Báara kɛ́ ni mìnɛn nɔ̀gɔmanw yé** mínnu bɛ́ sɔ̀rɔ.\n- Kɛ́wale tògomatɔw **kɛ́ túgun, k'ù ɲɛ́taa, àni k'ù dòn mɔ̀gɔ wɛ́rɛw bóló**.",
+      "illustration_description": "Illustration pédagogique pour Conclusion : cultiver en lien avec le sol",
       "image": "assets/images/maraichage/fondamentaux_maraichage_sol_vivant/page_30.jpg"
     }
   ],

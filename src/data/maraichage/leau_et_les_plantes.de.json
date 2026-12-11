@@ -8,8 +8,8 @@
   "pages": [
     {
       "page_number": 1,
-      "title": "Vorstellung des Moduls: Wasser und Pflanzen",
-      "text": "Dieses Modul hilft Ihnen zu verstehen, wie das **Wasser** in die Pflanze gelangt, in ihr zirkuliert und sie wieder verlässt.\n\nEs zeigt Ihnen außerdem, wie Sie die **Bewässerung** Ihrer Kulturen optimieren, erkennen, ob eine Pflanze zu viel oder zu wenig Wasser hat, und mithilfe einfacher Techniken die Feuchtigkeit im Boden halten.",
+      "title": "Wasser und Pflanzen",
+      "text": "Verstehen Sie, wie das **Wasser** in die Pflanze gelangt, in ihr zirkuliert und sie wieder verlässt.\n\nEs zeigt Ihnen außerdem, wie Sie die **Bewässerung** Ihrer Kulturen optimieren, erkennen, ob eine Pflanze zu viel oder zu wenig Wasser hat, und mithilfe einfacher Techniken die Feuchtigkeit im Boden halten.",
       "illustration_description": "Illustration pédagogique pour Présentation du module : l’eau et les plantes",
       "image": "assets/images/maraichage/leau_et_les_plantes/page_01.jpg"
     },
@@ -128,7 +128,7 @@
     {
       "page_number": 18,
       "title": "Wie verwendet man zerkleinerte Holzkohle?",
-      "text": "Verwenden Sie **gut abgekühlte Holzkohle**, die anschließend fein zerkleinert wird, als Pulver oder in kleinen Stücken von **1 bis 10 mm**.\n\n- **Wenn Sie Ihren Kompost selbst herstellen**: Sie können jeder Schicht etwas Kohle hinzufügen, im Wechsel mit braunen Materialien (Laub, Stroh …) und grünen Materialien (Küchenabfälle, Rasenschnitt …), oder sie beim Umsetzen in die nächsten Kompartimente einarbeiten (siehe Modul M3.3.2). Befeuchten Sie bei Bedarf (die Kohle ist sehr saugfähig) und lassen Sie den Kompost reifen.\n- **Wenn Sie bereits fertigen Kompost haben**: Mischen Sie zerkleinerte Kohle im Verhältnis von **10 bis 20 % des Gesamtvolumens** unter. Zum Beispiel für 1 Schubkarre Kompost (80 l) **8 bis 16 l** Kohle, also etwa **1 bis 2 Eimer**. Gut vermischen, damit sie sich gleichmäßig verteilt.",
+      "text": "Verwenden Sie **gut abgekühlte Holzkohle**, die anschließend fein zerkleinert wird, als Pulver oder in kleinen Stücken von **1 bis 10 mm**.\n\n- **Wenn Sie Ihren Kompost selbst herstellen**: Sie können jeder Schicht etwas Kohle hinzufügen, im Wechsel mit braunen Materialien (Laub, Stroh …) und grünen Materialien (Küchenabfälle, Rasenschnitt …), oder sie beim Umsetzen in die nächsten Kompartimente einarbeiten. Befeuchten Sie bei Bedarf (die Kohle ist sehr saugfähig) und lassen Sie den Kompost reifen.\n- **Wenn Sie bereits fertigen Kompost haben**: Mischen Sie zerkleinerte Kohle im Verhältnis von **10 bis 20 % des Gesamtvolumens** unter. Zum Beispiel für 1 Schubkarre Kompost (80 l) **8 bis 16 l** Kohle, also etwa **1 bis 2 Eimer**. Gut vermischen, damit sie sich gleichmäßig verteilt.",
       "illustration_description": "Illustration pédagogique pour Comment utiliser le charbon de bois broyé ?",
       "image": "assets/images/maraichage/leau_et_les_plantes/page_18.jpg"
     },

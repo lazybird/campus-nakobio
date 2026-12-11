@@ -1,58 +1,58 @@
 {
   "id": "fiche_bio_feuilles_de_neem",
-  "title": "Fúra sɛ́bɛn : Nìmu búlu fúra làbɛnni",
-  "category": "Fúra kɛ́nɛyaman",
-  "summary": "Fúra kɛ́nɛyaman mín bɛ́ dílan nìmu búlu kɛ́nɛw, fòronto ní sàfinɛ kɛ́nɛyaman ná, wálasa kà báganinw gɛ́n àní kà bànaw kɛ̀lɛ, kà sɔ̀rɔ kà fúra júunsalaka tɛ́ kɛ́ áw ká sɛ̀nɛfɛnw lá.",
+  "title": "Súnkunma fùrakɛli fìsi : Fùra lábɛnni ni ním fùraw yé",
+  "category": "Súnkunma fùrakɛli",
+  "summary": "Súnkunma fùra lábɛnni ni ním fùra kɛ́nɛw, fòroto àni súnkunma sàfunɛ yé, wálasa kà bágabaganinw ni kùnba-bánaw kɛ̀lɛ, k'à sɔ̀rɔ áw má fùra kɛmikimanw kɛ́ áw ká sɛ̀nɛfɛnw ná.",
   "total_pages": 7,
   "cover_image": "assets/images/maraichage/fiche_bio_feuilles_de_neem/page_01.jpg",
   "course_code": "M4.1.1",
   "pages": [
     {
       "page_number": 1,
-      "title": "Fúra kɛ́nɛyaman mín bɛ́ dílan nìmu búluw lá",
-      "text": "Súnkunma sɛ̀nɛ fànkama dùgukolo bálolen kàn bɛ́ sùmaw ní dùgukolo' fànga bònya à yɛ̀rɛ mà. Wálasa kà báganinw ní bànaw kùnbɛn wàlímà k'ù kɛ̀lɛ, nìn nìmu búlu fúra nìn dílanni ká nɔ̀gɔ, à nàfa ká bòn.\n\n- **À làbɛnni wáati bɛ́ɛ lájɛlen** : kà bɔ́ lɛ́rɛ dɔ́w lá kà táa sé tìle kélen mà.\n- **À dáli wáati** : áw bɛ́ sé kà báara kɛ́ à lá síisan-síisan, wàlímà k'à tó jí kɔ́nɔ kà sé **lɛ́rɛ 24** mà, wálasa à fànga kà bònya.",
+      "title": "Súnkunma fùrakɛli ni ním fùraw yé",
+      "text": "Súnkunma sɛ̀nɛ fànkama kɛ́li dùgukolo bálolen kàn, ò bɛ́ fànka dí sɛ̀nɛfɛnw ni dùgukolo' mà súnkun' cogo lá. Wálasa kà bágabaganinw ni bánaw kámabiri wàlima k'ù fùrakɛ, nìn súnkunma fùra' lábɛnni ni ním fùraw yé, à nɔ̀gɔn dòn àni à bɛ́ báara' kɛ́ ɲà mà.\n\n- **Lábɛnni wáti' bɛ́ɛ lájɛlen** : kà bɔ́ lɛ́rɛ dàma' lá kà sé tìle kélen mà.\n- **Sùmayali wáti'** : áw bɛ́ sé k'à kɛ́ báara lá ò yɔ́rɔ' nìn kèlena, wàlima k'à tò à kà sùmaya fɔ́ **lɛ́rɛ 24** wálasa à kà ɲà kójugu.",
       "illustration_description": "Étude botanique en aquarelle d'un rameau de neem (Azadirachta indica) aux feuilles vertes dentelées, accompagné d'un mortier traditionnel en bois et de piments rouges sur papier crème.",
       "image": "assets/images/maraichage/fiche_bio_feuilles_de_neem/page_01.jpg"
     },
     {
       "page_number": 2,
-      "title": "Fɛ́n mínnu bɛ́ m̀gɔ màgo ɲɛ̀",
-      "text": "Wálasa kà fúra **L 10** dílan *(áw bɛ́ sé kà fɛ́nw hákɛ' dɔ́gɔya kà bɛ̀n áw màgo mà)* :\n\n- Nìmu búlu kɛ́nɛw **kg 1**\n- Jí sàníyalen **L 10**\n- Fòronto **g 250**\n- **Sàfinɛ kɛ́nɛyaman mín tɛ́ kása** (kùlɛri bá 1 fó 2)",
+      "title": "Fɛ́n' mínnu màgo' bɛ́ yèn",
+      "text": "Wálasa kà fùra **lìtiri 10** lábɛ̀n *(áw bɛ́ sé kà fɛ́nw hákili' tìla áw màgo' tà fan fɛ̀)* :\n\n- ním fùra kɛ́nɛ **kìlo 1**\n- jí sánuman **lìtiri 10**\n- fòroto **gìrami 250**\n- **súnkunma sàfunɛ kàsadi-ntan** (kàlan 1 wàlima 2)",
       "illustration_description": "Nature morte pédagogique en aquarelle présentant les ingrédients : un panier de feuilles fraîches de neem, un seau d'eau claire, un bol de piments rouges et un morceau de savon naturel artisanal.",
       "image": "assets/images/maraichage/fiche_bio_feuilles_de_neem/page_02.jpg"
     },
     {
       "page_number": 3,
-      "title": "Nìmu búluw fànga kɛ́nɛyaman",
-      "text": "Nìmu búluw ká kɛ́nɛ, ù ká kúna, àní ù dɔ́nnen dòn ù ká fànga bá kɔ́sɔn.\n\nFɛ́n bárika-ma cáman bɛ́ ù kɔ́nɔ, kɛ̀rɛnkɛrɛnnenya lá **nimbine**, **nimbidine** àní **azadirachtine**, mínnu bɛ́ báganinw gɛ́n àní k'ù fàga.",
+      "title": "Ním fùraw ká súnkunma ɲàw",
+      "text": "Ním fùraw bɛ́ kɛ́ bínkɛnɛ-jɛ yé, ù kùman dòn, àni ù lɔ́nden bɛ́ ù ká súnkunma ɲà fànkamanw dè fɛ̀.\n\nFɛ́n-ɲɛnama dɔ́w bɛ́ sɔ̀rɔ ù kɔ́nɔ, ì n'à fɔ́ **nìnbini** (nimbine), **nìnbidini** (nimbidine), àni kàsɔrɔ **àzadirakitini** (azadirachtine) mìn lɔ́nden bɛ́ à ká súnkunma bágabaganin-fagalan ɲà' fɛ̀.",
       "illustration_description": "Gros plan botanique en aquarelle sur des feuilles fraîches de neem finement nervurées et de petites gouttelettes végétales, illustrant la richesse naturelle de la plante.",
       "image": "assets/images/maraichage/fiche_bio_feuilles_de_neem/page_03.jpg"
     },
     {
       "page_number": 4,
-      "title": "Kà fúra' lábɛ̀n : kà sùsu àní kà ɲágami",
-      "text": "1. Áw kà nìmu búlu kɛ́nɛw ní fòronto **sùsu** ɲɔ̀gɔn fɛ̀ kòlon kɔ́nɔ.\n2. Áw kà sàfinɛ kɛ́nɛyaman mín tɛ́ kása **fàra à kàn** (ò bɛ́ jí' dɛ̀mɛ kà nɔ̀rɔ sùma búluw lá).\n3. Áw kà bɛ́ɛ **ɲágami** jí sàníyalen L 10 kɔ́nɔ.\n4. Áw bɛ́ sé kà báara kɛ́ à lá síisan-síisan, wàlímà k'à **tó jí kɔ́nɔ kà sé lɛ́rɛ 24 mà** sùma yɔ́rɔ lá, wálasa à fànga kà bònya.",
+      "title": "Lábɛnni : kà sùsu àni kà ɲàgami",
+      "text": "1. Áw kà ním fùra kɛ́nɛw ni fòroto' **sùsu** ɲɔ́gɔn fɛ̀ kòlon' kɔ́nɔ.\n2. Áw kà súnkunma sàfunɛ kàsadi-ntan' **fàra** à kàn (ò bɛ́ dɛ̀mɛ kɛ́ wálasa jí' kà nɔ̀rɔ fùraw lá).\n3. Áw kà fɛ́n' bɛ́ɛ **ɲàgami** jí sánuman lìtiri 10' kɔ́nɔ.\n4. Áw k'à kɛ́ báara lá ò yɔ́rɔ' nìn kèlena, wàlima k'à tò à kà **sùmaya fɔ́ lɛ́rɛ 24** dìbi' lá wálasa à kà ɲà kójugu.",
       "illustration_description": "Une agricultrice ouest-africaine pilant des feuilles fraîches de neem et des piments dans un mortier traditionnel en bois, avec un seau d'eau propre et du savon naturel posés à côté.",
       "image": "assets/images/maraichage/fiche_bio_feuilles_de_neem/page_04.jpg"
     },
     {
       "page_number": 5,
-      "title": "Kà sɛ́nsɛn, kà fúnfun àní kà kɔ̀lɔsili kɛ́",
-      "text": "5. Áw kà fúra' **sɛ́nsɛn** kà ɲɛ̀ (ní fìni sàníyalen wàlímà sɛ́nsɛnnan mìsɛnman yé) wálasa kà fúnfunnan bàli kà dátugu.\n6. Áw kà fúra' **fúnfun sùmaw kàn ò dòn yɛ̀rɛ lá**, kɛ̀rɛnkɛrɛnnenya lá **wùla fɛ̀** (tùma mín tìle má fànga).\n\n⚠️ **Kɔ̀lɔsili** : Fòronto ká fárin kósɛbɛ. Áw kà áw ɲɛ́w lákana, àní ní áw bɛ́ báara' bán, áw kà áw bólokɔniw kò kà ɲɛ̀.",
+      "title": "Sɛ̀gɛli, kɛ́li àni kò-kámabiriw",
+      "text": "5. Áw kà fùra' **sɛ̀gɛ** k'à ɲɛ̀ (ni fàni sánuman wàlima sɛ̀gɛlan misɛn yé) wálasa fùra-fùnfùnnan' kánà dágatugu.\n6. Áw kà **fùra' fùnfùn ò tìle' yɛ̀rɛ̂ kɔ́nɔ**, à ká fìsa à kà kɛ́ **tìle-bìn-tuma** (kà bɔ́ tìle' ɲɛ́ lá).\n\n⚠️ **Kò-kámabiri** : Fòroto' bɛ́ dìmikɛli kɛ́ kójugu. Áw k'áw jànto wálasa à kánà dòn áw ɲɛ́' lá, àni áw k'áw bólów kò k'à ɲɛ̀ fùra' lábɛnni ni à kɛ́li' kɔ́.",
       "illustration_description": "Un agriculteur ouest-africain filtrant le liquide vert de neem à travers un tissu propre dans un pulvérisateur, puis pulvérisant doucement des plantes sur une planche en pleine terre en fin de journée.",
       "image": "assets/images/maraichage/fiche_bio_feuilles_de_neem/page_05.jpg"
     },
     {
       "page_number": 6,
-      "title": "Kà nìmu búlu tɔ̀w báara",
-      "text": "Ní áw yé fúra' sɛ́nsɛn kà bán, áw kànâ nìmu búlu tɔ̀w fìli !\n\n- Áw bɛ́ sé k'ù ɲágami dùgukolo' lá **fálɛn-yɔrɔ ntùgunw** làbɛnni wáati lá, wálasa kà dùgukolo' sàníya à yɛ̀rɛ mà.\n- Ní búluw tɔ̀lila, ù bɛ́ áw ká **nɔ́gɔ** fànga bònya fána.",
+      "title": "Fùra tɔ̀w kɛ́li báara lá",
+      "text": "Áw kánà ním fùra tɔ̀w fìli sɛ̀gɛli' kɔ́ !\n\n- Ù bɛ́ sé kà ɲàgami **fálɛn-yɔrɔ ntùgunw** lábɛnni' tùma lá wálasa kà dùgukolo' kɔ́nɔ-bánaw fùrakɛ súnkun' cogo lá.\n- Ní fùraw tòra kà ɲɔ̀gɔ, ù bɛ́ áw ká **nɔ́gɔ'** fànka' mìnɛ fána.",
       "illustration_description": "Mains ouest-africaines récupérant la pulpe de feuilles de neem filtrées pour l'incorporer délicatement à la terre d'une petite planche de pépinière et au tas de compost.",
       "image": "assets/images/maraichage/fiche_bio_feuilles_de_neem/page_06.jpg"
     },
     {
       "page_number": 7,
-      "title": "Nìmu fúra nàfaw",
-      "text": "Nìn fúra kɛ́nɛyaman nìn bɛ́ báara kɛ́ fàn cáman fɛ̀ :\n\n- **Báganin-gɛnnan** : à bɛ́ báganin júguw gɛ́n (ntùmuniw, límɔgɔ jɛ́manw, tùmuw…).\n- **Bàna-kɛlɛnan** : à bɛ́ bànaw kɛ̀lɛ mínnu bɛ́ bɔ́ fɛ́n-ɲɛnama mìsɛnmanw lá (mildiou, oïdium, rouille…).\n- **Sàníyalan** : à bɛ́ dùgukolo' ní búluw sàníya.\n- **Dùgukolo-labɛnnan** : à bɛ́ dùgukolo bálolen dɛ̀mɛ kà fànga sɔ̀rɔ àní kà nɔ́gɔya.\n\nNìn yé kɛ́cogo nɔ̀gɔman dè yé, mín nàfa ká bòn, kà sɔ̀rɔ fúra júunsalaka tɛ́ à lá !",
+      "title": "Ním fùra' ká báaraw",
+      "text": "Nìn súnkunma fùra' bɛ́ báara kɛ́ fàn cáman fɛ̀ :\n\n- **Bágabaganin-gbɛnlan** : à bɛ́ bágabaganin tìɲɛnikɛlaw gbɛ́n (pùsɛrɔnw, ntòri jɛ́manw, ntùguminɛnw…).\n- **Kùnba-bána-kɛlɛlan** : à bɛ́ kùnba-bánaw kɛ̀lɛ (mìlidiyu, òyidiyɔmu, rùyi…).\n- **Sániyalikɛlan** : à bɛ́ dɛ̀mɛ kɛ́ kà fɛ́n jùguw wàlima fɛ́n tɔ̀w bɔ́ dùgukolo' kɔ́nɔ wàlima fùraw kàn.\n- **Dùgukolo ɲàlan** : à bɛ́ dùgukolo' ká ɲɛ̀namaya' dɛ̀mɛ, k'à cogo' ni à ká ɲùman' ɲà.\n\nFɛ̀ɛrɛ nɔ̀gɔn dòn, súnkunma fɛ̀ɛrɛ dòn mìn bɛ́ báara' kɛ́ ɲà mà, k'à sɔ̀rɔ fùra kɛmikiman tɛ́ à lá !",
       "illustration_description": "Planche permanente en pleine terre paillée couverte de légumes verts sains et vigoureux, protégés des ravageurs sous une lumière chaude et paisible.",
       "image": "assets/images/maraichage/fiche_bio_feuilles_de_neem/page_07.jpg"
     }

@@ -42,8 +42,8 @@
   "pages": [
     {
       "page_number": 1,
-      "title": "Ziel des Moduls",
-      "text": "Dieses Modul gibt Orientierung, welche bewährten Techniken Sie bei der **Ernte**, der **Lagerung** und der **Aufbereitung und Verpackung** Ihrer Erzeugnisse anwenden sollten.\n\nMit diesen Techniken behalten die Erzeugnisse ihre volle Qualität.",
+      "title": "Überblick",
+      "text": "Hier sind die bewährten Techniken für die **Ernte**, die **Lagerung** und die **Aufbereitung und Verpackung** Ihrer Erzeugnisse.\n\nMit diesen Techniken behalten die Erzeugnisse ihre volle Qualität.",
       "illustration_description": "Illustration pédagogique pour Objectif du module",
       "image": "assets/images/maraichage/recolter_conserver_conditionner/page_01.jpg"
     },
@@ -56,8 +56,8 @@
     },
     {
       "page_number": 3,
-      "title": "Die drei Schlüsselbegriffe des Moduls",
-      "text": "Bevor Sie beginnen, ist es wichtig, die drei Schlüsselbegriffe dieses Moduls gut zu verstehen:\n\n- **Ernten**: Früchte oder Gemüse zum richtigen Zeitpunkt pflücken, ohne sie zu beschädigen.\n- **Lagern**: die Erzeugnisse unter guten Bedingungen aufbewahren, damit sie länger frisch bleiben.\n- **Aufbereiten und verpacken**: die Erzeugnisse waschen, sortieren und verpacken, damit sie leicht verkauft, transportiert oder gelagert werden können.",
+      "title": "Die drei Schlüsselbegriffe",
+      "text": "Bevor Sie beginnen, hier drei wichtige Schlüsselbegriffe:\n\n- **Ernten**: Früchte oder Gemüse zum richtigen Zeitpunkt pflücken, ohne sie zu beschädigen.\n- **Lagern**: die Erzeugnisse unter guten Bedingungen aufbewahren, damit sie länger frisch bleiben.\n- **Aufbereiten und verpacken**: die Erzeugnisse waschen, sortieren und verpacken, damit sie leicht verkauft, transportiert oder gelagert werden können.",
       "illustration_description": "Illustration pédagogique pour Les trois mots clés du module",
       "image": "assets/images/maraichage/recolter_conserver_conditionner/page_03.jpg"
     },

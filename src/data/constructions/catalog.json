@@ -1,7 +1,7 @@
 [
   {
     "id": "pepiniere_tunnels_anti_insectes",
-    "title": "Pépinière & tunnels bas anti-insectes",
+    "title": "Pépinière et tunnels bas anti-insectes",
     "category": "Infrastructures de terrain",
     "summary": "Protégez vos jeunes plants et cultures sensibles avec des filets 40 à 50 mesh sur planches de 75 cm ou tunnels bas, tout en évitant la surchauffe au Sahel grâce à un ombrage adapté.",
     "total_pages": 10,
@@ -10,7 +10,7 @@
   },
   {
     "id": "irrigation_jarres_poreuses_ollas",
-    "title": "Irrigation souterraine par jarres poreuses (Ollas)",
+    "title": "Irrigation souterraine par jarres poreuses",
     "category": "Infrastructures de terrain",
     "summary": "Économisez 50 à 70 % d'eau grâce aux jarres en terre cuite enterrées sur vos planches de 75 cm : choix de la céramique, test de porosité 24 h, pose sans poche d'air et conduite des cultures.",
     "total_pages": 10,
@@ -19,7 +19,7 @@
   },
   {
     "id": "impluvium_toit_mini_bassin",
-    "title": "Impluvium de toit & mini-bassin tampon maraîcher",
+    "title": "Récupérer l'eau de toit en mini-bassin",
     "category": "Infrastructures de terrain",
     "summary": "Collectez 500 à 680 L d'eau par m² de toit en tôle et stockez-la sans risque sanitaire (paludisme, moustiques) grâce à une citerne fermée ou un mini-bassin profond sécurisé, ombragé et équipé de poissons larvivores.",
     "total_pages": 12,
@@ -28,7 +28,7 @@
   },
   {
     "id": "four_biochar_kon_tiki_tlud",
-    "title": "Four à biochar artisanal (Kon-Tiki & TLUD 200 L)",
+    "title": "Fabriquer un four à biochar artisanal",
     "category": "Infrastructures de terrain",
     "summary": "Fabriquez en 1 jour un four à biochar (fosse Kon-Tiki ou fût TLUD 200 L), chargez obligatoirement le biochar 7 à 21 jours avant de l'apporter au sol, et utilisez-le en pépinière ou au local semences.",
     "total_pages": 10,
@@ -37,7 +37,7 @@
   },
   {
     "id": "aire_lavage_cercle_bananiers",
-    "title": "Aire de lavage hygiénique & cercle de bananiers",
+    "title": "Aire de lavage et cercle de bananiers",
     "category": "Post-récolte & Froid passif",
     "summary": "Construisez une aire de lavage ombragée et propre (dalle 3 × 2,5 m à pente de 2 %, paillasse à 85–90 cm), un piège à sable en fût de 200 L à Té plongeant et un cercle de bananiers de 2 m pour recycler les eaux grises sans risque sanitaire.",
     "total_pages": 10,
@@ -46,7 +46,7 @@
   },
   {
     "id": "froid_passif_zeer_zecc_charbon",
-    "title": "Froid passif : Zeer Pot, Charcoal Cooler & ZECC",
+    "title": "Conserver au frais sans électricité",
     "category": "Post-récolte & Froid passif",
     "summary": "Construisez des systèmes de froid passif sans électricité adaptés au climat chaud et sec (MIT D-Lab / WorldVeg) : Zeer Pot familial en 2 jarres, Charcoal Cooler low-cost au charbon calibré et chambre ZECC en briques poreuses (~100 kg), avec règles strictes de sable lavé et contre-indications.",
     "total_pages": 11,
@@ -55,10 +55,10 @@
   },
   {
     "id": "grenier_ventile_oignons_rudu",
-    "title": "Grenier ventilé à oignons, échalotes & ail (Rudu amélioré)",
+    "title": "Grenier ventilé pour oignons, échalotes et ail",
     "category": "Post-récolte & Froid passif",
-    "summary": "Construisez un grenier ventilé sur claies (Rudu amélioré, référence RECA Niger / PRODEX / ARZIKI) pour réduire les pertes d'oignons, échalotes et ail de 30–50 % à moins de 15 % pendant 4 à 6 mois grâce au ressuyage, aux collerettes anti-rongeurs et aux couches de 15 cm maximum.",
-    "total_pages": 10,
+    "summary": "Construisez un grenier ventilé (Rudu amélioré, référence RECA Niger / PRODEX / ARZIKI) et maîtrisez la technique de suspension en bottes ou tresses pour réduire les pertes d'oignons, échalotes et ail de 30–50 % à moins de 15 % pendant 4 à 6 mois (jusqu'à 6–8 mois pour les variétés de garde).",
+    "total_pages": 11,
     "cover_image": "assets/images/constructions/grenier_ventile_oignons_rudu/page_01.jpg",
     "course_code": "C2.3"
   },
@@ -72,21 +72,30 @@
     "course_code": "C3.1"
   },
   {
+    "id": "411_sechoir_electrique_solaire",
+    "title": "Construire et piloter un séchoir électrique solaire",
+    "category": "Séchage & Bâtiments de conservation",
+    "summary": "Découvrez comment ajouter l'énergie solaire photovoltaïque à votre séchoir pour sécher plus vite, en plus grande quantité et avec une température parfaitement maîtrisée, même par temps couvert.",
+    "total_pages": 10,
+    "cover_image": "assets/images/constructions/411_sechoir_electrique_solaire/page_01.jpg",
+    "course_code": "C3.2"
+  },
+  {
     "id": "chaine_seche_conservation_semences",
-    "title": "Chaîne sèche (Dry Chain) & conservation des semences",
+    "title": "Chaîne sèche et conservation des semences",
     "category": "Séchage & Bâtiments de conservation",
     "summary": "Maîtrisez la Chaîne Sèche (Dry Chain) sans électricité : règle de Harrington, cible 5–8 % d'eau, test du sel en bocal, dessiccants calibrés 1:1 (zéolithe réactivable, biochar, riz grillé), contenants étanches et local sec anti-humidité.",
     "total_pages": 10,
     "cover_image": "assets/images/constructions/chaine_seche_conservation_semences/page_01.jpg",
-    "course_code": "C3.2"
+    "course_code": "C3.3"
   },
   {
     "id": "bloc_terre_crue_2x9m2",
-    "title": "Construire un bloc en terre crue 2 × 9 m² (Légumes + Semences)",
+    "title": "Construire un bloc en terre crue pour légumes et semences",
     "category": "Séchage & Bâtiments de conservation",
     "summary": "Bâtissez le bloc post-récolte sahélien 2 × 9 m² (deux pièces 3 × 3 m en terre crue de 50–60 cm pour un déphasage de 10–14 h) réunissant deux physiques opposées : une pièce légumes fraîche ventilée et une pièce semences strictement étanche.",
     "total_pages": 11,
     "cover_image": "assets/images/constructions/bloc_terre_crue_2x9m2/page_01.jpg",
-    "course_code": "C3.3"
+    "course_code": "C3.4"
   }
 ]

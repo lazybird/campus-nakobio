@@ -8,7 +8,7 @@
   "pages": [
     {
       "page_number": 1,
-      "title": "Présentation du module",
+      "title": "Présentation",
       "text": "Nous vous présentons ici les fondements de la méthode **« maraîchage bio-intensif en sol vivant »** : une méthode simple, efficace et respectueuse du sol, de la santé et de l’environnement.",
       "illustration_description": "Illustration pédagogique pour Présentation du module",
       "image": "assets/images/maraichage/fondamentaux_maraichage_sol_vivant/page_01.jpg"
@@ -16,7 +16,7 @@
     {
       "page_number": 2,
       "title": "Les fondamentaux du maraîchage bio-intensif en sol vivant",
-      "text": "Ce module vous invite à découvrir et comprendre les grands principes du **maraîchage bio-intensif en sol vivant**, une approche durable pour produire mieux tout en régénérant votre terre.",
+      "text": "Découvrez les grands principes du **maraîchage bio-intensif en sol vivant**, une approche durable pour produire mieux tout en régénérant votre terre.",
       "illustration_description": "Illustration pédagogique pour Les fondamentaux du maraîchage bio-intensif en sol vivant",
       "image": "assets/images/maraichage/fondamentaux_maraichage_sol_vivant/page_02.jpg"
     },
