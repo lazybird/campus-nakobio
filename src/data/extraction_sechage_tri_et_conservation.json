@@ -30,7 +30,13 @@
       "title": "L'extraction avec fermentation (pour la tomate et le concombre)",
       "text": "Chaque graine de tomate et de concombre est enfermée dans une petite poche de gelée glissante.\nCette gelée empêche la graine de germer, tant qu'elle est dans le fruit.\nPour retirer cette enveloppe, sans blesser la graine, on utilise la **fermentation**.\nLa fermentation dissout la gelée et détruit les maladies microscopiques, fixées sur la peau de la graine.",
       "illustration_description": "Gros plan sur une graine de tomate entourée de sa capsule gélatineuse translucide, puis une flèche montrant la même graine débarrassée de sa gelée, nette et poilue.",
-      "image": "assets/images/extraction_sechage_tri_et_conservation/page_03.jpg"
+      "image": "assets/images/extraction_sechage_tri_et_conservation/page_03.jpg",
+      "editorial": {
+        "flags": [
+          "image_review"
+        ],
+        "comment": "remplacer les deux graines en gros plan - par des graine de concombre\nle concombre que la dame decoupe - doit etre decoupe en long et non en rondele, lui mettre une petite cuillere dans la main et un couteau sur la table.\nles plants de l'arrier plan n' existe pas - il vaut mieux les enlever et remplacer par des nuages flou - comme du cote droite de l' image. \nl´eau pour rincer les graines tombe drolement du ciel -  il vaut mieux remplacer par robinet."
+      }
     },
     {
       "page_number": 4,
