@@ -2,8 +2,8 @@
   "id": "grenier_ventile_oignons_rudu",
   "title": "Grenier ventilé pour oignons, échalotes et ail",
   "category": "Post-récolte & Froid passif",
-  "summary": "Construisez un grenier ventilé sur claies (Rudu amélioré, référence RECA Niger / PRODEX / ARZIKI) pour réduire les pertes d'oignons, échalotes et ail de 30–50 % à moins de 15 % pendant 4 à 6 mois grâce au ressuyage, aux collerettes anti-rongeurs et aux couches de 15 cm maximum.",
-  "total_pages": 10,
+  "summary": "Construisez un grenier ventilé (Rudu amélioré, référence RECA Niger / PRODEX / ARZIKI) et maîtrisez la technique de suspension en bottes ou tresses pour réduire les pertes d'oignons, échalotes et ail de 30–50 % à moins de 15 % pendant 4 à 6 mois (jusqu'à 6–8 mois pour les variétés de garde).",
+  "total_pages": 11,
   "cover_image": "assets/images/constructions/grenier_ventile_oignons_rudu/page_01.jpg",
   "pages": [
     {
@@ -23,7 +23,7 @@
     {
       "page_number": 3,
       "title": "Étape 0 obligatoire : le ressuyage pendant 10 à 14 jours",
-      "text": "Ne rentrez jamais des oignons fraîchement arrachés directement dans le grenier. L’étape 0 obligatoire est le **ressuyage** (séchage doux de finition) :\nPremièrement, étalez les bulbes en couche fine (**1 à 2 bulbes de haut**) pendant **10 à 14 jours** dans un endroit **sec, bien ventilé et à l’ombre**.\nDeuxièmement, **Jamais en plein soleil brûlant** : le soleil cuit l’oignon et crée des cloques qui pourrissent ensuite.\nEnfin, attendez que les peaux externes soient sèches comme du papier et que le **collet soit bien fermé et serré**.\nEnfin, coupez les fanes sèches à **2–3 cm** au-dessus du bulbe seulement une fois le collet sec.",
+      "text": "Ne rentrez jamais des oignons fraîchement arrachés directement dans le grenier. L’étape 0 obligatoire est le **ressuyage** (séchage doux de finition) :\nPremièrement, étalez les bulbes en couche fine (**1 à 2 bulbes de haut**) pendant **10 à 14 jours** dans un endroit **sec, bien ventilé et à l’ombre**.\nDeuxièmement, **jamais en plein soleil brûlant** : le soleil cuit l’oignon et crée des cloques qui pourrissent ensuite.\nTroisièmement, attendez que les peaux externes soient sèches comme du papier et que le **collet soit bien fermé et serré**.\nEnfin, selon votre mode de stockage :\n- **Pour un stockage sur claies** : coupez les fanes sèches à **2–3 cm** au-dessus du bulbe.\n- **Pour un stockage par suspension (bottes ou tresses)** : **ne coupez pas les fanes** ! Gardez-les entières (sèches mais encore souples) pour pouvoir lier ou tresser les bulbes.",
       "illustration_description": "Aquarelle et encre sépia, format 16:9, sans aucun texte. Scène de ressuyage sous un hangar ouvert bien ombragé en Afrique de l'Ouest : des oignons rouges et violets étalés en couche mince sur des claies et nattes propres hors du soleil, tandis qu'une agricultrice ouest-africaine vérifie le collet fin et sec d'un bulbe dans sa main.",
       "image": "assets/images/constructions/grenier_ventile_oignons_rudu/page_03.jpg"
     },
@@ -57,24 +57,31 @@
     },
     {
       "page_number": 8,
-      "title": "Adapter le grenier pour l’échalote et l’ail",
-      "text": "L’échalote et l’ail se conservent exactement dans les mêmes conditions sèches et aérées (après **10–14 jours de ressuyage**), mais leurs petits bulbes passent à travers des lattes trop larges.\n- **Sur claies fines** : posez une natte ajourée ou un grillage fin sur la claie et ne dépassez pas **8 à 10 cm d’épaisseur** (les petits bulbes se tassent vite).\n- **En tresses suspendues** : tressez les fanes sèches en chapelets de 15–25 têtes et suspendez-les aux traverses sous le toit ventilé, sans qu’elles touchent les murs.\nChaque bulbe reçoit l’air de tous les côtés et reste visible en un coup d’œil.",
-      "illustration_description": "Aquarelle et encre sépia, format 16:9, sans aucun texte. Sous les traverses hautes bien ventilées du grenier, des tresses d'ail blanc et des bottes d'échalotes dorées pendent régulièrement côte à côte sans toucher les parois, au-dessus de claies garnies d'une natte fine aérée.",
+      "title": "La technique de suspension : bottes et tresses d’oignons",
+      "text": "En complément ou en alternative aux claies, la **suspension des oignons en bottes ou en tresses** est l’une des techniques de conservation les plus efficaces et les plus durables :\n- **Préparation** : après ressuyage complet, gardez les **fanes sèches entières** (ne les coupez pas), brossez délicatement la terre sans jamais laver les bulbes.\n- **Tressage ou liage** : liez **10 à 15 bulbes** en bottes ou tressez leurs fanes autour d’une ficelle solide (type jute) pour former des guirlandes équilibrées.\n- **Suspension aérée** : accrochez les bottes à des perches en bois ou aux traverses sous un abri ombragé et ventilé (ou sous le toit du Rudu), **sans qu’elles touchent le sol ni les murs**.\n**Pourquoi c’est redoutablement efficace** : chaque bulbe bénéficie d’une **aération à 360°**, ne subit **aucun écrasement** et reste isolé de l’humidité du sol. Les variétés de garde (ex. *Violet de Galmi*) se conservent ainsi **4 à 6 mois, et jusqu’à 6 à 8 mois** dans de très bonnes conditions.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, sans aucun texte. Un maraîcher ouest-africain suspend des tresses et bottes d'oignons rouges et violets secs à des perches en bois sous un abri ombragé et bien ventilé, avec une circulation d'air libre tout autour de chaque bulbe suspendu loin du sol.",
       "image": "assets/images/constructions/grenier_ventile_oignons_rudu/page_08.jpg"
     },
     {
       "page_number": 9,
-      "title": "Le tri bimensuel obligatoire : stopper la contagion",
-      "text": "Même avec le meilleur séchage, quelques bulbes peuvent se gâter au fil des mois. Or **un seul bulbe pourri mouille et contamine tout le lot autour de lui**.\n- **Tri bimensuel obligatoire (tous les 15 jours)** : ouvrez les trappes, passez la main sur chaque claie et retirez immédiatement tout bulbe mou, taché ou germé.\n- **Contrôle des abords** : coupez les herbes hautes et éloignez tout bâton ou sac appuyé contre le grenier qui servirait de pont aux rats.\n- **Avant chaque pluie** : vérifiez l’étanchéité du toit en chaume et des seccos.",
-      "illustration_description": "Aquarelle et encre sépia, format 16:9, sans aucun texte. Une agricultrice ouest-africaine ouvre une trappe latérale du grenier Rudu amélioré à hauteur de poitrine : elle inspecte doucement les oignons sur la claie et retire un unique bulbe ramolli dans un petit panier de tri pendant que les autres restent fermes.",
+      "title": "Adapter le grenier pour l’échalote et l’ail",
+      "text": "L’échalote et l’ail se conservent exactement dans les mêmes conditions sèches et aérées (après **10–14 jours de ressuyage**), mais leurs petits bulbes passent à travers des lattes trop larges.\n- **Sur claies fines** : posez une natte ajourée ou un grillage fin sur la claie et ne dépassez pas **8 à 10 cm d’épaisseur** (les petits bulbes se tassent vite).\n- **En tresses suspendues** : tressez les fanes sèches en chapelets de 15–25 têtes et suspendez-les aux traverses sous le toit ventilé, sans qu’elles touchent les murs.\nChaque bulbe reçoit l’air de tous les côtés et reste visible en un coup d’œil.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, sans aucun texte. Sous les traverses hautes bien ventilées du grenier, des tresses d'ail blanc et des bottes d'échalotes dorées pendent régulièrement côte à côte sans toucher les parois, au-dessus de claies garnies d'une natte fine aérée.",
       "image": "assets/images/constructions/grenier_ventile_oignons_rudu/page_09.jpg"
     },
     {
       "page_number": 10,
-      "title": "Bilan : ramener les pertes à moins de 15 % sur 4 à 6 mois",
-      "text": "En réunissant ces cinq règles simples de construction et de gestion, votre grenier Rudu amélioré devient un vrai coffre-fort pour vos récoltes :\n- **Ressuyage 10–14 jours** à l’ombre sèche + tri strict des collets fermés.\n- **Plateforme à 70–80 cm** sur piliers avec **collerettes en tôle anti-rongeurs**.\n- **3–4 claies ajourées** chargées à **≤ 15 cm** (≤ 3 bulbes d’épaisseur).\n- **Parois poreuses ombragées + toit débordant ventilé + tri tous les 15 jours**.\nRésultat prouvé : des pertes réduites de 30–50 % à **moins de 15 % pendant 4 à 6 mois**, et des bulbes fermes prêts pour les meilleurs prix du marché.",
-      "illustration_description": "Aquarelle et encre sépia, format 16:9, sans aucun texte. Scène lumineuse de réussite devant le grenier Rudu amélioré en Afrique de l'Ouest : plusieurs mois après la récolte, deux maraîchers remplissent des filets aérés avec de beaux oignons rouges fermes et secs sous un ciel clair.",
+      "title": "Le tri bimensuel obligatoire : stopper la contagion",
+      "text": "Même avec le meilleur séchage, quelques bulbes peuvent se gâter au fil des mois. Or **un seul bulbe pourri mouille et contamine tout le lot autour de lui**.\n- **Tri bimensuel obligatoire (tous les 15 jours)** : ouvrez les trappes, passez la main sur chaque claie et inspectez vos **bottes ou tresses suspendues** ; retirez immédiatement tout bulbe mou, taché ou germé.\n- **Contrôle des abords** : coupez les herbes hautes et éloignez tout bâton ou sac appuyé contre le grenier qui servirait de pont aux rats.\n- **Avant chaque pluie** : vérifiez l’étanchéité du toit en chaume et des seccos.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, sans aucun texte. Une agricultrice ouest-africaine ouvre une trappe latérale du grenier Rudu amélioré à hauteur de poitrine : elle inspecte doucement les oignons sur la claie et retire un unique bulbe ramolli dans un petit panier de tri pendant que les autres restent fermes.",
       "image": "assets/images/constructions/grenier_ventile_oignons_rudu/page_10.jpg"
+    },
+    {
+      "page_number": 11,
+      "title": "Bilan : ramener les pertes à moins de 15 % sur 4 à 6 mois (et plus)",
+      "text": "En réunissant ces règles simples de construction et de gestion, votre grenier Rudu amélioré et vos suspensions deviennent un vrai coffre-fort pour vos récoltes :\n- **Ressuyage 10–14 jours** à l’ombre sèche + tri strict des collets fermés (fanes coupées pour claies, **fanes entières pour suspension**).\n- **Plateforme à 70–80 cm** sur piliers avec **collerettes en tôle anti-rongeurs**.\n- **3–4 claies ajourées** chargées à **≤ 15 cm** (≤ 3 bulbes d’épaisseur) **ou suspension en bottes/tresses** aérées à 360°.\n- **Parois poreuses ombragées + toit débordant ventilé + tri tous les 15 jours**.\nRésultat prouvé : des pertes réduites de 30–50 % à **moins de 15 % pendant 4 à 6 mois** — et **jusqu’à 6 à 8 mois** en suspension pour les variétés de garde — prêts pour les meilleurs prix du marché.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, sans aucun texte. Scène lumineuse de réussite devant le grenier Rudu amélioré en Afrique de l'Ouest : plusieurs mois après la récolte, deux maraîchers remplissent des filets aérés avec de beaux oignons rouges fermes et secs sous un ciel clair.",
+      "image": "assets/images/constructions/grenier_ventile_oignons_rudu/page_11.jpg"
     }
   ]
 }
