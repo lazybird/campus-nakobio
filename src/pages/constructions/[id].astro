@@ -620,7 +620,7 @@ const audioManifest = getCourseAudioManifest(courseId, currentLang);
 <style>
   .lesson-topbar {
     position: sticky;
-    top: 70px;
+    top: calc(70px + var(--cms-bar-height, 0px));
     background: rgba(255, 253, 246, 0.94);
     backdrop-filter: blur(16px);
     -webkit-backdrop-filter: blur(16px);
@@ -1717,7 +1717,7 @@ const audioManifest = getCourseAudioManifest(courseId, currentLang);
 
   @media (max-width: 640px) {
     .lesson-topbar {
-      top: 70px;
+      top: calc(70px + var(--cms-bar-height, 0px));
     }
     .lesson-topbar-inner {
       height: 52px;
