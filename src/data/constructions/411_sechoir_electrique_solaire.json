@@ -1,0 +1,80 @@
+{
+  "id": "411_sechoir_electrique_solaire",
+  "title": "Construire et piloter un séchoir électrique solaire",
+  "category": "Séchage & Bâtiments de conservation",
+  "summary": "Découvrez comment ajouter l'énergie solaire photovoltaïque à votre séchoir pour sécher plus vite, en plus grande quantité et avec une température parfaitement maîtrisée, même par temps couvert.",
+  "total_pages": 10,
+  "cover_image": "assets/images/constructions/411_sechoir_electrique_solaire/page_01.jpg",
+  "pages": [
+    {
+      "page_number": 1,
+      "title": "Pourquoi passer au séchoir électrique solaire ?",
+      "text": "Le séchoir solaire indirect sans électricité fonctionne très bien pour de petites récoltes par grand soleil. Mais dès que les volumes augmentent ou que le ciel se couvre, le tirage naturel ralentit et les claies du haut sèchent mal. En ajoutant un **panneau solaire photovoltaïque** et un **ventilateur électrique**, vous accélérez le séchage, vous traitez deux fois plus de légumes et vous obtenez une qualité régulière toute l'année.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, sans aucun texte. Dans une ferme maraîchère ouest-africaine ensoleillée, un séchoir solaire moderne en bois et tôle noire est équipé d'un petit panneau photovoltaïque bleu incliné au sommet et d'un ventilateur discret sur le côté. Une maraîchère ouvre l'armoire et observe de belles rondelles de tomates rouge vif uniformément séchées sur plusieurs claies.",
+      "image": "assets/images/constructions/411_sechoir_electrique_solaire/page_01.jpg"
+    },
+    {
+      "page_number": 2,
+      "title": "Deux modèles selon vos besoins et votre budget",
+      "text": "Il existe deux façons simples d'utiliser l'électricité solaire pour sécher vos récoltes.\nPremièrement, le **séchoir solaire ventilé** : un petit panneau solaire alimente directement un ventilateur en 12 volts, sans batterie. Dès que le soleil brille, le ventilateur tourne plus vite et pousse l'air chaud à travers les claies.\nDeuxièmement, le **séchoir électrique solaire complet** : il ajoute une batterie et un thermostat pour piloter la température avec précision et terminer le séchage le soir ou par temps nuageux.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, sans aucun texte. Comparaison côte à côte de deux installations sur un sol sahélien : à gauche, un séchoir solaire indirect muni d'un petit panneau solaire relié directement à un ventilateur ; à droite, une armoire de séchage isolée reliée à un panneau plus grand, un petit coffret de régulation avec batterie protégée à l'ombre.",
+      "image": "assets/images/constructions/411_sechoir_electrique_solaire/page_02.jpg"
+    },
+    {
+      "page_number": 3,
+      "title": "Le rôle clé du ventilateur en ventilation forcée",
+      "text": "Sans ventilateur, l'air chaud monte lentement et perd vite sa force après quatre ou cinq claies. Avec un **ventilateur en 12 volts**, l'air chaud est poussé activement et traverse facilement huit à dix claies superposées. L'humidité est évacuée beaucoup plus vite, les légumes ne moisissent pas en haut de l'armoire et le temps de séchage est presque divisé par deux.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, sans aucun texte. Schéma en coupe latérale d'une armoire de séchage à huit claies : un ventilateur en bas pousse des flèches régulières d'air chaud orange qui traversent uniformément tous les étages de légumes du bas jusqu'en haut, avant de sortir proprement par l'évacuation haute grillagée.",
+      "image": "assets/images/constructions/411_sechoir_electrique_solaire/page_03.jpg"
+    },
+    {
+      "page_number": 4,
+      "title": "Choisir et poser le panneau solaire photovoltaïque",
+      "text": "Pour alimenter uniquement un ou deux petits ventilateurs de 12 volts, un panneau solaire de 20 à 50 watts suffit largement. Pour un séchoir équipé d'une batterie et d'une régulation complète, prévoyez un panneau de 100 à 200 watts. Orientez toujours le panneau **plein Sud**, avec une inclinaison douce d'environ 15 à 20 degrés, loin de toute ombre d'arbre ou de mur. Essuyez la poussière chaque semaine avec un chiffon doux pour garder toute sa puissance.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, sans aucun texte. Un maraîcher ouest-africain essuie délicatement avec un chiffon propre un panneau solaire photovoltaïque solidement fixé sur un support incliné face au soleil, à côté du séchoir, sur un terrain dégagé sans aucune ombre portée.",
+      "image": "assets/images/constructions/411_sechoir_electrique_solaire/page_04.jpg"
+    },
+    {
+      "page_number": 5,
+      "title": "Maîtriser la température grâce au thermostat",
+      "text": "Le grand avantage du séchoir électrique solaire est le **thermostat**, un petit boîtier qui mesure la chaleur dans l'armoire et pilote automatiquement la ventilation ou le chauffage. Vous réglez la température exacte selon la récolte : 50 à 55 degrés pour les tomates, le gombo et l'oignon, et 40 à 45 degrés pour les feuilles vertes. Vos légumes ne brûlent jamais et gardent toutes leurs vitamines.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, sans aucun texte. Gros plan sur le côté ombragé d'une armoire de séchage : un petit boîtier thermostat simple relié à une sonde entrant dans l'armoire, à côté de claies chargées de feuilles vertes d'amarante bien colorées et de tranches de tomates rouges.",
+      "image": "assets/images/constructions/411_sechoir_electrique_solaire/page_05.jpg"
+    },
+    {
+      "page_number": 6,
+      "title": "Construire une armoire isolée et bien étanche",
+      "text": "Pour ne pas gaspiller l'énergie produite par le soleil, l'armoire de séchage doit garder sa chaleur. Construisez des parois à double épaisseur, en bois ou en tôle, remplies d'un isolant local sec comme la paille tassée, la sciure ou le carton. Posez un joint souple autour de la porte pour éviter les fuites d'air, et protégez l'entrée et la sortie d'air par une moustiquaire fine contre les insectes.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, sans aucun texte. Coupe détaillée de la paroi d'une armoire de séchage isolée : deux panneaux en bois renfermant une couche compacte de paille sèche dorée, une porte munie d'un joint en caoutchouc recyclé, et une grille d'aération doublée de moustiquaire fine.",
+      "image": "assets/images/constructions/411_sechoir_electrique_solaire/page_06.jpg"
+    },
+    {
+      "page_number": 7,
+      "title": "Charger les claies pour un séchage homogène",
+      "text": "Utilisez des claies en moustiquaire plastique alimentaire ou en bambou tressé, jamais en métal ordinaire qui oxyde les tomates. Coupez vos légumes en tranches fines et régulières, et étalez-les en une seule couche sans les superposer. Laissez toujours un petit espace libre autour des aliments pour que l'air poussé par le ventilateur circule librement entre chaque tranche.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, sans aucun texte. Deux agricultrices ouest-africaines glissent des claies en bois et moustiquaire plastique alimentaire garnies d'une seule couche régulière de rondelles de gombo et de tomates dans les glissières propres de l'armoire de séchage.",
+      "image": "assets/images/constructions/411_sechoir_electrique_solaire/page_07.jpg"
+    },
+    {
+      "page_number": 8,
+      "title": "Réussir le séchage même par temps nuageux",
+      "text": "Le plus grand ennemi du séchage est une nuit humide sur des légumes à moitié secs : les moisissures apparaissent aussitôt. Avec une batterie solaire bien dimensionnée, le ventilateur peut continuer à tourner doucement en fin de journée pour finir la fournée. Vous pouvez aussi combiner le capteur solaire avec un lit de galets noirs qui restitue sa chaleur après le coucher du soleil.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, sans aucun texte. Scène de fin d'après-midi nuageuse au Sahel : le ciel est voilé mais le séchoir électrique solaire continue de fonctionner doucement grâce à sa batterie abritée dans un coffret à l'ombre, évacuant les dernières traces d'humidité vers l'extérieur.",
+      "image": "assets/images/constructions/411_sechoir_electrique_solaire/page_08.jpg"
+    },
+    {
+      "page_number": 9,
+      "title": "Sécurité électrique et entretien courant",
+      "text": "Une installation électrique solaire dure de nombreuses années si elle est bien protégée.\nPremièrement, placez toujours la batterie et le régulateur dans un coffret sec, ventilé et à l'ombre, hors de portée des enfants.\nDeuxièmement, installez un fusible sur le circuit et passez les câbles dans des gaines pour empêcher les rongeurs de les grignoter.\nEnfin, nettoyez régulièrement les pales du ventilateur à sec, et ne projetez jamais d'eau sur les parties électriques lors du lavage de l'armoire.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, sans aucun texte. Gros plan pédagogique sur un petit coffret électrique bien rangé à l'ombre sur le côté du séchoir : câbles proprement protégés dans une gaine, régulateur solaire sec et propre, et un technicien ouest-africain dépoussiérant doucement le ventilateur avec un pinceau sec.",
+      "image": "assets/images/constructions/411_sechoir_electrique_solaire/page_09.jpg"
+    },
+    {
+      "page_number": 10,
+      "title": "Bien choisir entre séchoir passif et séchoir électrique solaire",
+      "text": "Choisissez l'outil adapté à la taille de votre ferme. Pour une famille ou de petits surplus en saison sèche, le séchoir solaire indirect sans électricité reste le plus économique. Pour un groupement, une coopérative ou une ferme qui vend régulièrement des légumes séchés, le **séchoir électrique solaire** est vite rentabilisé. Il garantit des récoltes séchées vite, proprement et vendues au meilleur prix toute l'année.",
+      "illustration_description": "Aquarelle et encre sépia, format 16:9, sans aucun texte. Scène lumineuse de réussite dans un groupement maraîcher ouest-africain : devant le séchoir électrique solaire, des maraîchères remplissent des bocaux et sachets propres de tomates, piments et feuilles séchées bien colorées, prêts pour le marché.",
+      "image": "assets/images/constructions/411_sechoir_electrique_solaire/page_10.jpg"
+    }
+  ]
+}
