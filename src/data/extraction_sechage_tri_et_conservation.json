@@ -104,13 +104,19 @@
     {
       "page_number": 9,
       "title": "Les supports idéaux pour un séchage rapide",
-      "text": "Étalez vos graines en une seule couche, très fine :\n- Sur un tamis fin, une assiette en terre cuite, ou une claie tressée, bien propre.\n- Ne séchez PAS sur du papier journal : les graines collent au papier et s'arrachent.\nPour les petites quantités, les filtres à café en papier brun, non blanchi, sont parfaits, car ils absorbent l'eau sans coller aux graines.",
+      "text": "<p>Étalez vos graines en une seule couche, très fine :</p><ul><li><p>Sur un tamis fin, une assiette, ou une claie tressée, bien propre.</p></li><li><p>Ne séchez PAS sur du papier journal : les graines collent au papier et s'arrachent.</p></li></ul><p>Pour les petites quantités, les filtres à café en papier brun, non blanchi, sont parfaits, car ils absorbent l'eau sans coller aux graines.</p>",
       "illustration_description": "Deux bons supports illustrés :\n1. Une claie tressée traditionnelle à mailles fines surélevée du sol.\n2. Des filtres à café suspendus à une corde à linge avec des pinces sous un préau.",
-      "image": "assets/images/extraction_sechage_tri_et_conservation/page_09.jpg"
+      "image": "assets/images/extraction_sechage_tri_et_conservation/page_09.jpg",
+      "editorial": {
+        "flags": [
+          "image_review"
+        ],
+        "comment": "sur la table de tamis - sur une moite mettre \" une grande\" quantite de semences (courges) et sur luatre moite plusieurs petits assiette avec des graines differents - rajouter des etiquettes pour chacun.\nsur l' arrier plan les plants sont encore inexisteant- rempacer par des planche nakobio avec nos legumes maraiche"
+      }
     },
     {
       "page_number": 10,
-      "title": "Le test de l'ongle pour vérifier la siccité",
+      "title": "Le test de l'ongle pour vérifier si les graines sont bien secs",
       "text": "Comment savoir si la graine est parfaitement sèche?\nFaites le **test de l'ongle** :\nPrenez une grosse graine (courge, maïs ou haricot), et appuyez fortement avec le bord de votre ongle.\n- Si votre ongle laisse une marque, ou s'enfonce : il reste de l'eau, continuez le séchage.\n- Si la graine est dure comme une pierre, et que l'ongle glisse : elle est prête pour le stockage.",
       "illustration_description": "Zoom sur un doigt appuyant fermement l'ongle sur une graine de courge :\n- Cas A : empreinte marquée (légende : \"Encore humide ❌\").\n- Cas B : graine rigide, ongle qui glisse sans laisser de trace (légende : \"Parfaitement sèche ✅\").",
       "image": "assets/images/extraction_sechage_tri_et_conservation/page_10.jpg"
