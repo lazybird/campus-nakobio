@@ -198,11 +198,11 @@ def synthesize_openrouter(text: str, role: str, out_path: Path) -> None:
         sys.exit("Erreur : variable OPENROUTER_API_KEY manquante dans .env ou l'environnement.")
 
     model = os.environ.get("OPENROUTER_TTS_MODEL", "elevenlabs/eleven-v4")
-    # Voix ElevenLabs par défaut : Mimi (Titres, native FR) + George (Narration)
+    # Voix ElevenLabs par défaut : Guillaume (Titres, natif FR) + Mimi (Narration, native FR)
     voice = (
-        os.environ.get("OPENROUTER_VOICE_TITLE", "Y54PWsHC8udAjARe8URQ")
+        os.environ.get("OPENROUTER_VOICE_TITLE", "ohItIVrXTBI80RrUECOD")
         if role == "title"
-        else os.environ.get("OPENROUTER_VOICE_NARRATOR", "JBFqnCBsd6RMkjVDRZzb")
+        else os.environ.get("OPENROUTER_VOICE_NARRATOR", "Y54PWsHC8udAjARe8URQ")
     )
 
     payload = json.dumps(

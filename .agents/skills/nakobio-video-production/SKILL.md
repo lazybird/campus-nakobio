@@ -11,8 +11,8 @@ Ce skill documente la recette standard pour transformer n'importe quel cours JSO
 
 1. **Single Source of Truth** : le fichier JSON du cours (`src/data/<id>.json`) est la source unique. Le texte affiché à l'écran et le texte lu par la voix off sont **strictement identiques**. Si une formulation ne sonne pas naturelle à l'oral, on corrige le JSON source.
 2. **Double voix ElevenLabs v4 (via OpenRouter `POST https://openrouter.ai/api/v1/audio/speech`)** :
-   - **Voix Titres (Femme)** : `Mimi` (`Y54PWsHC8udAjARe8URQ`) — validée, native français de France, naturelle et sans accent.
-   - **Voix Narration (Homme)** : `George` (`JBFqnCBsd6RMkjVDRZzb`) — validé, chaleureux et sans accent.
+   - **Voix Titres (Homme)** : `Guillaume` (`ohItIVrXTBI80RrUECOD`) — validé, natif français de France, naturel et fluide.
+   - **Voix Narration (Femme)** : `Mimi` (`Y54PWsHC8udAjARe8URQ`) — validée, native français de France, naturelle et sans accent.
    - Modèle par défaut : `elevenlabs/eleven-v4` (~80 \$ / M caractères ≈ 0,85 \$ / cours).
    - Mode prototype gratuit : `--provider edge` (Microsoft Edge Neural TTS, 0 \$).
 3. **Habillage visuel Remotion (`video/`)** :
@@ -31,6 +31,7 @@ Exécuter **avant** toute génération audio :
 - Supprime le HTML brut (`<p>`, `<ul>`, `<li>`, `<div>`) et les emojis.
 - Corrige les mots tout en MAJUSCULES (hors sigles connus) pour éviter qu'ils soient épelés.
 - Ajoute des points de respiration en fin d'items d'inventaire.
+- Remplace les points d'exclamation (`!`) par des points simples (`.`) pour éviter l'excès d'enthousiasme en TTS.
 - Applique le dictionnaire `ORAL_LEXICON_REPLACEMENTS` (ex. `resemer` → `semer de nouveau`).
 - Convertit les listes numérotées courtes (2 à 4 éléments) en adverbes ordinaux : `Premièrement,`, `Deuxièmement,`, ..., et **`Enfin,`** pour le dernier élément dès qu'il y a plus de 2 éléments.
 - Option `--llm` : passe chirurgicale (ponctuation uniquement) via OpenRouter (`openai/gpt-4o-mini`).

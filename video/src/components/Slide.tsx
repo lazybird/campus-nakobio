@@ -44,7 +44,7 @@ export const Slide: React.FC<SlideProps> = ({ page, totalPages, lessonTitle }) =
     .filter(Boolean);
 
   const totalChars = page.text.length;
-  const textFontSize = totalChars > 380 ? 22 : totalChars > 240 ? 25 : 28;
+  const textFontSize = totalChars > 380 ? 27 : totalChars > 240 ? 31 : 35;
   const progressPct = (page.page_number / totalPages) * 100;
 
   return (
@@ -153,7 +153,7 @@ export const Slide: React.FC<SlideProps> = ({ page, totalPages, lessonTitle }) =
           <h2
             style={{
               fontFamily: THEME.fonts.serif,
-              fontSize: 40,
+              fontSize: 44,
               fontWeight: 700,
               lineHeight: 1.15,
               color: THEME.colors.primary,
@@ -212,12 +212,12 @@ export const Slide: React.FC<SlideProps> = ({ page, totalPages, lessonTitle }) =
             borderRadius: 16,
             border: `1px solid ${THEME.colors.border}`,
             borderLeft: `6px solid ${THEME.colors.secondary}`,
-            padding: "20px 36px",
+            padding: "16px 32px",
             boxShadow: "0 4px 16px rgba(27, 35, 24, 0.05)",
             opacity: bodyOpacity,
             display: "flex",
             flexDirection: "column",
-            gap: paragraphs.length > 4 ? 8 : 12,
+            gap: paragraphs.length > 4 ? 6 : 10,
           }}
         >
           {paragraphs.map((p, idx) => (
