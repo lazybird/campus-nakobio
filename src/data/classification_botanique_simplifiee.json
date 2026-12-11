@@ -8,7 +8,7 @@
     {
       "page_number": 1,
       "title": "Éviter les mauvaises surprises au champ",
-      "text": "Pourquoi un concombre, planté à côté d'un melon, ne donne aucun problème, alors que deux piments différents changent complètement de goût?\nDans ce module, vous allez apprendre à reconnaître les familles de plantes, pour protéger la pureté de vos semences.",
+      "text": "Pourquoi un concombre, planté à côté d'un melon, ne donne aucun problème, alors qu'un piment, planté à côté d'un poivron, risque de changer complètement de goût?\nDans ce module, vous allez apprendre à reconnaître les familles de plantes, pour protéger la pureté de vos semences.",
       "illustration_description": "Plan moyen : deux paysans observant avec curiosité deux parcelles voisines. Au milieu, un panneau avec un point d'interrogation et deux légumes illustrés (concombre et melon) avec un grand sourire complice.",
       "image": "assets/images/classification_botanique_simplifiee/page_01.jpg",
       "editorial": {
@@ -19,7 +19,7 @@
     {
       "page_number": 2,
       "title": "Comme une grande famille humaine",
-      "text": "Dans le règne des plantes, c'est comme dans une grande famille humaine :\n- Les plantes d'une même **famille** sont comme des cousins : elles ont des formes de fleurs, ou de feuilles, similaires.\n- Dans chaque famille, il y a des **espèces** différentes : comme des frères et sœurs.\n- Et dans chaque espèce, il y a différentes **variétés** locales : comme des personnes uniques.",
+      "text": "Dans le règne des plantes, c'est comme dans une grande famille humaine :\n- Les plantes d'une même **famille** sont comme des cousins : elles ont des formes de fleurs, ou de feuilles, similaires.\n- Dans chaque famille, il y a des **espèces** différentes, comme des frères et sœurs.\n- Et dans chaque espèce, il y a différentes **variétés** locales, comme des personnes uniques.",
       "illustration_description": "Arbre généalogique visuel simplifié :\n- En haut : le grand groupe \"Famille\"\n- Au milieu : deux branches \"Espèces\" (par exemple Espèce Poivron/Piment et Espèce Tomate)\n- En bas : les feuilles avec des photos de légumes réels représentant les \"Variétés\".",
       "image": "assets/images/classification_botanique_simplifiee/page_02.jpg"
     },
@@ -77,7 +77,7 @@
     {
       "page_number": 8,
       "title": "Troisième famille : Les Fabacées (les petits pois et haricots)",
-      "text": "Leurs fleurs ressemblent à des petits papillons, et leurs graines grandissent dans des gousses.\nC'est la famille des **Fabacées** (ou légumineuses).\nElle regroupe le niébé (vigna), l'arachide, le haricot, et le pois.\nCes plantes ont le pouvoir d'enrichir votre sol, en nourriture.",
+      "text": "Leurs fleurs ressemblent à des petits papillons, et leurs graines grandissent dans des gousses.\nC'est la famille des **Fabacées** (ou légumineuses).\nElle regroupe le niébé (vigna), l'arachide, le haricot, et le pois.\nCes plantes ont le pouvoir d'enrichir votre sol en nourriture.",
       "illustration_description": "Rameau de niébé en fleur :\n- Zoom sur la fleur en papillon\n- Longue gousse suspendue contenant les graines\n- Petit médaillon sous terre montrant les petites billes (nodosités) sur les racines qui nourrissent la terre.",
       "image": "assets/images/classification_botanique_simplifiee/page_08.jpg",
       "editorial": {

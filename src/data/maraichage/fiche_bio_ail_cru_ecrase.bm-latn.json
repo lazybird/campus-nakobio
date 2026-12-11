@@ -1,51 +1,51 @@
 {
   "id": "fiche_bio_ail_cru_ecrase",
-  "title": "Fúra sɛ́bɛn : Láyi kɛ́nɛ sùsulen fúra làbɛnni",
-  "category": "Fúra kɛ́nɛyaman",
-  "summary": "Fúra tɛ́liya-ma mín sɔ̀ngɔ mán gɛ̀lɛn, mín bɛ́ dílan láyi kɛ́nɛ sùsulen ná, wálasa kà fálɛn-yɔrɔw ní ntùgunw lákana báganinw ní bànaw mà.",
+  "title": "Súnkunma furakɛli sɛbɛn : Lábɛnni ni láyi kɛnɛ susulen yé",
+  "category": "Súnkunma furakɛli",
+  "summary": "Lábɛnni tɛ́líman àni sɔ̀ngɔnɔgɔman ni láyi kɛnɛ susulen yé (alisini) wálasa k'áw ká fálɛn-yɔrɔw ni ntùgunw tánga bàbaw ni fùtubanaw mà.",
   "total_pages": 6,
   "cover_image": "assets/images/maraichage/fiche_bio_ail_cru_ecrase/page_01.jpg",
   "course_code": "M4.1.3",
   "pages": [
     {
       "page_number": 1,
-      "title": "Fúra kɛ́nɛyaman mín bɛ́ dílan láyi kɛ́nɛ sùsulen ná",
-      "text": "Nìn láyi kɛ́nɛ fúra nìn dílanni ká tɛ́li, à ká nɔ̀gɔ, àní à bɛ́ sùmaw fànga bònya kà báganin cáman gɛ́n.\n\n- **À làbɛnni wáati bɛ́ɛ lájɛlen** : kà bɔ́ lɛ́rɛ dɔ́w lá kà táa sé tìle kélen mà.\n- **À dáli wáati** : áw bɛ́ sé kà báara kɛ́ à lá síisan-síisan, wàlímà k'à tó jí kɔ́nɔ kà sé **lɛ́rɛ 24** mà, wálasa à nàfa kà bònya.",
+      "title": "Súnkunma furakɛli ni láyi kɛnɛ susulen yé",
+      "text": "Nìn lábɛnni tɛ́líman nìn, mìn bɛ́ kɛ́ ni láyi kɛnɛ yé, ò yé fɛ́ɛrɛ nɔ̀gɔman dè yé mìn bɛ́ sɔ̀rɔ yɔ́rɔ bɛ́ɛ, wálasa kà fárin dí túrufenw mà àni kà tìɲenikɛbabaw gbɛ́n.\n\n- **Lábɛnni wáti bɛ́ɛ lájɛlen** : kà bɔ́ lɛ́rɛ dàma dɔ́w lá kà sé tìle 1 mà.\n- **Tòli wáti jí' lá** : áw bɛ́ sé k'à kɛ́ báara lá ò yɔ́rɔ' nìn kèlenná, wàlima k'à tò jí' lá fɔ́ **lɛ́rɛ 24** wálasa kà nɔ̀ ɲùmanba sɔ̀rɔ.",
       "illustration_description": "Étude botanique en aquarelle d'un bulbe d'ail frais à l'enveloppe blanche et rosée, avec quelques gousses détachées posées à côté d'un petit mortier sur papier crème.",
       "image": "assets/images/maraichage/fiche_bio_ail_cru_ecrase/page_01.jpg"
     },
     {
       "page_number": 2,
-      "title": "Fɛ́n mínnu bɛ́ màgo ɲɛ̀",
-      "text": "Wálasa kà fúra **L 1** dílan *(áw bɛ́ sé kà fɛ́nw hákɛ' bònya kà bɛ̀n áw màgo mà)* :\n\n- **Láyi kɛ́nɛ kìsɛ 5 fó 6**\n- **Jí sàníyalen L 1**\n- *Ní áw b'à fɛ̀* : áw bɛ́ sé kà **nìmu búlu fúra** fàra à kàn wálasa à fànga kà bònya.",
+      "title": "Lábɛnnifenw",
+      "text": "Wálasa kà fura **L 1** lábɛ̀n *(áw bɛ́ sé kà fɛ́nw hákɛ' càyakaya kà kɛ́ɲɛ n'áw màgo' yé)* :\n\n- **Láyi kɛnɛ den 5 fɔ́ 6**\n- **Jí sánuman L 1**\n- *N'áw b'à fɛ̀* : nìrimu fùraw jídɔnnen dɔ́, wálasa kà fura' ká báarakɛcogo láfàrinya.",
       "illustration_description": "Nature morte pédagogique en aquarelle : cinq à six gousses d'ail frais, une cruche d'un litre d'eau claire et un petit rameau de feuilles de neem posés sur une table rustique.",
       "image": "assets/images/maraichage/fiche_bio_ail_cru_ecrase/page_02.jpg"
     },
     {
       "page_number": 3,
-      "title": "Láyi fànga kɛ́nɛyaman",
-      "text": "Láyi bɛ́ dɔ́n à kùn' fɛ̀, mín tílalen dòn kìsɛw lá, ní fàra jɛ́man wàlímà bilenman dɔ́ bɛ́ à lá.\n\nFɛ́n bárika-ma bɛ́ à kɔ́nɔ, kɛ̀rɛnkɛrɛnnenya lá **allicine**, mín bɛ́ báganinw gɛ́n kósɛbɛ, kà sùmaw fànga bònya àní kà sɛ̀nɛfɛnw lákana.",
+      "title": "Láyi ká súnkunma nafalaw",
+      "text": "Láyi bɛ́ dɔ́n à kùn' dè fɛ̀, mìn tìlan-tilanlen bɛ́ den misɛnw yé, k'à sɔ̀rɔ fàra jɛ́man wàlima wùleman b'ù lá.\n\nSùfuri (soufre) ɲɛ́namaw b'à kɔ́nɔ, ì n'à fɔ́ **alisini**, ò dè b'à kɛ́ súnkunma gbɛ́nnikɛlan fárinman yé, mìn bɛ́ sé kà túrufenw kòlokalan láfàrinya àni kà sɛ̀nɛfɛnw tánga.",
       "illustration_description": "Gros plan botanique en aquarelle d'une tête d'ail coupée en deux montrant ses gousses serrées, entourée d'une fine aura végétale symbolisant ses composés naturels protecteurs.",
       "image": "assets/images/maraichage/fiche_bio_ail_cru_ecrase/page_03.jpg"
     },
     {
       "page_number": 4,
-      "title": "Kà fúra' lábɛ̀n kɛ́ta-kɛ́ta",
-      "text": "1. Áw kà láyi kɛ́nɛ kìsɛ 5 fó 6 **sùsu** kà ɲɛ̀.\n2. Áw kà **jí sàníyalen L 1 fàra à kàn**.\n3. Áw k'à **ɲágami kà ɲɛ̀** (wàlímà k'à tó jí kɔ́nɔ kà sé lɛ́rɛ 24 mà), ò kɔ́ áw k'à **sɛ́nsɛn** kà ɲɛ̀.\n\n*Hákilila* : Ní áw yé nìmu búlu fúra fàra à kàn, ò bɛ́ fúra' fànga bònya túguni.",
+      "title": "Lábɛnni kɛ́cogow kèl-kèlen",
+      "text": "1. Kà láyi kɛnɛ den 5 fɔ́ 6 **sùsu** wàlima k'ù nɔ̀gɔya kójugu.\n2. Kà jí sánuman **L 1 fáran** à kàn.\n3. K'à **ɲàmi ɲá mà** (wàlima k'à tò jí' lá fɔ́ lɛ́rɛ 24) ò kɔ́ k'à **sán** k'à ɲɛ̀.\n\n*Ládàli* : Ní nìrimu fùraw jídɔnnen fáran-na à kàn, ò bɛ́ sé kà fura' ká báarakɛcogo láfàrinya kà tà'a fɛ̀.",
       "illustration_description": "Mains ouest-africaines écrasant des gousses d'ail frais dans un petit mortier, puis filtrant le mélange d'eau et d'ail à travers un tissu fin au-dessus d'un récipient propre.",
       "image": "assets/images/maraichage/fiche_bio_ail_cru_ecrase/page_04.jpg"
     },
     {
       "page_number": 5,
-      "title": "À báaracogo fálɛn-yɔrɔw ní ntùgunw lá",
-      "text": "Ní láyi jí' sɛ́nsɛnna kà bán, áw bɛ́ báara kɛ́ à lá tɛ́lennen :\n\n- **Sùma fínitiniw kàn fálɛn-yɔrɔ lá** (ù bɛ́ tɛ́liya kà sɔ̀rɔ báganinw fɛ̀).\n- **Ntùgunw kàn** kà báganinw kùnbɛn wàlímà ní áw yé báganinw táamasyɛnw yé dɔ́rɔn.",
+      "title": "Báarakɛli fálɛn-yɔrɔ' lá àni ntùgunw kàn",
+      "text": "Jí sánnen nìn bɛ́ kɛ́ báara lá kèlenná wálasa kà nìn fɛ́nw furakɛ :\n\n- **Sùma fínitiniw fálɛn-yɔrɔ' lá** (mìnw bɛ́ tìɲɛ jòna bàbaw ká bènni fɔ́lɔw fɛ̀).\n- **Ntùgun tògomatow**, wálasa kà kòlokali kɛ́ wàlima ní tìɲenikɛbabaw tàamasiyɛn fɔ́lɔw yéra.",
       "illustration_description": "Un agriculteur ouest-africain appliquant délicatement la préparation d'ail filtrée sur de jeunes plants en pépinière et sur une planche permanente en pleine terre paillée.",
       "image": "assets/images/maraichage/fiche_bio_ail_cru_ecrase/page_05.jpg"
     },
     {
       "page_number": 6,
-      "title": "Láyi kɛ́nɛ fúra nàfaw",
-      "text": "Nìn fúra kɛ́nɛyaman nìn yé :\n\n- **Báganin-gɛnnan** : à bɛ́ báganin júguw gɛ́n (ntùmuniw, límɔgɔ jɛ́manw, tùmuw…).\n- **Bàna-kɛlɛnan** : à bɛ́ bànaw kɛ̀lɛ mínnu bɛ́ bɔ́ fɛ́n-ɲɛnama mìsɛnmanw lá (mildiou, oïdium, rouille…).\n- **Sàníyalan** : à bɛ́ dùgukolo' ní búluw sàníya.\n\nKɛ́cogo nɔ̀gɔman dòn mín bɛ́ áw ká sùmaw dɛ̀mɛ kà fálɛn kà ɲɛ̀, kà sɔ̀rɔ fúra júunsalaka tɛ́ à lá !",
+      "title": "Láyi kɛnɛ lábɛnnen ká nɔ̀w",
+      "text": "Nìn súnkunma lábɛnni nìn bɛ́ kɛ́ :\n\n- **Bàbagbɛnnan yé** : à bɛ́ tìɲenikɛbabaw máfòya (pìsironw, ntòri jɛ́manw, kɔ̀rɔkɔrɔw…).\n- **Fùtubanaw kɛ́lɛlan yé** : à bɛ́ fùtubanaw kɛ́lɛ (mìlidiyu, òyidiyɔmu, rùyi…).\n- **Sánunnikɛlan yé** : à bɛ́ dɛ́mɛni kɛ́ kà fɛ́n jùguw wàlima fɛ́n tòlenw bɔ́ dùgukolo' kɔ́nɔ wàlima fùraw kàn.\n\nFɛ́ɛrɛ nɔ̀gɔman, súnkunma fɛ́ɛrɛ àni fɛ́ɛrɛ ɲùman dòn wálasa k'áw ká túrufenw dɛ́mɛ ù kà mɔ̀ ɲá mà, k'à sɔ̀rɔ áw má bagabaga-furaw kɛ́ báara lá !",
       "illustration_description": "Jeunes légumes sains et feuillage vert vigoureux sur une planche permanente en pleine terre paillée, baignés d'une douce lumière ouest-africaine.",
       "image": "assets/images/maraichage/fiche_bio_ail_cru_ecrase/page_06.jpg"
     }

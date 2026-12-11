@@ -1,218 +1,218 @@
 {
   "id": "proteger_la_sante_des_plantes",
-  "title": "Kà sùmaw kɛ́nɛya' lákana",
-  "category": "Kàlansen",
-  "summary": "Kà bànaw, báganin júguw, bálodɛsɛw àní jí dɛ́sɛ dɔ́n. Fúra kɛ́nɛyamanw dílanni (láyi, nìmu, fúra tɔ̀lilenw).",
+  "title": "Kà sɛ̀nɛfɛnw kɛnɛya' lákànan",
+  "category": "Kàlan ɲɛfɔlen",
+  "summary": "Kà bànaw, tìɲɛnikɛlaw, báloko-dɛsɛw àni jí-dɛsɛ tɔ́ɔrɔ' dɔ́n. Kà fùra bálolenw ni nɔ́gɔ bálolenw dìlan ni fɛ́nw yé (láyi, ními, fùra tòlen jí).",
   "total_pages": 30,
   "cover_image": "assets/images/maraichage/proteger_la_sante_des_plantes/page_01.jpg",
   "pages": [
     {
       "page_number": 1,
-      "title": "Sùma kɛ́nɛyalenw wálasa kà sùman cáman sɔ̀rɔ",
-      "text": "Wálasa kà sùman cáman sɔ̀rɔ, à ká kán kà **sùma kɛ́nɛyalenw** sɔ̀rɔ dè.\n\nNìn kàlansen nìn b'à jìra áw lá áw bɛ́ bàna táamasyɛnw dɔ́n cógo mín ná, kà báara kɛ́ fúra kɛ́nɛyamanw lá àní kà gɛ̀lɛyaw kùnbɛn áw ká ntùgunw kàn.",
+      "title": "Sɛ̀nɛfɛn kɛnɛmanw wálasa kà sɔ̀rɔ' cáman kɛ́",
+      "text": "Wálasa kà sɔ̀rɔ' cáman kɛ́, à ká kán kà kɛ́ **sɛ̀nɛfɛn kɛnɛmanw** dè yé.\n\nKàlan in bɛ́ à jìra áw lá, áw bɛ́ sé kà bàna tàamasiyɛnw dɔ́n cogo mìn, kà fùra bálolenw kɛ́ báara lá, àni kà gɛ̀lɛyaw bàli áw ká ntùgunw kàn.",
       "illustration_description": "Illustration pédagogique pour Des plantes en bonne santé pour des récoltes abondantes",
       "image": "assets/images/maraichage/proteger_la_sante_des_plantes/page_01.jpg"
     },
     {
       "page_number": 2,
-      "title": "Kà sùmaw kɛ́nɛya' lákana",
-      "text": "Áw bɛ́nà kɛ́cogo nɔ̀gɔman dɔ́ dɔ́n nìn kàlansen nìn kɔ́nɔ wálasa kà áw ká sɛ̀nɛfɛnw kɛ́nɛya' lájɛ, kà báara kɛ́ **fúra kɛ́nɛyamanw** lá àní kà gɛ̀lɛyaw kùnbɛn wáati jàn kɔ́nɔ dùgukolo bálolen fɛ̀.",
+      "title": "Kà sɛ̀nɛfɛnw kɛnɛya' lákànan",
+      "text": "Áw yé fɛ̀ɛrɛ nɔ̀gɔman dɔ́ dɔ́n kàlan in kɔ́nɔ, wálasa kà áw ká sɛ̀nɛfɛnw kɛnɛya' kɔ́lɔsi, kà fùrakɛli kɛ́ ni **fùra bálolenw** yé, àni kà dùgukolo bálolen' kɛ́ báara lá wálasa kà gɛ̀lɛyaw bàli fɔ́ tème.",
       "illustration_description": "Illustration pédagogique pour Protéger la santé des plantes",
       "image": "assets/images/maraichage/proteger_la_sante_des_plantes/page_02.jpg"
     },
     {
       "page_number": 3,
-      "title": "Kà gɛ̀lɛya súguya' fàamu",
-      "text": "Áw kà gɛ̀lɛya' kùn' dɔ́n fɔ́lɔ, kà sɔ̀rɔ kà fúra kɛ́ sùmaw lá, wálasa áw kà fúra bɛ̀nnen dílan.",
+      "title": "Kà gɛ̀lɛya sífa wɛ̀rɛ-wɛrɛw fámu",
+      "text": "Fɔ́lɔ, kà sɔ̀rɔ kà fùrakɛli kɛ́, wájibi dòn kà gɛ̀lɛya' jùkɔrɔla' dɔ́n ɲà mà, wálasa kà fùra bɛ̀nnen' dí à mà.",
       "illustration_description": "Illustration pédagogique pour Comprendre les différents types de problèmes",
       "image": "assets/images/maraichage/proteger_la_sante_des_plantes/page_03.jpg"
     },
     {
       "page_number": 4,
-      "title": "Sùmaw kɛ́nɛya gɛ̀lɛya súguya 4",
-      "text": "Gɛ̀lɛya **súguya 4** bɛ́ yèn mínnu bɛ́ sé kà sùma kɛ́nɛya' tìɲɛ :\n\n1. **Bànaw** (fɛ́n-ɲɛnama mìsɛnmanw : champignons, bactéries, virus).\n2. **Bálodɛsɛw** (bálo dɛ́sɛ wàlímà à bálili dùgukolo' kɔ́nɔ).\n3. **Báganin júguw** (mínnu bɛ́ búluw, kàlaw wàlímà dénw dún).\n4. **Sɛ̀gɛn (stress)** (fùnteni, nɛ́nɛ, jí dɛ́sɛ wàlímà túrucogojugu).",
+      "title": "Kɛnɛya gɛ̀lɛya sífa bá náani'",
+      "text": "Gɛ̀lɛya **sífa bá náani** bɛ́ yèn, mìnw bɛ́ sé kà sɛ̀nɛfɛn' kɛnɛya' tìɲɛ :\n\n1. **Bànaw** (gùnankunw, fɛ́n-ɲɛnama misɛnmanw, bànakisɛw).\n2. **Báloko-dɛsɛw** (bálofɛnw dɛ̀sɛ' wàlima ù bálili').\n3. **Kɔ̀rɔ misɛn tìɲɛnikɛlaw** (bànabagatɔw mìnw bɛ́ fùraw, kálaw wàlima dénw tìɲɛ).\n4. **Tɔ́ɔrɔ** (bànge cogo', jí-dɛsɛ' wàlima túruli cogo jùgu').",
       "illustration_description": "Illustration pédagogique pour Les 4 grands types de problèmes de santé",
       "image": "assets/images/maraichage/proteger_la_sante_des_plantes/page_04.jpg"
     },
     {
       "page_number": 5,
-      "title": "Kà gɛ̀lɛya dɔ́n mín bɛ́ bɔ́ bàna lá",
-      "text": "Lájɛli kɛ́ta fɔ́lɔ : kà bàna táamasyɛnw dɔ́n, kà fɛ́n mínnu b'à láwuli fàamu, àní kà kɛ́cogo ɲùmanw tà wálasa kà áw ká sɛ̀nɛfɛnw lákana.",
+      "title": "Kà gɛ̀lɛya' dɔ́n mìn bɔ́len bɛ́ bàna' lá",
+      "text": "Kɔ́lɔsili yɛ̀rɛ fɔ́lɔ : kà sé kà bàna tàamasiyɛnw dɔ́n, kà fɛ́n' fámu mìn bɛ́ bàna' ládòn, àni kà fɛ̀ɛrɛ ɲùmanw tà wálasa kà áw ká sɛ̀nɛfɛnw lákànan.",
       "illustration_description": "Illustration pédagogique pour Reconnaître un problème lié à une maladie",
       "image": "assets/images/maraichage/proteger_la_sante_des_plantes/page_05.jpg"
     },
     {
       "page_number": 6,
-      "title": "Bàna kùn' yé mùn yé ?",
-      "text": "**Bàna** bɛ́ bɔ́ fɛ́n-ɲɛnama mìsɛnman júgu dɔ́ lá mín bɛ́ sùma' mìnɛ :\n\n- **champignon**,\n- **bactérie**,\n- wàlímà **virus**.",
+      "title": "Bàna' jùkɔrɔlaw",
+      "text": "**Bàna'** bɛ́ bɔ́ fɛ́n-ɲɛnama misɛnman dɔ́ dè lá, mìn bɛ́ sɛ̀nɛfɛn' tìɲɛ :\n\n- **gùnankun'**,\n- **fɛ́n-ɲɛnama misɛnman'**,\n- wàlima **bànakisɛ'**.",
       "illustration_description": "Illustration pédagogique pour Les origines d’une maladie",
       "image": "assets/images/maraichage/proteger_la_sante_des_plantes/page_06.jpg"
     },
     {
       "page_number": 7,
-      "title": "Bàna táamasyɛnw mínnu bɛ́ yé",
-      "text": "Sùma bɛ́ sé kà kɛ́ bànabaatɔ yé ní áw yé nìn táamasyɛn nìnnú dɔ́ yé :\n\n- **Tòma-tòmaw búluw kàn** : fìnmanw, jɛ́manw wàlímà bílɛnmanw.\n- **Tɔ̀lili** : dénw wàlímà díliw kàn.\n- **Búluw cógo yɛ̀lɛmani** : búluw bɛ́ kùru wàlímà k'ù cógo tìɲɛ.\n- **Búluw jàli kà dában** : háli ní sùma' yé jí kùncɛ sɔ̀rɔ.",
+      "title": "Bàna tàamasiyɛnw mìnw ká kán kà kɔ́lɔsi",
+      "text": "Sɛ̀nɛfɛn' bɛ́ sé kà kɛ́ bána yé ní áw yé tàamasiyɛn nìnw dɔ́ kélen wàlima ù cáman yé :\n\n- **Tɔ̀nɔw fùraw kàn** : fínmanw, jɛ́manw wàlima sàyimanw.\n- **Tòli** : mìn bɛ́ yé dénw wàlima díliw lá.\n- **Yɛ̀lɛmani** : fùraw yɛ̀lɛmanen dòn wàlima ù kùrunnen dòn.\n- **Jàli tòkotoko** : hàli ní sɛ̀nɛfɛn' yé jí' sɔ̀rɔ kà bɔ́likɛ.",
       "illustration_description": "Illustration pédagogique pour Signes d’une maladie à observer",
       "image": "assets/images/maraichage/proteger_la_sante_des_plantes/page_07.jpg"
     },
     {
       "page_number": 8,
-      "title": "Fɛ́n mínnu bɛ́ bànaw láwuli",
-      "text": "Bànaw bɛ́ tɛ́liya kà nà nìn ków kɔ́sɔn :\n\n- **Jí cáman kójugu** : sɔ̀nni cáman, dùgukolo mín bɛ́ tɔ́gɔma tùma bɛ́ɛ, sánji jànw.\n- **Jí má bɔ́likɛ** : sùma mín mìnɔgɔlen dòn, à tɛ́ sé kà bànaw kùnbɛn kà ɲɛ̀.\n- **Fùnteni bá wàlímà nɛ́nɛ bá** : wáati yɛ̀lɛmani tɛ́limanw bɛ́ sùma' fànga dɔ́gɔya kà bànaw láwuli.\n- **Fíɲɛ dɛ́sɛ sùmaw cɛ́ lá** : ní sùmaw gɛ̀rɛlen dòn ɲɔ̀gɔn ná kójugu, súmaya bɛ́ tɔ̀ ù cɛ́ lá kà bànaw láwuli.",
+      "title": "Fɛ́nw mìnw bɛ́ bànaw ládòn",
+      "text": "Bànaw bɛ́ ládòn fɛ́n nìnw dè fɛ̀ :\n\n- **Jí kójugu** : sɔ̀nni' ká cá kójugu, dùgukolo' sùmanen dòn tùma bɛ́ɛ, sánji tàamanenw.\n- **Jí má bɔ́likɛ** : sɛ̀nɛfɛn mìn mìnngotɔ dòn, ò fànka' tɛ́ sé kà bàna' kɛ̀lɛ.\n- **Fùnteni bá wàlima nɛ̀nɛ bá** : yɛ̀lɛmani jùguw bɛ́ sé kà sɛ̀nɛfɛn' fànka' dɔ́gɔya kà bànaw wùli.\n- **Fìɲɛ-dɛsɛ sɛ̀nɛfɛnw cɛ́** : yɔ́rɔ' ní à nɔ̀gɔn gɛ̀rɛnen dòn kójugu, ò bɛ́ súmaya' tò yɔ́rɔ kélen, kà bànaw ládòn.",
       "illustration_description": "Illustration pédagogique pour Les facteurs qui favorisent les maladies",
       "image": "assets/images/maraichage/proteger_la_sante_des_plantes/page_08.jpg"
     },
     {
       "page_number": 9,
-      "title": "Áw bɛ́ mùn kɛ́ ní sùma dɔ́ bànana ?",
-      "text": "Ní áw yé bàna táamasyɛn fɔ́lɔw yé dɔ́rɔn, áw kà táa à kàn tɛ́liya lá :\n\n- **Kà tìgɛ** : áw kà yɔ́rɔ bànalenw bɔ́ à lá (búluw, kàlaw wàlímà dénw) wálasa kà bàna' bàli kà jɛ́nsɛn.\n- **Kà bɔ̀** : áw kà sùma' bɛ́ɛ bɔ̀ ní à bànana kójugu kà sé yɔ́rɔ lá à tɛ́ sé kà kɛ́nɛya.\n- **Kà fànga bònya** : áw kà nɔ́gɔ mɔ̀len dɔ́ɔnin wàlímà nɔ́gɔ jí fàra sùma' ní dùgukolo' kàn.\n- **Kà fúra kɛ́** : áw kà fúra kɛ́nɛyaman kɛ́ (láyi jí, nìmu fúra, bicarbonate…).\n\n⚠️ **Kɔ̀lɔsili** : áw kànâ yɔ́rɔ bànalenw tó ntùgunw kàn, wálasa kà sùma tɔ̀w bàli kà bàna' tà.",
+      "title": "Kà mún kɛ́ ní sɛ̀nɛfɛn' bɛ́ bána ?",
+      "text": "Ní áw yé bàna tàamasiyɛn fɔ́lɔw yé, áw yé tàli kɛ́ tèlìya lá :\n\n- **Kà tìgɛ** : áw yé yɔ́rɔ bánabagatɔw bɔ́ yèn (fùraw, kálaw wàlima dén bánatɔw) wálasa bàna' kánà jɛ̀nsɛn.\n- **Kà bɔ́** : áw yé sɛ̀nɛfɛn' bɛ́ɛ bɔ́ yèn ní à bána kójugu, k'à sɔ̀rɔ à tɛ́ sé kà kísì bìlen.\n- **Kà fànka dí** : áw yé sɛ̀nɛfɛn' ni dùgukolo' fànka' bònya ni nɔ́gɔ' wàlima nɔ́gɔ jí' dɔ́nin yé.\n- **Kà fùrakɛ** : áw yé fùra bálolen' kɛ́ à lá (láyi jí', ními fùra tòlen jí', bikaribonati…).\n\n⚠️ **Kɔ́lɔsili yɔ́rɔ** : áw kánà yɔ́rɔ bánabagatɔw tò sɛ̀nɛfɛnw jùkɔrɔ wálasa ù kánà sɛ̀nɛfɛn kɛ̀rɛfɛlaw lábàna.",
       "illustration_description": "Illustration pédagogique pour Que faire quand une plante est malade ?",
       "image": "assets/images/maraichage/proteger_la_sante_des_plantes/page_09.jpg"
     },
     {
       "page_number": 10,
-      "title": "Kà bàna' bàli kà sègin kà nà",
-      "text": "Wálasa kà bàna' bàli kà sègin kà nà áw ká ntùgunw kàn, áw bɛ́ sé kà :\n\n- **Búluw dɔ́w tìgɛ** : áw kà fíɲɛ ní yéelen tó ù kà tɛ̀mɛ sùmaw cɛ́ lá, wálasa súmaya kànâ tɔ̀ yèn.\n- **Sɔ̀nni' látilen** : áw kà sùmaw sɔ̀n tùma bɛ́ɛ kà sɔ̀rɔ jí tɛ́ cáya kójugu, kɛ̀rɛnkɛrɛnnenya lá sùmaw jùw lá.",
+      "title": "Kà bàna' sàginni' bàli",
+      "text": "Wálasa kà bàna' sàginni' bàli áw ká ntùgunw kàn, áw bɛ́ sé kà :\n\n- **Fùraw dɔ́gɔya** : áw yé fìɲɛ' ni tìle' tò ù kà tème wálasa kà súmaya' tòli' dɔ́gɔya.\n- **Sɔ̀nni' bɛ̀n** : áw yé sɔ̀nni' kɛ́ tùma bɛ́ɛ k'à sɔ̀rɔ áw má à kɛ́ kójugu, à ká fìsa k'à kɛ́ sɛ̀nɛfɛnw jùkɔrɔ.",
       "illustration_description": "Illustration pédagogique pour Éviter le retour de la maladie",
       "image": "assets/images/maraichage/proteger_la_sante_des_plantes/page_10.jpg"
     },
     {
       "page_number": 11,
-      "title": "Kà gɛ̀lɛya dɔ́n mín bɛ́ bɔ́ bálodɛsɛ lá",
-      "text": "Gɛ̀lɛya súguya fílanan : bálodɛsɛ. Áw kà bálodɛsɛ táamasyɛnw dɔ́n búluw ní fálɛnni kàn, wálasa kà áw ká dùgukolo' bálo kà ɲɛ̀.",
+      "title": "Kà gɛ̀lɛya' dɔ́n mìn bɔ́len bɛ́ báloko-dɛsɛ' lá",
+      "text": "Gɛ̀lɛya sífa fìlanan : bálofɛnw dɛ̀sɛ'. Áw yé tàamasiyɛnw kàlan kà bɔ́ fùraw ni mɔ̀li' kàn wálasa kà áw ká dùgukolo' bálo ɲà mà.",
       "illustration_description": "Illustration pédagogique pour Reconnaître un problème lié à une carence",
       "image": "assets/images/maraichage/proteger_la_sante_des_plantes/page_11.jpg"
     },
     {
       "page_number": 12,
-      "title": "Bálodɛsɛ táamasyɛnw mínnu bɛ́ yé",
-      "text": "Ní sùma má bálo sɔ̀rɔ kà ɲɛ̀, ò bɛ́ yé tɛ́liya lá. Sùma bɛ́ sé kà kɛ́ bálodɛsɛ lá ní áw yé nìn fɛ́n nìnnú yé :\n\n- **Búlu nɛ̀rɛmugumaw** (kɛ̀rɛnkɛrɛnnenya lá sùma' jù fɛ̀).\n- **Dén mìsɛnmanw wàlímà dénw mínnu cógo tìɲɛna**.\n- **Kàla bilenmanw**.\n- **Búluw mínnu dá jàlen dòn** wàlímà kà bìlen.\n- **Fálɛnni dɔ́ɔnin-dɔ́ɔnin** àní sùma fàngantanw.",
+      "title": "Báloko-dɛsɛ tàamasiyɛnw mìnw ká kán kà kɔ́lɔsi",
+      "text": "Ní sɛ̀nɛfɛn' má bálofɛnw bɛ́ɛ sɔ̀rɔ mìnw màgo bɛ́ à lá, ò bɛ́ yé tèlìya lá. Sɛ̀nɛfɛn' bɛ́ sé kà kɛ́ báloko-dɛsɛtɔ' yé ní áw yé nìnw kɔ́lɔsi :\n\n- **Fùra nɛ̀rɛmaw** (tùma cáman sɛ̀nɛfɛn' jùkɔrɔ).\n- **Dén misɛnmanw wàlima yɛ̀lɛmanenw**.\n- **Kála blémanw wàlima wòlomanw**.\n- **Fùraw mìnw dánw jàlen dòn**, blémanw wàlima wòlomanw.\n- **Mɔ̀li dɔ́ɔnin-dɔ́ɔnin** àni sɛ̀nɛfɛn fànkantanw.",
       "illustration_description": "Illustration pédagogique pour Signes d’une carence à observer",
       "image": "assets/images/maraichage/proteger_la_sante_des_plantes/page_12.jpg"
     },
     {
       "page_number": 13,
-      "title": "Bálodɛsɛ kùnw",
-      "text": "Bálodɛsɛ bɛ́ nà kɛ̀rɛnkɛrɛnnenya lá nìn kɛ́cogo sàba nìnnú kɔ́sɔn :\n\n- **Dùgukolo fàngantan** : nɔ́gɔ tɛ́ à lá wàlímà nɔ́gɔ má ɲɛ̀.\n- **Dùgukolo gɛ̀lɛnman kójugu** : jí ní bálo tɛ́ sé kà sé díliw mà kà ɲɛ̀.\n- **Dùgukolo pH tìɲɛlen** : ní dùgukolo' ká kùmu kójugu wàlímà à pH má bɛ̀n, ò bɛ́ bálo dɔ́w bàli kà sé sùmaw mà, háli ní ù bɛ́ dùgukolo' kɔ́nɔ.",
+      "title": "Báloko-dɛsɛw jùkɔrɔlaw",
+      "text": "Báloko-dɛsɛw bɛ́ bɔ́ cogo sàba dè lá tántan :\n\n- **Dùgukolo fànkantan'** : nɔ́gɔ' tɛ́ yèn wàlima à ɲùman tɛ́.\n- **Dùgukolo' nɔ̀gɔn gɛ̀rɛnen dòn kójugu wàlima fìɲɛ tɛ́ à lá** : jí' ni bálofɛnw tɛ́ sé kà sé díliw mà ɲà mà.\n- **pH ɲàgaminen'** (kùmuman' wàlima sàfina-ɲɔgɔn') : ní à kùmuman dòn kójugu wàlima sàfina-ɲɔgɔn dòn kójugu, dùgukolo' bɛ́ sé kà bálofɛn dɔ́w bàli, hàli ní ù bɛ́ dùgukolo' kɔ́nɔ.",
       "illustration_description": "Illustration pédagogique pour Les causes des carences",
       "image": "assets/images/maraichage/proteger_la_sante_des_plantes/page_13.jpg"
     },
     {
       "page_number": 14,
-      "title": "Áw bɛ́ bálodɛsɛ látilen cógo dì ?",
-      "text": "Wálasa kà bálodɛsɛ látilen àní kà sùmaw dɛ̀mɛ kà fálɛn :\n\n- **Kà fànga bònya** : áw kà nɔ́gɔ mɔ̀len fàra dùgukolo' kàn tùma bɛ́ɛ (bùruwɛti 1 fó 2 ntùgun kélen kàn kà bɛ̀n sùma' mà).\n- **Kà fúra kɛ́** : áw kà búlu fúra tɔ̀lilen kɛ́ (**nìmu**, **jíri-jìri / moringa**, ortie, consoude…) wálasa kà fálɛnni tɛ́liya.\n- **Kà lájɛ** : áw kà dùgukolo' pH lájɛ ní gɛ̀lɛya' má bán (ní pH sɛ́bɛn yé). Ní à ká kùmu kójugu, áw bɛ́ sé kà chaux agricole dɔ́ɔnin fàra à kàn.\n- **Kà sɛ́gɛsɛgɛ** : áw kà dùgukolo' sɛ́gɛsɛgɛ wálasa kà bálo mín dɛ́sɛra dɔ́n k'à fàra à kàn.",
+      "title": "Kà báloko-dɛsɛ' ɲɛnabɔ cogo dí ?",
+      "text": "Wálasa kà báloko-dɛsɛ' ɲɛnabɔ àni kà sɛ̀nɛfɛnw mɔ̀li' wùli tùgun :\n\n- **Kà fànka dí** : áw yé nɔ́gɔ mɔ̀len' fáran à kàn tùma bɛ́ɛ (bùruwɛti 1 fó 2 ntùgun kélen kàn, kà bɛ̀n sɛ̀nɛfɛn' mà).\n- **Kà fùrakɛ** : áw yé fùra tòlen jí' kɛ́ báara lá (**ními**, **zìrinin**, fùra wɛ̀rɛw…) wálasa kà mɔ̀li' wùli.\n- **Kà kɔ́rɔbɔ** : áw yé dùgukolo' ká pH kɔ́rɔbɔ ní gɛ̀lɛya' tòra (pH pápɛri wàlima kɔ́rɔbɔlan nɔ̀gɔman). Ní à kùmuman dòn kójugu, áw bɛ́ sé k'à ɲɛnabɔ ni sɛ̀nɛkɛlasɔ dɔ́ɔnin yé.\n- **Kà sɛ̀gɛsɛgɛli kɛ́** : áw yé dùgukolo' sɛ̀gɛsɛgɛ wálasa kà fɛ́n dɛ̀sɛnenw ládòn.",
       "illustration_description": "Illustration pédagogique pour Comment corriger une carence ?",
       "image": "assets/images/maraichage/proteger_la_sante_des_plantes/page_14.jpg"
     },
     {
       "page_number": 15,
-      "title": "Kà gɛ̀lɛya dɔ́n mín bɛ́ bɔ́ báganin júguw lá",
-      "text": "Gɛ̀lɛya súguya sábanan : báganin júguw. Ní áw y'ù dɔ́n jóna, áw bɛ́ sé k'ù kɛ̀lɛ sánì ù kà sùman' tìɲɛ.",
+      "title": "Kà gɛ̀lɛya' dɔ́n mìn bɔ́len bɛ́ kɔ̀rɔ misɛn tìɲɛnikɛlaw lá",
+      "text": "Gɛ̀lɛya sífa sàbanan : kɔ̀rɔ misɛn tìɲɛnikɛlaw. Kà sé kà ù dɔ́n jòona, ò dè bɛ́ à to áw bɛ́ sé kà fùrakɛli kɛ́ fɔ́lɔ, kà sɔ̀rɔ ù má sɔ̀rɔ' tìɲɛ.",
       "illustration_description": "Illustration pédagogique pour Reconnaître un problème causé par des insectes nuisibles",
       "image": "assets/images/maraichage/proteger_la_sante_des_plantes/page_15.jpg"
     },
     {
       "page_number": 16,
-      "title": "Báganin júguw táamasyɛnw",
-      "text": "Báganin júguw bɛ́ sùmaw fànga dɔ́gɔya, kà sùman' dɔ́gɔya àní kà bànaw lásɛ. À ká fìsa k'ù yé jóna wálasa kà tíɲɛni dɔ́gɔya :\n\n- **Báganinw mínnu bɛ́ yé** : tùmuw, límɔgɔ jɛ́manw, ntùmuniw, ntɔ̀nw…\n- **Wòw búluw kɔ́nɔ** : búlu dáw dúnnen dòn wàlímà wòw bɛ́ à cɛ́mancɛ lá.\n- **Dén tìɲɛlenw** : dénw sɔ̀gɔlen dòn, kà tɔ̀li wàlímà kà dún sánì ù kà mɔ̀.\n- **Búlu kùrulenw wàlímà nɔ̀rɔlenw** : ò yé ntùmuniw táamasyɛn dè yé.\n- **Sírani mìsɛnmanw** búluw wàlímà díliw kɔ́nɔ : tùmuw, nématodes.\n- **Kìliw** kàlaw kàn wàlímà búluw kɔ́rɔ.",
+      "title": "Kɔ̀rɔ misɛn tìɲɛnikɛlaw tàamasiyɛnw",
+      "text": "Kɔ̀rɔ misɛn tìɲɛnikɛlaw bɛ́ sɛ̀nɛfɛnw fànka' dɔ́gɔya, kà sɔ̀rɔ' dɔ́gɔya àni kà bànaw ládòn. À ká fìsa kà ù dɔ́n jòona wálasa kà tìɲɛni' dɔ́gɔya :\n\n- **Kɔ̀rɔ misɛn mìnw bɛ́ yé** : ntùguminɛnw, ntòri jɛ́manw, pùsɛrɔnw, ntònw, ntùmunw…\n- **Dònw fùraw kɔ́nɔ** : dánw dúnnen dòn wàlima dòn kùrunw bɛ́ cɛ́mancɛ' lá.\n- **Dén tìɲɛnenw** : sɔ̀gɔnenw, tòlenw wàlima ɲìminnenw kà sɔ̀rɔ ù má mɔ̀.\n- **Fùra yɛ̀lɛmanenw wàlima nɔ̀gɔmanw** : pùsɛrɔnw tàamasiyɛn dòn.\n- **Sìra misɛnw** fùraw kɔ́nɔ wàlima díliw lá : ntùmunw, nematodiw.\n- **Kìliw** bɛ́ kálaw kàn wàlima fùraw jùkɔrɔ.",
       "illustration_description": "Illustration pédagogique pour Signes de présence d’insectes nuisibles",
       "image": "assets/images/maraichage/proteger_la_sante_des_plantes/page_16.jpg"
     },
     {
       "page_number": 17,
-      "title": "Sùma mínnu ká kán kà kɔ̀lɔsi kósɛbɛ",
-      "text": "Sùma dɔ́w bɛ́ tɛ́liya kà sɔ̀rɔ báganin júguw fɛ̀, à ká kán k'ù kɔ̀lɔsi kósɛbɛ :\n\n- **Sùma fínitiniw**, bàri ù búluw ká nùgun kà dí báganinw yé.\n- **Sùma sɛ̀gɛnnenw wàlímà fàngantanw**, mínnu tɛ́ sé k'ù yɛ̀rɛ lákana kà ɲɛ̀.\n- **Sɛ̀nɛfɛn dɔ́w** íko sú, tàmati, sɔ̀sɔ wàlímà gán, báganinw bɛ́ táa ù kàn tùma cáman.",
+      "title": "Sɛ̀nɛfɛnw mìnw ká kán kà kɔ́lɔsi ɲà mà",
+      "text": "Sɛ̀nɛfɛn dɔ́w fànka' dɔ́gɔman dòn tìɲɛnikɛlaw kɔ́rɔ, ù màgo bɛ́ kɔ́lɔsili bá lá :\n\n- **Fálɛn kùra fínitiniw àni sùma fínitiniw**, ù fùra nɔ̀gɔmanw bɛ́ kɔ̀rɔ misɛnw sàma kójugu.\n- **Sɛ̀nɛfɛn tɔ́ɔrɔtɔw wàlima fànkantanw**, mìnw tɛ́ sé kà ù yɛ̀rɛ lákànan ɲà mà.\n- **Sɛ̀nɛfɛn nɔ̀gɔmanw** ì n'a fɔ́ sù, tòmáti, sòso wàlima gàn, mìnw bɛ́ kɛ̀lɛ tùma cáman.",
       "illustration_description": "Illustration pédagogique pour Les plantes à surveiller de près",
       "image": "assets/images/maraichage/proteger_la_sante_des_plantes/page_17.jpg"
     },
     {
       "page_number": 18,
-      "title": "Áw bɛ́ mùn kɛ́ ní báganin júguw bɛ́ yèn ?",
-      "text": "Ní áw yé báganin júguw táamasyɛnw yé áw ká ntùgunw kàn :\n\n- **Kà tìgɛ** : áw kà búluw bɔ́ mínnu dúnna kójugu, wálasa kà báganinw bàli kà cáya.\n- **Kà jí fúnfun** : áw kà jí fúnfun sùmaw kàn wálasa báganin júguw kà bìn.\n- **Kà lákana** : áw kà jɔ̀ mìsɛnmanw bìla sùmaw kàn wálasa kà báganin pánbagaw bàli kà sé ù mà.",
+      "title": "Kà mún kɛ́ ní tìɲɛnikɛlaw bɛ́ yèn ?",
+      "text": "Ní áw yé tìɲɛnikɛlaw tàamasiyɛnw yé áw ká ntùgunw kàn :\n\n- **Kà tìgɛ** : áw yé fùra tìɲɛnenw bɔ́ yèn wálasa kà jɛ̀nsɛnni' dɔ́gɔya.\n- **Kà fùnfùnni kɛ́** : áw yé jí' fùnfùn sɛ̀nɛfɛnw kàn wálasa kà kɔ̀rɔ misɛn tìɲɛnikɛlaw lábìn.\n- **Kà lákànan** : áw yé jɔ̀w wàlima glìyazi misɛnw lábɛ̀n pànnikɛlaw kámà.",
       "illustration_description": "Illustration pédagogique pour Que faire en cas de ravageurs ?",
       "image": "assets/images/maraichage/proteger_la_sante_des_plantes/page_18.jpg"
     },
     {
       "page_number": 19,
-      "title": "Kà báganin júguw bàli kà sègin kà nà",
-      "text": "Wálasa kà báganin júguw bàli kà sègin kà nà wáati jàn kɔ́nɔ :\n\n- **Kà kɔ̀lɔsi** : áw kà búluw kɔ́rɔ ní fálɛn kúraw lájɛ tùma bɛ́ɛ wálasa kà gɛ̀lɛyaw yé jóna.\n- **Kà báganin-gɛn sùmaw túru** : áw kà sùkɔlan, nána, citronnelle wàlímà œillets d'Inde túru sɛ̀nɛfɛnw kɛ̀rɛ fɛ̀.\n- **Kà báganin nàfamanw wéele** : áw kà báganin nàfamanw lákana mínnu bɛ́ báganin júguw dún. Áw bɛ́ sé kà báganin júguw bìla táasa kɔ́nɔ sɛ̀nɛfɛnw kɛ̀rɛ fɛ̀ ní kìsɛw yé wálasa kà kɔ̀nɔw wéele : ò kɔ́ kɔ̀nɔw bɛ́nà nà báganin júguw dún sùmaw kàn.",
+      "title": "Kà tìɲɛnikɛlaw sàginni' bàli",
+      "text": "Wálasa kà tìɲɛnikɛlaw sàginni' bàli fɔ́ tème :\n\n- **Kà kɔ́lɔsili kɛ́** : áw yé fùraw jùkɔrɔ àni búlun kùraw kɔ́lɔsi tùma bɛ́ɛ wálasa kà gɛ̀lɛyaw dɔ́n ù dàminɛ' lá.\n- **Kà gɛ̀nnifɛnw túru** : áw yé sùkòro, nàná, tìyɛn-tìyɛn wàlima fùra kàsa jùguw túru sɛ̀nɛfɛnw kɛ̀rɛ fɛ̀.\n- **Kà kɔ̀rɔ misɛn ɲùmanw sàma** : áw yé kɔ̀rɔ misɛn ɲùmanw wàlima dònw dɔ́w ládòn, mìnw bɛ́ tìɲɛnikɛlaw dún. Áw yé kɔ̀rɔ misɛn tìɲɛnikɛlaw tò pànan' kàn sɛ̀nɛfɛnw kɛ̀rɛ fɛ̀ ni kìsɛw yé wálasa kà kɔ̀nɔw sàma : ù bɛ́nà nà kɔ̀rɔ misɛn tìɲɛnikɛlaw ɲìni sɛ̀nɛfɛnw kàn yɛ̀rɛ̂.",
       "illustration_description": "Illustration pédagogique pour Éviter le retour des ravageurs",
       "image": "assets/images/maraichage/proteger_la_sante_des_plantes/page_19.jpg"
     },
     {
       "page_number": 20,
-      "title": "Kà gɛ̀lɛya dɔ́n mín bɛ́ bɔ́ sɛ̀gɛn (stress) lá",
-      "text": "Gɛ̀lɛya súguya náaninan : sɛ̀gɛn (stress). Ní sùma dɔ́ má kɛ́nɛya, ò tɛ́ kɔ́rɔ yé tùma bɛ́ɛ kó bàna wàlímà báganin b'à lá.",
+      "title": "Kà gɛ̀lɛya' dɔ́n mìn bɔ́len bɛ́ tɔ́ɔrɔ' lá",
+      "text": "Gɛ̀lɛya sífa náaninan : tɔ́ɔrɔ'. Sɛ̀nɛfɛn mìn bɛ́ ì n'a fɔ́ à bɛ́ bána, ò tɛ́ kɛ́ bána yé tùma bɛ́ɛ wàlima kɔ̀rɔ misɛnw ká kɛ̀lɛli yé.",
       "illustration_description": "Illustration pédagogique pour Reconnaître un problème lié à un stress",
       "image": "assets/images/maraichage/proteger_la_sante_des_plantes/page_20.jpg"
     },
     {
       "page_number": 21,
-      "title": "Sɛ̀gɛn (stress) táamasyɛnw sùma lá",
-      "text": "Sùma bɛ́ kɛ́ íko à má kɛ́nɛya, ǹka bàna sí tɛ́ yé, báganin sí tɛ́ yé. À bɛ́ sé kà kɛ́ **sɛ̀gɛn (stress)** yé !\n\nTàamasyɛn báw mínnu bɛ́ yé, òlû yé :\n\n- À búluw bɛ́ **jà tìle fɛ̀**, kɛ̀rɛnkɛrɛnnenya lá fùnteni wáati lá.\n- À yé **fálɛnni dàbila**.",
+      "title": "Tɔ́ɔrɔ tàamasiyɛnw sɛ̀nɛfɛn' lá",
+      "text": "Sɛ̀nɛfɛn' bɛ́ ì n'a fɔ́ à bɛ́ bána, ǹka tìɲɛnikɛla wàlima bàna sí tɛ́ yé. Ní ò tùn yé **tɔ́ɔrɔ'** yé dòn ?\n\nTàamasiyɛn báw mìnw ká kán kà kɔ́lɔsi, òlù yé :\n\n- À **jàlen dòn tìle' cɛ́mancɛ' lá**, tántan fùnteni tùma' lá.\n- À **dàra mɔ̀li' lá**.",
       "illustration_description": "Illustration pédagogique pour Signes d’un stress chez la plante",
       "image": "assets/images/maraichage/proteger_la_sante_des_plantes/page_21.jpg"
     },
     {
       "page_number": 22,
-      "title": "Sɛ̀gɛn (stress) kùnw",
-      "text": "Kó cáman bɛ́ sé kà sɛ̀gɛn (stress) láwuli sùma lá :\n\n- **Dùgukolo ká kàlan kójugu wàlímà à ká súma kójugu**.\n- **Yɛ̀lɛmani bɛ̀lɛbɛlɛw** : dùgukolo jàlen kójugu wàlímà tɔ́gɔmalen kójugu.\n- **Túrucogojugu** wàlímà túruli tìle fàngama kɔ́rɔ.\n- **Túruli jóna kójugu wàlímà kà tɛ̀mɛ wáati kàn**.\n- **Dùgukolo gɛ̀lɛnman kójugu** : díliw tɛ́ sé kà dòn kà ɲɛ̀.",
+      "title": "Tɔ́ɔrɔ' jùkɔrɔlaw",
+      "text": "Sìgida' wàlima sɛ̀nɛli' fɛ́n cáman bɛ́ sé kà tɔ́ɔrɔ' ládòn sɛ̀nɛfɛn' lá :\n\n- **Dùgukolo' kálanen dòn kójugu wàlima à sùmanen dòn kójugu**.\n- **Yɛ̀lɛmani jùguw** : dùgukolo' jàlen dòn kójugu wàlima à sùmanen dòn kójugu.\n- **Túruli' má kɛ́ ɲà mà** wàlima à kɛ́ra tìle' cɛ́mancɛ' lá.\n- **Túruli' kɛ́ra jòona kójugu wàlima à kɛ́ra kɔ́ kójugu**.\n- **Dùgukolo' nɔ̀gɔn gɛ̀rɛnen dòn kójugu** : díliw bɛ́ sɛ̀gɛn kà sìn.",
       "illustration_description": "Illustration pédagogique pour Les causes du stress",
       "image": "assets/images/maraichage/proteger_la_sante_des_plantes/page_22.jpg"
     },
     {
       "page_number": 23,
-      "title": "Áw bɛ́ mùn kɛ́ ní sɛ̀gɛn (stress) bɛ́ yèn ?",
-      "text": "⚠️ **Kɔ̀lɔsili** : áw kà mùɲu fɔ́lɔ, áw kànâ fúra kɛ́ jóna ! Sɛ̀gɛn bɛ́ bán tùma cáman **tìle 1 fó 2** kɔ́nɔ ní sùma' yé cógo ɲùman sɔ̀rɔ túguni.\n\nNí sɛ̀gɛn' má bán, áw kà nìn ków kɛ́ :\n\n- **Kà bín-datugu kɛ́** : áw kà bín bìla dùgukolo' kàn wálasa kà súmaya màra.\n- **Kà sɔ̀n** : áw kà sùmaw sɔ̀n tùma bɛ́ɛ kà sɔ̀rɔ jí tɛ́ cáya kójugu.\n- **Kà sùma dílan** : áw kà sùmaw lákana tìle mà ní sùma-jɔ̀ yé.",
+      "title": "Kà mún kɛ́ ní tɔ́ɔrɔ' bɛ́ yèn ?",
+      "text": "⚠️ **Kɔ́lɔsili yɔ́rɔ** : áw yé màkɔnɔni kɛ́ fɔ́lɔ, kà sɔ̀rɔ kà fùrakɛli kɛ́ ! Tɔ́ɔrɔ' bɛ́ tème tùma cáman **tìle 1 fó 2** kɔ́nɔ ní sɛ̀nɛfɛn' yé cogo ɲùmanw sɔ̀rɔ tùgun.\n\nNí tɔ́ɔrɔ' tòra, áw yé fɛ̀ɛrɛ nɔ̀gɔman nìnw tà :\n\n- **Kà bín-datugu kɛ́** : áw yé bín-datugu' kɛ́ wálasa kà súmaya' tò dùgukolo' lá.\n- **Kà sɔ̀nni kɛ́** : áw yé sɔ̀nni' kɛ́ tùma bɛ́ɛ k'à sɔ̀rɔ áw má à kɛ́ kójugu.\n- **Kà lákànan** : áw yé sɛ̀nɛfɛnw lákànan ni díbiyalan' yé (díbi jɔ̀').",
       "illustration_description": "Illustration pédagogique pour Que faire en cas de stress ?",
       "image": "assets/images/maraichage/proteger_la_sante_des_plantes/page_23.jpg"
     },
     {
       "page_number": 24,
-      "title": "Kà gɛ̀lɛyaw dɔ́gɔya súnkunma sɛ̀nɛ fànkama dùgukolo bálolen kàn fɛ̀",
-      "text": "Lákanali ɲɛ́mɔgɔ yé gɛ̀lɛya kùnbɛnni dè yé. Áw k'à dɔ́n súnkunma sɛ̀nɛ fànkama dùgukolo bálolen kàn bɛ́ áw ká sɛ̀nɛfɛnw fànga bònya cógo mín ná.",
+      "title": "Kà gɛ̀lɛyaw dɔ́gɔya kà bɔ́ súnkunma sɛ̀nɛ fànkama' lá dùgukolo bálolen' kàn",
+      "text": "Lákànanni ɲùman' yé kà gɛ̀lɛyaw bàli dè yé. Áw yé à dɔ́n súnkunma sɛ̀nɛ fànkama' kɛ́cogow bɛ́ áw ká sɛ̀nɛfɛnw fànka' bònya cogo mìn dùgukolo bálolen' kàn.",
       "illustration_description": "Illustration pédagogique pour Limiter les problèmes grâce au maraîchage bio-intensif en sol vivant",
       "image": "assets/images/maraichage/proteger_la_sante_des_plantes/page_24.jpg"
     },
     {
       "page_number": 25,
-      "title": "Dùgukolo bálolen wálasa sùmaw fànga kà bònya",
-      "text": "**Súnkunma sɛ̀nɛ fànkama dùgukolo bálolen kàn** bɛ́ sùmaw ní dùgukolo' fànga bònya à yɛ̀rɛ mà.\n\nÒ kɔ́lɔlɔ : sùmaw bɛ́ kɛ́nɛya, àní **gɛ̀lɛyaw tɛ́ cáya**.",
+      "title": "Dùgukolo bálolen' wálasa kà sɛ̀nɛfɛn fànkamanw sɔ̀rɔ",
+      "text": "**Súnkunma sɛ̀nɛ fànkama' dùgukolo bálolen' kàn** bɛ́ sɛ̀nɛfɛnw ni dùgukolo' fànka' bònya súnkun' lá.\n\nÒ nɔ̀fɛkow : sɛ̀nɛfɛnw bɛ́ kɛnɛya' lá àni **gɛ̀lɛyaw tɛ́ cá** tùma cáman.",
       "illustration_description": "Illustration pédagogique pour Un sol vivant pour des plantes plus résistantes",
       "image": "assets/images/maraichage/proteger_la_sante_des_plantes/page_25.jpg"
     },
     {
       "page_number": 26,
-      "title": "Kà túruli kɛ́ kà ɲɛ̀ súnkunma sɛ̀nɛ fànkama lá",
-      "text": "Kà bɔ́ túruli dámìnɛ lá, sàriya nɔ̀gɔman náani bɛ́ gɛ̀lɛya cáman kùnbɛn :\n\n- **Kà sì súguya ɲùmanw súgandi** kà bɛ̀n wáati mà.\n- **Kà sùmaw cɛ́ fùra' bònɲa** wálasa fíɲɛ ní yéelen kà tɛ̀mɛ.\n- **Kà sɛ̀nɛfɛnw fàra ɲɔ̀gɔn kàn** mínnu bɛ́ bɛ̀n.\n- **Kà sɛ̀nɛfɛnw fàlen-fàlen** wálasa kà bànaw ní báganin júguw síra tìgɛ.",
+      "title": "Kà túruli ɲùman' kɛ́ súnkunma sɛ̀nɛ fànkama' lá",
+      "text": "Kà bɔ́ túruli' dàminɛ' lá, sàriya nɔ̀gɔman náani bɛ́ gɛ̀lɛya cáman bàli :\n\n- **Kà sɛ̀nɛfɛn sífaw sùgandi ɲà mà** kà bɛ̀n wátiw mà.\n- **Kà túruli yɔ́rɔw bɔ́ nɔ̀gɔn ná** wálasa kà fìɲɛ' ni tìle' tò ù kà tème.\n- **Kà sɛ̀nɛfɛnw ɲɔ̀gɔndɛmɛlaw fára nɔ̀gɔn kàn**.\n- **Kà sɛ̀nɛfɛnw fàlen-fàlen** wálasa kà bànaw ni tìɲɛnikɛlaw ká sìgi' tìgɛ.",
       "illustration_description": "Illustration pédagogique pour Bien planter en maraîchage bio-intensif",
       "image": "assets/images/maraichage/proteger_la_sante_des_plantes/page_26.jpg"
     },
     {
       "page_number": 27,
-      "title": "Kà sɛ̀nɛfɛnw ládɔn dùgukolo bálolen kàn",
-      "text": "Sɛ̀nɛ wáati bɛ́ɛ kɔ́nɔ, áw kà áw ká sùmaw ní áw ká dùgukolo' fànga màra :\n\n- **Kà nɔ́gɔ mɔ̀len fàra à kàn tùma bɛ́ɛ** wàlímà nɔ́gɔ jí.\n- **Kà bín-datugu kɛ́ kà ɲɛ̀** wálasa kà dùgukolo' lákana àní kà súmaya màra.\n- **Kà ntùgunw ní sèntɛmɛsiraw sɔ̀n dɔ́ɔnin-dɔ́ɔnin**.\n- **Kà báganin-bàli jɔ̀w bìla** sɛ̀nɛfɛn dɔ́w kàn.\n- **Kà jí hákɛ' látilen** kà bɛ̀n sùma' fálɛnni mà.",
+      "title": "Kà sɛ̀nɛfɛnw lábàra dùgukolo bálolen' kàn",
+      "text": "Sɛ̀nɛ' wáti' bɛ́ɛ kɔ́nɔ, áw yé áw ká sɛ̀nɛfɛnw ni áw ká dùgukolo' ɲɛnamaya' lábàra :\n\n- **Kà nɔ́gɔ' wàlima nɔ́gɔ jí' ládòn** tùma bɛ́ɛ.\n- **Kà bín-datugu' kɛ́ kójugu** wálasa kà dùgukolo' lákànan àni kà súmaya' tò yèn.\n- **Kà sɔ̀nni nɔ̀gɔman' kɛ́** ntùgunw àni sèntɛmɛsiraw kàn.\n- **Kà jɔ̀w kɛ́ báara lá kɔ̀rɔ misɛnw kámà** wálasa kà sɛ̀nɛfɛn nɔ̀gɔmanw lákànan.\n- **Kà jí' ládònni' bɛ̀n** kà bɛ̀n sɛ̀nɛfɛn' mɔ̀li' wáti' mà.",
       "illustration_description": "Illustration pédagogique pour Entretenir ses cultures en sol vivant",
       "image": "assets/images/maraichage/proteger_la_sante_des_plantes/page_27.jpg"
     },
     {
       "page_number": 28,
-      "title": "Kà fúra kɛ́nɛyaman dílan",
-      "text": "Ní kùnbɛnni dɔ́rɔn má bɔ́likɛ, fúra kɛ́nɛyaman nɔ̀gɔmanw bɛ́ yèn mínnu bɛ́ dílan kà sɛ̀nɛfɛnw lákana, kà sɔ̀rɔ ù tɛ́ dùgukolo bálolen tìɲɛ.",
+      "title": "Kà fùra bálolen' dìlan",
+      "text": "Ní bàlili' má bɔ́likɛ, fùra bálolen nɔ̀gɔmanw dìlanni bɛ́ à to áw bɛ́ sé kà fùrakɛli kɛ́ k'à sɔ̀rɔ áw má dùgukolo bálolen' tìɲɛ.",
       "illustration_description": "Illustration pédagogique pour Fabriquer un traitement naturel",
       "image": "assets/images/maraichage/proteger_la_sante_des_plantes/page_28.jpg"
     },
     {
       "page_number": 29,
-      "title": "Kà báara kɛ́ jíriw ní sùmaw lá wálasa kà sɛ̀nɛfɛnw lákana",
-      "text": "Ní gɛ̀lɛya' má bán háli ní áw yé kùnbɛnni kɛ́, wájibi dòn áw kà báara kɛ́ **fúra kɛ́nɛyaman** lá.\n\nÁw bɛ́ sé kà yɔ́rɔ jíriw ní sùmaw (nìmu, láyi, fòronto, ɲámaku…) dílan k'ù kɛ́ **fúra tɔ̀lilenw** wàlímà **fúra jíw** yé, wálasa kà sɛ̀nɛfɛnw lákana kà ɲɛ̀.",
+      "title": "Kà fùraw kɛ́ báara lá wálasa kà sɛ̀nɛfɛnw lákànan",
+      "text": "Ní gɛ̀lɛya' tòra hàli ní bàlili fɛ̀ɛrɛw yé, à ká kán kà **fùra bálolen'** kɛ́ báara lá.\n\nMɔ̀gɔ bɛ́ sé kà fùra dɔ́w yɛ̀lɛma (ními, láyi, fòro, ɲàmaku…) kà ù kɛ́ **fùra tòlen jíw** yé, **fùra kálanenw** wàlima **fùra tòbiyalenw** yé wálasa kà sɛ̀nɛfɛnw lákànan ɲà mà.",
       "illustration_description": "Illustration pédagogique pour Utiliser les plantes pour protéger les cultures",
       "image": "assets/images/maraichage/proteger_la_sante_des_plantes/page_29.jpg"
     },
     {
       "page_number": 30,
-      "title": "Mín ká kán kà tó hákili lá : kùnbɛnni àní lákanali kɛ́nɛyaman",
-      "text": "Ní **dùgukolo bálolen mín bálolen dòn kà ɲɛ̀**, **jɔ̀w** wálasa kà sɛ̀nɛfɛnw lákana, àní **fúra kɛ́nɛyaman bɛ̀nnenw**, áw bɛ́ sé kà gɛ̀lɛya fànba kùnbɛn àní k'ù ɲɛ́nabɔ kà sɔ̀rɔ fúra júunsalaka tɛ́ kɛ́.\n\nKà sɛ̀nɛfɛnw fàlen-fàlen kà ɲɛ̀ àní kà sì súguya ɲùmanw súgandi, ò dè bɛ́ sùmaw fànga bònya àní kà sùman cáman dí áw mà.",
+      "title": "Kà mìn tò kùn' ná : kà bàlili' àni lákànanni' kɛ́ súnkun' lá",
+      "text": "Ni **dùgukolo bálolen' àni bálo ɲùman'** yé, **jɔ̀w** wálasa kà sɛ̀nɛfɛnw lákànan àni **fùra bálolen bɛ̀nnenw**, mɔ̀gɔ bɛ́ sé kà gɛ̀lɛyaw cáman bàli àni kà ù ɲɛnabɔ k'à sɔ̀rɔ mɔ̀gɔ má fùra kɛ̀mɛmanw kɛ́ báara lá.\n\nNí mɔ̀gɔ yé sɛ̀nɛfɛnw fàlen-fàlen ɲùman' kɛ́ àni kà sɛ̀nɛfɛn sífaw sùgandi ni hákili yé, mɔ̀gɔ bɛ́ sɛ̀nɛfɛn fànkamanw àni sɔ̀rɔ ɲùmanw sɔ̀rɔ fána.",
       "illustration_description": "Illustration pédagogique pour À retenir : prévenir et protéger naturellement",
       "image": "assets/images/maraichage/proteger_la_sante_des_plantes/page_30.jpg"
     }

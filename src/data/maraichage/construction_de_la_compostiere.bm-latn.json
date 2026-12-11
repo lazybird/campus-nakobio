@@ -1,72 +1,72 @@
 {
   "id": "construction_de_la_compostiere",
-  "title": "Kà sàmiɲa tùma nɔ́gɔ mɔ̀lan jɔ̀",
-  "category": "Báarakɛ kàlan",
-  "summary": "Sìra bɛ́ɛ mínnu bɛ́ kɛ́ kà yɔ́rɔ ɲùman súgandi, kà sùmanikɛ, kà tùguw túru àní kà nɔ́gɔ mɔ̀lan kùnu sàba (m 6,5 × 5) jɔ̀ tìle kélen kɔ́nɔ.",
+  "title": "Kà sàmiɲa tùma nɔ́gɔ mɔ̀lan' jɔ́",
+  "category": "Wálakɛ kàlan",
+  "summary": "Yɔ́rɔ' sùgandili, sùmanni, sìnsinw tùruli àni kàso sàba nɔ́gɔ mɔ̀lan' (m 6,5 × 5) jɔ́li tìlékilin kɔ́nɔ, ò fɛ́ɛrɛw bɛ́ɛ bɛ́ yèn.",
   "total_pages": 9,
   "cover_image": "assets/images/maraichage/construction_de_la_compostiere/page_01.jpg",
   "course_code": "M3.3.1",
   "pages": [
     {
       "page_number": 1,
-      "title": "Kà nɔ́gɔ mɔ̀lan jɔ̀ dùgukolo bálolen kàn",
-      "text": "Án bɛ́nà à jìra áw lá áw bɛ́ áw ká nɔ́gɔ mɔ̀lan jɔ̀ cógo mín ná súnkunma sɛ̀nɛ fànkama báara kɔ́nɔ dùgukolo bálolen kàn.\n\nÁw bɛ́nà nɔ́gɔ mɔ̀lan **kùnu 3** jɔ̀ dùgukolo yɔ́rɔ kàn mín bònɲa yé **m 6,5 × 5** yé.\n\nNìn jɔ̀li nìn bɛ́ kɛ́ **táamasira 2** dè lá. Ní báarakɛminɛnw bɛ́ɛ lájɛlen dòn, nìn báara nìn tɛ́ tɛ̀mɛ mɔ̀gɔ kélen ká tìle kélen kàn.",
+      "title": "Kà nɔ́gɔ mɔ̀lan' jɔ́ dùgukolo bálolen' kàn",
+      "text": "Án bɛ́nà à jìra áw lá, áw bɛ́ sé kà áw ká nɔ́gɔ mɔ̀lan' jɔ́ cɔ́gɔ mìn súnkunma sɛ̀nɛ fànkama' báarayɔrɔ' lá dùgukolo bálolen' kàn.\n\nÁw bɛ́nà nɔ́gɔ mɔ̀lan' jɔ́, **kàso sàba** bɛ́ mìn kɔ́nɔ, **m 6,5 × 5** yɔ́rɔ' lá.\n\nÀ jɔ́li bɛ́ kɛ́ **síra fìla** dè kàn. Ní báaraminɛnw bɛ́ɛ lábɛnnen dòn, mɔ̀gɔ kélen bɛ́ sé k'à báara' bán tìlékilin kɔ́nɔ.",
       "illustration_description": "Vue d'ensemble en aquarelle botanique d'une compostière à 3 compartiments délimités par des piquets de bois locaux et du grillage de clôture, installée sur un terrain dégagé en plein air dans une ferme ouest-africaine.",
       "image": "assets/images/maraichage/construction_de_la_compostiere/page_01.jpg"
     },
     {
       "page_number": 2,
-      "title": "Báarakɛminɛnw màko bɛ́ mínnu ná",
-      "text": "Wálasa kà nɔ́gɔ mɔ̀lan kùnu 3 jɔ̀, áw kà fɛ́n nìnnú lájɛ :\n\n- **Mɛ́tɛrɛ kélen** (sùmanilan)\n- **Tùgu 10** mínnu jànya yé m 1,30 yé\n- **Gìriyazi m 2 jànya lá àní m 1,30 kɔ́rɔtà lá, sìɲɛ 2**\n\n*(Áw kà màrito wàlímà gɔ̀siwalan dɔ́ fàna lábɛ̀n kà tùguw túru, àní nɛ̀gɛjuru kà gìriyazi sìri ù lá.)*",
+      "title": "Báaraminɛn màgolenw",
+      "text": "Wálasa kà kàso sàba nɔ́gɔ mɔ̀lan' jɔ́, áw kà nìn báaraminɛnw lábɛ̀n:\n\n- **Mɛ́tɛri kélen** (sùmanlan)\n- **Sìnsin 10**, mìnw jànya' yé m 1,30 yé\n- **Gìriyasi fìla, mìnw jànya' yé m 2 yé, k'à kùnjanya' kɛ́ m 1,30 yé**\n\n*(Áw kà mártow wàlima bùgulan dɔ́ fána lábɛ̀n wálasa kà sìnsinw tùru, àni nɛ̀gɛ-juru kà gìriyasi' sìnri.)*",
       "illustration_description": "Disposition soignée au sol en aquarelle botanique du matériel de construction : un mètre ruban, un fagot de 10 piquets en bois brut, deux rouleaux de grillage de clôture, un maillet et du fil de fer sur une terre chaude ouest-africaine.",
       "image": "assets/images/maraichage/construction_de_la_compostiere/page_02.jpg"
     },
     {
       "page_number": 3,
-      "title": "Táamasira 1nan : Kà yɔ́rɔ ɲùman súgandi",
-      "text": "Áw kà yɔ́rɔ dɔ́ súgandi mín jànya yé **m 5** yé, à fànya yé **m 6,5** yé. À ká kán kà kɛ́ :\n\n- **Kɛ́nɛba kàn** : à mán kán kà dátugu, à fàna mán kán kà kɛ́ jíriw kɔ́rɔ.\n- **Sìra ɲùman bɛ́ à lá** : wòtoro wàlímà bùruwɛti bɛ́ sé kà dòn à lá nɔ̀gɔya lá wálasa kà nɔ́gɔfɛnw ni nɔ́gɔ tàa.\n\nNí à bɛ́ sé kà kɛ́, áw kà **yɔ́rɔ kɔ́rɔtalen** súgandi kà jí bàli kà dòn à lá sàmiɲa tùma sánjiba kɔ́nɔ. Ní màko bɛ́ à lá, áw kà dùgukolo sánfɛla kɛ́ kɛ́nɛ kélen yé.",
+      "title": "Síra fɔ́lɔ: Kà yɔ́rɔ' sùgandi ɲà mà",
+      "text": "Áw kà yɔ́rɔ' dɔ́ sùgandi, **mìn jànya' yé m 5 yé, k'à fàranya' kɛ́ m 6,5 yé**. À ká kán kà kɛ́:\n\n- **Kɛ́nɛ' kàn**: à kánà lábiri, à fána kánà kɛ́ jíriw dùma.\n- **Yɔ́rɔ' lá mìn bɛ́ sɔ̀rɔ** wòtoro wàlima bùruwɛti fɛ̀, wálasa kà nɔ́gɔfɛnw àni nɔ́gɔ mɔ̀len' tàama' nɔ̀gɔya.\n\nN'à bɛ́ sé kà kɛ́, áw kà **kùnkɔrɔyɔrɔ' sùgandi** wálasa sánji bàw kánà à sɔ̀n ni wòyoli' yé. N'à màgo bɛ́ à lá, áw kà dùgukolo' kàn' lábɛ̀n k'à kɛ́ kɛ́ɲɛ kélen yé.",
       "illustration_description": "Un agriculteur ouest-africain avec une brouette inspectant une parcelle dégagée, plane et légèrement surélevée en plein air, loin des arbres, dans un paysage rural sahélien lumineux.",
       "image": "assets/images/maraichage/construction_de_la_compostiere/page_03.jpg"
     },
     {
       "page_number": 4,
-      "title": "Táamasira 2nan : Kà kùnu 3 hàkɛw sùmani",
-      "text": "Áw kà nɔ́gɔ mɔ̀lan jɔ̀li sùmanw tà fɔ́lɔ, kà sɔ̀rɔ kà tùguw túru.\n\nKùnu kélen-kélen bɛ́ɛ hàkɛ yé :\n- Fànya : **m 1,50**\n- Kɔ́rɔtà : **m 1,30**\n- Dùnya (kɔ́nɔna) : **m 2**\n\nSìra **m 1** bɛ́ tó nɔ́gɔ mɔ̀lan lámini bɛ́ɛ lá wálasa áw kà sé kà táama à kɛ̀rɛ fɛ̀ nɔ̀gɔya lá.",
+      "title": "Síra fìlanan: Kàso sàba' sùmanw",
+      "text": "Áw kà sùmanniw kɛ́ fɔ́lɔ wálasa kà nɔ́gɔ mɔ̀lan' jɔ́, kà sɔ̀rɔ kà sìnsinw tùru.\n\nKàso' kélen-kélen bɛ́ɛ sùman' yé nìn yé:\n- Fàranya: **m 1,50**\n- Kùnjanya: **m 1,30**\n- Dùnya (kɔ́nɔna): **m 2**\n\nSèntɛmɛsira **m 1** bɛ́ tò nɔ́gɔ mɔ̀lan' láminini' bɛ́ɛ lá wálasa kà tàama k'à ɲɛ́.",
       "illustration_description": "Schéma en perspective douce à l'aquarelle montrant le tracé au sol d'une zone rectangulaire dégagée avec un chemin périphérique et trois cases égales côte à côte, sans aucun texte ni chiffre.",
       "image": "assets/images/maraichage/construction_de_la_compostiere/page_04.jpg"
     },
     {
       "page_number": 5,
-      "title": "Kà lámini sìra dànfara",
-      "text": "1. Áw kà dámìnɛ dùgukolo dákun kélen ná kà **m 1** sùmani kà táa kɔ́nɔna lá. Áw kà tùgu fɔ́lɔ túru.\n2. Áw kà **m 1** sùmani fànya lá. Áw kà tùgu fílanan túru.\n\nÒ cógo lá, áw yé lámini táamasira dànfara nɔ́gɔ mɔ̀lan kɛ̀rɛ fɛ̀.",
+      "title": "Kà sèntɛmɛsira' láminini' dán' bɔ́",
+      "text": "1. Áw kà dàmìnɛ yɔ́rɔ' dán' dɔ́ lá, kà **m 1 sùman à dùnya' lá**. Kà sìnsin fɔ́lɔ' tùru.\n2. Áw kà **m 1 sùman à fàranya' lá**. Kà sìnsin fìlanan' tùru.\n\nÒ cɔ́gɔ' lá, áw bɛ́ sèntɛmɛsira' dán' sɔ̀rɔ nɔ́gɔ mɔ̀lan' láminini' lá.",
       "illustration_description": "Un maraîcher ouest-africain agenouillé sur la terre plane, déroulant un mètre ruban depuis le coin du terrain et plantant les deux premiers piquets en bois pour marquer le chemin autour de la compostière.",
       "image": "assets/images/maraichage/construction_de_la_compostiere/page_05.jpg"
     },
     {
       "page_number": 6,
-      "title": "Kà kùnu 3 fànya dànfara",
-      "text": "3. Kà bɔ́ tùgu fílanan ná, áw kà **m 1,5** sùmani : ò yé kùnu fɔ́lɔ fànya yé. Áw kà tùgu sábanan túru.\n4. Áw kà ò báara kélen kɛ́ **sìɲɛ fìla wɛ́rɛ** (m 1,5 àní m 1,5) wálasa kà nɔ́gɔ mɔ̀lan kùnu fílanan ni kùnu sábanan dànfara.",
+      "title": "Kà kàso sàba' fàranya' dán' bɔ́",
+      "text": "3. Kà bɔ́ sìnsin fìlanan' yɔ́rɔ' lá, áw kà **m 1,5 sùman**: ò yé kàso fɔ́lɔ' fàranya' yé. Kà sìnsin sàbanan' tùru.\n4. Áw kà nìn wále' kɛ́ **ɲɔ̀gɔn kàn sìɲɛ fìla tùgun** (m 1,5 àni m 1,5) wálasa kà nɔ́gɔ mɔ̀lan' kàso fìlanan' àni sàbanan' dán' bɔ́.",
       "illustration_description": "Alignement régulier de piquets en bois plantés en ligne droite sur le sol nu, délimitant trois largeurs égales côte à côte, tandis qu'un agriculteur ouest-africain enfonce le dernier piquet.",
       "image": "assets/images/maraichage/construction_de_la_compostiere/page_06.jpg"
     },
     {
       "page_number": 7,
-      "title": "Kà dùnya sùmani àní kà kɔ̀lɔn fílanan túru",
-      "text": "5. Áw kà sègin kà táa tùgu fɔ́lɔ mà. Áw kà **m 2** sùmani kà táa kɔ́nɔna lá, kà tùgu kúra túru.\n6. Áw kà lámini sìra ni kùnu sàba sùmani ò cógo kélen ná, kà kɔ̀lɔn fílanan tùguw túru.\n\n**Tùgu 10** bɛ́ɛ jɔ̀len dòn sísàn.",
+      "title": "Kà dùnya' sùman àni kà sìnsin sàfɛ fìlanan' tùru",
+      "text": "5. Áw kà ségin sìnsin fɔ́lɔ' tùrulen' mà. Kà **m 2 sùman à dùnya' lá**, kà sìnsin kúra' dɔ́ tùru.\n6. Áw kà nɔ́gɔ mɔ̀lan' láminini' sèntɛmɛsira' àni kàso sàba' sùman ò cɔ́gɔ kélen' kàn, kà sàfɛ fìlanan' sìnsinw tùru.\n\n**Sìnsin 10** bɛ́ɛ tùrulen bɛ́ yèn sísɛn.",
       "illustration_description": "Vue en biais à l'aquarelle des deux rangées parallèles de piquets en bois plantés solidement dans la terre, dessinant clairement les 3 compartiments rectangulaires de la compostière.",
       "image": "assets/images/maraichage/construction_de_la_compostiere/page_07.jpg"
     },
     {
       "page_number": 8,
-      "title": "Kà gìriyazi sàma kùnuw cɛ́ lá",
-      "text": "7. Áw kà **gìriyazi fìla** sàma (mínnu jànya yé **m 2**, ù kɔ́rɔtà yé **m 1,30**) cɛ́mancɛ tùguw cɛ́ lá wálasa kà nɔ́gɔ mɔ̀lan kùnu sàba fàran ɲɔ̀gɔn ná.\n\nÁw kà gìriyazi sìri kà à gbɛ̀lɛya tùguw lá wálasa à kà sé kà nɔ́gɔ tònw fànga kùn.",
+      "title": "Kà gìriyasi' sàman kàsow cɛ́ lá",
+      "text": "7. Áw kà gìriyasi fìla' sàman, **mìnw jànya' yé m 2 yé àni kùnjanya' m 1,30**, cɛ́mancɛ sìnsinw cɛ́ lá wálasa kà nɔ́gɔ mɔ̀lan' kàso sàba' fáran ɲɔ̀gɔn mà.\n\nÁw kà gìriyasi' sìnri sìnsinw lá k'à jànya, wálasa à kánà bìn nɔ́gɔtùnba' gírinya' kòsɔ̀n.",
       "illustration_description": "Une agricultrice ouest-africaine tendant et attachant un panneau de grillage métallique entre les piquets en bois pour créer les cloisons séparant les trois compartiments de la compostière.",
       "image": "assets/images/maraichage/construction_de_la_compostiere/page_08.jpg"
     },
     {
       "page_number": 9,
-      "title": "Áw ní cé ! Áw ká nɔ́gɔ mɔ̀lan bɛ́ lábɛ̀nna",
-      "text": "**Áw ní cé !** Sàmiɲa tùma nɔ́gɔ mɔ̀lan kùnu 3 bɛ́ áw ká fóro kàn sísàn, à bɛ́ lábɛ̀nna kà nɔ́gɔ ɲùman dílan áw ká súnkunma sɛ̀nɛ fànkama yé dùgukolo bálolen kàn.\n\nÁw kà tɛ̀mɛ kàlan nàta mà (**M3.3.2**) wálasa kà nɔ́gɔ lájɛcogo ni à mɔ̀cogo ɲùman kàlan.",
+      "title": "Í ní cè ! Áw ká nɔ́gɔ mɔ̀lan' lábɛnnen dòn",
+      "text": "**Í ní cè !** Sísɛn, sàmiɲa tùma nɔ́gɔ mɔ̀lan' kàso sàbama' dɔ́ bɛ́ áw ká yɔ́rɔ' lá. À lábɛnnen dòn wálasa kà nɔ́gɔ ɲùman' dìlan áw ká súnkunma sɛ̀nɛ fànkama' yé dùgukolo bálolen' kàn.\n\nÁw kà tàa kàlan tògoma' mà (**M3.3.2**) wálasa kà nɔ́gɔ' ládali' cɔ́gɔ' kàlan àni kà nɔ́gɔ' mɔ̀li' ɲɛ́nabɔ k'à ɲɛ́.",
       "illustration_description": "Compostière à 3 compartiments achevée en aquarelle lumineuse : piquets robustes et grillages bien tendus, avec une brouette remplie de matières végétales et de paille prête à démarrer le premier tas de compost.",
       "image": "assets/images/maraichage/construction_de_la_compostiere/page_09.jpg"
     }
