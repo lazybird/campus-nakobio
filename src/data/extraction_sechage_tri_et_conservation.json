@@ -119,7 +119,11 @@
       "title": "Le test de l'ongle pour vérifier si les graines sont bien secs",
       "text": "Comment savoir si la graine est parfaitement sèche?\nFaites le **test de l'ongle** :\nPrenez une grosse graine (courge, maïs ou haricot), et appuyez fortement avec le bord de votre ongle.\n- Si votre ongle laisse une marque, ou s'enfonce : il reste de l'eau, continuez le séchage.\n- Si la graine est dure comme une pierre, et que l'ongle glisse : elle est prête pour le stockage.",
       "illustration_description": "Zoom sur un doigt appuyant fermement l'ongle sur une graine de courge :\n- Cas A : empreinte marquée (légende : \"Encore humide ❌\").\n- Cas B : graine rigide, ongle qui glisse sans laisser de trace (légende : \"Parfaitement sèche ✅\").",
-      "image": "assets/images/extraction_sechage_tri_et_conservation/page_10.jpg"
+      "image": "assets/images/extraction_sechage_tri_et_conservation/page_10.jpg",
+      "editorial": {
+        "flags": [],
+        "comment": "enlever la callebasse et le cadre a droite \net les feuilles a gauche"
+      }
     },
     {
       "page_number": 11,
