@@ -42,7 +42,7 @@
   "pages": [
     {
       "page_number": 1,
-      "title": "Module objective",
+      "title": "Overview",
       "text": "This module aims to provide guidance on the best techniques to adopt for the **harvesting**, **storage** and **packing** of produce.\n\nThese techniques allow produce to retain all its quality.",
       "illustration_description": "Illustration pédagogique pour Objectif du module",
       "image": "assets/images/maraichage/recolter_conserver_conditionner/page_01.jpg"
@@ -56,7 +56,7 @@
     },
     {
       "page_number": 3,
-      "title": "The three key words of the module",
+      "title": "The three key words",
       "text": "Before starting, it is important to clearly understand the three key words of this module:\n\n- **Harvesting**: picking fruits or vegetables at the right time, without damaging them.\n- **Storing**: keeping produce in good conditions so that it stays fresh longer.\n- **Packing**: washing, sorting and packaging produce so that it can be easily sold, transported or stored.",
       "illustration_description": "Illustration pédagogique pour Les trois mots clés du module",
       "image": "assets/images/maraichage/recolter_conserver_conditionner/page_03.jpg"
