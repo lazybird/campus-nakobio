@@ -162,7 +162,13 @@
       "title": "Cas particulier : quand NE PAS faire de sélection ?",
       "text": "<p>Parfois, il ne faut surtout pas faire de sélection sévère :</p><p>C'est le cas pour des<strong> variétés rares ou menacées</strong>. Si vous n'avez que 5 ou 6 plants d'une variété ancienne, gardez tous les plants sains pour sauver la variété.</p><p>Il est nécessaire d'obtenir <strong>une grande diversité génétique</strong> capable de résister aux aléas climatiques.</p><p>Une sélection trop stricte sur un petit groupe affaiblit la variété.</p>",
       "illustration_description": "Petite poignée de 10 graines rares dans une calebasse.\nSchéma montrant que chaque plant germé est précieux et numéroté pour sauver la variété du risque d'extinction.",
-      "image": "assets/images/la_selection_des_plantes_porte_graines/page_13.jpg"
+      "image": "assets/images/la_selection_des_plantes_porte_graines/page_13.jpg",
+      "editorial": {
+        "flags": [
+          "image_review"
+        ],
+        "comment": "remplacer la calebasse par un bocale en verre avec des semences de haricot et avec etiquette.\nles deux premier plants ne marche pas -la petite il faut rajouter les cotelitons, pour la deuxieme ce nest pas une plants d'haricots il fau la refaire"
+      }
     },
     {
       "page_number": 14,
