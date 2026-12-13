@@ -202,14 +202,26 @@
       "title": "Où stocker vos bocaux précieux ?",
       "text": "Gardez toujours vos récipients de graines :\n- Dans la pièce la plus fraîche, et la plus sombre de la maison (par exemple, au pied d'un mur en terre, ou dans une jarre en argile enterrée).\n- Loin du sol, pour éviter les rongeurs et l'humidité directe.\n- Ne mettez jamais vos graines au congélateur, si vous avez des coupures de courant fréquentes : la décongélation crée de la condensation fatale.",
       "illustration_description": "Intérieur d'une maison traditionnelle fraîche : une grande jarre en terre cuite posée sur un support surélevé contenant les bocaux hermétiques bien rangés, loin de la fenêtre et du soleil.",
-      "image": "assets/images/extraction_sechage_tri_et_conservation/page_17.jpg"
+      "image": "assets/images/extraction_sechage_tri_et_conservation/page_17.jpg",
+      "editorial": {
+        "flags": [
+          "image_review"
+        ],
+        "comment": "remplacer la charre par une etageres bien range\nchaque etage avec des bocaux de varietes differents- p. e une etage : plusierurs varites de tomates, deuxieme etage, avec plusierus varietes courges, ognion, concombre, salades. en symbolisant les varietes par des petite image sur etiquettes sur les bocaux.\nenlever les plants acrocher au mur\nenlever la fenetre, changer le clichees de case ronde en un endroit de stockage bioclimatique pour les semences- frais, sombre et sech"
+      }
     },
     {
       "page_number": 18,
       "title": "Félicitations ! Vos récoltes futures sont entre de bonnes mains",
       "text": "Félicitations. Vous maîtrisez toute la chaîne de production des semences :\nVous savez fermenter la tomate, et laver les courges.\nVous séchez à l'ombre, sans brûler le pouvoir germinatif.\nVous triez vos semences au vent, et par flottaison.\nVous conservez hermétiquement, avec la cendre et le neem.\nLe Bloc Fondamental A est validé. Vous êtes prêt pour les fiches légumes pratiques.",
       "illustration_description": "Le maraîcher contemple une belle étagère remplie de bocaux de graines étiquetés et scellés. Les pots rayonnent d'une douce lueur dorée, symbolisant la richesse et l'autonomie paysanne. Grandes coches vertes ✅ et banderole de réussite du socle fondamental.",
-      "image": "assets/images/extraction_sechage_tri_et_conservation/page_18.jpg"
+      "image": "assets/images/extraction_sechage_tri_et_conservation/page_18.jpg",
+      "editorial": {
+        "flags": [
+          "image_review"
+        ],
+        "comment": "mettre cette etageres dans l' endroit bioclimatique comme on a dit auparavant.\nenlever les fruits dans le bocaux et echanger avec des graines- comme on a dit pour l' image davant. lui mettre un t-shirt et un jean.\nenlever la bande de medaille en haut de l' image"
+      }
     }
   ],
   "course_code": "S1.07",
