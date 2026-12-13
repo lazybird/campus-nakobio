@@ -187,9 +187,15 @@
     {
       "page_number": 16,
       "title": "L'étiquetage précis : la mémoire de votre travail",
-      "text": "<p>Une graine sans étiquette est une semence perdue.</p><p>Collez sur chaque bocal un papier indiquant :</p><p>Premièrement, le nom du légume, de la variété et une petite description (ex : *Tomate locale ronde*).</p><p>Deuxièmement, le lieu de récolte (votre champ ou village).</p><p>Enfin, le mois et l'année de la récolte (ex : *Mars 2026*).</p><p>Glissez également un petit papier identique à l'intérieur du bocal, au cas où l'étiquette extérieure se décollerait.</p>",
+      "text": "<p>Une graine sans étiquette est une semence perdue.</p><p>Collez sur chaque bocal un papier indiquant :</p><p>Premièrement, nom du legume, de la variété et une petite description (ex : *Tomate locale ronde, rouge, 100g/fruit*).</p><p>Deuxièmement, le lieu de récolte (votre champ ou village).</p><p>Enfin, le mois et l'année de la récolte (ex : *Mars 2026*).</p><p>Glissez également un petit papier identique à l'intérieur du bocal, au cas où l'étiquette extérieure se décollerait.</p>",
       "illustration_description": "Bocal de semences avec une belle étiquette lisible scotchée dessus :\n\"Piment doux d'hivernage — Parcelle du bas — Récolte Février 2026 — Germination 90%\".\nUn double du papier est visible à l'intérieur contre la paroi vitrée.",
-      "image": "assets/images/extraction_sechage_tri_et_conservation/page_16.jpg"
+      "image": "assets/images/extraction_sechage_tri_et_conservation/page_16.jpg",
+      "editorial": {
+        "flags": [
+          "image_review"
+        ],
+        "comment": "echanger l' arriere plan avec microferm dessign nakobio,\nenlever l' etiquette debout a gauche\nechanger les graines avec des graines de courges\nsur les etiquettes tu pourrait mettre un petit dessin de courge differents dans les deux vers, l`epingle-maps et le caledrier\nenlever la plants en pots"
+      }
     },
     {
       "page_number": 17,
