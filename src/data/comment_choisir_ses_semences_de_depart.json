@@ -112,7 +112,13 @@
       "title": "Observer la santé du lot avant d'adopter",
       "text": "Quand on vous donne ou vend un lot de semences, inspectez-le avec soin :\n- Les graines doivent être bien entières, sans petits trous de charançons.\n- Aucune trace de moisissure grise ou blanche, ni d'odeur rance.\n- Pas de saletés en excès (morceaux de cailloux, débris de feuilles, graines d'herbes sauvages).",
       "illustration_description": "Gros plan sur une calebasse contenant des graines tamisées et propres sous une loupe :\n- Coche verte sur les graines lisses et brillantes ✅\n- Croix rouge sur deux graines trouées ou noircies ❌.",
-      "image": "assets/images/comment_choisir_ses_semences_de_depart/page_09.jpg"
+      "image": "assets/images/comment_choisir_ses_semences_de_depart/page_09.jpg",
+      "editorial": {
+        "flags": [
+          "image_review"
+        ],
+        "comment": "enlever l'arrier plan"
+      }
     },
     {
       "page_number": 10,
