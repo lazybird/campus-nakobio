@@ -153,16 +153,14 @@
       "illustration_description": "Vue d'ensemble d'un potager organisé :\n- 4 grandes planches de maraîchage en production courante.\n- À l'extrémité, une planche délimitée annotée \"Zone des semences — Surveillance et soins spéciaux\".",
       "image": "assets/images/la_selection_des_plantes_porte_graines/page_12.jpg",
       "editorial": {
-        "flags": [
-          "image_review"
-        ],
-        "comment": "ajouter le paillage\n\n[IA 2026-12-09] Illustration régénérée selon vos retours et contrôlée visuellement — à valider par Jahwezi/Astrid."
+        "flags": [],
+        "comment": "ajouter le paillage\n\n[IA 2026-12-09] Illustration régénérée selon vos retours et contrôlée visuellement — à valider par Jahwezi/Astrid.\n\ncorriger la planche de carottes\nla premiere plants d'aubergine as qqs fruits de poivrons violet - il faut les enlever ou cechanger avec des fruits d'aubergine.\nle carree dedie aux porte-graines - nest pas en mode planche- remplacher le plantes de cereale en plantes legumes porte graines"
       }
     },
     {
       "page_number": 13,
       "title": "Cas particulier : quand NE PAS faire de sélection ?",
-      "text": "Parfois, il ne faut surtout pas faire de sélection sévère :\nPremièrement, **Variété rare ou menacée** : si vous n'avez que 5 ou 6 plants d'une variété ancienne, gardez tous les plants sains pour sauver la variété.\nDeuxièmement, **Besoin d'une grande diversité** : mélanger les semences de plants différents donne un « réservoir » capable de résister aux aléas imprévus.\nTrop de tri sur un petit groupe affaiblit la variété.",
+      "text": "<p>Parfois, il ne faut surtout pas faire de sélection sévère :</p><p>C'est le cas pour des<strong> variétés rares ou menacées</strong>. Si vous n'avez que 5 ou 6 plants d'une variété ancienne, gardez tous les plants sains pour sauver la variété.</p><p>Il est nécessaire d'obtenir <strong>une grande diversité génétique</strong> capable de résister aux aléas climatiques.</p><p>Une sélection trop stricte sur un petit groupe affaiblit la variété.</p>",
       "illustration_description": "Petite poignée de 10 graines rares dans une calebasse.\nSchéma montrant que chaque plant germé est précieux et numéroté pour sauver la variété du risque d'extinction.",
       "image": "assets/images/la_selection_des_plantes_porte_graines/page_13.jpg"
     },
