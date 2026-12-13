@@ -138,12 +138,18 @@
       "title": "Attention : le porte-graines vit beaucoup plus longtemps !",
       "text": "Pour consommer une salade ou un concombre, quelques semaines suffisent.\nMais, pour fabriquer des semences vivantes et mûres, la plante a besoin de beaucoup plus de temps.\nUne laitue se mange au bout de 2 mois, mais ses graines demandent 5 à 6 mois.\nLe porte-graines va occuper la planche, bien après la fin des récoltes ordinaires.",
       "illustration_description": "Comparatif de durée avec deux sabliers :\n- Laitue pour la salade : 60 jours (feuilles tendres prêtes à couper).\n- Laitue porte-graines : 150 jours (haute tige fleurie portant de petits plumets blancs de graines mûres).",
-      "image": "assets/images/la_selection_des_plantes_porte_graines/page_11.jpg"
+      "image": "assets/images/la_selection_des_plantes_porte_graines/page_11.jpg",
+      "editorial": {
+        "flags": [
+          "image_review"
+        ],
+        "comment": "enlever le decor en arrier plans- juste en mode coleurs aquarelle.\ndevant enlever:\nles outils, le petits bassin, les bols\nMais a gauche on met une assiete avec une salade pret a manger sur la droite on mets des bocaux rempli de semences de salade - en gardant le principe avec les plants et l' heure a sable\nle porte graines de la salade ne marche - il a melange la salade avec des choux - il faut le refaire"
+      }
     },
     {
       "page_number": 12,
       "title": "Regrouper les porte-graines dans un coin dédié",
-      "text": "Pour ne pas bloquer une planche entière, dont vous avez besoin pour replanter :\nQuand c'est possible, réservez un carré, ou une extrémité de votre parcelle, pour y regrouper vos plants porte-graines.\nVous pourrez continuer à arroser, et surveiller vos semences, sans déranger le reste de votre maraîchage.",
+      "text": "<p>Pour ne pas bloquer une planche entière, dont vous avez besoin pour replanter :</p><p>Quand c'est possible, réservez des planches, un carré, ou une extrémité de votre parcelle, pour y regrouper vos plants porte-graines.</p><p>Vous pourrez continuer à arroser, et surveiller vos semences, sans déranger le reste de votre maraîchage.</p>",
       "illustration_description": "Vue d'ensemble d'un potager organisé :\n- 4 grandes planches de maraîchage en production courante.\n- À l'extrémité, une planche délimitée annotée \"Zone des semences — Surveillance et soins spéciaux\".",
       "image": "assets/images/la_selection_des_plantes_porte_graines/page_12.jpg",
       "editorial": {
