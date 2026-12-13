@@ -34,21 +34,27 @@
     {
       "page_number": 3,
       "title": "Première règle d'or : observer la plante du début à la fin",
-      "text": "La bonne sélection commence dès la pépinière et continue jusqu'à la maturité complète.\nObservez vos plants à chaque étape de leur vie :\nPremièrement, quelle graine a levé en premier, avec vigueur?\nDeuxièmement, quel plant a bien résisté au soleil brûlant, sans flétrir?\nEnfin, quel plant n'a pas été attaqué par les maladies du feuillage?",
+      "text": "<p>La bonne sélection commence dès la pépinière et continue jusqu'à la maturité complète.</p><p>Observez vos plants à chaque étape de leur vie :</p><p>Premièrement, quelle graine a levé en premier, avec vigueur?</p><p>Deuxièmement, quel plant a bien résisté au soleil brûlant, sans flétrir?</p><p>Enfin, quel plant n'a pas été attaqué par les maladies du feuillage?</p>",
       "illustration_description": "Frise chronologique montrant la vie d'une plante de piment :\n- Jeune pousse robuste qui lève droit\n- Plant vigoureux en plein soleil de midi sans flétrir\n- Plant fleuri et sain\n- Plant chargé de piments mûrs avec des feuilles bien vertes.\nFlèche continue annotée : \"Observer toute la vie du plant ✅\".",
-      "image": "assets/images/la_selection_des_plantes_porte_graines/page_03.jpg"
+      "image": "assets/images/la_selection_des_plantes_porte_graines/page_03.jpg",
+      "editorial": {
+        "flags": [
+          "image_review"
+        ],
+        "comment": "enlever les baobabes en arrier plan\net mettre la premiere plants dasn un pots"
+      }
     },
     {
       "page_number": 4,
       "title": "Choisir ses critères : la santé d'abord",
-      "text": "Le premier critère absolu, c'est la santé.\nNe gardez jamais de semences sur une plante malade, rabougrie, ou couverte de taches suspectes.\nLes virus et les champignons peuvent se loger dans la semence, et infecter toute votre récolte suivante.\nChoisissez uniquement des plants sains, vigoureux, et debout.",
+      "text": "<p>Le premier critère absolu, c'est la santé.</p><p>Ne gardez jamais de semences sur une plante malade, rabougrie, ou couverte de taches suspectes.</p><p>Les virus et les champignons peuvent se loger dans la semence, et infecter toute votre récolte suivante.</p><p>Choisissez uniquement des plantes saines et vigoureuses.</p>",
       "illustration_description": "Gros plan sur deux plants côte à côte :\n- L'un présente des feuilles cloquées et tachées de noir (panneau interdit ❌ avec annotation \"Maladie — Ne pas récolter les graines !\").\n- L'autre a un feuillage lustré, bien vert et sain (panneau coché ✅).",
       "image": "assets/images/la_selection_des_plantes_porte_graines/page_04.jpg",
       "editorial": {
         "flags": [
           "image_review"
         ],
-        "comment": "peut etre on peu enlever les hutte en arrier plan\nmais ce que est important ces quil nous faut deux vrai plantes- je propose qu`on reste sur le piment\n\n[IA 2026-12-09] Illustration régénérée selon vos retours et contrôlée visuellement — à valider par Jahwezi/Astrid."
+        "comment": "peut etre on peu enlever les hutte en arrier plan\nmais ce que est important ces quil nous faut deux vrai plantes- je propose qu`on reste sur le piment\n\n[IA 2026-12-09] Illustration régénérée selon vos retours et contrôlée visuellement — à valider par Jahwezi/Astrid.\npour les arbres il faut retirer les fruits\nsinon cest bon"
       }
     },
     {
