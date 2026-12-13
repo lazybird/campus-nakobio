@@ -156,7 +156,13 @@
       "title": "Les trois ennemis mortels de la conservation",
       "text": "<p>Une fois vos semences propres et sèches, vous devez les protéger contre leurs 3 grands ennemis :</p><p>Premièrement, <strong>L'humidité de l'air</strong> : elle fait moisir et pourrir les graines.</p><p>Deuxièmement, <strong>La chaleur excessive</strong> : elle épuise les réserves d'énergie de la graine.</p><p>Enfin, <strong>Les insectes ravageurs</strong> : les coléoptères comme les charançons et les bruches, qui percent les graines de l'intérieur.</p>",
       "illustration_description": "Trois vignettes d'alerte :\n1. Goutte d'eau avec moisissure verte ⚠️\n2. Thermomètre qui explose sous la canicule ⚠️\n3. Charançon grignotant un grain de haricot ⚠️",
-      "image": "assets/images/extraction_sechage_tri_et_conservation/page_13.jpg"
+      "image": "assets/images/extraction_sechage_tri_et_conservation/page_13.jpg",
+      "editorial": {
+        "flags": [
+          "image_review"
+        ],
+        "comment": "enlever le cadrage et plutot cadre chaqu' une de ses trois images.\nutliser partout les graines de harciot (donc changer dans la deuxieme )\nenlver les taches verte dasn la goute d' eau"
+      }
     },
     {
       "page_number": 14,
