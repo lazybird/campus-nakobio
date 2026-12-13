@@ -15,7 +15,7 @@
         "flags": [
           "image_review"
         ],
-        "comment": "- paillage aussi dans les passe pieds\n- les semeces dans le bol ne sont pas des semences de tomate - elles sont plutot blanche et plate avec des toutes petits poils\n\nAstrid : c'est mieux ?"
+        "comment": "rendre les plantes de gauche un peut plus vigoreuse - en gardant une difference avec ceux de droites.\nremplacer le sachet de semences par un embalage industrielle avec \"Hybrid F1\" marquer dessus (on fait une exception ici avec l'ecriture dans l'image)\nremplacer la celebasse d'une boutaille plastique\net couper les planches en mode qu' on puisse voir le systeme racinaire des plantes- cote gauche hybrid- sans paillage et sans vie du sol apparante- un systeme racinaire faibles et limites- cote droite semences paysanne systeme racinaire forte et vigoreuse, paille et sol vivants - sybolisant leurs adaptation aux climat et au sol et la methode culturales biointensive en sol vivant"
       }
     },
     {
@@ -25,8 +25,10 @@
       "illustration_description": "Laboratoire industriel schématique : croisement forcé entre deux plantes fragiles donnant une graine mise dans un sachet commercial avec la mention \"Hybride F1\" entourée d'un cadenas.",
       "image": "assets/images/comment_choisir_ses_semences_de_depart/page_02.jpg",
       "editorial": {
-        "flags": [],
-        "comment": ""
+        "flags": [
+          "image_review"
+        ],
+        "comment": "enlever la main avec la pince et la tomate decoupe"
       }
     },
     {
