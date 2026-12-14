@@ -168,7 +168,13 @@
       "title": "Étape 6C : Le tri final à l'eau (flottaison)",
       "text": "Pour éliminer les graines vides et les dernières poussières :\nPremièrement, versez vos graines d'oignon dans une bassine d'eau propre, et brassez avec la main.\nDeuxièmement, les graines bien formées et lourdes **tombent immédiatement au fond**.\nEnfin, les graines creuses, les poussières, et les brindilles flottent à la surface : retirez-les à l'aide d'une écumoire, ou videz l'eau du dessus.\nEnfin, récupérez les bonnes graines du fond, et étalez-les immédiatement sur un tissu sec.",
       "illustration_description": "- Type : Schéma didactique de flottaison dans une bassine transparente.\n- Éléments : Déchets et graines immatures flottant en surface (flèche rouge vers la sortie). Bonnes graines noires denses reposant au fond (flèche verte de conservation).\n- Annotations : \"Flotte = Mauvais (graines vides et paille)\", \"Coule au fond = Excellent (graines vivantes)\".",
-      "image": "assets/images/oignon/page_15.jpg"
+      "image": "assets/images/oignon/page_15.jpg",
+      "editorial": {
+        "flags": [
+          "image_review"
+        ],
+        "comment": "changer les residue et les graines en ceux de ognion\ncest a dire - pour les semences - ils sont beaucoup plus petits et pas ronde.. (on as deja decrit leurs aspect)"
+      }
     },
     {
       "page_number": 16,
