@@ -10,7 +10,13 @@
       "title": "Produire ses semences d'oignon",
       "text": "L'oignon est un légume essentiel, dans toutes les cuisines, et sur tous les marchés. Mais, beaucoup de producteurs achètent leurs graines, très cher, chaque année. Produire ses propres semences d'oignon est tout à fait possible : cela demande simplement de la patience, et de la méthode, pour accompagner la plante sur ses deux années de cycle.",
       "illustration_description": "- Type : Vue valorisante et attractive au champ.\n- Éléments : Une maraîchère souriante tenant fièrement dans une main une tresse d'oignons bien secs, et dans l'autre main une magnifique ombelle d'oignon parsemée de graines noires brillantes prêtes à être récoltées.\n- Contexte : Bordure de parcelle avec ciel clair.",
-      "image": "assets/images/oignon/page_01.jpg"
+      "image": "assets/images/oignon/page_01.jpg",
+      "editorial": {
+        "flags": [
+          "image_review"
+        ],
+        "comment": "enlever le batiment \nmettre les ognion en mode nakobio- en planche paille 3 lignes\nreduire la taille du porte graine a la moite"
+      }
     },
     {
       "page_number": 2,
@@ -31,7 +37,13 @@
       "title": "Comprendre le cycle en deux temps",
       "text": "L'oignon est une plante **bisannuelle** :\n- **Saison 1** : La graine semée développe des feuilles, et grossit sous terre pour former un beau bulbe.\n- **Saison 2** : Après une période de repos, le bulbe replanté produit une ou plusieurs grandes tiges, avec des fleurs, pour fabriquer les graines.\nIl faut donc deux saisons pour obtenir vos semences.",
       "illustration_description": "- Type : Schéma du cycle de vie divisé en deux volets distincts.\n- Éléments : \n  - À gauche (Saison 1) : semis -> petite plantule -> gros bulbe mûr récolté.\n  - Au milieu : flèche de repos (bulbe stocké au sec).\n  - À droite (Saison 2) : bulbe replanté -> tige florale de 1 mètre -> grosse boule de fleurs (ombelle).\n- Annotations : \"Saison 1 : fabrication du bulbe\", \"Saison 2 : floraison et graines\".",
-      "image": "assets/images/oignon/page_04.jpg"
+      "image": "assets/images/oignon/page_04.jpg",
+      "editorial": {
+        "flags": [
+          "image_review"
+        ],
+        "comment": "pour l'image a gauche:\ncommencer en bas avec la petite plantule-\ncelle qui est sur l'image maintenant ne resemble pas du tout a un jeune plant d'ognion- ils ressemble plutot a un brin d`herbe - avec des feuilles toute longue.\na partir de la faire les fleches dans le sens d'une montre- jusqu'a l'onion fini\ncote droit"
+      }
     },
     {
       "page_number": 5,
