@@ -181,14 +181,26 @@
       "title": "Séchage ultra-sec et conservation délicate",
       "text": "Attention : la graine d'oignon perd son pouvoir de germination plus vite que les autres légumes, elle ne dure que **1 à 2 ans** à température ambiante.\n- Séchez-les 4 à 5 jours à l'ombre ventilée, jusqu'à ce qu'elles coulent entre les doigts, comme des grains de sable sec.\n- Conservez-les dans un bocal en verre scellé, avec de la cendre tamisée très sèche, pour bloquer toute reprise d'humidité.\n- Stockez au point le plus frais et sombre de votre bâtiment.",
       "illustration_description": "- Type : Gros plan sur les graines séchées et le bocal scellé.\n- Éléments : Une poignée de graines noires tombant en filet fluide d'une main à une autre comme du sable fin. À côté, un bocal étiqueté avec un sachet de cendre dessiccatrice au couvercle.\n- Annotations : \"Graines coulantes comme du sable\", \"Conservation courte : semer dans les 1 à 2 ans ! ⚠️\".",
-      "image": "assets/images/oignon/page_16.jpg"
+      "image": "assets/images/oignon/page_16.jpg",
+      "editorial": {
+        "flags": [
+          "image_review"
+        ],
+        "comment": "les graines sont moins cochant que sur d'autres image mais encore a ameilleurer un peu\nenlever le petit sachet sur le bocal (je ne sais pas pourqoui il est la) mais etiquettes le bocalle (avec une image d'ogion)"
+      }
     },
     {
       "page_number": 17,
       "title": "Résumé et félicitations",
       "text": "Félicitations. Vous connaissez maintenant tout le parcours pour produire vos propres graines d'oignon :\nRespecter le cycle en deux saisons de la plante.\nÉliminer, sans hésiter, toute montaison prématurée de première année.\nSélectionner 20 à 30 bulbes mères, bien fermes, sains et réguliers.\nTuteurer solidement les ombelles, et respecter les distances d'isolement.\nRécolter dès l'apparition des graines noires, et trier par flottaison dans l'eau.\nVos cultures d'oignon sont prêtes à prospérer, avec des semences paysannes fidèles et vigoureuses.",
       "illustration_description": "- Type : Image finale de réussite et de transmission.\n- Éléments : Le maraîcher montrant à un groupe de voisins apprenants une coupelle de graines noires d'oignon d'une grande pureté, avec un fond de parcelle d'oignons bien droits et verdoyants.\n- Annotations : \"Félicitations ! Autonomie semencière en marche ✅\".",
-      "image": "assets/images/oignon/page_17.jpg"
+      "image": "assets/images/oignon/page_17.jpg",
+      "editorial": {
+        "flags": [
+          "image_review"
+        ],
+        "comment": "changer les planches en dimension de nakobio\nreduire la taille des semences"
+      }
     }
   ],
   "course_code": "S2.02",
