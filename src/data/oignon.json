@@ -86,9 +86,15 @@
     {
       "page_number": 7,
       "title": "Éviter les croisements entre variétés d'oignon",
-      "text": "Comme les insectes voyagent sur de longues distances, différentes variétés d'oignons peuvent très facilement se croiser entre elles (par exemple, oignon rouge et oignon blanc).\nPour garantir la pureté de votre variété :\n- Isolez votre parcelle de porte-graines d'au moins **500 mètres à 1 kilomètre** de toute autre floraison d'oignon.\n- Ou cultivez une seule variété d'oignon pour la semence, dans tout le village, la même année.",
+      "text": "<p>Comme les insectes voyagent sur de longues distances, différentes variétés d'oignons peuvent très facilement se croiser entre elles (par exemple, oignon rouge et oignon blanc).</p><p>Pour garantir la pureté de votre variété :</p><ul><li><p>Isolez votre parcelle de porte-graines d'au moins <strong>500 mètres à 1 kilomètre</strong> de toute autre floraison d'oignon.</p></li><li><p>Ou cultivez une seule variété d'oignon pour la semence.</p></li></ul><p></p>",
       "illustration_description": "- Type : Schéma paysager de distance de sécurité.\n- Éléments : Deux parcelles villageoises éloignées. Sur la parcelle de gauche : oignons rouges en ombelles. Sur la parcelle de droite : oignons blancs en ombelles. Une longue flèche indique la distance minimale de 500 m à 1 km.\n- Annotations : \"Distance d'isolement : 500 m à 1 km\", \"Ou entente communautaire pour une seule variété\".",
-      "image": "assets/images/oignon/page_07.jpg"
+      "image": "assets/images/oignon/page_07.jpg",
+      "editorial": {
+        "flags": [
+          "image_review"
+        ],
+        "comment": "mettre les ogion en mode nakobio- en planche permanantes paille- avec tutorage.\nenlever les Babobabes et cases en arriere plan"
+      }
     },
     {
       "page_number": 8,
@@ -109,7 +115,13 @@
       "title": "Étape 3 : Replanter les bulbes porte-graines",
       "text": "Au début de la nouvelle saison de culture, replantez vos bulbes sélectionnés :\n- Espacez-les de **25 à 30 cm** en tous sens, dans une terre bien meuble et fertile.\n- N'enfoncez pas le bulbe trop profondément : laissez juste dépasser la pointe, au ras du sol.\nArrosez modérément, au démarrage. Très vite, des pousses vertes vigoureuses vont jaillir du cœur de l'oignon.",
       "illustration_description": "- Type : Coupe de terrain montrant la mise en terre.\n- Éléments : Une planche maraîchère bien alignée. Un maraîcher agenouillé déposant un oignon dans la terre meuble. La pointe supérieure du bulbe reste à la lumière du soleil.\n- Annotations : \"Écartement : 25 à 30 cm\", \"Pointe affleurante au ras du sol\".",
-      "image": "assets/images/oignon/page_10.jpg"
+      "image": "assets/images/oignon/page_10.jpg",
+      "editorial": {
+        "flags": [
+          "image_review"
+        ],
+        "comment": "les planches sur le cote- mettre en mode nakobio - paille et avec une seul culture- p.e une fois piments et une fois haricots verts\nreduire un peut la taille des ognion et faire une plantation de 3 ligne"
+      }
     },
     {
       "page_number": 11,
