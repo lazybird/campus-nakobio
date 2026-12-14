@@ -36,7 +36,13 @@
       "title": "Le matériel nécessaire",
       "text": "<p>Pour mener à bien la production de vos graines d'oignon :</p><ul><li><p>Des tuteurs en bois et de la ficelle, pour maintenir les hautes tiges florales.</p></li><li><p>Des sacs en tissu ou des seaux de 20 litres, pour la récolte des têtes fleuries.</p></li><li><p>Un bâtonnet propre ou un petit rouleau en bois, pour écraser les capsules sèches.</p></li><li><p>Une bassine d'eau propre, pour le tri par flottaison.</p></li><li><p>Un grand plateau ou une claie en toile de moustiquaire avec des mailles plus fines que les graines d'ognion, pour le séchage des semences.</p></li><li><p>Des contenants hermétiques, bien étiquetés.</p></li></ul><p></p>",
       "illustration_description": "- Type : Vue à plat d'inventaire sur table de travail.\n- Éléments : Piquets en bois taillés, pelote de ficelle naturelle, grand sac en toile de jute ou coton, petit rouleau en bois, cuvette d'eau propre, assiette plate et bocal hermétique.\n- Annotations : Flèches claires désignant chaque outil.",
-      "image": "assets/images/oignon/page_03.jpg"
+      "image": "assets/images/oignon/page_03.jpg",
+      "editorial": {
+        "flags": [
+          "image_review"
+        ],
+        "comment": "agrandir les piques a 1,4 m plutot les mettre posee contre le cote de la table pour syboliser la hauteur\nremplacer l'assiette par un grand plateau\nremplacer le recipient d'eau par un plus grand et transparent\nchanger les semences en semences d'ognion apres le battage donc avec residue des fleurs sech d'ognion\nenlever le rolleau de patisserie"
+      }
     },
     {
       "page_number": 4,
@@ -48,7 +54,7 @@
         "flags": [
           "image_review"
         ],
-        "comment": "pour l'image a gauche:\ncommencer en bas avec la petite plantule-\ncelle qui est sur l'image maintenant ne resemble pas du tout a un jeune plant d'ognion- ils ressemble plutot a un brin d`herbe - avec des feuilles toute longue.\na partir de la faire les fleches dans le sens d'une montre- jusqu'a l'onion fini\ncote droit"
+        "comment": "pour l'image a gauche:\ncommencer en bas avec la petite plantule-\ncelle qui est sur l'image maintenant ne resemble pas du tout a un jeune plant d'ognion-ils nont pas les cotelidons comme ca -ils ont des feuilles toute longue.\na partir de la faire les fleches dans le sens d'une montre- jusqu'a l'onion fini\ncote droite enlever la pele"
       }
     },
     {
