@@ -155,7 +155,13 @@
       "title": "Étape 6B : Le battage et le premier tri",
       "text": "Quand les ombelles sont cassantes et croustillantes sous les doigts :\n- Enfermez-les dans un grand sac en tissu, et battez doucement avec un bâton, ou frottez les têtes entre vos mains.\n- Les petites graines noires se détachent facilement de leurs capsules.\nPassez le tout à travers un tamis ou une passoire : les débris grossiers de paille restent sur le dessus, et les graines tombent en dessous.",
       "illustration_description": "- Type : Deux vignettes d'action séquentielle.\n- Éléments : \n  - À gauche : une personne frottant vigoureusement des têtes sèches au-dessus d'une grande calebasse ou cuvette.\n  - À droite : passage dans un tamis grillagé qui sépare la paille des semences noires.\n- Annotations : \"Frottement ou battage doux\", \"Tamisage grossier pour éliminer les tiges\".",
-      "image": "assets/images/oignon/page_14.jpg"
+      "image": "assets/images/oignon/page_14.jpg",
+      "editorial": {
+        "flags": [
+          "image_review"
+        ],
+        "comment": "enlever l'arrier plan et remplacer par une cloture et des planches en culture d'ognion de porte graine\nremplacer les cereales par les fleurs seche de ognion et les semences d'ongion"
+      }
     },
     {
       "page_number": 15,
