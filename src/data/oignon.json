@@ -142,7 +142,13 @@
       "title": "Étape 6A : Couper et sécher les têtes fleuries",
       "text": "Par temps sec et ensoleillé, coupez les ombelles avec 10 à 15 cm de tige, à l'aide d'un couteau ou d'un sécateur.\nPlacez immédiatement les têtes coupées dans un sac en tissu, ou un panier propre, pour ne pas perdre les graines qui s'échappent déjà.\nTerminez le séchage complet des ombelles pendant **7 à 10 jours**, à l'ombre, sur une bâche propre, ou dans des sacs suspendus dans un local aéré.",
       "illustration_description": "- Type : Scène de récolte soignée au champ.\n- Éléments : Les mains du maraîcher coupant une tige d'ombelle sèche au-dessus d'un grand sac en toile de coton bien ouvert pour recueillir instantanément toute graine qui tomberait.\n- Annotations : \"Couper avec 15 cm de tige\", \"Récolter dans un sac pour ne rien perdre\".",
-      "image": "assets/images/oignon/page_13.jpg"
+      "image": "assets/images/oignon/page_13.jpg",
+      "editorial": {
+        "flags": [
+          "image_review"
+        ],
+        "comment": "changer l'arrier plan en ferme design nakobio\nenlever les batiments\nmettre une planche de ognion en porte graine avec tutorage\nou il recolte\nici concretement les fleurs d'ognion ne sont pas correct et la tige travers le couteau"
+      }
     },
     {
       "page_number": 14,
