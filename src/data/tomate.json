@@ -101,12 +101,18 @@
       "title": "Étape 2 : Marquer les plants choisis",
       "text": "<p>Dès que vous repérez un plant exceptionnel, marquez-le immédiatement avec un ruban de tissu de couleur vive, ou un piquet solide.</p><p>Expliquez à toutes les personnes qui travaillent sur la parcelle : « Ce plant est réservé pour la semence, interdiction de cueillir ses fruits pour la vente, ou la cuisine. »</p><p>Sélectionnez au moins <strong>6 à 10 plants différents</strong> de la même variété, pour préserver la diversité génétique de vos graines.</p>",
       "illustration_description": "- Type : Vue rapprochée d'un plant de tomate tuteuré.\n- Éléments : Un morceau de tissu rouge vif solidement noué sur le tuteur en haut du plant. Un écriteau en bois au pied avec le dessin d'une graine barrée pour la cueillette de table.\n- Annotations : \"Ruban visible = plant semencier réservé !\", \"Garder 6 à 10 plants par variété\".",
-      "image": "assets/images/tomate/page_08.jpg"
+      "image": "assets/images/tomate/page_08.jpg",
+      "editorial": {
+        "flags": [
+          "image_review"
+        ],
+        "comment": "plutot refaire des planches et plantes comme dans la premier slide (avec paillage et tuturage de plus).\navec 2-3 plants qui ont des ruban bleu"
+      }
     },
     {
       "page_number": 9,
       "title": "Étape 3 : Récolter les tomates au bon moment",
-      "text": "Récoltez les tomates quand elles sont **parfaitement mûres**, tendres sous le doigt, et affichant leur belle couleur finale (rouge vif, jaune, ou orangée).\nPrélevez les fruits, de préférence, sur les premiers et deuxièmes bouquets floraux : ils sont plus vigoureux, et moins exposés aux croisements tardifs.\nÉliminez tout fruit abîmé, pourri, ou piqué par des vers.",
+      "text": "<p>Récoltez les tomates quand elles sont <strong>parfaitement mûres</strong>, molles sous le doigt, et affichant leur belle couleur finale (rouge vif, jaune, ou orangée).</p><p>Prélevez les fruits, de préférence quand les plantes sont les plus vigoureuses dans leurs cycles de croissance. C'est à ce moment-là que leurs fruits et semences ont emmagasiné le plus d'énergie.</p><p>Éliminez tout fruit abîmé, pourri, ou piqué par des vers.</p>",
       "illustration_description": "- Type : Gros plan sur la cueillette à la main.\n- Éléments : Une main cueillant une belle tomate bien ronde, brillante, rouge éclatante, arrivant à complète maturité. À côté sur le même rameau, une tomate encore verte qui reste en place.\n- Annotations : \"Tomate bien mûre = graines formées et vivantes\", \"Cueillette délicate avec le pédoncule\".",
       "image": "assets/images/tomate/page_09.jpg"
     },
