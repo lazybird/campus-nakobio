@@ -142,14 +142,26 @@
       "title": "Étape 4C : Le rinçage et le tri à l'eau",
       "text": "Premièrement, ajoutez de l'eau claire dans le bocal, et remuez vivement avec un bâtonnet propre.\nDeuxièmement, laissez reposer 1 minute : les **bonnes graines fécondes et lourdes coulent au fond**.\nEnfin, videz délicatement le liquide : la pulpe, les peaux, et les graines vides légères flottent et s'en vont.\nEnfin, répétez 2 ou 3 fois avec de l'eau fraîche, puis versez les graines propres dans une passoire fine.",
       "illustration_description": "- Type : Schéma de tri par décantation en 3 étapes.\n- Éléments : \n  - Bocal avec eau ajoutée : pulpe et graines creuses en surface, graines pleines au fond du bocal.\n  - Main vidant doucement l'eau trouble supérieure sans perdre le fond.\n  - Passoire fine recueillant les graines propres, jaune doré, brillantes.\n- Annotations : \"Graines creuses et pulpe = flottent (à jeter)\", \"Bonnes graines lourdes = au fond (à garder)\".",
-      "image": "assets/images/tomate/page_13.jpg"
+      "image": "assets/images/tomate/page_13.jpg",
+      "editorial": {
+        "flags": [
+          "image_review"
+        ],
+        "comment": "remplacer dans toutes les trois images les graines par des vraie semences de tomates"
+      }
     },
     {
       "page_number": 14,
       "title": "Étape 5A : Sécher rapidement à l'ombre",
       "text": "Égouttez bien les graines, puis étalez-les en couche très fine sur un tissu propre, une moustiquaire, une assiette, ou un papier absorbant non collant.\nFaites sécher dans un endroit **très chaud, sec, et bien ventilé**, mais **toujours à l'ombre**.\nNe séchez jamais vos graines en plein soleil brûlant : la forte chaleur directe tuerait le germe vivant à l'intérieur.",
       "illustration_description": "- Type : Vue d'un espace de séchage bien aménagé.\n- Éléments : Un cadre en bois avec toile moustiquaire ou un linge propre tendu sur une table sous un auvent ventilé. Les graines de tomate sont réparties sans former de paquets. Un soleil vif brille au loin, mais l'espace est bien abrité sous l'ombre.\n- Annotations : \"Séchage à l'ombre + courant d'air ✅\", \"Soleil direct interdit ❌\".",
-      "image": "assets/images/tomate/page_14.jpg"
+      "image": "assets/images/tomate/page_14.jpg",
+      "editorial": {
+        "flags": [
+          "image_review"
+        ],
+        "comment": "changer l'arrier plan en planches avec de s tomates, paille etc.\nreduire la taille du maillage des claie et changer les graines en graines de tomates"
+      }
     },
     {
       "page_number": 15,
