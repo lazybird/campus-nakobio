@@ -114,7 +114,13 @@
       "title": "Étape 3 : Récolter les tomates au bon moment",
       "text": "<p>Récoltez les tomates quand elles sont <strong>parfaitement mûres</strong>, molles, et affichant leur belle couleur finale (rouge vif, jaune, ou orangée).</p><p>Prélevez les fruits, de préférence quand les plantes sont les plus vigoureuses dans leurs cycles de croissance. C'est à ce moment-là que leurs fruits et semences ont emmagasiné le plus d'énergie.</p><p>Éliminez tout fruit abîmé, pourri, ou piqué par des vers.</p>",
       "illustration_description": "- Type : Gros plan sur la cueillette à la main.\n- Éléments : Une main cueillant une belle tomate bien ronde, brillante, rouge éclatante, arrivant à complète maturité. À côté sur le même rameau, une tomate encore verte qui reste en place.\n- Annotations : \"Tomate bien mûre = graines formées et vivantes\", \"Cueillette délicate avec le pédoncule\".",
-      "image": "assets/images/tomate/page_09.jpg"
+      "image": "assets/images/tomate/page_09.jpg",
+      "editorial": {
+        "flags": [
+          "image_review"
+        ],
+        "comment": "mettre aussi des planche de tomates en arriere plan"
+      }
     },
     {
       "page_number": 10,
