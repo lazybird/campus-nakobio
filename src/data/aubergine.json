@@ -100,9 +100,15 @@
     {
       "page_number": 9,
       "title": "Égoutter et rincer les graines",
-      "text": "Une fois les déchets évacués :\n- Versez le fond de la bassine, à travers une passoire de cuisine à mailles moyennes.\n- Rincez abondamment les semences, sous un filet d'eau propre, pour enlever les dernières traces de suc ou de pulpe collante.\n- Contrairement à la tomate, l'aubergine ne demande **aucune fermentation prolongée**. Si vous laissez tremper trop longtemps, les graines risquent de noircir, ou de commencer à germer dans l'eau.",
+      "text": "<p>Une fois les déchets évacués :</p><ul><li><p>Versez le fond de la bassine, à travers une passoire de cuisine ou tamis à mailles plus petit que les graines.</p></li><li><p>Rincez abondamment les semences, sous un filet d'eau propre, pour enlever les dernières traces de pulpe collante.</p></li><li><p>Contrairement à la tomate, l'aubergine ne demande <strong>aucune fermentation prolongée</strong>. Si vous laissez tremper trop longtemps, les graines risquent de noircir, de pourrir ou de commencer à germer.</p></li></ul><p></p>",
       "illustration_description": "Plan serré sur les mains :\n- Une petite passoire reçoit les graines d'aubergine rincées sous un filet d'eau fraîche versé d'une calebasse.\n- Les graines propres apparaissent beiges, lisses et débarrassées de toute glu.\n- Panneau d'attention ⚠️ : \"Pas de fermentation prolongée ! Sécher dès le rinçage terminé\".",
-      "image": "assets/images/aubergine/page_09.jpg"
+      "image": "assets/images/aubergine/page_09.jpg",
+      "editorial": {
+        "flags": [
+          "image_review"
+        ],
+        "comment": "enlever l'arrier plan-\nmettre la scene sous un hangar ou atelier de sechage\nchanger les graines dans la passoire et ceux pour secher en graines d'aubergine\nenlever les graines flottan dans le bassin"
+      }
     },
     {
       "page_number": 10,
