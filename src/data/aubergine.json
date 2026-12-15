@@ -43,14 +43,26 @@
       "title": "Isoler ses variétés d'aubergines",
       "text": "Pour garantir la pureté de votre variété :\n- Espacez deux variétés d'aubergines d'au moins **200 à 500 mètres** en plein champ, si le terrain est dégagé.\n- En présence d'une haie végétale épaisse ou d'arbres, une distance de **100 mètres** peut suffire.\n- Astuce pour les petits jardins : posez un sachet de tulle moustiquaire sur quelques boutons floraux avant leur ouverture, pour empêcher les insectes de passer, et tapotez la fleur chaque matin, pour faire tomber le pollen.",
       "illustration_description": "Schéma d'aménagement d'une parcelle maraîchère :\n- Une parcelle d'aubergines violettes et une parcelle d'aubergines africaines blanches séparées par une haie d'arbres et une flèche : \"Distance de sécurité : 100 à 200 m avec barrière végétale\".\n- En cartouche : zoom sur un bouton floral enveloppé d'un sachet de gaze blanche fermé par une ficelle.",
-      "image": "assets/images/aubergine/page_04.jpg"
+      "image": "assets/images/aubergine/page_04.jpg",
+      "editorial": {
+        "flags": [
+          "image_review"
+        ],
+        "comment": "mettre du paillage sur les planches d'aubergine\nenlever le champs en arriere plan\net le rplacer par une autre haie nakobio"
+      }
     },
     {
       "page_number": 5,
       "title": "Étape 2 : Sélectionner les plants porte-graines au champ",
-      "text": "Ne ramassez jamais de graines sur un fruit acheté au hasard sur le marché. Vous ignorez la santé et la vigueur de la plante mère.\nAu potager :\n- Gardez au moins **6 à 12 plants porte-graines** pour maintenir une bonne diversité génétique.\n- Choisissez des pieds trapus, très bien enracinés, sans feuilles jaunies ou flétries.\n- Privilégiez les plants qui nouent beaucoup de fruits, même lors des fortes chaleurs.\n- Attachez un morceau de tissu visible sur les pieds sélectionnés.",
+      "text": "<p>Ne ramassez jamais de graines sur un fruit acheté au hasard sur le marché. Vous ignorez la santé et la vigueur de la plante mère.</p><p>Au potager :</p><ul><li><p>Gardez au moins <strong>6 à 12 plants porte-graines</strong> pour maintenir une bonne diversité génétique.</p></li><li><p>Choisissez des pieds trapus, très bien enracinés, sans feuilles jaunies ou flétries.</p></li><li><p>Privilégiez les plants vigoureux qui produisent beaucoup de fruits, même lors des fortes chaleurs.</p></li><li><p>Attachez un morceau de tissu visible sur les pieds sélectionnés.</p></li></ul><p></p>",
       "illustration_description": "Vue du champ au soleil :\n- La maraîchère attache un ruban en tissu rouge bien visible sur la branche maîtresse d'un superbe plant d'aubergine chargé de fruits.\n- Au sol, un panneau en bois : \"Plante porte-graines — Défense de récolter\".\n- Une coche verte ✅ souligne la vigueur du feuillage et l'abondance des fruits.",
-      "image": "assets/images/aubergine/page_05.jpg"
+      "image": "assets/images/aubergine/page_05.jpg",
+      "editorial": {
+        "flags": [
+          "image_review"
+        ],
+        "comment": "enlever l'arrier plan et juste mettre en flou\nmettre le paillage\nenlever les bulles et le panneau\nchanger la coleurs du ruban en bleu"
+      }
     },
     {
       "page_number": 6,
