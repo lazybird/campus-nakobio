@@ -181,7 +181,13 @@
       "title": "Le conditionnement et le stockage",
       "text": "Placez vos graines sèches dans un bocal en verre hermétique, ou un sachet étanche.\nGlissez à l'intérieur une étiquette écrite au crayon, avec :\n- L'espèce et le nom de la variété (ex : *Tomate Roma*, *Tomate locale ronde*).\n- Le lieu de récolte, et l'année de production.\nAjoutez une pincée de cendre propre, ou quelques grains de riz très secs, pour absorber l'humidité de l'air.\nConservez au frais, et dans l'obscurité. Les graines de tomate restent vivantes **4 à 6 ans**.",
       "illustration_description": "- Type : Vue d'ensemble du conditionnement soigné.\n- Éléments : Un petit bocal en verre transparent avec couvercle vissé à joint en caoutchouc. À l'intérieur, une étiquette blanche bien lisible et un lit de graines avec quelques grains de riz blancs au fond. Le bocal est rangé dans un placard sombre.\n- Annotations : \"Bocal hermétique fermé\", \"Étiquette : Variété + Année\", \"Conservation : 4 à 6 ans\".",
-      "image": "assets/images/tomate/page_16.jpg"
+      "image": "assets/images/tomate/page_16.jpg",
+      "editorial": {
+        "flags": [
+          "image_review"
+        ],
+        "comment": "enlever un des deux images - \nmettre plusieurs bocaux avec des graines de tomaten et etiquette pour montrer que il y a dans chacue bocale une autre variete- reduire ou enlever le riz dans les bocaux"
+      }
     },
     {
       "page_number": 17,
