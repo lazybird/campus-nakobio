@@ -86,14 +86,20 @@
     {
       "page_number": 7,
       "title": "Étape 1 : Observer et sélectionner les plants au champ",
-      "text": "Ne choisissez jamais vos tomates pour la semence uniquement dans la cagette, après la récolte.\nObservez la plante pendant toute sa croissance, dans la parcelle. Choisissez des plants :\n- Très vigoureux, et sans aucune trace de maladie.\n- Bien feuillus, pour protéger les fruits des brûlures du soleil.\n- Qui produisent régulièrement, même en période de forte chaleur.",
+      "text": "<p>Ne choisissez jamais vos tomates pour la semence uniquement dans le panier, après la récolte.</p><p>Observez la plante pendant toute sa croissance, dans la parcelle. Choisissez des plants :</p><ul><li><p>Très vigoureux, et sans aucune trace de maladie.</p></li><li><p>Bien feuillus, pour protéger les fruits des brûlures du soleil.</p></li><li><p>Qui produisent régulièrement, même en période de forte chaleur.</p></li></ul><p></p>",
       "illustration_description": "- Type : Scène de terrain, maraîcher en observation.\n- Éléments : Un maraîcher debout dans l'allée d'un champ de tomates, observant attentivement la tige, les feuilles vertes intactes et la charge en fruits d'un plant remarquable.\n- Annotations : Picto 👍 avec critères : \"Feuillage sain\", \"Bonne charge de fruits\", \"Résiste à la chaleur\".",
-      "image": "assets/images/tomate/page_07.jpg"
+      "image": "assets/images/tomate/page_07.jpg",
+      "editorial": {
+        "flags": [
+          "image_review"
+        ],
+        "comment": "garder que un personnage et faire en sorte qu'il ne soit pas enterre comme dasn l'image actuel\nrefaire le jardin en mode nakobio- planches paille avec les pieds de tomates avec tuturage\ngardons la cloture en arriere plan"
+      }
     },
     {
       "page_number": 8,
       "title": "Étape 2 : Marquer les plants choisis",
-      "text": "Dès que vous repérez un plant exceptionnel, marquez-le immédiatement avec un ruban de tissu de couleur vive, ou un piquet solide.\nExpliquez à toutes les personnes qui travaillent sur la parcelle : « Ce plant est réservé pour la semence, interdiction de cueillir ses fruits pour la vente, ou la cuisine. »\nSélectionnez au moins **6 à 10 plants différents** de la même variété, pour préserver la richesse de vos graines.",
+      "text": "<p>Dès que vous repérez un plant exceptionnel, marquez-le immédiatement avec un ruban de tissu de couleur vive, ou un piquet solide.</p><p>Expliquez à toutes les personnes qui travaillent sur la parcelle : « Ce plant est réservé pour la semence, interdiction de cueillir ses fruits pour la vente, ou la cuisine. »</p><p>Sélectionnez au moins <strong>6 à 10 plants différents</strong> de la même variété, pour préserver la diversité génétique de vos graines.</p>",
       "illustration_description": "- Type : Vue rapprochée d'un plant de tomate tuteuré.\n- Éléments : Un morceau de tissu rouge vif solidement noué sur le tuteur en haut du plant. Un écriteau en bois au pied avec le dessin d'une graine barrée pour la cueillette de table.\n- Annotations : \"Ruban visible = plant semencier réservé !\", \"Garder 6 à 10 plants par variété\".",
       "image": "assets/images/tomate/page_08.jpg"
     },
