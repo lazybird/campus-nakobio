@@ -34,16 +34,28 @@
     {
       "page_number": 3,
       "title": "Le matériel nécessaire",
-      "text": "Pour récolter et préparer vos semences de tomate, préparez :\n- Un couteau propre, pour couper les fruits.\n- Des bocaux ou verres propres, pour la fermentation.\n- De l'eau propre, (sans savon).\n- Une passoire fine, pour rincer.\n- Du tissu fin, une assiette, ou du papier absorbant, pour sécher les graines.\n- Des étiquettes, et un feutre, pour noter le nom et l'année.",
+      "text": "<p>Pour récolter et préparer vos semences de tomate, préparez :</p><ul><li><p>Un couteau propre, pour couper les fruits.</p></li><li><p>Des bocaux ou verres propres, pour la fermentation.</p></li><li><p>De l'eau.</p></li><li><p>Une passoire fine, pour rincer.</p></li><li><p>Du tissu fin, une assiette, ou du papier absorbant, pour sécher les graines.</p></li><li><p>Des étiquettes, et un feutre, pour noter le nom et l'année.</p></li></ul><p></p>",
       "illustration_description": "- Type : Vue à plat d'inventaire sur une table en bois propre.\n- Éléments : Un couteau bien aiguisé, deux bocaux en verre, une bouteille d'eau, une passoire fine en inox ou plastique, un coupon de tissu coton blanc, des étiquettes et un marqueur noir.\n- Annotations : Flèches désignant chaque objet avec son nom écrit lisiblement.",
-      "image": "assets/images/tomate/page_03.jpg"
+      "image": "assets/images/tomate/page_03.jpg",
+      "editorial": {
+        "flags": [
+          "image_review"
+        ],
+        "comment": "soit il faut juste mettre le bocau vide - soit mettre la vraie pulpe et graines"
+      }
     },
     {
       "page_number": 4,
       "title": "La fleur de tomate : comment elle se reproduit",
       "text": "La fleur de tomate possède à la fois les organes mâles (qui fabriquent le pollen), et l'organe femelle (le pistil). Le pollen féconde directement le pistil de la même fleur. C'est ce qu'on appelle une plante **autoféconde** ou **autogame**.\nLe vent, et les mouvements des tiges, suffisent souvent à assurer la fécondation.",
       "illustration_description": "- Type : Schéma simplifié en coupe d'une fleur jaune de tomate.\n- Éléments : Au centre, le cône formé par les étamines jaunes soudées (organe mâle). Au milieu, le pistil (organe femelle). Une brise légère fait trembler la fleur et une fine poussière de pollen tombe à l'intérieur.\n- Annotations : \"Étamines (pollen)\", \"Pistil (centre)\", \"Fécondation à l'intérieur de la fleur\".",
-      "image": "assets/images/tomate/page_04.jpg"
+      "image": "assets/images/tomate/page_04.jpg",
+      "editorial": {
+        "flags": [
+          "image_review"
+        ],
+        "comment": "la fleurs, feuilles et fruits de la plantes sont bien- mais enlevons le fond- parce ce que il y a encore des plantes qui n'existe pas"
+      }
     },
     {
       "page_number": 5,
