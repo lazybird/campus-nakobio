@@ -13,7 +13,7 @@
       "image": "assets/images/classification_botanique_simplifiee/page_01.jpg",
       "editorial": {
         "flags": [],
-        "comment": "Jahwezi: cest bon- juste il faudrait qúon change l`image aussi dans le cataloque\net pour le texte:\nPourquoi UN (en lieu de DEUX) concombres, plantés à côté d'un melon, ne donnent aucun problème, alors que deux piments différents changent complètement de goût ?\n\n[Appliqué] Texte corrigé au singulier (« un concombre planté... ne donne ») et miniature catalogue mise à jour."
+        "comment": "✅ [Pris en compte / Validé]\n\n---\nJahwezi: cest bon- juste il faudrait qúon change l`image aussi dans le cataloque\net pour le texte:\nPourquoi UN (en lieu de DEUX) concombres, plantés à côté d'un melon, ne donnent aucun problème, alors que deux piments différents changent complètement de goût ?\n\n[Appliqué] Texte corrigé au singulier (« un concombre planté... ne donne ») et miniature catalogue mise à jour."
       }
     },
     {
@@ -30,10 +30,8 @@
       "illustration_description": "Schéma clair avec pictogrammes :\n- Deux variétés de tomates qui échangent du pollen : flèche verte avec mention \"Se croisent facilement ⚠️\".\n- Une tomate et une carotte côte à côte : grand bouclier infranchissable avec mention \"Croisement impossible ❌\".",
       "image": "assets/images/classification_botanique_simplifiee/page_03.jpg",
       "editorial": {
-        "flags": [
-          "image_review"
-        ],
-        "comment": "Ta proposition de texte est valide-\npour l`image il vaut mieux remplacer le stomates par des concombre ou des courges.\n\nAstrid : c'est mieux ?\nJahwezi: Mince- il vaut mieux prendre des concombre a la place des courge (puisque dans courge il y a des especes differentes - avec les concombre ca sera plus net)"
+        "flags": [],
+        "comment": "✅ [Pris en compte / Validé]\n\n---\nTa proposition de texte est valide-\npour l`image il vaut mieux remplacer le stomates par des concombre ou des courges.\n\nAstrid : c'est mieux ?\nJahwezi: Mince- il vaut mieux prendre des concombre a la place des courge (puisque dans courge il y a des especes differentes - avec les concombre ca sera plus net)"
       }
     },
     {
@@ -54,10 +52,8 @@
       "illustration_description": "Tableau visuel simple :\n- Concombre ↔️ Melon = Croix rouge \"Pas de croisement ✅\"\n- Melon de variété A ↔️ Melon de variété B = Flèche d'avertissement \"Croisement immédiat ⚠️\".",
       "image": "assets/images/classification_botanique_simplifiee/page_05.jpg",
       "editorial": {
-        "flags": [
-          "image_review"
-        ],
-        "comment": "Astrid : est ce que l'image est bien ?\nJahwezi: yes - super"
+        "flags": [],
+        "comment": "✅ [Pris en compte / Validé]\n\n---\nAstrid : est ce que l'image est bien ?\nJahwezi: yes - super"
       }
     },
     {
@@ -135,7 +131,7 @@
       "image": "assets/images/classification_botanique_simplifiee/page_13.jpg",
       "editorial": {
         "flags": [],
-        "comment": "jahwezi: cèst l`invers: les poivrons et piments se croisent facilement- le mais se croisent a 100 pourcent avec le vent\n\n[Appliqué] Correction effectuée : piments/poivrons se croisent facilement (via insectes), maïs se croise à 100 % avec le vent."
+        "comment": "✅ [Pris en compte / Validé]\n\n---\njahwezi: cèst l`invers: les poivrons et piments se croisent facilement- le mais se croisent a 100 pourcent avec le vent\n\n[Appliqué] Correction effectuée : piments/poivrons se croisent facilement (via insectes), maïs se croise à 100 % avec le vent."
       }
     },
     {
@@ -157,7 +153,7 @@
       "image": "assets/images/classification_botanique_simplifiee/page_15.jpg",
       "editorial": {
         "flags": [],
-        "comment": "Yes - valide\njaunir un peu le paillage - sinon cest tres bien\n\nAstrid : c'est mieux ?"
+        "comment": "✅ [Pris en compte / Validé]\n\n---\nYes - valide\njaunir un peu le paillage - sinon cest tres bien\n\nAstrid : c'est mieux ?"
       }
     },
     {
