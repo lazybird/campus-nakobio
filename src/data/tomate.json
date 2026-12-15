@@ -62,7 +62,13 @@
       "title": "Attention au climat chaud et aux insectes !",
       "text": "Dans les régions chaudes, deux phénomènes augmentent le risque de croisements entre variétés :\n- La chaleur fait souvent sortir le pistil hors du cône de la fleur.\n- Les abeilles et bourdons sauvages visitent activement les fleurs.\nSi un insecte apporte le pollen d'une autre variété de tomate, vos graines seront mélangées.",
       "illustration_description": "- Type : Comparaison visuelle de deux fleurs.\n- Éléments : \n  - À gauche : fleur fermée avec pistil court bien protégé (croisement rare).\n  - À droite : fleur sous soleil chaud avec pistil qui dépasse nettement du cône jaune, et un bourdon qui vient s'y poser avec du pollen d'une autre fleur.\n- Annotations : \"Pistil court = protégé\", \"Pistil qui dépasse = risque de croisement par les insectes ⚠️\".",
-      "image": "assets/images/tomate/page_05.jpg"
+      "image": "assets/images/tomate/page_05.jpg",
+      "editorial": {
+        "flags": [
+          "image_review"
+        ],
+        "comment": "refaire les fleurs - avec de petalles flus fine et pointue - harmoniser avec la fleurs du slide 2 -qui est bien fait"
+      }
     },
     {
       "page_number": 6,
