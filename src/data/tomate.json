@@ -127,12 +127,18 @@
       "title": "Pourquoi fermenter la graine de tomate ?",
       "text": "<p>Chaque graine de tomate est enveloppée dans une petite poche de gelée transparente. Cette gelée contient un produit naturel qui empêche la graine de germer, tant qu'elle est dans le fruit.</p><p>Pour libérer la graine, nous devons dissoudre cette gelée, grâce à une <strong>fermentation naturelle</strong>.</p>",
       "illustration_description": "- Type : Schéma microscopique pédagogique simplifié.\n- Éléments : À gauche, une graine de tomate entourée de sa coque gélatineuse visqueuse avec une loupe. À droite, après fermentation, une graine nue, veloutée, complètement propre et dégagée de sa gangue.\n- Annotations : \"Gaine gélatineuse protectrice\", \"Fermentation = graine libérée et propre\".",
-      "image": "assets/images/tomate/page_10.jpg"
+      "image": "assets/images/tomate/page_10.jpg",
+      "editorial": {
+        "flags": [
+          "image_review"
+        ],
+        "comment": "enlever l'arriere plan\nmettre des vraies graines de tomates"
+      }
     },
     {
       "page_number": 11,
       "title": "Étape 4A : Presser les graines dans le bocal",
-      "text": "Coupez la tomate mûre en deux moitiés, dans le sens de la largeur.\nPressez chaque moitié au-dessus de votre bocal propre : faites tomber les graines, le jus, et un peu de pulpe. Vous pouvez utiliser une petite cuillère pour bien vider les alvéoles.\nConsommez ou préparez la chair restante de la tomate : rien n'est gaspillé.\nN'ajoutez pas trop d'eau, le jus naturel de la tomate suffit.",
+      "text": "<p>Coupez la tomate mûre en deux.</p><p>Pressez chaque moitié au-dessus de votre bocal propre : faites tomber les graines, le jus, et un peu de pulpe. Vous pouvez utiliser une petite cuillère ou vos doigts pour bien récupérer toutes les graines.</p><p>Consommez, faites sécher ou préparez la chair restante de la tomate : rien n'est gaspillé.</p><p>N'ajoutez pas trop d'eau, le jus naturel de la tomate suffit.</p>",
       "illustration_description": "- Type : Vue de dessus des mains au travail.\n- Éléments : Deux moitiés de tomates coupées en travers montrant les cavités. Deux mains pressant doucement une moitié au-dessus d'un bocal en verre. Les pépins et le jus coulent directement au fond.\n- Annotations : \"Couper en travers\", \"Presser les graines et le jus\", \"La chair reste disponible pour cuisiner\".",
       "image": "assets/images/tomate/page_11.jpg"
     },
