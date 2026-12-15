@@ -194,7 +194,13 @@
       "title": "Résumé et félicitations",
       "text": "Bravo. Vous maîtrisez désormais toutes les étapes pour produire vos semences de tomate de qualité paysanne :\nRepérer les pieds sains, productifs, et adaptés à votre terroir.\nRespecter les distances d'isolement, ou l'ensachage contre les croisements.\nRécolter les fruits à pleine maturité.\nRéaliser une fermentation courte, de 24 à 48 heures, pour nettoyer les graines.\nSécher toujours à l'ombre, et stocker dans un récipient étanche.\nVous êtes autonome pour semer vos tomates, d'une saison à l'autre.",
       "illustration_description": "- Type : Composition visuelle finale festive et valorisante.\n- Éléments : Le maraîcher montrant fièrement un plateau de plants de tomates vigoureux issus de ses propres graines, avec des encadrés cochés de vert symbolisant les réussites techniques du module.\n- Annotations : \"Autonomie semencière réussie ! ✅\".",
-      "image": "assets/images/tomate/page_17.jpg"
+      "image": "assets/images/tomate/page_17.jpg",
+      "editorial": {
+        "flags": [
+          "image_review"
+        ],
+        "comment": "enlever toutes les choche verts\nrempalcer le jardin en arrier plan par des belles planches de tomates."
+      }
     }
   ],
   "course_code": "S2.01",
