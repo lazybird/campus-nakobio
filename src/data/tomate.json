@@ -168,7 +168,13 @@
       "title": "Étape 5B : Le test de séchage complet",
       "text": "<p>Laissez sécher vos graines pendant <strong>2 à 4 jours</strong>. Remuez-les délicatement avec les doigts, chaque jour, pour éviter qu'elles ne se collent entre elles.</p><p>Pour savoir si la graine est parfaitement sèche :</p><p>Pressez-la avec votre ongle : elle doit être dure comme une perle de bois, et ne pas s'écraser.</p><p>Si elle reste souple, laissez sécher encore 2 jours.</p><p><br></p>",
       "illustration_description": "- Type : Deux gros plans pédagogiques de vérification.\n- Éléments : \n  - À gauche : un pouce appuyant avec l'ongle sur une graine sur une table en bois (la graine ne s'enfonce pas, aucune trace humide).\n  - À droite : deux doigts pliant une graine qui casse nettement en deux sans mollesse.\n- Annotations : \"Test de l'ongle : graine rigide et dure\", \"Cassure nette = séchage parfait\".",
-      "image": "assets/images/tomate/page_15.jpg"
+      "image": "assets/images/tomate/page_15.jpg",
+      "editorial": {
+        "flags": [
+          "image_review"
+        ],
+        "comment": "enlever la deuxieme image et remplacer la graine par une graine de tomate"
+      }
     },
     {
       "page_number": 16,
