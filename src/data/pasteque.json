@@ -82,8 +82,10 @@
       "illustration_description": "Détails de clôture :\n- Un gros plan sur un ongle pressant la graine dure sans faire d'encoche.\n- Le bocal en verre hermétique avec son étiquette : *\"Pastèque sucrée du terroir — Récolte 2026 — Germination 5 à 10 ans\"*.",
       "image": "assets/images/pasteque/page_11.jpg",
       "editorial": {
-        "flags": [],
-        "comment": "✅ [Pris en compte le 09/12/2026] Illustration régénérée selon vos retours — prêt pour validation finale.\n\n---\nRetour initial :\nla graine est trop grande et ronde- reverifier pour que ca ressemble a une graine de pasteque"
+        "flags": [
+          "image_review"
+        ],
+        "comment": "la graine est trop grande et ronde- reverifier pour que ca ressemble a une graine de pasteque\n\n[IA 2026-12-09] Illustration régénérée selon vos retours et contrôlée visuellement — à valider par Jahwezi/Astrid."
       }
     },
     {

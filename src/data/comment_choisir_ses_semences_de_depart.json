@@ -12,8 +12,10 @@
       "illustration_description": "Plan moyen : deux mains paysannes comparant deux sachets de semences : un sachet industriel brillant avec code-barres et mention \"F1\", et une bourse en tissu traditionnel marquée à la main \"Variété locale reproductible\".",
       "image": "assets/images/comment_choisir_ses_semences_de_depart/page_01.jpg",
       "editorial": {
-        "flags": [],
-        "comment": "✅ [Pris en compte le 15/12/2026] Illustration et/ou texte mis à jour selon vos retours (avec références botaniques réelles) — prêt pour validation finale.\n\n---\nRetour initial :\nrendre les plantes de gauche un peut plus vigoreuse - en gardant une difference avec ceux de droites.\nremplacer le sachet de semences par un embalage industrielle avec \"Hybrid F1\" marquer dessus (on fait une exception ici avec l'ecriture dans l'image)\nremplacer la celebasse d'une boutaille plastique\net couper les planches en mode qu' on puisse voir le systeme racinaire des plantes- cote gauche hybrid- sans paillage et sans vie du sol apparante- un systeme racinaire faibles et limites- cote droite semences paysanne systeme racinaire forte et vigoreuse, paille et sol vivants - sybolisant leurs adaptation aux climat et au sol et la methode culturales biointensive en sol vivant"
+        "flags": [
+          "image_review"
+        ],
+        "comment": "rendre les plantes de gauche un peut plus vigoreuse - en gardant une difference avec ceux de droites.\nremplacer le sachet de semences par un embalage industrielle avec \"Hybrid F1\" marquer dessus (on fait une exception ici avec l'ecriture dans l'image)\nremplacer la celebasse d'une boutaille plastique\net couper les planches en mode qu' on puisse voir le systeme racinaire des plantes- cote gauche hybrid- sans paillage et sans vie du sol apparante- un systeme racinaire faibles et limites- cote droite semences paysanne systeme racinaire forte et vigoreuse, paille et sol vivants - sybolisant leurs adaptation aux climat et au sol et la methode culturales biointensive en sol vivant"
       }
     },
     {
@@ -23,8 +25,10 @@
       "illustration_description": "Laboratoire industriel schématique : croisement forcé entre deux plantes fragiles donnant une graine mise dans un sachet commercial avec la mention \"Hybride F1\" entourée d'un cadenas.",
       "image": "assets/images/comment_choisir_ses_semences_de_depart/page_02.jpg",
       "editorial": {
-        "flags": [],
-        "comment": "✅ [Pris en compte le 15/12/2026] Illustration et/ou texte mis à jour selon vos retours (avec références botaniques réelles) — prêt pour validation finale.\n\n---\nRetour initial :\nenlever la main avec la pince et la tomate decoupe"
+        "flags": [
+          "image_review"
+        ],
+        "comment": "enlever la main avec la pince et la tomate decoupe"
       }
     },
     {
@@ -35,7 +39,7 @@
       "image": "assets/images/comment_choisir_ses_semences_de_depart/page_03.jpg",
       "editorial": {
         "flags": [],
-        "comment": "✅ [Pris en compte le 15/12/2026] Illustration et/ou texte mis à jour selon vos retours (avec références botaniques réelles) — prêt pour validation finale.\n\n---\nRetour initial :\nremplacer la cirure sur le sachet a gauche - F1\nenlever la main avec la tomate decoupe et le sachet\net juste marquer F2 sur le deuxiemme sachet a droite"
+        "comment": "remplacer la cirure sur le sachet a gauche - F1\nenlever la main avec la tomate decoupe et le sachet\net juste marquer F2 sur le deuxiemme sachet a droite"
       }
     },
     {
@@ -45,8 +49,10 @@
       "illustration_description": "Dessin expressif : un paysan tendant son porte-monnaie vide vers un comptoir commercial, avec une chaîne symbolique brisée lorsqu'il tient dans son autre main ses propres graines paysannes.",
       "image": "assets/images/comment_choisir_ses_semences_de_depart/page_04.jpg",
       "editorial": {
-        "flags": [],
-        "comment": "✅ [Pris en compte le 15/12/2026] Illustration et/ou texte mis à jour selon vos retours (avec références botaniques réelles) — prêt pour validation finale.\n\n---\nRetour initial :\nmettre F1 sur le sachet dans l'image d'enhaut\nremplacher l'image en bas a gauche-(homme avec calebasse) par un atelier d' extraction de semences comme dasn la fiche techique de la tomate 11\nPARTIE 11 SUR 17\nÉtape 4A : Presser les graines dans le bocal\nchanger l'arrier plan en microferm nakobio ( pleine de planches avec paillage et legumes differents) - sans batiment en gardant la table avec la pepinieres"
+        "flags": [
+          "image_review"
+        ],
+        "comment": "mettre F1 sur le sachet dans l'image d'enhaut\nremplacher l'image en bas a gauche-(homme avec calebasse) par un atelier d' extraction de semences comme dasn la fiche techique de la tomate 11\nPARTIE 11 SUR 17\nÉtape 4A : Presser les graines dans le bocal\nchanger l'arrier plan en microferm nakobio ( pleine de planches avec paillage et legumes differents) - sans batiment en gardant la table avec la pepinieres"
       }
     },
     {
@@ -56,8 +62,10 @@
       "illustration_description": "Une famille paysanne souriante récoltant d'abondants légumes dans son champ, avec un symbole infini (∞) reliant les graines récoltées aux semis de la saison suivante.",
       "image": "assets/images/comment_choisir_ses_semences_de_depart/page_05.jpg",
       "editorial": {
-        "flags": [],
-        "comment": "✅ [Pris en compte le 15/12/2026] Illustration et/ou texte mis à jour selon vos retours (avec références botaniques réelles) — prêt pour validation finale.\n\n---\nRetour initial :\ndonc la on reprends l'image de la slide d'avant avec les  modifications comme on as dit.\nremplacer la calebasse sur la table de pepinieres avec une boutaille plastique - etiquette (comme on la note pour le module extraction, tri, sechage).\ndans l'image de droite - enlever le sachets par terre- remplacer la calebasse par une boutaille plastique etiquettes.\nenlever l`arrier plan de l' image de droite et faire un decor flou, changer les habille des personnes - plutot en mode Pantalon et chemise"
+        "flags": [
+          "image_review"
+        ],
+        "comment": "donc la on reprends l'image de la slide d'avant avec les  modifications comme on as dit.\nremplacer la calebasse sur la table de pepinieres avec une boutaille plastique - etiquette (comme on la note pour le module extraction, tri, sechage).\ndans l'image de droite - enlever le sachets par terre- remplacer la calebasse par une boutaille plastique etiquettes.\nenlever l`arrier plan de l' image de droite et faire un decor flou, changer les habille des personnes - plutot en mode Pantalon et chemise"
       }
     },
     {
@@ -67,8 +75,10 @@
       "illustration_description": "Deux plantes face au soleil brûlant :\n- À gauche : variété industrielle assoiffée, flétrie malgré le soleil ❌.\n- À droite : variété paysanne locale, feuilles bien vertes, racines profondes qui descendent chercher l'eau dans le sol sec ✅.",
       "image": "assets/images/comment_choisir_ses_semences_de_depart/page_06.jpg",
       "editorial": {
-        "flags": [],
-        "comment": "✅ [Pris en compte le 15/12/2026] Illustration et/ou texte mis à jour selon vos retours (avec références botaniques réelles) — prêt pour validation finale.\n\n---\nRetour initial :\nreprendre la premiere image avec les modifications q'on a dit"
+        "flags": [
+          "image_review"
+        ],
+        "comment": "reprendre la premiere image avec les modifications q'on a dit"
       }
     },
     {
@@ -78,8 +88,10 @@
       "illustration_description": "Scène conviviale sous l'arbre à palabres : échange amical de petites bourses de graines entre paysans de différentes générations, avec des sourires et des poignées de main chaleureuses.",
       "image": "assets/images/comment_choisir_ses_semences_de_depart/page_07.jpg",
       "editorial": {
-        "flags": [],
-        "comment": "✅ [Pris en compte le 15/12/2026] Illustration et/ou texte mis à jour selon vos retours (avec références botaniques réelles) — prêt pour validation finale.\n\n---\nRetour initial :\nchanger l'arrier plan\ncote gauche- plutot faire une boutique de semences organique/ ecologiques avec \net a droite un magasin de produit conventionel et chimique"
+        "flags": [
+          "image_review"
+        ],
+        "comment": "changer l'arrier plan\ncote gauche- plutot faire une boutique de semences organique/ ecologiques avec \net a droite un magasin de produit conventionel et chimique"
       }
     },
     {
@@ -89,8 +101,10 @@
       "illustration_description": "Coupe de sol maraîcher riche : paillage de paille, vers de terre actifs, racines saines d'une plante nourrie au compost naturel avec un grand papillon butinant au-dessus.",
       "image": "assets/images/comment_choisir_ses_semences_de_depart/page_08.jpg",
       "editorial": {
-        "flags": [],
-        "comment": "✅ [Pris en compte le 15/12/2026] Illustration et/ou texte mis à jour selon vos retours (avec références botaniques réelles) — prêt pour validation finale.\n\n---\nRetour initial :\nl'arrier plan juste faire un truc flou\nchanger le sachet en un design plus industrielle"
+        "flags": [
+          "image_review"
+        ],
+        "comment": "l'arrier plan juste faire un truc flou\nchanger le sachet en un design plus industrielle"
       }
     },
     {
@@ -100,8 +114,10 @@
       "illustration_description": "Gros plan sur une calebasse contenant des graines tamisées et propres sous une loupe :\n- Coche verte sur les graines lisses et brillantes ✅\n- Croix rouge sur deux graines trouées ou noircies ❌.",
       "image": "assets/images/comment_choisir_ses_semences_de_depart/page_09.jpg",
       "editorial": {
-        "flags": [],
-        "comment": "✅ [Pris en compte le 15/12/2026] Illustration et/ou texte mis à jour selon vos retours (avec références botaniques réelles) — prêt pour validation finale.\n\n---\nRetour initial :\nenlever l'arrier plan"
+        "flags": [
+          "image_review"
+        ],
+        "comment": "enlever l'arrier plan"
       }
     },
     {
@@ -111,8 +127,10 @@
       "illustration_description": "Un jeune maraîcher tenant un carnet et un crayon, écoutant attentivement les explications d'un paysan expérimenté au milieu des cultures.",
       "image": "assets/images/comment_choisir_ses_semences_de_depart/page_10.jpg",
       "editorial": {
-        "flags": [],
-        "comment": "✅ [Pris en compte le 15/12/2026] Illustration et/ou texte mis à jour selon vos retours (avec références botaniques réelles) — prêt pour validation finale.\n\n---\nRetour initial :\nremplacer l'homme par une femme, remplacer la callebasse par un petit bocalles en vert avec etiquettes tomates.\nremplacer le garcon par un maraicher"
+        "flags": [
+          "image_review"
+        ],
+        "comment": "remplacer l'homme par une femme, remplacer la callebasse par un petit bocalles en vert avec etiquettes tomates.\nremplacer le garcon par un maraicher"
       }
     },
     {
@@ -122,8 +140,10 @@
       "illustration_description": "Plan de jardin montrant une petite planche test bien étiquetée \"Test variété locale\" à côté des cultures habituelles du jardinier.",
       "image": "assets/images/comment_choisir_ses_semences_de_depart/page_11.jpg",
       "editorial": {
-        "flags": [],
-        "comment": "✅ [Validé par l'équipe]\n\n---\na ajouter le paillage\nsemi en pepiniers de bac de bidons\n les tomates en mode nakobio  sont planter en une ligne dans la planche (pas deux comme maintenant)\n\nAstrid : c'est mieux ?\njahwezi:\ncest bon"
+        "flags": [
+          "image_review"
+        ],
+        "comment": "a ajouter le paillage\nsemi en pepiniers de bac de bidons\n les tomates en mode nakobio  sont planter en une ligne dans la planche (pas deux comme maintenant)\n\nAstrid : c'est mieux ?\njahwezi:\ncest bon"
       }
     },
     {
@@ -133,8 +153,10 @@
       "illustration_description": "Trois maraîchers se partageant des sachets de semences avec enthousiasme. Des flèches connectent les trois fermes formant un réseau de solidarité semencière.",
       "image": "assets/images/comment_choisir_ses_semences_de_depart/page_12.jpg",
       "editorial": {
-        "flags": [],
-        "comment": "✅ [Pris en compte le 15/12/2026]\n\n---\nencore\n- les semences de tomates- recipiens plus petit (je trouvrai bien - que ca ne soit pas que les calebase tout le temps- mais p.e. une verre/bocale, une boutaille de plastique...\n- et le paillage\n- dans les planche il ne faut que une linge de tomate (pas deux comme cest maintenant)\n\nAstrid : c'est mieux ?"
+        "flags": [
+          "image_review"
+        ],
+        "comment": "encore\n- les semences de tomates- recipiens plus petit (je trouvrai bien - que ca ne soit pas que les calebase tout le temps- mais p.e. une verre/bocale, une boutaille de plastique...\n- et le paillage\n- dans les planche il ne faut que une linge de tomate (pas deux comme cest maintenant)\n\nAstrid : c'est mieux ?"
       }
     },
     {
@@ -144,8 +166,10 @@
       "illustration_description": "Trois signaux d'alerte barrés d'un grand cercle rouge d'interdiction :\n1. Légumes anonymes du supermarché\n2. Graines enrobées de poudre chimique rouge ou rose fluo\n3. Feuille de tomate rabougrie et tachetée de virus.",
       "image": "assets/images/comment_choisir_ses_semences_de_depart/page_13.jpg",
       "editorial": {
-        "flags": [],
-        "comment": "✅ [Pris en compte le 15/12/2026] Illustration et/ou texte mis à jour selon vos retours (avec références botaniques réelles) — prêt pour validation finale.\n\n---\nRetour initial :\nsur celle a droit et a gauche - en mode semences de tomates\n\nAstrid : c'est mieux ?\njahwezi: yes\nle personnage est un peut jeune- peut etre remplacer par un maraicher/e adulte"
+        "flags": [
+          "image_review"
+        ],
+        "comment": "sur celle a droit et a gauche - en mode semences de tomates\n\nAstrid : c'est mieux ?\njahwezi: yes\nle personnage est un peut jeune- peut etre remplacer par un maraicher/e adulte"
       }
     },
     {
@@ -155,8 +179,10 @@
       "illustration_description": "Cahier d'écolier simple posé sur une planche en bois, avec une belle écriture manuscrite et un petit échantillon de graines scotché sur le coin de la page.",
       "image": "assets/images/comment_choisir_ses_semences_de_depart/page_14.jpg",
       "editorial": {
-        "flags": [],
-        "comment": "✅ [Pris en compte le 15/12/2026] Illustration et/ou texte mis à jour selon vos retours (avec références botaniques réelles) — prêt pour validation finale.\n\n---\nRetour initial :\nPlanches- 1 ligne de tomates\npaillage dans les passe pieds\nsemences- peut etre la dans un bocalle en verre avec des semences de tomates dedans\n\nAstrid : c'est mieux ?\nJahwezi:\noui cest mieux\njuste:\nremplacer l' arrier plan par la cloture (on peut voir des arbres derrier)\nla tomate devant dans la calebasse est tres grandes - reduire la taille - changer la callebasse en une caisse et metrre plusierus tomates dedans"
+        "flags": [
+          "image_review"
+        ],
+        "comment": "Planches- 1 ligne de tomates\npaillage dans les passe pieds\nsemences- peut etre la dans un bocalle en verre avec des semences de tomates dedans\n\nAstrid : c'est mieux ?\nJahwezi:\noui cest mieux\njuste:\nremplacer l' arrier plan par la cloture (on peut voir des arbres derrier)\nla tomate devant dans la calebasse est tres grandes - reduire la taille - changer la callebasse en une caisse et metrre plusierus tomates dedans"
       }
     },
     {
@@ -166,8 +192,10 @@
       "illustration_description": "Le maraîcher regarde l'horizon avec confiance, tenant dans ses mains une belle récolte variée et colorée.\nBannière flottante avec le slogan : \"Semences paysannes : autonomie, liberté et abondance !\".",
       "image": "assets/images/comment_choisir_ses_semences_de_depart/page_15.jpg",
       "editorial": {
-        "flags": [],
-        "comment": "✅ [Pris en compte le 15/12/2026] Illustration et/ou texte mis à jour selon vos retours (avec références botaniques réelles) — prêt pour validation finale.\n\n---\nRetour initial :\npaillage des passe pieds\n1 ligne de tomates dans une planche- palaille pour les poivrons\net peut etre enlever l`abaille\n\nAstrid : c'est mieux ?\noui cest mieux- \njuste encore- enlever la plante de tomates devant\net l'arrier plan on peut juste mettre la cloture et enlever le batiments (on dirait que cest en plein rue). \net en lieu de la calebasse - il pourrait porter une caisse avec plein de bocau et de boutaille plastique avec differents semences (visible aussi par des etiuqttes)"
+        "flags": [
+          "image_review"
+        ],
+        "comment": "paillage des passe pieds\n1 ligne de tomates dans une planche- palaille pour les poivrons\net peut etre enlever l`abaille\n\nAstrid : c'est mieux ?\noui cest mieux- \njuste encore- enlever la plante de tomates devant\net l'arrier plan on peut juste mettre la cloture et enlever le batiments (on dirait que cest en plein rue). \net en lieu de la calebasse - il pourrait porter une caisse avec plein de bocau et de boutaille plastique avec differents semences (visible aussi par des etiuqttes)"
       }
     }
   ],

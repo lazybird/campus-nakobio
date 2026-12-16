@@ -114,16 +114,12 @@ def image_to_b64_png(raw_bytes, max_size=(1280, 720)):
     return base64.b64encode(buf.getvalue()).decode("utf-8")
 
 
-def call_openrouter(prompt_text, input_image_bytes=None, ref_images_bytes=None, max_retries=3):
+def call_openrouter(prompt_text, input_image_bytes=None, max_retries=3):
     api_key = load_api_key()
     content = [{"type": "text", "text": prompt_text}]
     if input_image_bytes is not None:
         b64_img = image_to_b64_png(input_image_bytes)
         content.append({"type": "image_url", "image_url": {"url": f"data:image/png;base64,{b64_img}"}})
-    if ref_images_bytes:
-        for ref_bytes in ref_images_bytes:
-            b64_ref = image_to_b64_png(ref_bytes, max_size=(1024, 1024))
-            content.append({"type": "image_url", "image_url": {"url": f"data:image/png;base64,{b64_ref}"}})
 
     payload = {
         "model": MODEL,
@@ -182,7 +178,6 @@ def main():
 
     parser.add_argument("--page", type=int, help="Numéro de page PDF (1-indexed, requis avec --pdf)")
     parser.add_argument("--extra", default="", help="Consignes supplémentaires ou description du correctif")
-    parser.add_argument("--ref", action="append", default=[], help="Photo(s) de référence botanique réelle (répétable)")
     parser.add_argument("--out", required=True, help="Chemin de sortie JPEG")
     parser.add_argument("--no-fade", action="store_true", help="Désactive le fondu blanc périphérique")
     parser.add_argument("--margin-x", type=int, default=65, help="Marge horizontale du fondu blanc (défaut: 65)")
@@ -198,19 +193,6 @@ def main():
         print(f"✓ Post-traité : {args.out} ({img.width}x{img.height}, {os.path.getsize(args.out)//1024} KB)")
         return
 
-    ref_bytes_list = []
-    for ref_path in args.ref:
-        with open(ref_path, "rb") as f:
-            ref_bytes_list.append(f.read())
-
-    ref_note = ""
-    if ref_bytes_list:
-        ref_note = (
-            "\n- BOTANICAL REFERENCE PHOTO(S) ATTACHED: The additional reference photo(s) show the EXACT real-world "
-            "botanical morphology, shape, color, and proportions of the seeds or plants. Reproduce their true botanical "
-            "anatomy faithfully, rendered in the Nakôbio botanical watercolor and sepia ink style."
-        )
-
     if args.pdf:
         if not args.page:
             parser.error("--page est requis avec --pdf")
@@ -218,21 +200,19 @@ def main():
         full_prompt = PROMPT_PDF
         if args.extra:
             full_prompt += f"\n- ADDITIONAL INSTRUCTIONS: {args.extra}"
-        full_prompt += ref_note
-        raw_out = call_openrouter(full_prompt, input_image_bytes=src_bytes, ref_images_bytes=ref_bytes_list)
+        raw_out = call_openrouter(full_prompt, input_image_bytes=src_bytes)
     elif args.edit:
         if not args.extra:
             parser.error("--extra (description du correctif) est requis avec --edit")
         with open(args.edit, "rb") as f:
             src_bytes = f.read()
-        full_prompt = f"{PROMPT_EDIT}\nApply ONLY the following correction(s):\n{args.extra}{ref_note}"
-        raw_out = call_openrouter(full_prompt, input_image_bytes=src_bytes, ref_images_bytes=ref_bytes_list)
+        full_prompt = f"{PROMPT_EDIT}\nApply ONLY the following correction(s):\n{args.extra}"
+        raw_out = call_openrouter(full_prompt, input_image_bytes=src_bytes)
     else:
         full_prompt = f"{PROMPT_TEXT}\nSubject / Scene details:\n{args.prompt}"
         if args.extra:
             full_prompt += f"\nAdditional instructions:\n{args.extra}"
-        full_prompt += ref_note
-        raw_out = call_openrouter(full_prompt, ref_images_bytes=ref_bytes_list)
+        raw_out = call_openrouter(full_prompt)
 
     img = Image.open(io.BytesIO(raw_out)).convert("RGB")
     if not args.no_fade:

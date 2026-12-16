@@ -12,8 +12,10 @@
       "illustration_description": "Plan moyen dans une parcelle maraîchère :\n- Une maraîchère présente une corbeille garnie d'une grande diversité d'aubergines : une grosse violette brillante, une blanche, et des petites aubergines africaines rondes vertes et orangées.\n- Autour d'elle, de grands plants d'aubergines vigoureux et bien feuillus.\n- Titre : \"Module B5 : Récolter et réussir ses graines d'aubergine\".",
       "image": "assets/images/aubergine/page_01.jpg",
       "editorial": {
-        "flags": [],
-        "comment": "✅ [Pris en compte le 15/12/2026] Illustration et/ou texte mis à jour selon vos retours (avec références botaniques réelles) — prêt pour validation finale.\n\n---\nRetour initial :\npaille le sol\nsi possible reduire un peu la taille de l'aubergine violette et la blanche.\nelle nas pas l'air bien contente - et peut etre on peut lui changer les habille - en chemise et jean"
+        "flags": [
+          "image_review"
+        ],
+        "comment": "paille le sol\nsi possible reduire un peu la taille de l'aubergine violette et la blanche.\nelle nas pas l'air bien contente - et peut etre on peut lui changer les habille - en chemise et jean"
       }
     },
     {
@@ -23,8 +25,10 @@
       "illustration_description": "Frise pédagogique en 5 étapes illustrées :\n1. Une jolie fleur mauve d'aubergine avec un insecte.\n2. Un pied d'aubergine sain avec un ruban jaune noué.\n3. Une aubergine violette devenue marron/jaunâtre et fripée.\n4. Une main malaxant des morceaux d'aubergine dans une bassine d'eau claire.\n5. Des graines beiges qui sèchent sur une claie à l'ombre du vent.",
       "image": "assets/images/aubergine/page_02.jpg",
       "editorial": {
-        "flags": [],
-        "comment": "✅ [Pris en compte le 15/12/2026] Illustration et/ou texte mis à jour selon vos retours (avec références botaniques réelles) — prêt pour validation finale.\n\n---\nRetour initial :\nmettre le ruban en bleu\nchanger les semences sur la derniere image - les graines d'aubergine sont plus ronde et platte et maron-doree"
+        "flags": [
+          "image_review"
+        ],
+        "comment": "mettre le ruban en bleu\nchanger les semences sur la derniere image - les graines d'aubergine sont plus ronde et platte et maron-doree"
       }
     },
     {
@@ -41,25 +45,29 @@
       "illustration_description": "Schéma d'aménagement d'une parcelle maraîchère :\n- Une parcelle d'aubergines violettes et une parcelle d'aubergines africaines blanches séparées par une haie d'arbres et une flèche : \"Distance de sécurité : 100 à 200 m avec barrière végétale\".\n- En cartouche : zoom sur un bouton floral enveloppé d'un sachet de gaze blanche fermé par une ficelle.",
       "image": "assets/images/aubergine/page_04.jpg",
       "editorial": {
-        "flags": [],
-        "comment": "✅ [Pris en compte le 15/12/2026] Illustration et/ou texte mis à jour selon vos retours (avec références botaniques réelles) — prêt pour validation finale.\n\n---\nRetour initial :\nmettre du paillage sur les planches d'aubergine\nenlever le champs en arriere plan\net le rplacer par une autre haie nakobio"
+        "flags": [
+          "image_review"
+        ],
+        "comment": "mettre du paillage sur les planches d'aubergine\nenlever le champs en arriere plan\net le rplacer par une autre haie nakobio"
       }
     },
     {
       "page_number": 5,
       "title": "Étape 2 : Sélectionner les plants porte-graines au champ",
-      "text": "<p>Ne ramassez jamais de graines sur un fruit acheté au hasard sur le marché. Vous ignorez la santé et la vigueur de la plante mère.</p><p>Au potager :</p><ul><li><p>Gardez au moins <strong>6 à 12 plants porte-graines</strong> pour maintenir une bonne diversité génétique.</p></li><li><p>Choisissez des pieds trapus, très bien enracinés, sans feuilles jaunies ou flétries.</p></li><li><p>Privilégiez les plants vigoureux qui produisent beaucoup de fruits, même lors des fortes chaleurs.</p></li><li><p>Attachez un morceau de tissu visible sur les pieds sélectionnés.</p></li></ul>",
+      "text": "<p>Ne ramassez jamais de graines sur un fruit acheté au hasard sur le marché. Vous ignorez la santé et la vigueur de la plante mère.</p><p>Au potager :</p><ul><li><p>Gardez au moins <strong>6 à 12 plants porte-graines</strong> pour maintenir une bonne diversité génétique.</p></li><li><p>Choisissez des pieds trapus, très bien enracinés, sans feuilles jaunies ou flétries.</p></li><li><p>Privilégiez les plants vigoureux qui produisent beaucoup de fruits, même lors des fortes chaleurs.</p></li><li><p>Attachez un morceau de tissu visible sur les pieds sélectionnés.</p></li></ul><p></p>",
       "illustration_description": "Vue du champ au soleil :\n- La maraîchère attache un ruban en tissu rouge bien visible sur la branche maîtresse d'un superbe plant d'aubergine chargé de fruits.\n- Au sol, un panneau en bois : \"Plante porte-graines — Défense de récolter\".\n- Une coche verte ✅ souligne la vigueur du feuillage et l'abondance des fruits.",
       "image": "assets/images/aubergine/page_05.jpg",
       "editorial": {
-        "flags": [],
-        "comment": "✅ [Pris en compte le 15/12/2026] Illustration et/ou texte mis à jour selon vos retours (avec références botaniques réelles) — prêt pour validation finale.\n\n---\nRetour initial :\nenlever l'arrier plan et juste mettre en flou\nmettre le paillage\nenlever les bulles et le panneau\nchanger la coleurs du ruban en bleu"
+        "flags": [
+          "image_review"
+        ],
+        "comment": "enlever l'arrier plan et juste mettre en flou\nmettre le paillage\nenlever les bulles et le panneau\nchanger la coleurs du ruban en bleu"
       }
     },
     {
       "page_number": 6,
       "title": "Étape 3 : Le grand secret — La surmaturité du fruit",
-      "text": "<p>Voici l'erreur la plus fréquente des débutants :</p><p>Le fruit d'aubergine, bon pour la cuisine, n'a pas de graines mûres. À ce stade de consommation, les graines sont blanches, minuscules, et incapables de germer.</p><p>Pour faire de la semence, il faut laisser l'aubergine sur le pied jusqu'à sa <strong>complète surmaturité</strong> :</p><ul><li><p>Les aubergines violettes changent de couleur : elles virent au brun, au marron terne, ou au jaune cuir doré.</p></li><li><p>Les aubergines blanches ou vertes locales deviennent jaune foncé, orange ou rouge.</p></li><li><p>Le fruit perd son éclat brillant, la peau devient terne, un peu fripée, et la chair ramollit nettement sous le doigt.</p></li></ul>",
+      "text": "<p>Voici l'erreur la plus fréquente des débutants :</p><p>Le fruit d'aubergine, bon pour la cuisine, n'a pas de graines mûres. À ce stade de consommation, les graines sont blanches, minuscules, et incapables de germer.</p><p>Pour faire de la semence, il faut laisser l'aubergine sur le pied jusqu'à sa <strong>complète surmaturité</strong> :</p><ul><li><p>Les aubergines violettes changent de couleur : elles virent au brun, au marron terne, ou au jaune cuir doree.</p></li><li><p>Les aubergines blanches ou vertes locales deviennent jaune foncé, orange ou rouge.</p></li><li><p>Le fruit perd son éclat brillant, la peau devient terne, un peu fripée, et la chair ramollit nettement sous le doigt.</p></li></ul><p></p>",
       "illustration_description": "Comparaison visuelle en gros plan de deux aubergines :\n- À gauche : une belle aubergine violette, lisse et très brillante. Texte : \"Stade cuisine 🍽️ — Chair tendre mais graines immatures ❌\".\n- À droite : une aubergine devenue marron-jaune, fripée et molle au toucher. Texte : \"Stade semence ✅ — Graines mûres, dures et fertiles !\".\n- Un doigt presse légèrement le fruit mûr pour montrer qu'il est devenu mou comme une éponge.",
       "image": "assets/images/aubergine/page_06.jpg"
     },
@@ -70,63 +78,75 @@
       "illustration_description": "Deux mains au-dessus d'une bassine bleue remplie d'eau :\n- Les mains écrasent et pressent des morceaux de chair d'aubergine ramollie.\n- Les graines brunes se détachent facilement et s'échappent dans l'eau claire.\n- À côté de la bassine, les quartiers d'aubergines jaunes et le couteau de cuisine.",
       "image": "assets/images/aubergine/page_07.jpg",
       "editorial": {
-        "flags": [],
-        "comment": "✅ [Pris en compte le 15/12/2026] Illustration et/ou texte mis à jour selon vos retours (avec références botaniques réelles) — prêt pour validation finale.\n\n---\nRetour initial :\nenlever les calebasse de l'arrier plan\non pourrait mettre 2 corbeille rempli de fruit d'aubergines - avec deux varietes differents\nles fruits sur la table ne sont pas bien - ceux qui sont coupee resemble a des melon- il vaut mieux reprendre des fruits bien mature comme sur l'image davant"
+        "flags": [
+          "image_review"
+        ],
+        "comment": "enlever les calebasse de l'arrier plan\non pourrait mettre 2 corbeille rempli de fruit d'aubergines - avec deux varietes differents\nles fruits sur la table ne sont pas bien - ceux qui sont coupee resemble a des melon- il vaut mieux reprendre des fruits bien mature comme sur l'image davant"
       }
     },
     {
       "page_number": 8,
       "title": "Le tri naturel par décantation dans l'eau",
-      "text": "<p>La magie de l'eau sépare automatiquement le bon grain des déchets :</p><ul><li><p>Laissez reposer l'eau, 2 à 3 minutes.</p></li><li><p>Les bonnes graines, denses et pleines de vie, <strong>coulent directement au fond</strong> de la bassine.</p></li><li><p>Les morceaux de pulpe spongieuse, les lambeaux de peau, et les graines vides et avortées <strong>flottent à la surface</strong>.</p></li><li><p>Versez lentement l'eau du dessus, pour évacuer les déchets flottants. Répétez l'opération si nécessaire.</p></li></ul>",
+      "text": "<p>La magie de l'eau sépare automatiquement le bon grain des déchets :</p><ul><li><p>Laissez reposer l'eau, 2 à 3 minutes.</p></li><li><p>Les bonnes graines, denses et pleines de vie, <strong>coulent directement au fond</strong> de la bassine.</p></li><li><p>Les morceaux de pulpe spongieuse, les lambeaux de peau, et les graines vides et avortées <strong>flottent à la surface</strong>.</p></li><li><p>Versez lentement l'eau du dessus, pour évacuer les déchets flottants. Répétez l'opération si nécessaire.</p></li></ul><p></p>",
       "illustration_description": "Schéma en coupe transversale de la bassine transparente :\n- En haut : l'eau trouble avec des débris de pulpe et graines creuses évacués par le bord incliné.\n- Au fond de la bassine : un beau dépôt de graines beiges bien propres, annotées \"Bonnes graines lourdes ✅\".\n- Une flèche bleue indique le mouvement de décantation : \"Les graines lourdes plongent au fond\".",
       "image": "assets/images/aubergine/page_08.jpg",
       "editorial": {
-        "flags": [],
-        "comment": "✅ [Pris en compte le 15/12/2026] Illustration et/ou texte mis à jour selon vos retours (avec références botaniques réelles) — prêt pour validation finale.\n\n---\nRetour initial :\nchanger les graines en graines d'aubergine (ronde, platte maron-doree) mettre de la pulpe d'aubergine qui flotte (la ca esemble plutot a des residue sech comme pour les ognion)\nenlever l'arrier plan"
+        "flags": [
+          "image_review"
+        ],
+        "comment": "changer les graines en graines d'aubergine (ronde, platte maron-doree) mettre de la pulpe d'aubergine qui flotte (la ca esemble plutot a des residue sech comme pour les ognion)\nenlever l'arrier plan"
       }
     },
     {
       "page_number": 9,
       "title": "Égoutter et rincer les graines",
-      "text": "<p>Une fois les déchets évacués :</p><ul><li><p>Versez le fond de la bassine, à travers une passoire de cuisine ou un tamis à mailles plus fines que les graines.</p></li><li><p>Rincez abondamment les semences, sous un filet d'eau propre, pour enlever les dernières traces de pulpe collante.</p></li><li><p>Contrairement à la tomate, l'aubergine ne demande <strong>aucune fermentation prolongée</strong>. Si vous laissez tremper trop longtemps, les graines risquent de noircir, de pourrir ou de commencer à germer.</p></li></ul>",
+      "text": "<p>Une fois les déchets évacués :</p><ul><li><p>Versez le fond de la bassine, à travers une passoire de cuisine ou tamis à mailles plus petit que les graines.</p></li><li><p>Rincez abondamment les semences, sous un filet d'eau propre, pour enlever les dernières traces de pulpe collante.</p></li><li><p>Contrairement à la tomate, l'aubergine ne demande <strong>aucune fermentation prolongée</strong>. Si vous laissez tremper trop longtemps, les graines risquent de noircir, de pourrir ou de commencer à germer.</p></li></ul><p></p>",
       "illustration_description": "Plan serré sur les mains :\n- Une petite passoire reçoit les graines d'aubergine rincées sous un filet d'eau fraîche versé d'une calebasse.\n- Les graines propres apparaissent beiges, lisses et débarrassées de toute glu.\n- Panneau d'attention ⚠️ : \"Pas de fermentation prolongée ! Sécher dès le rinçage terminé\".",
       "image": "assets/images/aubergine/page_09.jpg",
       "editorial": {
-        "flags": [],
-        "comment": "✅ [Pris en compte le 15/12/2026] Illustration et/ou texte mis à jour selon vos retours (avec références botaniques réelles) — prêt pour validation finale.\n\n---\nRetour initial :\nenlever l'arrier plan-\nmettre la scene sous un hangar ou atelier de sechage\nchanger les graines dans la passoire et ceux pour secher en graines d'aubergine\nenlever les graines flottan dans le bassin"
+        "flags": [
+          "image_review"
+        ],
+        "comment": "enlever l'arrier plan-\nmettre la scene sous un hangar ou atelier de sechage\nchanger les graines dans la passoire et ceux pour secher en graines d'aubergine\nenlever les graines flottan dans le bassin"
       }
     },
     {
       "page_number": 10,
       "title": "Étape 5 : Le séchage rapide à l'ombre",
-      "text": "<p>Les graines d'aubergine doivent être séchées rapidement (en 48 heures maximum) :</p><ul><li><p>Étalez les graines égouttées, en couche très fine, sur un tamis, une claie en moustiquaire, ou une assiette propre.</p></li><li><p>Évitez le papier absorbant ordinaire, sur lequel les graines collent et se déchirent.</p></li><li><p>Placez la claie dans un endroit <strong>ombragé, chaud, et très bien ventilé</strong>.</p></li><li><p>Frottez doucement les graines, après quelques heures, pour éviter qu'elles ne se collent ensemble.</p></li><li><p>Étiquetez le lot en mettant le nom de l'espèce, la variété et l'année pour garder la traçabilité.</p></li></ul>",
+      "text": "<p>Les graines d'aubergine doivent être séchées rapidement (en 48 heures maximum) :</p><ul><li><p>Étalez les graines égouttées, en couche très fine, sur un tamis, une claie en moustiquaire, ou une assiette propre.</p></li><li><p>Évitez le papier absorbant ordinaire, sur lequel les graines collent et se déchirent.</p></li><li><p>Placez la claie dans un endroit <strong>ombragé, chaud, et très bien ventilé</strong>.</p></li><li><p>Frottez doucement les graines, après quelques heures, pour éviter qu'elles se collent ensemble.</p></li><li><p>Étiquetez le lot en mettant le nom de l'espèce, la variété et l'année pour garder la traçabilité.</p></li></ul><p></p>",
       "illustration_description": "Coin de séchage abrité sous un hangar ventilé :\n- Une claie en toile moustiquaire posée en hauteur à l'abri des poules et des rongeurs.\n- Les graines d'aubergine étalées régulièrement.\n- Flèches de vent traversant le hangar : \"Aération naturelle à l'ombre\".\n- Pictogramme interdisant le soleil direct sur la claie ☀️❌.",
       "image": "assets/images/aubergine/page_10.jpg",
       "editorial": {
-        "flags": [],
-        "comment": "✅ [Pris en compte le 15/12/2026] Illustration et/ou texte mis à jour selon vos retours (avec références botaniques réelles) — prêt pour validation finale.\n\n---\nRetour initial :\nchanger en semence d'aubergine \nreduire le maillage de la claie\nrajouter une etiquette"
+        "flags": [
+          "image_review"
+        ],
+        "comment": "changer en semence d'aubergine \nreduire le maillage de la claie\nrajouter une etiquette"
       }
     },
     {
       "page_number": 11,
       "title": "Valider le séchage et conserver les graines",
-      "text": "<p>Faites le test de l'ongle : appuyez fermement avec votre ongle sur une graine.</p><ul><li><p>La graine doit être très dure et ne pas marquer sous l'ongle.</p></li><li><p>Mettez vos semences dans un bocal en verre hermétique, ou un sachet étanche.</p></li><li><p>Ajoutez une cuillère de <strong>cendre de bois tamisée</strong>, pour absorber les dernières traces d'humidité et repousser les charançons.</p></li><li><p>Notez l'espèce, la variété, et l'année sur une étiquette placée à l'intérieur du bocal.</p></li><li><p>Les graines d'aubergine, bien conservées, restent vivantes pendant <strong>5 à 6 ans</strong>.</p></li></ul>",
+      "text": "<p>Faites le test de l'ongle : appuyez fermement avec votre ongle sur une graine.</p><ul><li><p>La graine doit être très dure et ne pas marquer sous l'ongle.</p></li><li><p>Mettez vos semences dans un bocal en verre hermétique, ou un sachet étanche.</p></li><li><p>Ajoutez une cuillère de <strong>cendre de bois tamisée</strong>, pour absorber les dernières traces d'humidité et repousser les charançons.</p></li><li><p>Notez l'espèce, la variété, et l'année sur une étiquette placée à l'intérieur du bocal.</p></li><li><p>Les graines d'aubergine, bien conservées, restent vivantes pendant <strong>5 à 6 ans</strong>.</p></li></ul><p></p>",
       "illustration_description": "Matériel de conservation final sur une table :\n- Test de l'ongle en médaillon : l'ongle glisse sur la graine bien dure sans laisser d'empreinte.\n- Le bocal hermétique rempli de graines mélangées à un peu de cendre grise protectrice.\n- Étiquette : *\"Aubergine ronde locale — Récolte 2026 — 10 plants sélectionnés\"*.",
       "image": "assets/images/aubergine/page_11.jpg",
       "editorial": {
-        "flags": [],
-        "comment": "✅ [Pris en compte le 15/12/2026] Illustration et/ou texte mis à jour selon vos retours (avec références botaniques réelles) — prêt pour validation finale.\n\n---\nRetour initial :\nchanger l'arrier plan en planches nakobio avec des aubergines\nchanger les graines en graines d'aubgeringe- autant dasn le bocal que pour l'image avec le doigt"
+        "flags": [
+          "image_review"
+        ],
+        "comment": "changer l'arrier plan en planches nakobio avec des aubergines\nchanger les graines en graines d'aubgeringe- autant dasn le bocal que pour l'image avec le doigt"
       }
     },
     {
       "page_number": 12,
       "title": "Bravo ! Vous maîtrisez la semence d'aubergine",
-      "text": "<p>Félicitations. Vous savez maintenant extraire et conserver, vous-même, les précieuses graines de vos meilleures aubergines.</p><p>Vous devenez autonome et transmettez des variétés vigoureuses, savoureuses, et parfaitement adaptées à votre terroir.</p><p>Rappel des points essentiels :</p><ul><li><p>Cultiver au moins 6 à 12 plants porte-graines, isolés des autres variétés.</p></li><li><p>Récolter uniquement à <strong>complète surmaturité</strong> (fruits jaunis ou marrons, mous au toucher).</p></li><li><p>Extraire par écrasement dans l'eau, et trier les graines lourdes par décantation.</p></li><li><p>Sécher rapidement à l'ombre, et stocker avec de la cendre en bocal hermétique, si nécessaire.</p></li></ul>",
+      "text": "<p>Félicitations. Vous savez maintenant extraire et conserver, vous-même, les précieuses graines de vos meilleures aubergines.</p><p>Vous devenez autonome et transmettez des variétés vigoureuses, savoureuses, et parfaitement adaptées à votre terroir.</p><p>Rappel des points essentiels :</p><ul><li><p>Cultiver au moins 6 à 12 plants porte-graines, isolés des autres variétés.</p></li><li><p>Récolter uniquement à <strong>complète surmaturité</strong> (fruits jaunis ou marrons, mous au toucher).</p></li><li><p>Extraire par écrasement dans l'eau, et trier les graines lourdes par décantation.</p></li><li><p>Sécher rapidement à l'ombre, et stocker avec de la cendre en bocal hermétique, si nécessaire.</p></li></ul><p></p>",
       "illustration_description": "Scène finale chaleureuse :\n- La maraîchère montre fièrement son bocal de semences d'aubergines étiqueté à d'autres paysans du village.\n- En arrière-plan, une magnifique planche d'aubergines saines en pleine production.\n- Grand panneau de validation avec un coche vert ✅ : \"Autonomie maraîchère — Semences reproductibles garanties\".",
       "image": "assets/images/aubergine/page_12.jpg",
       "editorial": {
-        "flags": [],
-        "comment": "✅ [Pris en compte le 15/12/2026] Illustration et/ou texte mis à jour selon vos retours (avec références botaniques réelles) — prêt pour validation finale.\n\n---\nRetour initial :\nchanger les graines dans le bocale en graines d'aubergine,\nenlever le panneau\nchanger l'arrier plan en planches nakobio rempli avec des plantes d'aubergine"
+        "flags": [
+          "image_review"
+        ],
+        "comment": "changer les graines dans le bocale en graines d'aubergine,\nenlever le panneau\nchanger l'arrier plan en planches nakobio rempli avec des plantes d'aubergine"
       }
     }
   ],

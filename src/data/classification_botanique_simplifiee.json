@@ -13,7 +13,7 @@
       "image": "assets/images/classification_botanique_simplifiee/page_01.jpg",
       "editorial": {
         "flags": [],
-        "comment": "✅ [Pris en compte / Validé]\n\n---\nJahwezi: cest bon- juste il faudrait qúon change l`image aussi dans le cataloque\net pour le texte:\nPourquoi UN (en lieu de DEUX) concombres, plantés à côté d'un melon, ne donnent aucun problème, alors que deux piments différents changent complètement de goût ?\n\n[Appliqué] Texte corrigé au singulier (« un concombre planté... ne donne ») et miniature catalogue mise à jour."
+        "comment": "Jahwezi: cest bon- juste il faudrait qúon change l`image aussi dans le cataloque\net pour le texte:\nPourquoi UN (en lieu de DEUX) concombres, plantés à côté d'un melon, ne donnent aucun problème, alors que deux piments différents changent complètement de goût ?\n\n[Appliqué] Texte corrigé au singulier (« un concombre planté... ne donne ») et miniature catalogue mise à jour."
       }
     },
     {
@@ -30,8 +30,10 @@
       "illustration_description": "Schéma clair avec pictogrammes :\n- Deux variétés de tomates qui échangent du pollen : flèche verte avec mention \"Se croisent facilement ⚠️\".\n- Une tomate et une carotte côte à côte : grand bouclier infranchissable avec mention \"Croisement impossible ❌\".",
       "image": "assets/images/classification_botanique_simplifiee/page_03.jpg",
       "editorial": {
-        "flags": [],
-        "comment": "✅ [Pris en compte / Validé]\n\n---\nTa proposition de texte est valide-\npour l`image il vaut mieux remplacer le stomates par des concombre ou des courges.\n\nAstrid : c'est mieux ?\nJahwezi: Mince- il vaut mieux prendre des concombre a la place des courge (puisque dans courge il y a des especes differentes - avec les concombre ca sera plus net)"
+        "flags": [
+          "image_review"
+        ],
+        "comment": "Ta proposition de texte est valide-\npour l`image il vaut mieux remplacer le stomates par des concombre ou des courges.\n\nAstrid : c'est mieux ?\nJahwezi: Mince- il vaut mieux prendre des concombre a la place des courge (puisque dans courge il y a des especes differentes - avec les concombre ca sera plus net)"
       }
     },
     {
@@ -52,8 +54,10 @@
       "illustration_description": "Tableau visuel simple :\n- Concombre ↔️ Melon = Croix rouge \"Pas de croisement ✅\"\n- Melon de variété A ↔️ Melon de variété B = Flèche d'avertissement \"Croisement immédiat ⚠️\".",
       "image": "assets/images/classification_botanique_simplifiee/page_05.jpg",
       "editorial": {
-        "flags": [],
-        "comment": "✅ [Pris en compte / Validé]\n\n---\nAstrid : est ce que l'image est bien ?\nJahwezi: yes - super"
+        "flags": [
+          "image_review"
+        ],
+        "comment": "Astrid : est ce que l'image est bien ?\nJahwezi: yes - super"
       }
     },
     {
@@ -88,8 +92,10 @@
       "illustration_description": "Coupe en gros plan d'une fleur de haricot encore fermée comme un cocon : les organes mâles déposent déjà le pollen directement sur l'organe femelle à l'abri du vent et des insectes.\nPicto : cadenas fermé \"Fidélité garantie ✅\".",
       "image": "assets/images/classification_botanique_simplifiee/page_09.jpg",
       "editorial": {
-        "flags": [],
-        "comment": "✅ [Pris en compte le 15/12/2026] Illustration mise à jour selon vos retours (avec références botaniques réelles) — prêt pour validation finale.\n\n---\nRetour initial :\nles planches sont magnifiques- mais la fleur n´est pas la fleur dùn fabacae typique - il vaut mieux juste reprendre une de fleurs de haricot pas decoupe comme en haut\n\nAstrid : c'est mieux ?\nJahwezi: tu veux bien mettre une fleurs vraiment classique ferme stp- je trouve cest du au coupage de la fleurs que ca ne fait pas reconnaitre la forme de fleurs classique des haricot"
+        "flags": [
+          "image_review"
+        ],
+        "comment": "les planches sont magnifiques- mais la fleur n´est pas la fleur dùn fabacae typique - il vaut mieux juste reprendre une de fleurs de haricot pas decoupe comme en haut\n\nAstrid : c'est mieux ?\nJahwezi: tu veux bien mettre une fleurs vraiment classique ferme stp- je trouve cest du au coupage de la fleurs que ca ne fait pas reconnaitre la forme de fleurs classique des haricot"
       }
     },
     {
@@ -129,7 +135,7 @@
       "image": "assets/images/classification_botanique_simplifiee/page_13.jpg",
       "editorial": {
         "flags": [],
-        "comment": "✅ [Pris en compte / Validé]\n\n---\njahwezi: cèst l`invers: les poivrons et piments se croisent facilement- le mais se croisent a 100 pourcent avec le vent\n\n[Appliqué] Correction effectuée : piments/poivrons se croisent facilement (via insectes), maïs se croise à 100 % avec le vent."
+        "comment": "jahwezi: cèst l`invers: les poivrons et piments se croisent facilement- le mais se croisent a 100 pourcent avec le vent\n\n[Appliqué] Correction effectuée : piments/poivrons se croisent facilement (via insectes), maïs se croise à 100 % avec le vent."
       }
     },
     {
@@ -151,7 +157,7 @@
       "image": "assets/images/classification_botanique_simplifiee/page_15.jpg",
       "editorial": {
         "flags": [],
-        "comment": "✅ [Pris en compte / Validé]\n\n---\nYes - valide\njaunir un peu le paillage - sinon cest tres bien\n\nAstrid : c'est mieux ?"
+        "comment": "Yes - valide\njaunir un peu le paillage - sinon cest tres bien\n\nAstrid : c'est mieux ?"
       }
     },
     {
@@ -161,8 +167,10 @@
       "illustration_description": "Le maraîcher montre fièrement un panneau en bois planté au bout de sa planche indiquant la famille et la variété, avec le pouce levé 👍.\nPlusieurs légumes des 4 familles forment une couronne protectrice tout autour du dessin.",
       "image": "assets/images/classification_botanique_simplifiee/page_16.jpg",
       "editorial": {
-        "flags": [],
-        "comment": "✅ [Pris en compte le 15/12/2026] Illustration mise à jour selon vos retours (avec références botaniques réelles) — prêt pour validation finale.\n\n---\nRetour initial :\nrefaire le plants de poivron stp\nil faut rajouter des fruits - les feuilles des images plus haut sont mieux- plus charactersitique\n\nAstrid : c'est mieux ? J'ai refait l'image pour être plus proche des autres images. J'ai aussi remplacé la planche de poivrons par des courges car ce n'est pas recommandé de planter des poivrons à côté des piments."
+        "flags": [
+          "image_review"
+        ],
+        "comment": "refaire le plants de poivron stp\nil faut rajouter des fruits - les feuilles des images plus haut sont mieux- plus charactersitique\n\nAstrid : c'est mieux ? J'ai refait l'image pour être plus proche des autres images. J'ai aussi remplacé la planche de poivrons par des courges car ce n'est pas recommandé de planter des poivrons à côté des piments."
       }
     }
   ],
