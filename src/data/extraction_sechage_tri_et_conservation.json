@@ -12,8 +12,10 @@
       "illustration_description": "Une belle table de travail en bois sous un préau ombragé : fruits mûrs colorés (tomates bien rouges, courge dorée, piments), couteau, cuillère, récipients d'eau claire et bocaux en verre.",
       "image": "assets/images/extraction_sechage_tri_et_conservation/page_01.jpg",
       "editorial": {
-        "flags": [],
-        "comment": "✅ [Pris en compte le 15/12/2026] Illustration mise à jour selon vos retours (avec références botaniques réelles) — prêt pour validation finale.\n\n---\nRetour initial :\nremplacer les deux bols derriere par de la cendre de bois et des feuilles de neems seche"
+        "flags": [
+          "image_review"
+        ],
+        "comment": "remplacer les deux bols derriere par de la cendre de bois et des feuilles de neems seche"
       }
     },
     {
@@ -30,8 +32,10 @@
       "illustration_description": "Gros plan sur une graine de tomate entourée de sa capsule gélatineuse translucide, puis une flèche montrant la même graine débarrassée de sa gelée, nette et poilue.",
       "image": "assets/images/extraction_sechage_tri_et_conservation/page_03.jpg",
       "editorial": {
-        "flags": [],
-        "comment": "✅ [Pris en compte le 15/12/2026] Illustration mise à jour selon vos retours (avec références botaniques réelles) — prêt pour validation finale.\n\n---\nRetour initial :\nremplacer les deux graines en gros plan - par des graine de concombre\nle concombre que la dame decoupe - doit etre decoupe en long et non en rondele, lui mettre une petite cuillere dans la main et un couteau sur la table.\nles plants de l'arrier plan n' existe pas - il vaut mieux les enlever et remplacer par des nuages flou - comme du cote droite de l' image. \nl´eau pour rincer les graines tombe drolement du ciel -  il vaut mieux remplacer par robinet."
+        "flags": [
+          "image_review"
+        ],
+        "comment": "remplacer les deux graines en gros plan - par des graine de concombre\nle concombre que la dame decoupe - doit etre decoupe en long et non en rondele, lui mettre une petite cuillere dans la main et un couteau sur la table.\nles plants de l'arrier plan n' existe pas - il vaut mieux les enlever et remplacer par des nuages flou - comme du cote droite de l' image. \nl´eau pour rincer les graines tombe drolement du ciel -  il vaut mieux remplacer par robinet."
       }
     },
     {
@@ -41,8 +45,10 @@
       "illustration_description": "Schéma séquentiel en trois étapes :\n- Étape 1 : Pressage des demi-tomates au-dessus d'un bocal en verre.\n- Étape 2 : Le bocal contient le jus et les graines.\n- Étape 3 : Tissu fin noué sur le bocal avec un élastique, placé sur une étagère à l'ombre.",
       "image": "assets/images/extraction_sechage_tri_et_conservation/page_04.jpg",
       "editorial": {
-        "flags": [],
-        "comment": "✅ [Pris en compte le 15/12/2026] Illustration mise à jour selon vos retours (avec références botaniques réelles) — prêt pour validation finale.\n\n---\nRetour initial :\npour l' image - il faut retrirer la main qui tien le bocale"
+        "flags": [
+          "image_review"
+        ],
+        "comment": "pour l' image - il faut retrirer la main qui tien le bocale"
       }
     },
     {
@@ -52,8 +58,10 @@
       "illustration_description": "Vue à travers le bocal en verre :\n- En haut : fine pellicule blanche et débris flottants.\n- Au fond : les bonnes graines propres tombées au fond.\nUne horloge affiche : \"24 à 48h maximum sous climat chaud ⚠️\".",
       "image": "assets/images/extraction_sechage_tri_et_conservation/page_05.jpg",
       "editorial": {
-        "flags": [],
-        "comment": "✅ [Pris en compte le 15/12/2026] Illustration mise à jour selon vos retours (avec références botaniques réelles) — prêt pour validation finale.\n\n---\nRetour initial :\nelle est bien - juste les semences ne resemble pas assez aux semences de tomates - ils sont arrondi d' un cote et de l' autre ils sont legerment pointu - donc plutot comme un larme et legerment poilue"
+        "flags": [
+          "image_review"
+        ],
+        "comment": "elle est bien - juste les semences ne resemble pas assez aux semences de tomates - ils sont arrondi d' un cote et de l' autre ils sont legerment pointu - donc plutot comme un larme et legerment poilue"
       }
     },
     {
@@ -63,8 +71,10 @@
       "illustration_description": "Une personne passe les graines de courge sous l'eau dans une passoire en frottant avec les doigts pour détacher les filaments oranges. Les graines ressortent toutes blanches et propres.",
       "image": "assets/images/extraction_sechage_tri_et_conservation/page_06.jpg",
       "editorial": {
-        "flags": [],
-        "comment": "✅ [Pris en compte le 15/12/2026] Illustration et/ou texte mis à jour selon vos retours (avec références botaniques réelles) — prêt pour validation finale.\n\n---\nRetour initial :\nenlever le plants en pots en arriere plan\nla charre d`eau par un robinet\naussi la personne q`on ne voit que a moite parait plus grande- ajuster le sdeux personnes"
+        "flags": [
+          "image_review"
+        ],
+        "comment": "enlever le plants en pots en arriere plan\nla charre d`eau par un robinet\naussi la personne q`on ne voit que a moite parait plus grande- ajuster le sdeux personnes"
       }
     },
     {
@@ -74,8 +84,10 @@
       "illustration_description": "Gros plan sur les mains du maraîcher rinçant une passoire pleine de graines sous un robinet ou une gourde d'eau propre. L'eau qui s'écoule est limpide.",
       "image": "assets/images/extraction_sechage_tri_et_conservation/page_07.jpg",
       "editorial": {
-        "flags": [],
-        "comment": "✅ [Pris en compte le 15/12/2026] Illustration mise à jour selon vos retours (avec références botaniques réelles) — prêt pour validation finale.\n\n---\nRetour initial :\nenlever les plants en arriere plan\nenlever aussi la boule autour du robinet\nechangez les graines de l' image( dans le panier de rincage) avec des graines de courges"
+        "flags": [
+          "image_review"
+        ],
+        "comment": "enlever les plants en arriere plan\nenlever aussi la boule autour du robinet\nechangez les graines de l' image( dans le panier de rincage) avec des graines de courges"
       }
     },
     {
@@ -86,7 +98,7 @@
       "image": "assets/images/extraction_sechage_tri_et_conservation/page_08.jpg",
       "editorial": {
         "flags": [],
-        "comment": "✅ [Pris en compte le 15/12/2026] Illustration mise à jour selon vos retours (avec références botaniques réelles) — prêt pour validation finale.\n\n---\nRetour initial :\nremplacer le graine par des graines de courges\nles semences sur l' image ne resemble pas a des graines de legumes - celle de gauche on dirait de patates"
+        "comment": "remplacer le graine par des graines de courges\nles semences sur l' image ne resemble pas a des graines de legumes - celle de gauche on dirait de patates"
       }
     },
     {
@@ -96,8 +108,10 @@
       "illustration_description": "Deux bons supports illustrés :\n1. Une claie tressée traditionnelle à mailles fines surélevée du sol.\n2. Des filtres à café suspendus à une corde à linge avec des pinces sous un préau.",
       "image": "assets/images/extraction_sechage_tri_et_conservation/page_09.jpg",
       "editorial": {
-        "flags": [],
-        "comment": "✅ [Pris en compte le 15/12/2026] Illustration mise à jour selon vos retours (avec références botaniques réelles) — prêt pour validation finale.\n\n---\nRetour initial :\nsur la table de tamis - sur une moite mettre \" une grande\" quantite de semences (courges) et sur luatre moite plusieurs petits assiette avec des graines differents - rajouter des etiquettes pour chacun.\nsur l' arrier plan les plants sont encore inexisteant- rempacer par des planche nakobio avec nos legumes maraiche"
+        "flags": [
+          "image_review"
+        ],
+        "comment": "sur la table de tamis - sur une moite mettre \" une grande\" quantite de semences (courges) et sur luatre moite plusieurs petits assiette avec des graines differents - rajouter des etiquettes pour chacun.\nsur l' arrier plan les plants sont encore inexisteant- rempacer par des planche nakobio avec nos legumes maraiche"
       }
     },
     {
@@ -108,7 +122,7 @@
       "image": "assets/images/extraction_sechage_tri_et_conservation/page_10.jpg",
       "editorial": {
         "flags": [],
-        "comment": "✅ [Pris en compte le 15/12/2026] Illustration mise à jour selon vos retours (avec références botaniques réelles) — prêt pour validation finale.\n\n---\nRetour initial :\nenlever la callebasse et le cadre a droite \net les feuilles a gauche"
+        "comment": "enlever la callebasse et le cadre a droite \net les feuilles a gauche"
       }
     },
     {
@@ -118,8 +132,10 @@
       "illustration_description": "Le geste traditionnel du vannage :\nUne maraîchère debout verse une pluie de graines depuis une calebasse haute. La brise dévie les débris légers sur le côté, tandis que les belles graines denses retombent en ligne droite dans la bassine au sol.",
       "image": "assets/images/extraction_sechage_tri_et_conservation/page_11.jpg",
       "editorial": {
-        "flags": [],
-        "comment": "✅ [Pris en compte le 15/12/2026] Illustration mise à jour selon vos retours (avec références botaniques réelles) — prêt pour validation finale.\n\n---\nRetour initial :\nchanger le arrier plan en ferme nakobio: planches permanantes paille, dessign de microferme.\ndevant - rajouter une natte en dessou du recipien par terre.\nenlever les ognions et gombo (legumes ) qui tombe d`une recipient a l`autre et remplacer par des graines de haricots."
+        "flags": [
+          "image_review"
+        ],
+        "comment": "changer le arrier plan en ferme nakobio: planches permanantes paille, dessign de microferme.\ndevant - rajouter une natte en dessou du recipien par terre.\nenlever les ognions et gombo (legumes ) qui tombe d`une recipient a l`autre et remplacer par des graines de haricots."
       }
     },
     {
@@ -129,8 +145,10 @@
       "illustration_description": "Un bol transparent en verre rempli d'eau :\n- À la surface flottent quelques cosses et graines creuses avec une cuillère qui les retire.\n- Au fond reposent les graines noires et denses.\nMention : \"Graines lourdes au fond = graines vivantes ✅\".",
       "image": "assets/images/extraction_sechage_tri_et_conservation/page_12.jpg",
       "editorial": {
-        "flags": [],
-        "comment": "✅ [Pris en compte le 15/12/2026] Illustration et/ou texte mis à jour selon vos retours (avec références botaniques réelles) — prêt pour validation finale.\n\n---\nRetour initial :\nmettre des planches nakobio avec des porte graines d' ongnion en arrier plan \"plantes bien forme avec bulbes et des tiges floraux maintenue par deux ligne de files de maintien a droite et a gauche.\nenlever le pots avec les plants\nenlever les capsules de pavots (il y en a deux)\nenlever les tomates sur la table et aussi la tige avec des feuilles de tomates et des fruits harcicots a cote des tomates sur la table\najouter sur la table des varites d' ongion differents (rouge, jaune ronde, allonge) en gardant le poireau et le fleurs d' oignon sech\net echanger les graines et les residue sech qui flotte dans le bols avec ceux des ognion"
+        "flags": [
+          "image_review"
+        ],
+        "comment": "mettre des planches nakobio avec des porte graines d' ongnion en arrier plan \"plantes bien forme avec bulbes et des tiges floraux maintenue par deux ligne de files de maintien a droite et a gauche.\nenlever le pots avec les plants\nenlever les capsules de pavots (il y en a deux)\nenlever les tomates sur la table et aussi la tige avec des feuilles de tomates et des fruits harcicots a cote des tomates sur la table\najouter sur la table des varites d' ongion differents (rouge, jaune ronde, allonge) en gardant le poireau et le fleurs d' oignon sech\net echanger les graines et les residue sech qui flotte dans le bols avec ceux des ognion"
       }
     },
     {
@@ -140,8 +158,10 @@
       "illustration_description": "Trois vignettes d'alerte :\n1. Goutte d'eau avec moisissure verte ⚠️\n2. Thermomètre qui explose sous la canicule ⚠️\n3. Charançon grignotant un grain de haricot ⚠️",
       "image": "assets/images/extraction_sechage_tri_et_conservation/page_13.jpg",
       "editorial": {
-        "flags": [],
-        "comment": "✅ [Pris en compte le 15/12/2026] Illustration et/ou texte mis à jour selon vos retours (avec références botaniques réelles) — prêt pour validation finale.\n\n---\nRetour initial :\nenlever le cadrage et plutot cadre chaqu' une de ses trois images.\nutliser partout les graines de harciot (donc changer dans la deuxieme )\nenlver les taches verte dasn la goute d' eau"
+        "flags": [
+          "image_review"
+        ],
+        "comment": "enlever le cadrage et plutot cadre chaqu' une de ses trois images.\nutliser partout les graines de harciot (donc changer dans la deuxieme )\nenlver les taches verte dasn la goute d' eau"
       }
     },
     {
@@ -154,23 +174,27 @@
     {
       "page_number": 15,
       "title": "La cendre et les feuilles protectrices contre les insectes",
-      "text": "<p>Vous pouvez protéger vos haricots, maïs, niébés et aussi vos céréales contre les insectes ravageurs, sans produits chimiques, de façon préventive avec :</p><p><strong>La cendre de bois tamisée</strong> : mélangez un tiers de cendre fine, très sèche, avec deux tiers de graines dans le bocal. La cendre étouffe les insectes et assèche l'air.</p><p>Vous pouvez également utiliser <strong>des feuilles répulsives</strong> : ajoutez des feuilles sèches de neem, ou du piment séché, piquant dans le contenant.</p><p>Vos semences resteront intactes pendant des mois.</p>",
+      "text": "<p>Vous pouvez protéger vos haricots, maïs, niébés et aussi vos céréales contre les insects ravageurs, sans produit chimiques de façon préventive avec:</p><p><strong>La cendre de bois tamisée</strong> : mélangez un tiers de cendre fine, très sèche, avec deux tiers de graines dans le bocal. La cendre étouffe les insectes et assèche l'air.</p><p>Vous pouvez également utiliser<strong> des feuilles répulsives</strong> : ajoutez des feuilles sèches de neem, ou du piment séché, piquant dans le contenant.</p><p>Vos semences resteront intactes pendant des mois.</p>",
       "illustration_description": "Gros plan sur la préparation :\nLe maraîcher verse de la cendre de bois très fine et tamisée sur des haricots dans un bocal, puis pose deux piments rouges très secs sur le dessus avant de fermer le couvercle.\nAnnotation : \"100 % naturel et zéro insecte ✅\".",
       "image": "assets/images/extraction_sechage_tri_et_conservation/page_15.jpg",
       "editorial": {
-        "flags": [],
-        "comment": "✅ [Pris en compte le 15/12/2026] Illustration et/ou texte mis à jour selon vos retours (avec références botaniques réelles) — prêt pour validation finale.\n\n---\nRetour initial :\nchanger le couvert du bocale en une couvert hermetiquement etange.\nchanger le feuilles en feuilles de neem\nchanger le tamis en un vrai tamis"
+        "flags": [
+          "image_review"
+        ],
+        "comment": "changer le couvert du bocale en une couvert hermetiquement etange.\nchanger le feuilles en feuilles de neem\nchanger le tamis en un vrai tamis"
       }
     },
     {
       "page_number": 16,
       "title": "L'étiquetage précis : la mémoire de votre travail",
-      "text": "<p>Une graine sans étiquette est une semence perdue.</p><p>Collez sur chaque bocal un papier indiquant :</p><p>Premièrement, le nom du légume, de la variété et une petite description (ex : <em>Tomate locale ronde, rouge, 100 g/fruit</em>).</p><p>Deuxièmement, le lieu de récolte (votre champ ou village).</p><p>Enfin, le mois et l'année de la récolte (ex : *Mars 2026*).</p><p>Glissez également un petit papier identique à l'intérieur du bocal, au cas où l'étiquette extérieure se décollerait.</p>",
+      "text": "<p>Une graine sans étiquette est une semence perdue.</p><p>Collez sur chaque bocal un papier indiquant :</p><p>Premièrement, nom du legume, de la variété et une petite description (ex : *Tomate locale ronde, rouge, 100g/fruit*).</p><p>Deuxièmement, le lieu de récolte (votre champ ou village).</p><p>Enfin, le mois et l'année de la récolte (ex : *Mars 2026*).</p><p>Glissez également un petit papier identique à l'intérieur du bocal, au cas où l'étiquette extérieure se décollerait.</p>",
       "illustration_description": "Bocal de semences avec une belle étiquette lisible scotchée dessus :\n\"Piment doux d'hivernage — Parcelle du bas — Récolte Février 2026 — Germination 90%\".\nUn double du papier est visible à l'intérieur contre la paroi vitrée.",
       "image": "assets/images/extraction_sechage_tri_et_conservation/page_16.jpg",
       "editorial": {
-        "flags": [],
-        "comment": "✅ [Pris en compte le 15/12/2026] Illustration et/ou texte mis à jour selon vos retours (avec références botaniques réelles) — prêt pour validation finale.\n\n---\nRetour initial :\nechanger l' arriere plan avec microferm dessign nakobio,\nenlever l' etiquette debout a gauche\nechanger les graines avec des graines de courges\nsur les etiquettes tu pourrait mettre un petit dessin de courge differents dans les deux vers, l`epingle-maps et le caledrier\nenlever la plants en pots"
+        "flags": [
+          "image_review"
+        ],
+        "comment": "echanger l' arriere plan avec microferm dessign nakobio,\nenlever l' etiquette debout a gauche\nechanger les graines avec des graines de courges\nsur les etiquettes tu pourrait mettre un petit dessin de courge differents dans les deux vers, l`epingle-maps et le caledrier\nenlever la plants en pots"
       }
     },
     {
@@ -180,8 +204,10 @@
       "illustration_description": "Intérieur d'une maison traditionnelle fraîche : une grande jarre en terre cuite posée sur un support surélevé contenant les bocaux hermétiques bien rangés, loin de la fenêtre et du soleil.",
       "image": "assets/images/extraction_sechage_tri_et_conservation/page_17.jpg",
       "editorial": {
-        "flags": [],
-        "comment": "✅ [Pris en compte le 15/12/2026] Illustration et/ou texte mis à jour selon vos retours (avec références botaniques réelles) — prêt pour validation finale.\n\n---\nRetour initial :\nremplacer la charre par une etageres bien range\nchaque etage avec des bocaux de varietes differents- p. e une etage : plusierurs varites de tomates, deuxieme etage, avec plusierus varietes courges, ognion, concombre, salades. en symbolisant les varietes par des petite image sur etiquettes sur les bocaux.\nenlever les plants acrocher au mur\nenlever la fenetre, changer le clichees de case ronde en un endroit de stockage bioclimatique pour les semences- frais, sombre et sech"
+        "flags": [
+          "image_review"
+        ],
+        "comment": "remplacer la charre par une etageres bien range\nchaque etage avec des bocaux de varietes differents- p. e une etage : plusierurs varites de tomates, deuxieme etage, avec plusierus varietes courges, ognion, concombre, salades. en symbolisant les varietes par des petite image sur etiquettes sur les bocaux.\nenlever les plants acrocher au mur\nenlever la fenetre, changer le clichees de case ronde en un endroit de stockage bioclimatique pour les semences- frais, sombre et sech"
       }
     },
     {
@@ -191,8 +217,10 @@
       "illustration_description": "Le maraîcher contemple une belle étagère remplie de bocaux de graines étiquetés et scellés. Les pots rayonnent d'une douce lueur dorée, symbolisant la richesse et l'autonomie paysanne. Grandes coches vertes ✅ et banderole de réussite du socle fondamental.",
       "image": "assets/images/extraction_sechage_tri_et_conservation/page_18.jpg",
       "editorial": {
-        "flags": [],
-        "comment": "✅ [Pris en compte le 15/12/2026] Illustration et/ou texte mis à jour selon vos retours (avec références botaniques réelles) — prêt pour validation finale.\n\n---\nRetour initial :\nmettre cette etageres dans l' endroit bioclimatique comme on a dit auparavant.\nenlever les fruits dans le bocaux et echanger avec des graines- comme on a dit pour l' image davant. lui mettre un t-shirt et un jean.\nenlever la bande de medaille en haut de l' image"
+        "flags": [
+          "image_review"
+        ],
+        "comment": "mettre cette etageres dans l' endroit bioclimatique comme on a dit auparavant.\nenlever les fruits dans le bocaux et echanger avec des graines- comme on a dit pour l' image davant. lui mettre un t-shirt et un jean.\nenlever la bande de medaille en haut de l' image"
       }
     }
   ],

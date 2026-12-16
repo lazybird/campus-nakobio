@@ -12,8 +12,10 @@
       "illustration_description": "Plan rapproché : une belle fleur jaune de courge baignée par les premiers rayons du soleil matinal, couverte de rosée, avec une abeille entrant à l'intérieur.",
       "image": "assets/images/la_pollinisation/page_01.jpg",
       "editorial": {
-        "flags": [],
-        "comment": "✅ [Pris en compte le 09/12/2026] Illustration régénérée selon vos retours — prêt pour validation finale.\n\n---\nRetour initial :\nSans fleur, pas de fruit. Sans fruit, pas de graine !\n\nTexte:\nPour devenir un bon producteur de semences, vous devez comprendre comment les plantes \"se reproduissent\" ( en lieu de: font des bébés.)\nimage:\nenlever les outils (pele et autre)\n\nAstrid : je propose aussi de modifier le texte pour supprimer \"au soleil levant\" car ça n'a rien à faire ici."
+        "flags": [
+          "image_review"
+        ],
+        "comment": "Sans fleur, pas de fruit. Sans fruit, pas de graine !\n\nTexte:\nPour devenir un bon producteur de semences, vous devez comprendre comment les plantes \"se reproduissent\" ( en lieu de: font des bébés.)\nimage:\nenlever les outils (pele et autre)\n\nAstrid : je propose aussi de modifier le texte pour supprimer \"au soleil levant\" car ça n'a rien à faire ici.\n\n[IA 2026-12-09] Illustration régénérée selon vos retours et contrôlée visuellement — à valider par Jahwezi/Astrid."
       }
     },
     {
@@ -23,8 +25,10 @@
       "illustration_description": "Dessin schématique épuré et poétique :\n- Grains de pollen dorés tombant comme des paillettes lumineuses sur l'entrée de la fleur femelle.\n- Au fond de la fleur, plusieurs petits ovales blancs qui s'illuminent en vert : les futures graines.",
       "image": "assets/images/la_pollinisation/page_02.jpg",
       "editorial": {
-        "flags": [],
-        "comment": "✅ [Pris en compte le 09/12/2026] Illustration régénérée selon vos retours — prêt pour validation finale.\n\n---\nRetour initial :\nimage:\nle decor en arrier plan est superflux et on dirait que la fleurs est plante directement dans la terre- la fleurs uniquement suffit- peut etre rendre plus en evidence le pollen jaune or.\npuis on ne reconnais pas la fleurs qui est presente - ca serait mieux de prendre p.e. une fleurs de choux\nTexte: \nvalide"
+        "flags": [
+          "image_review"
+        ],
+        "comment": "image:\nle decor en arrier plan est superflux et on dirait que la fleurs est plante directement dans la terre- la fleurs uniquement suffit- peut etre rendre plus en evidence le pollen jaune or.\npuis on ne reconnais pas la fleurs qui est presente - ca serait mieux de prendre p.e. une fleurs de choux\nTexte: \nvalide\n\n[IA 2026-12-09] Illustration régénérée selon vos retours et contrôlée visuellement — à valider par Jahwezi/Astrid."
       }
     },
     {
@@ -34,8 +38,10 @@
       "illustration_description": "Zoom pédagogique sur une étamine :\n- Tige fine (\"le filet\")\n- Tête bombée recouverte d'un tapis de poudre jaune (\"l'anthère avec le pollen\")\nAnnotation simple : \"Partie mâle (fabrique le pollen)\".",
       "image": "assets/images/la_pollinisation/page_03.jpg",
       "editorial": {
-        "flags": [],
-        "comment": "✅ [Pris en compte le 09/12/2026] Illustration régénérée selon vos retours — prêt pour validation finale.\n\n---\nRetour initial :\nImage:\nle principe est bon - just il faut remplacer par une fleurs de legumes comme le choux"
+        "flags": [
+          "image_review"
+        ],
+        "comment": "Image:\nle principe est bon - just il faut remplacer par une fleurs de legumes comme le choux\n\n[IA 2026-12-09] Illustration régénérée selon vos retours et contrôlée visuellement — à valider par Jahwezi/Astrid."
       }
     },
     {
@@ -45,8 +51,10 @@
       "illustration_description": "Zoom pédagogique sur le pistil :\n- Tête supérieure collante (\"le stigmate\") recevant un grain de pollen\n- Tube conducteur\n- Base renflée (\"l'ovaire\") contenant les futurs pépins ou graines.",
       "image": "assets/images/la_pollinisation/page_04.jpg",
       "editorial": {
-        "flags": [],
-        "comment": "✅ [Pris en compte le 09/12/2026] Illustration régénérée selon vos retours — prêt pour validation finale.\n\n---\nRetour initial :\nImage:\nplutot reprendre l`image des etamines et mettre dans le caree le pistile - ou bien avec une loupe.\npuis bien evidement ici aussi plutot prendre une fleur de choux"
+        "flags": [
+          "image_review"
+        ],
+        "comment": "Image:\nplutot reprendre l`image des etamines et mettre dans le caree le pistile - ou bien avec une loupe.\npuis bien evidement ici aussi plutot prendre une fleur de choux\n\n[IA 2026-12-09] Illustration régénérée selon vos retours et contrôlée visuellement — à valider par Jahwezi/Astrid."
       }
     },
     {
@@ -56,8 +64,10 @@
       "illustration_description": "Coupe transversale d'une fleur d'aubergine :\n- Au milieu : le pistil vert (femelle)\n- Tout autour en cercle protecteur : les étamines jaunes dressées (mâles).\nMention : \"Mâle et femelle réunis dans la même fleur ✅\".",
       "image": "assets/images/la_pollinisation/page_05.jpg",
       "editorial": {
-        "flags": [],
-        "comment": "✅ [Pris en compte le 09/12/2026] Illustration régénérée selon vos retours — prêt pour validation finale.\n\n---\nRetour initial :\nImage: \ntres bien - juste changer la couleurs du fruit en violet\n\nAstrid : et revoir le nombre d'étamines car là j'ai l'impression qu'il y en a trop"
+        "flags": [
+          "image_review"
+        ],
+        "comment": "Image: \ntres bien - juste changer la couleurs du fruit en violet\n\nAstrid : et revoir le nombre d'étamines car là j'ai l'impression qu'il y en a trop\n\n[IA 2026-12-09] Illustration régénérée selon vos retours et contrôlée visuellement — à valider par Jahwezi/Astrid."
       }
     },
     {
@@ -67,8 +77,10 @@
       "illustration_description": "Gros plan d'une fleur de haricot : les étamines secouent leur pollen directement sur le pistil à l'intérieur des pétales fermés.\nPicto cadenas : \"Fécondation fermée et protégée ✅\".",
       "image": "assets/images/la_pollinisation/page_06.jpg",
       "editorial": {
-        "flags": [],
-        "comment": "✅ [Pris en compte le 09/12/2026] Illustration régénérée selon vos retours — prêt pour validation finale.\n\n---\nRetour initial :\nimage:\nca ne resemble pas a une plant de haricots- changer la plante- et pour etre sur que ca soit reconnaissable- ajouter les fruits"
+        "flags": [
+          "image_review"
+        ],
+        "comment": "image:\nca ne resemble pas a une plant de haricots- changer la plante- et pour etre sur que ca soit reconnaissable- ajouter les fruits\n\n[IA 2026-12-09] Illustration régénérée selon vos retours et contrôlée visuellement — à valider par Jahwezi/Astrid."
       }
     },
     {
@@ -132,8 +144,10 @@
       "illustration_description": "Le paysan accroupi dans la douce lumière du matin, observant avec attention et bienveillance les allées et venues des abeilles entre ses rangées de cultures.",
       "image": "assets/images/la_pollinisation/page_13.jpg",
       "editorial": {
-        "flags": [],
-        "comment": "✅ [Pris en compte le 09/12/2026] Illustration régénérée selon vos retours — prêt pour validation finale.\n\n---\nRetour initial :\nimage:\non ne reconnais pas le plants de la planche du millieu- peut etre remplacer par les tomates.\nne pas oublier - le planches et paillage nakobio"
+        "flags": [
+          "image_review"
+        ],
+        "comment": "image:\non ne reconnais pas le plants de la planche du millieu- peut etre remplacer par les tomates.\nne pas oublier - le planches et paillage nakobio\n\n[IA 2026-12-09] Illustration régénérée selon vos retours et contrôlée visuellement — à valider par Jahwezi/Astrid."
       }
     },
     {
@@ -143,8 +157,10 @@
       "illustration_description": "Trois pictogrammes d'action :\n1. Petite haie protectrice entre deux planches.\n2. Grande distance dans le champ.\n3. Petit sachet en tulle fin protégeant une fleur de courge.",
       "image": "assets/images/la_pollinisation/page_14.jpg",
       "editorial": {
-        "flags": [],
-        "comment": "✅ [Pris en compte le 09/12/2026] Illustration régénérée selon vos retours — prêt pour validation finale.\n\n---\nRetour initial :\nTexte:\nQuand vous comprenez comment la plante est pollinisée, vous savez quoi faire :\n\nPlante fidèle (autogame comme les haricots) : vous pouvez cultiver plusieurs variétés avec un simple espacement.\nPlante pollinise par le vent (maïs, millets) : séparez les variétés par de longues distances ou des barriere naturelle comme des foret.\nPlante pollinise par des insectes (courges, concombres...) : isolez ou protégez les fleurs avant leur ouverture !\n\nImage:\n1 image: une planche de haricots a cote dùne planche de arachides\n2 image: champs de mais separee d`une foret\n3 image: pour les courges- sous un minitunnel couvert d`une moustiqaire"
+        "flags": [
+          "image_review"
+        ],
+        "comment": "Texte:\nQuand vous comprenez comment la plante est pollinisée, vous savez quoi faire :\n\nPlante fidèle (autogame comme les haricots) : vous pouvez cultiver plusieurs variétés avec un simple espacement.\nPlante pollinise par le vent (maïs, millets) : séparez les variétés par de longues distances ou des barriere naturelle comme des foret.\nPlante pollinise par des insectes (courges, concombres...) : isolez ou protégez les fleurs avant leur ouverture !\n\nImage:\n1 image: une planche de haricots a cote dùne planche de arachides\n2 image: champs de mais separee d`une foret\n3 image: pour les courges- sous un minitunnel couvert d`une moustiqaire\n\n[IA 2026-12-09] Illustration régénérée selon vos retours et contrôlée visuellement — à valider par Jahwezi/Astrid."
       }
     },
     {
@@ -154,8 +170,10 @@
       "illustration_description": "Une coupelle d'eau peu profonde avec des cailloux pour que les abeilles boivent sans se noyer, posée au milieu d'une bande de basilic et de cosmos fleuris.\nPanneau \"Zéro pesticide chimique ✅\".",
       "image": "assets/images/la_pollinisation/page_15.jpg",
       "editorial": {
-        "flags": [],
-        "comment": "✅ [Pris en compte le 09/12/2026] Illustration régénérée selon vos retours — prêt pour validation finale.\n\n---\nRetour initial :\narriere plan - \nmicroferm style nakobio- avec planche permantes paille\n(encore une fois le plants sur l image actuelle nexiste pas peut etre lui dire explicitement : planche avec: tomates, Salade, courge,...).\npartie devant - est bon - mais on enleve le panneau"
+        "flags": [
+          "image_review"
+        ],
+        "comment": "arriere plan - \nmicroferm style nakobio- avec planche permantes paille\n(encore une fois le plants sur l image actuelle nexiste pas peut etre lui dire explicitement : planche avec: tomates, Salade, courge,...).\npartie devant - est bon - mais on enleve le panneau\n\n[IA 2026-12-09] Illustration régénérée selon vos retours et contrôlée visuellement — à valider par Jahwezi/Astrid."
       }
     },
     {
@@ -165,8 +183,10 @@
       "illustration_description": "Tableau récapitulatif coloré avec les dessins des légumes classés en 3 niveaux de difficulté de pollinisation (Vert = Très facile / Orange = Surveillance chaleur / Rouge = Précautions indispensables).",
       "image": "assets/images/la_pollinisation/page_16.jpg",
       "editorial": {
-        "flags": [],
-        "comment": "✅ [Pris en compte le 15/12/2026] Illustration et/ou texte mis à jour selon vos retours (avec références botaniques réelles) — prêt pour validation finale.\n\n---\nRetour initial :\ntext:\ntritre: Résumé des modes de pollinisation\n\nÀ mémoriser facilement :\n\nHaricots, arachides, niébés, pois : Fleurs fermées, très fidèles, faciles pour débuter ✅.\nTomates, piments, poivrons, aubergines : Fidèles en théorie, mais prudence sous forte chaleur ⚠️.\nChoux, oignons, maïs, courges, gombos : Voyageurs passionnés, demandent de la distance ou des protections ⚠️ !\n\nImage:\n1 ligne: rajouter une plante d´arachides\n2 ligne: rajouter une plante de poirvon carre et d`une aubergine (a la place d`un piment et d`une de tomates)\n3 ligne: une plant de:  courge, mais, gombo, ognion\n\nattention l`image du choux en fleurs nest pas juste- on as deja eu ca- la tige des fleurs nest pas centre.\n\n[IA 2026-12-09] Illustration régénérée selon vos retours et contrôlée visuellement — à valider par Jahwezi/Astrid.\n\napart le choux en dernier ligne ca marche- il faut soit l'enlever soit-mettre la tige de fleur dans son centre et ouvrir plus ses feuilles"
+        "flags": [
+          "image_review"
+        ],
+        "comment": "text:\ntritre: Résumé des modes de pollinisation\n\nÀ mémoriser facilement :\n\nHaricots, arachides, niébés, pois : Fleurs fermées, très fidèles, faciles pour débuter ✅.\nTomates, piments, poivrons, aubergines : Fidèles en théorie, mais prudence sous forte chaleur ⚠️.\nChoux, oignons, maïs, courges, gombos : Voyageurs passionnés, demandent de la distance ou des protections ⚠️ !\n\nImage:\n1 ligne: rajouter une plante d´arachides\n2 ligne: rajouter une plante de poirvon carre et d`une aubergine (a la place d`un piment et d`une de tomates)\n3 ligne: une plant de:  courge, mais, gombo, ognion\n\nattention l`image du choux en fleurs nest pas juste- on as deja eu ca- la tige des fleurs nest pas centre.\n\n[IA 2026-12-09] Illustration régénérée selon vos retours et contrôlée visuellement — à valider par Jahwezi/Astrid.\n\napart le choux en dernier ligne ca marche- il faut soit l'enlever soit-mettre la tige de fleur dans son centre et ouvrir plus ses feuilles"
       }
     },
     {
@@ -176,8 +196,10 @@
       "illustration_description": "Le maraîcher regarde une belle fleur épanouie avec un grand sourire d'admiration.\nAutour de lui flottent des coches vertes ✅ et une médaille symbolique d'observateur de la nature.",
       "image": "assets/images/la_pollinisation/page_17.jpg",
       "editorial": {
-        "flags": [],
-        "comment": "✅ [Pris en compte le 09/12/2026] Illustration régénérée selon vos retours — prêt pour validation finale.\n\n---\nRetour initial :\ntexte:\nTitre: Feclicoitations! Vous comprenez la pollinisation des fleurs de legume et de cereale\n\nBravo ! Vous avez percé le secret intime des fleurs de votre jardin :\n\n✅ Vous reconnaissez les étamines à pollen et le pistil récepteur\n\n✅ Vous savez que la chaleur du soleil augmente les risques de croisements\n\n✅ Vous distinguez les plantes autogame des plantes allogames\n\nProchain module : comment sélectionner les meilleures plantes porte-graines sur votre parcelle !\n\nImage:\nenlever la medaille\nles deux planche en arrier plan- remplir une avec des courge et une avec des piments"
+        "flags": [
+          "image_review"
+        ],
+        "comment": "texte:\nTitre: Feclicoitations! Vous comprenez la pollinisation des fleurs de legume et de cereale\n\nBravo ! Vous avez percé le secret intime des fleurs de votre jardin :\n\n✅ Vous reconnaissez les étamines à pollen et le pistil récepteur\n\n✅ Vous savez que la chaleur du soleil augmente les risques de croisements\n\n✅ Vous distinguez les plantes autogame des plantes allogames\n\nProchain module : comment sélectionner les meilleures plantes porte-graines sur votre parcelle !\n\nImage:\nenlever la medaille\nles deux planche en arrier plan- remplir une avec des courge et une avec des piments\n\n[IA 2026-12-09] Illustration régénérée selon vos retours et contrôlée visuellement — à valider par Jahwezi/Astrid."
       }
     }
   ],
